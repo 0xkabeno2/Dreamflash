@@ -116,7 +116,7 @@ const TabBar = memo(function TabBar({ activeIndex, descriptorsRef, getIsFocused,
     'rnbw_membership_enabled'
   );
   const showDiscoverTab = discover_enabled;
-  const showDappBrowserTab = useExperimentalFlag(DAPP_BROWSER) || dapp_browser;
+  const showDappBrowserTab = false; // Dreamflash: browser tab removed
   const showRnbwRewardsTab = useExperimentalFlag(RNBW_REWARDS) || rnbw_rewards_enabled;
   const showRnbwMembership = useExperimentalFlag(RNBW_MEMBERSHIP) || rnbw_membership_enabled || IS_TEST;
   const showRnbwRewardsOrMembershipTab = showRnbwRewardsTab || showRnbwMembership;
@@ -631,7 +631,7 @@ function SwipeNavigatorScreens() {
     'rnbw_membership_enabled'
   );
   const showDiscoverTab = discover_enabled;
-  const showDappBrowserTab = useExperimentalFlag(DAPP_BROWSER) || dapp_browser;
+  const showDappBrowserTab = false; // Dreamflash: browser tab removed
   const showSportsTab = useShowSportsTab();
   const showRnbwRewardsTab = useExperimentalFlag(RNBW_REWARDS) || rnbw_rewards_enabled || IS_TEST;
   const showRnbwMembership = useExperimentalFlag(RNBW_MEMBERSHIP) || rnbw_membership_enabled || IS_TEST;

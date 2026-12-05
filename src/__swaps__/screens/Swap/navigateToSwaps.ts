@@ -34,7 +34,11 @@ export type NavigateToSwapsParams<
   } & InputAmountRequest
 >;
 
+const DREAMFLASH_SWAPS_DISABLED = true;
+
 export function navigateToSwaps(params: NavigateToSwapsParams = {}): void {
+  // Dreamflash: swaps removed
+  if (DREAMFLASH_SWAPS_DISABLED) return;
   if (!enableActionsOnReadOnlyWallet && getIsReadOnlyWallet()) return watchingAlert();
 
   const chainId = params.inputAsset?.chainId || params.outputAsset?.chainId || store.getState().settings.chainId;

@@ -183,7 +183,7 @@ export const DEFAULT_CONFIG = {
   image_cdn_enabled: false,
   f2c_enabled: true,
   op_rewards_enabled: false,
-  swagg_enabled: true,
+  swagg_enabled: false,
   profiles_enabled: true,
 
   arbitrum_enabled: true,
@@ -216,7 +216,7 @@ export const DEFAULT_CONFIG = {
   base_swaps_enabled: true,
   blast_swaps_enabled: true,
   rpc_proxy_enabled: true,
-  dapp_browser: true,
+  dapp_browser: false,
   idfa_check_enabled: false,
   rewards_enabled: true,
 
@@ -229,7 +229,7 @@ export const DEFAULT_CONFIG = {
   candlestick_charts_enabled: !IS_STORE_INSTALL,
   rainbow_toasts_enabled: !IS_STORE_INSTALL,
   discover_enabled: true,
-  perps_enabled: true,
+  perps_enabled: false,
   polymarket_enabled: true,
   cash_enabled: false,
   cash_signup_enabled: true,

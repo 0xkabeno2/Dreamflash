@@ -59,6 +59,18 @@ jobs:
             echo "RAINBOW_RELAY_GO_BACKEND_QUOTE_SIGNER=0x0000000000000000000000000000000000000000"
             echo "LOG_LEVEL=error"
           } >> .env
+          # Placeholders for Rainbow-private keys so startup never reads undefined
+          for k in ADDYS_API_KEY ARC_GRAPHQL_API_KEY BIVO_VAULT_ID CASH_PLATFORM_API_KEY CLOUDINARY_CLOUD_NAME METADATA_GRAPHQL_API_KEY NOTIFICATIONS_API_KEY PINATA_API_KEY PINATA_API_SECRET PLATFORM_API_KEY RAINBOW_RELAY_API_KEY RPC_PROXY_API_KEY_PROD WC_PROJECT_ID URLT; do
+            grep -q "^$k=" .env || echo "$k=dreamflash-placeholder" >> .env
+          done
+          for k in ADDYS_BASE_URL CASH_PLATFORM_BASE_URL PINATA_API_URL PINATA_GATEWAY_URL PLATFORM_BASE_URL RAINBOW_RELAY_URL TOKEN_SEARCH_URL RPC_PROXY_BASE_URL_PROD; do
+            grep -q "^$k=" .env || echo "$k=https://placeholder.invalid" >> .env
+          done
+          grep -q "^SENTRY_ENDPOINT=" .env || echo "SENTRY_ENDPOINT=" >> .env
+          grep -q "^BIVO_ENV=" .env || echo "BIVO_ENV=production" >> .env
+          grep -q "^LOG_DEBUG=" .env || echo "LOG_DEBUG=" >> .env
+          grep -q "^SILENCE_EMOJI_WARNINGS=" .env || echo "SILENCE_EMOJI_WARNINGS=true" >> .env
+          cut -d= -f1 .env | sort | tr '\n' ' '
 
       - name: Placeholder google-services.json
         run: |
