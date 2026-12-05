@@ -224,56 +224,11 @@ export const SettingsSection = ({
             titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.language)} />}
           />
         )}
-        <MenuItem
-          hasRightArrow
-          leftComponent={<MenuItem.ImageIcon source={isDarkMode ? AppIconIconDark : AppIconIcon} />}
-          onPress={onPressAppIcon}
-          size={60}
-          testID="app-icon-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.app_icon)} />}
-        />
+        {/* Dreamflash: Rainbow app icon picker removed */}
       </Menu>
+      {/* Dreamflash: Rainbow support/share/learn/X/review rows removed */}
+      {dev_section_enabled && (
       <Menu>
-        <MenuItem
-          hasRightArrow
-          leftComponent={<MenuItem.TextIcon icon="💬" isEmoji />}
-          onPress={onPressSupport}
-          size={52}
-          testID="feedback-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.support.title)} />}
-        />
-        <MenuItem
-          leftComponent={<MenuItem.TextIcon icon="🌈" isEmoji />}
-          onPress={onPressShare}
-          size={52}
-          testID="share-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.share_rainbow)} />}
-        />
-        <MenuItem
-          leftComponent={<MenuItem.TextIcon icon="🧠" isEmoji />}
-          onPress={onPressLearn}
-          size={52}
-          testID="learn-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.learn)} />}
-        />
-        <MenuItem
-          leftComponent={
-            <Box alignItems="center" width={{ custom: 36 }}>
-              {<XIcon color={isDarkMode ? '#FFFFFF' : '#000000'} />}
-            </Box>
-          }
-          onPress={onPressTwitter}
-          size={52}
-          testID="twitter-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.follow_us_on_twitter)} />}
-        />
-        <MenuItem
-          leftComponent={<MenuItem.TextIcon icon="❤️" isEmoji />}
-          onPress={onPressReview}
-          size={52}
-          testID="review-section"
-          titleComponent={<MenuItem.Title text={i18n.t(i18n.l.settings.review)} />}
-        />
         {dev_section_enabled && (
           <MenuItem
             leftComponent={<MenuItem.TextIcon icon={Platform.OS === 'ios' ? '🚧' : '🐞'} isEmoji />}
@@ -284,6 +239,7 @@ export const SettingsSection = ({
           />
         )}
       </Menu>
+      )}
     </MenuContainer>
   );
 };

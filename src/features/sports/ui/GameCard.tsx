@@ -151,7 +151,7 @@ export const GameCard = memo(function GameCard({
 
 // ============ Base Card Components =========================================== //
 
-function GameCardSurface({
+export function GameCardSurface({
   isDarkMode,
   width,
   threeWay = false,
@@ -254,7 +254,7 @@ function SkeletonParticipant({ backgroundColor }: { backgroundColor: string }) {
   );
 }
 
-const GameDivider = memo(function GameDivider({ header = false, isDarkMode }: { header?: boolean; isDarkMode: boolean }) {
+export const GameDivider = memo(function GameDivider({ header = false, isDarkMode }: { header?: boolean; isDarkMode: boolean }) {
   return (
     <View style={styles.divider}>
       {isDarkMode ? (

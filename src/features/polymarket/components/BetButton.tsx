@@ -8,6 +8,7 @@ import { ButtonPressAnimation } from '@/components/animations/ButtonPressAnimati
 import { globalColors } from '@/design-system/color/palettes';
 import { Border } from '@/design-system/components/Border/Border';
 import { AnimatedText } from '@/design-system/components/Text/AnimatedText';
+import { Text } from '@/design-system/components/Text/Text';
 import { formatPayoutMultiple } from '@/features/polymarket/utils/formatPayoutMultiple';
 import { formatProbability } from '@/features/polymarket/utils/formatProbability';
 import { useStoreSharedValue } from '@/state/internal/hooks/useStoreSharedValue';
@@ -90,6 +91,69 @@ export const BetButton = memo(function BetButton({
   );
 });
 
+
+// ============ Lightning Button (Dreamflash) ================================== //
+
+/**
+ * Same surface as the bet button, showing a deal's estimated profit. One tap fires the deal.
+ */
+export const LightningButton = memo(function LightningButton({
+  label,
+  sublabel,
+  isDarkMode,
+  color = globalColors.grey60,
+  disabled = false,
+  onPress,
+}: {
+  label: string;
+  sublabel?: string;
+  isDarkMode: boolean;
+  color?: string;
+  disabled?: boolean;
+  onPress: () => void;
+}) {
+  const backgroundColor = useMemo(
+    () => getSolidColorEquivalent({ background: color, foreground: globalColors.grey100, opacity: isDarkMode ? 0.3 : 0.06 }),
+    [color, isDarkMode]
+  );
+
+  return (
+    <ButtonPressAnimation
+      disabled={disabled}
+      hitSlop={{ top: 1, bottom: 1 }}
+      onPress={event => {
+        event?.stopPropagation();
+        onPress();
+      }}
+      scaleTo={0.925}
+    >
+      <View style={[styles.surface, styles.wide, { backgroundColor, opacity: disabled ? 0.5 : 1 }]}>
+        <View pointerEvents="none" style={styles.background}>
+          <LinearGradient colors={PRIMARY_HIGHLIGHT} locations={PRIMARY_HIGHLIGHT_STOPS} style={styles.highlight} />
+        </View>
+
+        <View style={styles.content}>
+          <Text align="center" color="white" size="13pt" style={styles.text} weight="heavy">
+            {label}
+          </Text>
+          {sublabel ? (
+            <Text align="center" color={{ custom: globalColors.white80 }} size="11pt" style={styles.text} weight="bold">
+              {sublabel}
+            </Text>
+          ) : null}
+        </View>
+
+        <Border
+          borderRadius={BUTTON_BORDER_RADIUS}
+          borderWidth={2}
+          borderColor={{ custom: (isDarkMode ? white : black)(0.1) }}
+          enableInLightMode
+        />
+      </View>
+    </ButtonPressAnimation>
+  );
+});
+
 // ============ Styles ========================================================= //
 
 const styles = StyleSheet.create({
@@ -104,6 +168,7 @@ const styles = StyleSheet.create({
     shadowRadius: 6,
     elevation: 3,
   },
+  wide: { width: 84 },
   background: {
     ...StyleSheet.absoluteFillObject,
     borderRadius: BUTTON_BORDER_RADIUS,

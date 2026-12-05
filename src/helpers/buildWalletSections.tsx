@@ -32,21 +32,12 @@ const EMPTY_WALLET_CONTENT: CellTypes[] = [
   },
   { type: CellType.EMPTY_WALLET_SPACER, uid: 'empty-wallet-spacer-1' },
   { type: CellType.ETH_CARD, uid: 'eth-card' },
-  { type: CellType.EMPTY_WALLET_SPACER, uid: 'empty-wallet-spacer-2' },
-  {
-    type: CellType.LEARN_CARD,
-    uid: 'learn-card',
-  },
+  // Dreamflash: Rainbow learn card removed
   { type: CellType.BIG_EMPTY_WALLET_SPACER, uid: 'big-empty-wallet-spacer-2' },
 ];
 
-const EMPTY_WALLET_CONTENT_WITH_DISCOVER: CellTypes[] = [
-  ...EMPTY_WALLET_CONTENT,
-  {
-    type: CellType.DISCOVER_MORE_BUTTON,
-    uid: 'discover-home-button',
-  },
-];
+// Dreamflash: "Discover Web3" button removed
+const EMPTY_WALLET_CONTENT_WITH_DISCOVER: CellTypes[] = EMPTY_WALLET_CONTENT;
 
 const ONLY_NFTS_CONTENT: CellTypes[] = [{ type: CellType.ETH_CARD, uid: 'eth-card' }];
 const EMPTY_ARRAY: CellTypes[] = [];
@@ -159,8 +150,8 @@ const buildBriefWalletSections = (
   const perpsSection = withPerpsSection(perpsData);
   const polymarketSection = withPolymarketSection(polymarketData);
   const hasPerpsContent = (perpsData?.hasBalance || perpsData?.hasPositions) && perpsData.enabled;
-  const hasPolymarketContent = (polymarketData?.hasBalance || polymarketData?.hasPositions) && polymarketData.enabled;
-  const shouldShowRnbwFeatureCard = rnbwRewardsEnabled && !isDismissedRnbwFeatureCard;
+  const hasPolymarketContent = false; // Dreamflash
+  const shouldShowRnbwFeatureCard = false && rnbwRewardsEnabled && !isDismissedRnbwFeatureCard; // Dreamflash
   const rnbwFeatureCardSection = shouldShowRnbwFeatureCard ? withRnbwFeatureCardSection() : EMPTY_ARRAY;
   // const shouldShowPolymarketFeatureCard = polymarketData?.enabled && !isDismissedPolymarketFeatureCard;
   // const polymarketFeatureCardSection = shouldShowPolymarketFeatureCard ? withPolymarketFeatureCardSection() : [];
@@ -345,52 +336,8 @@ const withPerpsSection = (perpsData: PerpsWalletListData): CellTypes[] => {
       ];
 };
 
-const withPolymarketSection = (polymarketData: PolymarketWalletListData): CellTypes[] => {
-  if (!polymarketData.enabled) return [];
-
-  const polymarketSectionItems: CellTypes[] = [];
-  const hasPolymarketContent = polymarketData.hasBalance || polymarketData.hasPositions;
-
-  // Always show the balance if there are positions even if balance is zero
-  if (hasPolymarketContent) {
-    polymarketSectionItems.push({
-      type: CellType.POLYMARKET_BALANCE,
-      balance: polymarketData.balance,
-      uid: 'polymarket-balance',
-    });
-  }
-
-  if (polymarketData.hasPositions) {
-    polymarketData.positions.forEach((position, index) => {
-      polymarketSectionItems.push({
-        type: CellType.POLYMARKET_POSITION,
-        position,
-        uid: `polymarket-position-${position.slug}-${index}`,
-        index,
-      });
-    });
-  }
-
-  return hasPolymarketContent
-    ? [
-        {
-          type: CellType.POLYMARKET_HEADER,
-          uid: 'polymarket-header',
-        },
-        ...polymarketSectionItems,
-      ]
-    : [
-        {
-          type: CellType.SPACER,
-          uid: 'perps-header-spacer',
-          height: 8,
-        },
-        {
-          type: CellType.POLYMARKET_HEADER,
-          uid: 'polymarket-header',
-        },
-      ];
-};
+// Dreamflash: prediction betting removed from the wallet list
+const withPolymarketSection = (_polymarketData: PolymarketWalletListData): CellTypes[] => [];
 
 const withTokensHeaderSection = ({
   contentSection,

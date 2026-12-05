@@ -58,7 +58,9 @@ import { useBrowserStore } from '@/features/dapp-browser/stores/browserStore';
 import { RnbwMembershipScreen } from '@/features/rnbw-membership/screens/rnbw-membership-screen/RnbwMembershipScreen';
 import { RnbwRewardsScreen } from '@/features/rnbw-rewards/screens/rnbw-rewards-screen/RnbwRewardsScreen';
 import { SPORTS_BACKGROUND_COLOR_DARK, SPORTS_BACKGROUND_COLOR_LIGHT } from '@/features/sports/ui/colors';
-import { SportsScreen } from '@/features/sports/ui/SportsScreen';
+import { FlashControlScreen } from '@/features/flash/ui/FlashControlScreen';
+import { FlashDealsScreen } from '@/features/flash/ui/FlashDealsScreen';
+import { FlashEarningsScreen } from '@/features/flash/ui/FlashEarningsScreen';
 import { useShowSportsTab } from '@/features/sports/ui/useShowSportsTab';
 import { useAccountAccentColor } from '@/hooks/useAccountAccentColor';
 import useAccountSettings from '@/hooks/useAccountSettings';
@@ -117,10 +119,12 @@ const TabBar = memo(function TabBar({ activeIndex, descriptorsRef, getIsFocused,
   );
   const showDiscoverTab = discover_enabled;
   const showDappBrowserTab = false; // Dreamflash: browser tab removed
-  const showRnbwRewardsTab = useExperimentalFlag(RNBW_REWARDS) || rnbw_rewards_enabled;
-  const showRnbwMembership = useExperimentalFlag(RNBW_MEMBERSHIP) || rnbw_membership_enabled || IS_TEST;
+  useExperimentalFlag(RNBW_REWARDS);
+  const showRnbwRewardsTab = false && rnbw_rewards_enabled; // Dreamflash
+  const showRnbwMembership = true; // Dreamflash: Earnings tab
   const showRnbwRewardsOrMembershipTab = showRnbwRewardsTab || showRnbwMembership;
-  const showSportsTab = useShowSportsTab();
+  useShowSportsTab();
+  const showSportsTab = true; // Dreamflash: Flash Deals tab
 
   const numberOfTabs = 2 + (showDiscoverTab ? 1 : 0) + (showRnbwRewardsOrMembershipTab ? 1 : 0) + (showDappBrowserTab ? 1 : 0);
   const tabWidth = (deviceWidth - TAB_BAR_HORIZONTAL_INSET * 2 - TAB_BAR_INNER_PADDING * 2) / numberOfTabs;
@@ -632,9 +636,11 @@ function SwipeNavigatorScreens() {
   );
   const showDiscoverTab = discover_enabled;
   const showDappBrowserTab = false; // Dreamflash: browser tab removed
-  const showSportsTab = useShowSportsTab();
-  const showRnbwRewardsTab = useExperimentalFlag(RNBW_REWARDS) || rnbw_rewards_enabled || IS_TEST;
-  const showRnbwMembership = useExperimentalFlag(RNBW_MEMBERSHIP) || rnbw_membership_enabled || IS_TEST;
+  useShowSportsTab();
+  const showSportsTab = true; // Dreamflash: Flash Deals tab
+  useExperimentalFlag(RNBW_REWARDS);
+  const showRnbwRewardsTab = false && rnbw_rewards_enabled; // Dreamflash
+  const showRnbwMembership = true; // Dreamflash: Earnings tab
   const showRnbwRewardsOrMembershipTab = showRnbwRewardsTab || showRnbwMembership;
 
   const { language } = useAccountSettings();
@@ -685,20 +691,20 @@ function SwipeNavigatorScreens() {
     >
       <Swipe.Screen component={WalletScreen} name={Routes.WALLET_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.WALLET_SCREEN] }} />
       {showDiscoverTab && (
-        <Swipe.Screen component={DiscoverScreen} name={Routes.DISCOVER_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.DISCOVER_SCREEN] }} />
+        <Swipe.Screen component={FlashControlScreen} name={Routes.DISCOVER_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.DISCOVER_SCREEN] }} />
       )}
       {showDappBrowserTab && (
         <Swipe.Screen component={DappBrowser} name={Routes.DAPP_BROWSER_SCREEN} options={{ title: 'tabDappBrowser' }} />
       )}
       {showSportsTab ? (
-        <Swipe.Screen component={SportsScreen} name={Routes.SPORTS_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.SPORTS_SCREEN] }} />
+        <Swipe.Screen component={FlashDealsScreen} name={Routes.SPORTS_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.SPORTS_SCREEN] }} />
       ) : (
         <Swipe.Screen component={ProfileScreen} name={Routes.PROFILE_SCREEN} options={{ title: TAB_BAR_ICONS[Routes.PROFILE_SCREEN] }} />
       )}
       {showRnbwRewardsOrMembershipTab &&
         (showRnbwMembership ? (
           <Swipe.Screen
-            component={RnbwMembershipScreen}
+            component={FlashEarningsScreen}
             name={Routes.RNBW_MEMBERSHIP_SCREEN}
             options={{ title: TAB_BAR_ICONS[Routes.RNBW_MEMBERSHIP_SCREEN] }}
           />
