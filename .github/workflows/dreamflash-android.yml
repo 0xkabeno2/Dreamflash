@@ -55,6 +55,9 @@ jobs:
             echo "METADATA_BASE_URL=https://metadata.p.rainbow.me"
             echo "RAINBOW_MASTER_KEY=${MASTER}"
             echo "SECURE_WALLET_HASH_KEY=${HASHKEY}"
+            echo "RAINBOW_RELAY_QUOTE_SIGNER=0x0000000000000000000000000000000000000000"
+            echo "RAINBOW_RELAY_GO_BACKEND_QUOTE_SIGNER=0x0000000000000000000000000000000000000000"
+            echo "LOG_LEVEL=error"
           } >> .env
 
       - name: Placeholder google-services.json
