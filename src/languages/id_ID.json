@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "Sembunyikan",
+      "label_24h": "24h",
+      "label_asset": "Aset",
+      "label_price": "Harga",
+      "label_quantity": "Kuantitas",
+      "label_status": "Status",
+      "label_total": "Total",
+      "low_market_value": "dengan nilai pasar rendah",
+      "no_market_value": "tanpa nilai pasar",
+      "show": "Tampilkan",
+      "show_all": "Tampilkan semua",
+      "show_less": "Tampilkan lebih sedikit",
+      "tab_tokens": "Token",
+      "tab_balances_empty_state": "Saldo",
+      "tab_balances_tooltip": "Saldo Ethereum dan Token",
+      "tab_claimables": "Dapat Diklaim",
+      "tab_collectibles": "Koleksi",
+      "tab_interactions": "Interaksi",
+      "tab_interactions_tooltip": "Interaksi Kontrak Cerdas",
+      "tab_investments": "Kolam",
+      "tab_savings": "Tabungan",
+      "tab_showcase": "Pameran",
+      "tab_perps": "Perps",
+      "tab_polymarket": "Prediksi",
+      "tab_positions": "Posisi",
+      "tab_rewards": "Hadiah",
+      "tab_transactions": "Transaksi",
+      "tab_transactions_tooltip": "Transaksi dan Transfer Token",
+      "tab_uniquetokens": "Token Unik",
+      "tab_uniquetokens_tooltip": "Token Unik",
+      "token": "token",
+      "tokens": "token",
+      "tx_failed": "Gagal",
+      "tx_fee": "Biaya",
+      "tx_from": "Dari",
+      "tx_from_lowercase": "dari",
+      "tx_hash": "Hash Transaksi",
+      "tx_pending": "Tertunda",
+      "tx_received": "Diterima",
+      "tx_self": "Sendiri",
+      "tx_sent": "Dikirim",
+      "tx_timestamp": "Timestamp",
+      "tx_to": "Ke",
+      "tx_to_lowercase": "ke",
+      "unknown_token": "Token Tidak Dikenal"
+    },
+    "activity_list": {
+      "title": "Aktivitas",
+      "empty_state": {
+        "default_label": "Belum ada transaksi",
+        "recycler_label": "Belum ada transaksi",
+        "testnet_label": "Riwayat transaksi testnet Anda dimulai sekarang!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "atau kirim ETH ke dompet Anda",
+        "send_from_another_source": "Kirim dari Coinbase atau bursa lainnya—atau minta dari seorang teman!"
+      },
+      "limit_left_this_week": "$%{remainingLimit} tersisa minggu ini",
+      "limit_left_this_year": "$%{remainingLimit} tersisa tahun ini",
+      "test_eth": {
+        "add_from_faucet": "Tambahkan dari keran",
+        "or_send_test_eth": "atau kirim ETH uji ke dompet Anda",
+        "request_test_eth": "Minta uji coba ETH melalui %{testnetName} keran",
+        "send_test_eth_from_another_source": "Kirim uji coba ETH dari dompet %{testnetName} lainnya—atau minta teman Anda!"
+      },
+      "to_get_started_android": "Untuk memulai, beli beberapa ETH",
+      "to_get_started_ios": "Untuk memulai, beli beberapa ETH dengan Apple Pay",
+      "weekly_limit_reached": "Batas mingguan telah tercapai",
+      "yearly_limit_reached": "Batas tahunan telah tercapai"
+    },
+    "assets": {
+      "unkown_token": "Token Tidak Dikenal"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "Aktivitas",
+        "animals": "Hewan & Alam",
+        "flags": "Bendera",
+        "food": "Makanan & Minuman",
+        "objects": "Objek",
+        "smileys": "Smileys & Orang",
+        "symbols": "Simbol",
+        "travel": "Perjalanan & Tempat"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "Anda perlu otentikasi untuk melanjutkan proses Backup",
+        "decrypting_data": "Password salah! Silakan coba lagi.",
+        "no_backups_found": "Kami tidak dapat menemukan backup Anda sebelumnya!",
+        "cant_get_encrypted_data": "Kami tidak dapat mengakses backup Anda pada saat ini. Silakan coba lagi nanti.",
+        "missing_pin": "Terjadi kesalahan saat memproses kode PIN Anda. Silakan coba lagi nanti.",
+        "generic": "Kesalahan saat mencoba untuk cadangan. kode kesalahan: %{errorCodes}",
+        "no_keys_found": "Tidak ada kunci ditemukan. Silakan coba lagi.",
+        "backup_not_found": "Backup tidak ditemukan. Silakan coba lagi.",
+        "no_account_found": "Tidak dapat mengambil file backup. Pastikan Anda sudah masuk.",
+        "damaged_wallet": "Tidak dapat mencadangkan dompet. Data keychain hilang."
+      },
+      "wrong_pin": "Kode PIN yang anda masukkan salah dan kami tidak bisa membuat cadangan. Silahkan coba lagi dengan kode yang benar.",
+      "already_backed_up": {
+        "backed_up": "Dibackup",
+        "backed_up_manually": "Dibackup secara manual",
+        "backed_up_message": "Dompet anda telah dibackup",
+        "imported": "Diimport",
+        "imported_message": "Dompet anda telah diimport"
+      },
+      "wallet_group_title_plural": "Grup Dompet %{walletGroupNumber}",
+      "wallet_group_title_singular": "Grup Dompet",
+      "private_key_plural": "Kunci Pribadi %{privateKeyNumber}",
+      "private_key_singluar": "Kunci Pribadi",
+      "backup_deleted_successfully": "Backup Dihapus dengan Sukses",
+      "cloud": {
+        "no_backups": "Tidak ada cadangan yang ditemukan",
+        "failed_to_fetch_backups": "Gagal mengambil backup",
+        "retry": "Coba Lagi",
+        "refresh": "Segarkan",
+        "syncing_cloud_store": "Sinkronisasi ke %{cloudPlatformName}",
+        "fetching_backups": "Mengambil cadangan dari %{cloudPlatformName}",
+        "back_up_to_platform": "Backup ke %{cloudPlatformName}",
+        "restore_from_platform": "Pulihkan dari %{cloudPlatformName}",
+        "restoration_in_progress": "Restorasi sedang berlangsung",
+        "how_would_you_like_to_backup": "Bagaimana Anda ingin mencadangkan dompet Anda?",
+        "manage_platform_backups": "Lihat Cadangan %{cloudPlatformName}",
+        "cloud_platform_backup_settings": "Pengaturan cadangan %{cloudPlatformName}",
+        "cloud_backup": "Backup Cloud",
+        "backing_up": "Mencadangkan...",
+        "backup_success": "Backup Berhasil",
+        "backup_failed": "Backup Gagal",
+        "manual_backup": "Backup manual",
+        "back_to_cloud_platform_now": "Backup ke %{cloudPlatform} Sekarang",
+        "add_wallet_to_cloud_backups": "Tambahkan dompet ini ke cadangan cloud Anda?",
+        "enable_cloud_backups": "Aktifkan Cadangan Cloud",
+        "mayber_later": "Mungkin Nanti",
+        "recommended_for_beginners": "Direkomendasikan untuk pemula.",
+        "choose_backup": "Pilih backup yang ingin Anda pulihkan",
+        "backup_to_cloud_now": "Backup ke %{cloudPlatformName} Sekarang",
+        "choose_backup_cloud_description": "Cadangkan dompet Anda dengan aman ke %{cloudPlatform} sehingga Anda dapat memulihkannya jika Anda kehilangan perangkat atau mendapatkan yang baru.",
+        "choose_backup_manual_description": "Cadangkan dompet Anda secara manual dengan menyimpan frase rahasia Anda di tempat yang aman.",
+        "enable_cloud_backups_description": "Jika Anda lebih suka mencadangkan dompet Anda secara manual, Anda dapat melakukannya di bawah.",
+        "latest_backup": "Pencadangan Terakhir: %{date}",
+        "back_up_all_wallets_to_cloud": "Backup Semua Dompet ke %{cloudPlatformName}",
+        "most_recent_backup": "Backup Terbaru",
+        "out_of_date": "Kedaluwarsa",
+        "up_to_date": "Terkini",
+        "older_backups": "Backup Lama",
+        "no_older_backups": "Tidak Ada Backup Lama",
+        "older_backups_title": "%{date} pada %{time}",
+        "statuses": {
+          "not_enabled": "Tidak Diaktifkan",
+          "syncing": "Sinkronisasi",
+          "out_of_date": "Kedaluwarsa",
+          "up_to_date": "Terkini"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "Kata sandi ini",
+          "not": "tidak",
+          "a_password_youll_remember_part_two": "dapat dipulihkan. Pastikan Anda memilih kata sandi yang akan Anda ingat.",
+          "backup_password": "Kata Sandi",
+          "choose_a_password": "Buat kata sandi untuk mengamankan backup Anda",
+          "confirm_backup": "Konfirmasi Backup",
+          "enter_backup_password": "Masukkan kata sandi cadangan Anda",
+          "to_restore_from_backup": "Untuk memulihkan dari backup ini, masukkan kata sandi yang Anda buat saat mencadangkan",
+          "confirm_password": "Konfirmasi password",
+          "confirm_placeholder": "Masukkan Ulang Kata Sandi",
+          "it_cant_be_recovered": "Ini tidak bisa dipulihkan!",
+          "minimum_characters": "Minimum %{minimumLength} karakter",
+          "passwords_dont_match": "Password tidak cocok",
+          "strength": {
+            "level1": "Password lemah",
+            "level2": "Password baik",
+            "level3": "Password hebat",
+            "level4": "Password kuat"
+          },
+          "use_a_longer_password": "Gunakan password yang lebih panjang"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "Tambahkan ke %{cloudPlatformName} Cadangan",
+        "backup_password_placeholder": "Kata Sandi Backup",
+        "confirm_backup": "Konfirmasi Cadangan",
+        "enter_backup_description": "Untuk menambahkan dompet ini ke cadangan %{cloudPlatformName} Anda, masukkan kata sandi cadangan yang ada",
+        "enter_backup_password": "Masukkan kata sandi cadangan"
+      },
+      "explainers": {
+        "backup": "Jangan lupa kata sandi ini! Ini berbeda dari kata sandi %{cloudPlatformName} Anda, dan Anda harus menyimpannya di lokasi yang aman.\n\nAnda akan membutuhkannya untuk memulihkan dompet Anda dari cadangan di masa depan.",
+        "add_to_backups": "Anda memiliki lebih dari satu dompet yang perlu dicadangkan. Karena alasan keamanan, kami saat ini hanya dapat mencadangkan satu dompet pada satu waktu.",
+        "if_lose_cloud": "Jika Anda kehilangan perangkat ini, Anda dapat memulihkan cadangan dompet terenkripsi Anda dari %{cloudPlatformName}.",
+        "if_lose_imported": "Jika Anda kehilangan perangkat ini, Anda dapat memulihkan dompet Anda dengan kunci yang Anda impor sebelumnya.",
+        "if_lose_manual": "Jika Anda kehilangan perangkat ini, Anda dapat memulihkan dompet Anda dengan frase rahasia yang Anda simpan."
+      },
+      "manual": {
+        "backup_manually": "Cadangkan Secara Manual",
+        "label": "Simpan %{typeName} Anda",
+        "with_your_label": "%{typeName} Anda",
+        "backup_manually_now": "Apakah Anda ingin mencadangkan dompet ini?",
+        "back_up_now": "Backup Sekarang",
+        "already_backed_up": "Sudah di-backup",
+        "pkey": {
+          "confirm_save": "􀆅 Saya telah menyimpan kunci saya",
+          "save_them": "Salin dan simpan di manajer kata sandi Anda, atau di tempat lain yang aman.",
+          "these_keys": "Ini adalah kunci untuk dompet Anda!",
+          "description": "Siapa saja yang memiliki kunci ini dapat mengakses dompet Anda! Anda tidak boleh pernah membagikannya."
+        },
+        "seed": {
+          "confirm_save": "􀆅 Saya telah menyimpan kata-kata ini",
+          "save_them": "Tuliskan atau simpan di manajer sandi Anda.",
+          "these_keys": "Kata-kata ini adalah kunci dompet Anda!",
+          "description": "Kata-kata ini merupakan kunci untuk dompet Anda. Pastikan Anda menyimpannya di lokasi yang aman."
+        },
+        "create_new_secret_phrase": "Buat Frasa Rahasia Baru"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "Cadangkan dompet Anda",
+        "dont_risk": "Jangan resikokan uang Anda! Cadangkan dompet Anda sehingga Anda dapat memulihkannya jika Anda kehilangan perangkat ini.",
+        "not_backed_up": "Belum dicadangkan"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "Kata Sandi Backup",
+        "confirm_backup": "Konfirmasi Cadangan",
+        "enter_backup_password": "Masukkan kata sandi cadangan",
+        "enter_backup_password_description": "Untuk memulihkan dompet Anda, masukkan sandi cadangan yang Anda buat",
+        "error_while_restoring": "Kesalahan saat memulihkan cadangan",
+        "incorrect_pin_code": "Kode PIN tidak benar",
+        "incorrect_password": "Kata Sandi tidak benar",
+        "restore_from_cloud_platform": "Pulihkan dari %{cloudPlatformName}"
+      },
+      "secret": {
+        "anyone_who_has_these": "Siapa pun yang memiliki kata-kata ini dapat mengakses seluruh dompet Anda!",
+        "biometrically_secured": "Akun Anda telah diamankan dengan data biometrik, seperti sidik jari atau identifikasi wajah. Untuk melihat frase pemulihan Anda, hidupkan biometrik di pengaturan ponsel Anda.",
+        "no_seed_phrase": "Kami tidak bisa mengambil frase seed Anda. Pastikan Anda telah diautentikasi dengan benar menggunakan data biometrik, seperti sidik jari Anda atau identifikasi wajah, atau memasukkan kode PIN Anda dengan benar.",
+        "copy_to_clipboard": "Salin ke Papan Klip",
+        "for_your_eyes_only": "Hanya untuk mata Anda saja",
+        "private_key_title": "Kunci Pribadi",
+        "secret_phrase_title": "Frase Rahasia",
+        "show_recovery": "Tampilkan Pemulihan %{typeName}",
+        "view_private_key": "Lihat kunci pribadi",
+        "view_secret_phrase": "Lihat frase rahasia",
+        "you_need_to_authenticate": "Anda perlu otentikasi untuk mengakses pemulihan Anda %{typeName}"
+      },
+      "warning": {
+        "before_you_proceed": "Sebelum Anda melanjutkan",
+        "title": "Lihat %{typeName} Anda",
+        "never_share": "Jangan pernah membagikan %{typeName} Anda atau memasukkannya ke dalam aplikasi atau situs web.",
+        "access": "Siapa saja dengan %{typeName} Anda bisa mengakses seluruh dompet Anda.",
+        "hide": "Pastikan tidak ada yang bisa melihat layar Anda saat melihat %{typeName} Anda.",
+        "support": "Dukungan Rainbow tidak akan pernah meminta %{typeName} Anda.",
+        "button": "􀎽 Tampilkan %{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "Bluetooth mati",
+        "message": "Silahkan hidupkan Bluetooth untuk menggunakan fitur ini",
+        "open_settings": "Buka Pengaturan",
+        "cancel": "Batal"
+      },
+      "permissions_alert": {
+        "title": "Izin Bluetooth",
+        "message": "Silahkan aktifkan izin Bluetooth di pengaturan Anda untuk menggunakan fitur ini",
+        "open_settings": "Buka Pengaturan",
+        "cancel": "Batal"
+      }
+    },
+    "button": {
+      "add": "Tambah",
+      "add_cash": "Tambahkan Uang",
+      "add_to_list": "Tambahkan ke Daftar",
+      "all": "Semua",
+      "attempt_cancellation": "Coba Batalkan",
+      "buy_eth": "Beli Ethereum",
+      "cancel": "Batal",
+      "close": "Tutup",
+      "confirm": "Konfirmasi",
+      "confirm_exchange": {
+        "deposit": "Tahan untuk Deposit",
+        "enter_amount": "Masukkan Jumlah",
+        "fetching_quote": "Mengambil Kutipan",
+        "insufficient_eth": "ETH Tidak Cukup",
+        "insufficient_bnb": "BNB Tidak Cukup",
+        "insufficient_funds": "Dana Tidak Cukup",
+        "insufficient_liquidity": "􀅵 Likuiditas Tidak Cukup",
+        "fee_on_transfer": "􀅵 Biaya pada Token Transfer",
+        "no_route_found": "􀅵 Tidak ada rute yang ditemukan",
+        "insufficient_matic": "MATIC Tidak Cukup",
+        "insufficient_token": "Tidak Cukup %{tokenName}",
+        "invalid_fee": "Biaya Tidak Valid",
+        "invalid_fee_lowercase": "biaya tidak valid",
+        "loading": "Memuat...",
+        "no_quote_available": "􀅵 Tidak Ada Kutipan Tersedia",
+        "review": "Tinjau",
+        "submitting": "Mengajukan",
+        "swap": "Tahan untuk Tukar",
+        "bridge": "Tahan untuk Jembatan",
+        "swap_anyway": "Tukar Saja",
+        "symbol_balance_too_low": "%{symbol} saldo terlalu rendah",
+        "view_details": "Lihat Detail",
+        "withdraw": "Tahan untuk Tarik"
+      },
+      "connect": "Hubungkan",
+      "connect_walletconnect": "Gunakan WalletConnect",
+      "continue": "Lanjutkan",
+      "delete": "Hapus",
+      "dismiss": "Tutup",
+      "disconnect_account": "Keluar",
+      "donate": "Donasi ETH",
+      "done": "Selesai",
+      "edit": "Edit",
+      "exchange": "Pertukaran",
+      "exchange_again": "Tukar Lagi",
+      "exchange_search_placeholder": "Cari token",
+      "exchange_search_placeholder_network": "Cari token pada %{network}",
+      "favorites": "Favorit",
+      "go_back": "Kembali",
+      "go_back_lowercase": "Kembali",
+      "got_it": "Mengerti",
+      "hide": "Sembunyikan",
+      "hold_to_authorize": {
+        "authorizing": "Mengotorisasi",
+        "confirming_on_ledger": "Mengkonfirmasi di Ledger",
+        "hold_keyword": "Tahan",
+        "tap_keyword": "Ketuk",
+        "hold_to_claim": "Tahan untuk Mengklaim",
+        "claiming": "Mengklaim..."
+      },
+      "hold_to_send": "Tahan untuk Mengirim",
+      "import": "Impor",
+      "learn_more": "Pelajari lebih lanjut",
+      "less": "Kurang",
+      "loading": "Memuat",
+      "more": "Lebih",
+      "my_qr_code": "Kode QR Saya",
+      "next": "Selanjutnya",
+      "no_thanks": "Tidak, terima kasih",
+      "notify_me": "Dapatkan notifikasi",
+      "offline": "Offline",
+      "ok": "OK",
+      "okay": "Baik",
+      "paste": "Tempel",
+      "paste_address": "Tempel",
+      "paste_seed_phrase": "Tempel",
+      "pin": "Pin",
+      "proceed": "Lanjutkan",
+      "proceed_anyway": "Lanjutkan Saja",
+      "receive": "Terima",
+      "remove": "Hapus",
+      "save": "Simpan",
+      "skip": "Lewat",
+      "send": "Kirim",
+      "send_another": "Kirim Lagi",
+      "share": "Bagikan",
+      "swap": "Tukar",
+      "try_again": "Coba lagi",
+      "unhide": "Batal Sembunyikan",
+      "unpin": "Lepaskan Pin",
+      "view": "Lihat",
+      "hidden": "Tersembunyi",
+      "claim": "Klaim"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "Buat profil ENS Anda",
+        "body": "Ganti alamat dompet Anda dengan profil yang sepenuhnya dimiliki oleh Anda."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "Daftarkan nama .eth"
+      },
+      "eth": {
+        "today": "hari ini"
+      },
+      "gas": {
+        "average": "Rata-rata",
+        "gwei": "Gwei",
+        "high": "Tinggi",
+        "loading": "Memuat…",
+        "low": "Rendah",
+        "network_fees": "Biaya jaringan",
+        "surging": "Meningkat tajam",
+        "very_low": "Sangat rendah"
+      },
+      "learn": {
+        "learn": "Belajar",
+        "cards": {
+          "get_started": {
+            "title": "Mulai dengan Rainbow",
+            "description": "Selamat datang di Rainbow! Kami sangat senang Anda berada di sini. Kami telah membuat panduan ini untuk membantu Anda memahami dasar-dasar Rainbow dan memulai perjalanan Web3 dan Ethereum baru Anda."
+          },
+          "backups": {
+            "title": "Pentingnya Backup",
+            "description": "Menjaga dompet Anda aman, terlindungi, dan di-backup adalah hal yang penting dalam kepemilikan dompet. Di sini kami akan membahas mengapa penting untuk membackup dompet Anda dan metode-metode berbeda yang bisa Anda gunakan untuk membackup."
+          },
+          "crypto_and_wallets": {
+            "title": "Crypto dan Dompet",
+            "description": "Pada level yang sangat sederhana, dompet hanyalah kunci kriptografi yang unik dan pribadi (seperti yang ditunjukkan di bawah). Aplikasi dompet seperti Rainbow adalah antarmuka pengguna yang memungkinkan Anda untuk membuat, menyimpan, dan mengelola kunci kriptografi tanpa harus memiliki keterampilan atau pengetahuan teknis."
+          },
+          "protect_wallet": {
+            "title": "Lindungi Dompet Anda",
+            "description": "Salah satu bagian terbaik dari memiliki dompet Ethereum seperti Rainbow adalah Anda memiliki kendali penuh atas uang Anda. Tidak seperti rekening bank dari Wells Fargo atau bursa kripto seperti Coinbase, kami tidak menahan aset Anda atas nama Anda."
+          },
+          "connect_to_dapp": {
+            "title": "Terhubung ke Situs Web atau Aplikasi",
+            "description": "Sekarang bahwa Anda memiliki dompet Ethereum, Anda dapat login ke beberapa situs web menggunakan dompet ini. Alih-alih membuat akun dan kata sandi baru untuk setiap situs web yang Anda akses, Anda hanya akan terhubung dengan dompet Anda saja."
+          },
+          "avoid_scams": {
+            "title": "Hindari Penipuan Kripto",
+            "description": "Di sini di Rainbow, salah satu tujuan kami adalah membuat penjelajahan dunia baru Ethereum menjadi menyenangkan, ramah, dan aman. Taukah Anda apa yang bukan dari salah satu hal tersebut? Penipuan. Mereka jahat, dan tidak ada yang menyukainya. Kami ingin membantu Anda menghindarinya, jadi kami menulis panduan singkat ini untuk membantu Anda melakukan hal itu!"
+          },
+          "understanding_web3": {
+            "title": "Memahami Web3",
+            "description": "Internet telah terus berkembang sejak diciptakan, dan telah melalui banyak era. Web1 dimulai pada tahun 1990an, dan ini adalah periode yang ditandai dengan orang-orang yang terhubung ke internet dan membaca apa yang ada di sana, tetapi tidak mempublikasikan atau berkontribusi sendiri."
+          },
+          "manage_connections": {
+            "title": "Kelola Koneksi dan Jaringan",
+            "description": "Banyak situs web atau aplikasi yang Anda hubungkan ke dompet Anda membutuhkan Anda untuk menggunakan jaringan tertentu. Saat ini, sebagian besar situs web menggunakan jaringan Ethereum utama dan koneksi baru ke dompet Anda biasanya default ke jaringan ini."
+          },
+          "supported_networks": {
+            "title": "Jaringan yang Didukung",
+            "description": "Hingga baru-baru ini, Rainbow dan banyak proyek blockchain lainnya hanya kompatibel dengan Ethereum — buku besar publik desentralisasi dunia. Ethereum sangat aman dan sangat handal, tetapi tidak selalu cocok untuk kecepatan dan efisiensi."
+          },
+          "collect_nfts": {
+            "title": "Kumpulkan NFTs di OpenSea",
+            "description": "NFT adalah barang koleksi digital yang dapat dimiliki dan diperdagangkan. Akronim \"NFT\" adalah singkatan dari non-fungible token, dan mereka bisa datang dalam bentuk apa saja mulai dari kartu perdagangan digital hingga seni digital. Ada bahkan NFT yang bertindak seperti sertifikat keaslian untuk barang fisik."
+          }
+        },
+        "categories": {
+          "essentials": "Dasar-dasar",
+          "staying_safe": "Tetap Aman",
+          "beginners_guides": "Panduan bagi Pemula",
+          "blockchains_and_fees": "Blockchain dan Biaya",
+          "what_is_web3": "Apa itu Web3?",
+          "apps_and_connections": "Aplikasi dan Koneksi",
+          "navigating_your_wallet": "Menavigasi Dompet Anda"
+        }
+      },
+      "ledger": {
+        "title": "Pasangkan Dompet Perangkat Keras",
+        "body": "Hubungkan Ledger Nano X Anda ke Rainbow melalui Bluetooth."
+      },
+      "receive": {
+        "receive_assets": "Terima aset",
+        "copy_address": "Salin Alamat",
+        "description": "Anda juga bisa menekan lama alamat\ndi atas untuk menyalinnya."
+      }
+    },
+    "check_identifier": {
+      "title": "Otentikasi Diperlukan",
+      "description": "Sepertinya Anda mungkin telah mengganti perangkat atau menginstal ulang Rainbow. Harap otentikasi sehingga kami dapat memvalidasi data keychain Anda masih dalam kondisi sehat.",
+      "action": "Otentikasi",
+      "dismiss": "Tutup",
+      "error_alert": {
+        "title": "Kesalahan Memvalidasi Keychain",
+        "message": "Kami mengalami kesalahan saat memvalidasi data keychain Anda. Harap coba lagi. Jika masalah berlanjut, harap hubungi dukungan.",
+        "contact_support": "Hubungi Dukungan",
+        "cancel": "Batal"
+      },
+      "failure_alert": {
+        "title": "Data Keychain Tidak Valid",
+        "message": "Kami tidak dapat memverifikasi integritas data keychain Anda. Harap pulihkan dompet Anda dan coba lagi. Jika masalah berlanjut, harap hubungi dukungan.",
+        "action": "Lanjutkan"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "Mengestimasi Biaya Gas...",
+        "gas_error": "Kesalahan Gas",
+        "quote_error": "Kesalahan Kutipan",
+        "no_route_found": "Tidak ada rute yang ditemukan",
+        "fetching_quote": "Mengambil Kutipan...",
+        "merkl_claimable": "%{dappName} Benteng",
+        "merkl_claimable_description": "%{assetSymbols} Strategi",
+        "select_a_network": "Pilih Jaringan",
+        "select_a_token": "Pilih Token",
+        "amount_to_claim_on_network": "%{amount} untuk diklaim di %{network}",
+        "claim": "Klaim",
+        "claiming": "Mengklaim",
+        "claim_in_progress": "Klaim Sedang Berlangsung...",
+        "claimed": "Diklaim!",
+        "claiming_failed": "Klaim Gagal",
+        "insufficient_funds": "Dana Tidak Cukup",
+        "hold_to_claim": "Tahan untuk Mengklaim",
+        "creator_lp_fees": "Biaya LP Pembuat",
+        "rainbow_token_launcher": "Rainbow Token Launcher",
+        "claim_amount": "Klaim %{amount}",
+        "done": "Selesai",
+        "try_again": "Coba Lagi",
+        "tokens_on_the_way": "Token dalam perjalanan!",
+        "a_token": "sebuah token",
+        "a_network": "sebuah jaringan",
+        "swap_failed": "Penukaran Gagal",
+        "receive": "Terima",
+        "on": "aktif",
+        "reset": "Atur Ulang"
+      }
+    },
+    "cloud": {
+      "backup_success": "Dompet Anda telah berhasil dicadangkan!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "Kontak",
+      "input_placeholder": "Nama",
+      "my_wallets": "Dompet saya",
+      "options": {
+        "add": "Tambah Kontak",
+        "cancel": "Batal",
+        "delete": "Hapus Kontak",
+        "edit": "Edit Kontak",
+        "view": "Lihat Profil"
+      },
+      "send_header": "Kirim",
+      "suggestions": "Saran",
+      "to_header": "Ke",
+      "watching": "Menonton"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "Uh oh! Kami tidak bisa mengenali URL ini!",
+      "tried_to_use_android": "Mencoba menggunakan bundel Android",
+      "tried_to_use_ios": "Mencoba menggunakan bundel iOS"
+    },
+    "developer_settings": {
+      "alert": "Peringatan",
+      "analyze_env_variables": "Analisis Variabel ENV",
+      "analyze_react_query": "Analisis React Query",
+      "analyze_user_assets_query": "Analisis Query Aset Pengguna",
+      "applied": "DITERAPKAN",
+      "backups_deleted_successfully": "Backup Dihapus dengan Sukses",
+      "clear_async_storage": "Bersihkan AsyncStorage",
+      "clear_pending_txs": "Hapus Transaksi Tertunda",
+      "clear_image_cache": "Hapus Cache Gambar",
+      "clear_image_metadata_cache": "Hapus Cache Metadata Gambar",
+      "clear_local_storage": "Bersihkan Penyimpanan Lokal",
+      "clear_mmkv_storage": "Bersihkan Penyimpanan MMKV",
+      "clear_react_query_cache": "Bersihkan Cache React Query",
+      "connect_to_anvil": "Hubungkan ke Anvil",
+      "copy_fcm_token": "Salin Token FCM",
+      "copy_log_lines": "Salin Baris Log",
+      "copy_signing_wallet_address": "Salin Alamat Dompet Penandatangan",
+      "disconnect_to_anvil": "Putuskan dari Anvil",
+      "crash_app_render_error": "Crash Aplikasi (Kesalahan Render)",
+      "enable_testnets": "Aktifkan Testnets",
+      "installing_update": "Memasang Pembaruan",
+      "navigation_entry_point": "Titik Masuk Navigasi",
+      "no_update": "Tidak Ada Pembaruan",
+      "not_applied": "TIDAK DITERAPKAN",
+      "notifications_debug": "Debug Notifikasi",
+      "remove_all_backups": "Hapus Semua Cadangan",
+      "keychain": {
+        "menu_title": "Reset Rantai Kunci",
+        "delete_wallets": "Hapus Semua Dompet",
+        "alert_title": "Hati-hati!",
+        "alert_body": "🚨🚨🚨 \nIni akan menghapus secara permanen semua kunci pribadi & data dompet Anda, pastikan Anda telah mencadangkan semuanya sebelum melanjutkan!! \n🚨🚨🚨"
+      },
+      "restart_app": "Mulai Ulang Aplikasi",
+      "reset_experimental_config": "Atur Ulang Konfigurasi Eksperimental",
+      "status": "Status",
+      "sync_codepush": "Sinkronisasi CodePush",
+      "simulate_device_transfer": "Simulasikan Transfer Perangkat",
+      "headers": {
+        "normie_settings": "Pengaturan Normie",
+        "rainbow_developer_settings": "Pengaturan Pengembang Rainbow",
+        "feature_flags": "Flag Fitur",
+        "delegation_settings": "Pengaturan Delegasi"
+      },
+      "delegation_settings": {
+        "clear_store": "Hapus Penyimpanan Delegasi",
+        "simulate_disable_smart_wallet": "Simulasikan Nonaktifkan Smart Wallet",
+        "simulate_disable_single_network": "Simulasikan Nonaktifkan Jaringan Tunggal",
+        "simulate_disable_third_party": "Simulasikan Nonaktifkan Pihak Ketiga",
+        "simulate_alert_vulnerability": "Simulasikan Peringatan Kerentanan",
+        "simulate_alert_bug": "Simulasikan Bug Peringatan",
+        "simulate_alert_unrecognized": "Simulasikan Peringatan Tidak Dikenali",
+        "simulate_alert_unspecified": "Simulasikan Peringatan Tidak Ditentukan"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "Semua token DeFi top dalam satu",
+        "today_suffix": "hari ini",
+        "trading_at_prefix": "Trading di"
+      },
+      "search": {
+        "search_ethereum": "Cari semua Ethereum",
+        "search_ethereum_short": "Cari Ethereum",
+        "search": "Cari",
+        "discover": "Temukan"
+      },
+      "strategies": {
+        "strategies_title": "Strategi",
+        "yearn_finance_description": "Strategi hasil cerdas dari yearn.finance"
+      },
+      "title_discover": "Temukan",
+      "title_search": "Cari",
+      "top_movers": {
+        "disabled_testnets": "Penggerak teratas dinonaktifkan di Testnets",
+        "top_movers_title": "Penggerak Teratas"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "Biaya tahunan",
+          "pool_size": "Ukuran kolam",
+          "profit_30_days": "Keuntungan 30d",
+          "volume_24_hours": "Volume 24h"
+        },
+        "disabled_testnets": "Kolam dinonaktifkan di Testnets",
+        "error_loading_uniswap": "Ada kesalahan saat memuat data kolam Uniswap",
+        "show_more": "Tampilkan lebih banyak",
+        "title_pools": "Kolam Uniswap"
+      },
+      "op_rewards": {
+        "card_subtitle": "Dapatkan token OP setiap kali Anda melakukan bridge ke atau swap di Optimism.",
+        "card_title": "$OP Hadiah",
+        "button_title": "􀐚 Lihat Pendapatan Saya"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "Ups!",
+      "restart_rainbow": "Mulai ulang Rainbow",
+      "something_went_wrong": "Ada yang salah.",
+      "wallets_are_safe": "Jangan khawatir, dompet Anda aman! Cukup mulai ulang aplikasi untuk kembali berbisnis."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "Kadaluarsa dalam %{minutes}m",
+        "from_divider": "dari",
+        "to_divider": "ke",
+        "token": "Token",
+        "view_on": "Tampilkan di %{blockExplorerName}",
+        "view_on_etherscan": "Tampilkan di Etherscan",
+        "copy_contract_address": "Salin Alamat Kontrak"
+      },
+      "all_networks": "Semua Jaringan",
+      "filter_by_network": "Filter berdasarkan Jaringan",
+      "my_tokens": "Token Saya",
+      "flip": "Balik",
+      "max": "Maks",
+      "movers": {
+        "loser": "Pecundang",
+        "mover": "Pindah"
+      },
+      "long_wait": {
+        "prefix": "Tunggu Lama",
+        "time": "Hingga %{estimatedWaitTime} untuk ditukarkan"
+      },
+      "no_results": {
+        "description": "Beberapa token tidak memiliki cukup likuiditas untuk melaksanakan pertukaran yang sukses.",
+        "description_l2": "Beberapa token tidak memiliki cukup likuiditas lapisan 2 untuk melakukan pertukaran yang berhasil.",
+        "description_no_assets": "Anda tidak memiliki token untuk %{action}.",
+        "nothing_found": "Tidak ada yang ditemukan",
+        "nothing_here": "Tidak ada di sini!",
+        "nothing_to_send": "Tidak ada yang dikirim"
+      },
+      "quote_errors": {
+        "501": "Tidak ada penawaran yang tersedia",
+        "no_quote_available": "Tidak ada penawaran yang tersedia",
+        "502": "Kekurangan likuiditas",
+        "insufficient_liquidity": "Kekurangan likuiditas",
+        "503": "Biaya pada Token Transfer",
+        "fee_on_transfer": "Biaya pada Token Transfer",
+        "504": "Tidak ada rute yang ditemukan",
+        "no_route_found": "Tidak ada rute yang ditemukan"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "Menunggu lama",
+          "description": "Perkiraan %{time}",
+          "description_prefix": "Kira-kira."
+        },
+        "unknown_price": {
+          "title": "Nilai Pasar Tidak Diketahui",
+          "description": "Jika Anda memutuskan untuk melanjutkan, pastikan Anda puas dengan jumlah yang dikutip."
+        },
+        "losing_prefix": "Kalah",
+        "small_market": "Pasar Kecil",
+        "small_market_try_smaller_amount": "Pasar kecil — coba jumlah yang lebih kecil",
+        "you_are_losing": "Anda kehilangan %{priceImpact}",
+        "you_are_losing_prefix": "Anda kehilangan",
+        "label": "Kemungkinan kerugian"
+      },
+      "source": {
+        "rainbow": "Otomatis",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "Pengaturan",
+      "use_defaults": "Gunakan Default",
+      "done": "Selesai",
+      "losing": "Kalah",
+      "high": "Tinggi",
+      "slippage_tolerance": "Slippage Maksimum",
+      "source_picker": "Rute Pertukaran melalui",
+      "swapping_for_prefix": "Menukar untuk",
+      "view_details": "Lihat Detail",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 Jembatan",
+        "crosschainMatchSection": "􀤆 Di jaringan lain",
+        "favoriteTokenSection": "􀋃 Favorit",
+        "lowLiquidityTokenSection": "􀇿 Likuiditas Rendah",
+        "unverifiedTokenSection": "􀇿 Tidak terverifikasi",
+        "verifiedTokenSection": "􀇻 Terverifikasi",
+        "unswappableTokenSection": "􀘰 Tidak ada rute perdagangan"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "Sekitar %{assetName}",
+        "balance": "Saldo",
+        "get_asset": "Dapatkan %{assetSymbol}",
+        "market_cap": "Kap pasar",
+        "l2_disclaimer": "Ini %{symbol} berada di jaringan %{network}",
+        "l2_disclaimer_send": "Mengirim di jaringan %{network}",
+        "l2_disclaimer_dapp": "Aplikasi ini di jaringan %{network}",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "Halaman Utama",
+          "website": "Situs Web",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X (Twitter)",
+          "farcaster": "Farcaster",
+          "other": "Lainnya",
+          "search_on_twitter": "Cari di X"
+        },
+        "uniswap_liquidity": "Likuiditas Uniswap",
+        "value": "Nilai",
+        "volume_24_hours": "Volume 24h",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "Nilai lebih rendah dari",
+          "due_to_low_liquidity": "karena likuiditas rendah"
+        },
+        "menu": {
+          "view_on": "Tampilkan di %{blockExplorerName}",
+          "share": "Bagikan",
+          "copy_contract_address": "Salin Alamat Kontrak",
+          "pin": "Pin",
+          "unpin": "Lepaskan Pin",
+          "hide": "Sembunyikan",
+          "unhide": "Batal Sembunyikan"
+        },
+        "no_data_available": "Tidak Ada Data Tersedia"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "Statistik Pasar",
+          "circulating_supply": "Pasokan Beredar",
+          "max_supply": "Persediaan Maks",
+          "fully_diluted_valuation": "Penilaian Sepenuhnya Terdilusi",
+          "created_by": "Dibuat oleh",
+          "market_cap": "Kap Pasar",
+          "created": "Dibuat",
+          "volume_24_hours": "Volume 24h",
+          "rank": "Peringkat"
+        },
+        "buy": {
+          "title": "Beli",
+          "pay_with": "Beli dengan",
+          "available_balance": "Saldo Tersedia",
+          "open_swaps": "Swaps Terbuka",
+          "low_balance": "Saldo Rendah"
+        },
+        "claim": {
+          "claim_button": "Klaim Airdrop",
+          "created_by": "Dibuat oleh %{creator}",
+          "title": "Klaim"
+        },
+        "about": {
+          "title": "Tentang",
+          "created_by": "Pembuat",
+          "protocol": "Protokol",
+          "created_via": "Dibuat Melalui",
+          "what_is": "Apa itu %{assetName}?"
+        },
+        "details": {
+          "title": "Rincian",
+          "what_is": "Apa itu %{assetName}?"
+        },
+        "history": {
+          "title": "Riwayat",
+          "tabs": {
+            "all": "Semua",
+            "buys": "Beli",
+            "sells": "Jual"
+          },
+          "more": "Lebih",
+          "less": "Kurang",
+          "bought": "Dibeli",
+          "sold": "Dijual",
+          "received": "Diterima",
+          "sent": "Dikirim",
+          "unknown": "Tidak Diketahui"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "TUTUP",
+            "h": "H",
+            "l": "L",
+            "o": "BUKA",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "Tidak ada"
+        },
+        "all_time": "Sepanjang Waktu",
+        "date": {
+          "months": {
+            "month_00": "Jan",
+            "month_01": "Feb",
+            "month_02": "Mar",
+            "month_03": "Apr",
+            "month_04": "Mei",
+            "month_05": "Jun",
+            "month_06": "Jul",
+            "month_07": "Agu",
+            "month_08": "Sep",
+            "month_09": "Okt",
+            "month_10": "Nov",
+            "month_11": "Des"
+          }
+        },
+        "no_chart_data": "Tidak Ada Data Grafik",
+        "no_price_data": "Tidak Ada Data Harga",
+        "past_timespan": "Masa Lalu %{formattedTimespan}",
+        "today": "Hari Lalu",
+        "token_pool": "%{tokenName} Kolam"
+      },
+      "contact_profile": {
+        "name": "Nama"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "Biaya tahunan",
+        "fees_earned": "Biaya yang diperoleh",
+        "half": "Setengah",
+        "pool_makeup": "Komposisi kolam",
+        "pool_shares": "Bagian kolam",
+        "pool_size": "Ukuran kolam",
+        "pool_volume_24h": "Volume kolam 24 jam",
+        "total_value": "Total nilai",
+        "underlying_tokens": "Token yang mendasari"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "Dijual",
+        "last_sale": "Harga jual terakhir"
+      },
+      "swap": {
+        "swap": "Tukar",
+        "bridge": "Jembatan",
+        "losing": "Kalah",
+        "on": "On",
+        "off": "Mati",
+        "price_impact": "Dampak harga",
+        "price_row_per_token": "per",
+        "slippage_message": "Ini adalah pasar kecil, jadi Anda mendapatkan harga yang buruk. Coba perdagangan yang lebih kecil!",
+        "swapping_via": "Menukar via",
+        "unicorn_one": "yang satu unicorn",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "Tampilkan di %{blockExplorerName}",
+        "network_switcher": "Menukar di jaringan %{network}",
+        "settling_time": "Perkiraan waktu penyelesaian",
+        "swap_max_alert": {
+          "title": "Apakah Anda yakin?",
+          "message": "Anda akan menukar semua %{inputCurrencyAddress} yang tersedia di dompet Anda. Jika Anda ingin menukar kembali ke %{inputCurrencyAddress}, Anda mungkin tidak bisa membayar biayanya.\n\nApakah Anda ingin menyesuaikan keseimbangan secara otomatis untuk meninggalkan beberapa %{inputCurrencyAddress}?",
+          "no_thanks": "Tidak, terima kasih",
+          "auto_adjust": "Penyesuaian otomatis"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "Kurang %{symbol}",
+          "message": "Anda tidak memiliki cukup %{symbol} untuk menutupi biaya untuk menukar jumlah maksimum."
+        }
+      },
+      "swap_details": {
+        "reward": "Hadiah",
+        "exchange_rate": "Nilai tukar",
+        "rainbow_fee": "Biaya Rainbow yang sudah termasuk",
+        "refuel": "Token jaringan extra",
+        "review": "Tinjau",
+        "show_details": "Lebih banyak detail",
+        "hide_details": "Sembunyikan detail",
+        "price_impact": "Perbedaan nilai",
+        "minimum_received": "Minimum diterima",
+        "maximum_sold": "Maksimum dijual",
+        "token_contract": "%{token} kontrak",
+        "number_of_exchanges": "%{number} Bursa",
+        "number_of_steps": "%{number} Langkah",
+        "input_exchange_rate": "1 %{inputSymbol} untuk %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} untuk %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "Otomatis",
+        "degen_mode": "Mode Degen",
+        "degen_mode_description": "Lewati langkah ulasan untuk bertukar lebih cepat",
+        "maximum_sold": "Maksimum Dijual",
+        "minimum_received": "Minimum yang diterima",
+        "preferred_network": "Jaringan yang Disukai",
+        "rainbow_fee": "Termasuk biaya Rainbow",
+        "smart_wallet_activation_fee": "Perkiraan Biaya Smart Wallet",
+        "settings": "Pengaturan"
+      },
+      "token_index": {
+        "get_token": "Dapatkan %{assetSymbol}",
+        "makeup_of_token": "Komposisi dari 1 %{assetSymbol}",
+        "underlying_tokens": "Token yang mendasari"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "Akses ke perpustakaan foto ditolak",
+          "failed_to_save_image": "Gagal menyimpan Gambar",
+          "image_download_permission": "Izin Unduhan Gambar",
+          "nft_image": "Gambar NFT",
+          "your_permission_is_required": "Izin Anda diperlukan untuk menyimpan gambar ke perangkat Anda"
+        }
+      },
+      "unique_expanded": {
+        "about": "Tentang %{assetFamilyName}",
+        "attributes": "Atribut",
+        "collection_website": "Situs Koleksi",
+        "configuration": "Konfigurasi",
+        "copy": "Salin",
+        "copy_token_id": "Salin ID Token",
+        "description": "Deskripsi",
+        "discord": "Discord",
+        "edit": "Edit",
+        "expires_in": "Kadaluarsa dalam",
+        "expires_on": "Kadaluarsa pada",
+        "floor_price": "Harga dasar",
+        "for_sale": "Dijual",
+        "in_showcase": "Dalam Showcase",
+        "last_sale_price": "Harga jual terakhir",
+        "manager": "Manajer",
+        "open_in_web_browser": "Buka di Web Browser",
+        "owner": "Pemilik",
+        "profile_info": "Info Profil",
+        "properties": "Properti",
+        "registrant": "Pendaftar",
+        "resolver": "Resolver",
+        "save_to_photos": "Simpan ke Foto",
+        "sell_for_x": "Jual untuk %{price}",
+        "set_primary_name": "Atur sebagai nama ENS saya",
+        "share_token_info": "Bagikan %{uniqueTokenName} Info",
+        "showcase": "Pameran",
+        "toast_added_to_showcase": "Ditambahkan ke pameran",
+        "toast_removed_from_showcase": "Dihapus dari pameran",
+        "refreshing": "Menyegarkan metadata...",
+        "reported": "Dilaporkan sebagai spam",
+        "twitter": "X (Twitter)",
+        "view_all_with_property": "Lihat Semua dengan Properti",
+        "view_collection": "Lihat Koleksi",
+        "view_on_marketplace": "Lihat di Marketplace...",
+        "view_on_block_explorer": "Tampilkan di %{blockExplorerName}",
+        "view_on_marketplace_name": "Lihat di %{marketplaceName}",
+        "view_on_platform": "Lihat di %{platform}",
+        "view_on_web": "Lihat di Web",
+        "refresh": "Segarkan Metadata",
+        "report": "Laporkan sebagai Spam",
+        "hide": "Sembunyikan",
+        "unhide": "Batal Sembunyikan"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "Anda menemukan Harta Karun! Karena Anda memegang NFT Smolverse, Anda telah membuka Ikon Kustom!",
+      "smol_title": "Anda telah membuka\nRainbow 􀆄 SMOL",
+      "optimism_description": "Untuk merayakan NFT di Optimism, Rainbow dan Optimism bekerja sama untuk merilis Ikon Aplikasi edisi terbatas bagi para Penjelajah Optimis seperti Anda!",
+      "optimism_title": "Anda telah membuka\nRainbow 􀆄 Optimism",
+      "zora_description": "Ikon Rainbow Zorb edisi khusus yang dibuat untuk perenungan magis.",
+      "zora_title": "Anda telah membuka\nRainbow 􀆄 Zora",
+      "finiliar_description": "Ikon Rainbow Fini edisi khusus yang membuat Anda tetap diperbarui tentang harga gas, hujan atau cerah.",
+      "finiliar_title": "Anda telah membuka\nRainbow Fini",
+      "golddoge_description": "Ikon aplikasi Rainbow emas edisi terbatas untuk merayakan ulang tahun ke-17 Kabosu.",
+      "golddoge_title": "Anda telah membuka\nRainbow 􀆄 DOGE",
+      "raindoge_description": "Ikon aplikasi Rainbow edisi terbatas untuk merayakan ulang tahun ke-17 Kabosu.",
+      "raindoge_title": "Anda telah membuka\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "Ikon Pooly Rainbow edisi khusus untuk pendukung kebebasan.",
+      "pooly_title": "Anda telah membuka\nRainbow Pooly",
+      "zorb_description": "Rainbow Zorb edisi khusus:\n100% dari apa yang Anda sukai, lebih cepat dan lebih efisien.",
+      "zorb_title": "Anda telah membuka\nRainbow Zorb Energy!",
+      "poolboy_description": "Ikon Rainbow x Poolsuite edisi khusus untuk musim onchain.",
+      "poolboy_title": "Anda telah membuka\nRainbow Poolboy!",
+      "adworld_description": "Sebagai Warga Dunia Rainbow, kini Anda dapat membuka Ikon Aplikasi edisi khusus\nAdWorld x Rainbow.",
+      "adworld_title": "Selamat datang di Dunia Rainbow!",
+      "farcaster_description": "Ikon aplikasi kami yang paling membosankan, terinspirasi oleh minimalisme Farcaster yang hambar.",
+      "farcaster_title": "Anda telah membuka\nRainbowcast",
+      "redacted_description": "Ikon Rainbow eksklusif untuk para penikmat sejati Gdupi.",
+      "redacted_title": "Anda telah membuka\n Rainbow yang Dihilangkan",
+      "baggy_description": "Dari jalanan hingga rantai, tas kecil ini memegang dosis portabel suasana Rainbow Anda. Rasakan warnanya, dan rasakan bedanya.",
+      "baggy_title": "Anda telah membuka\n Rainbow Baggy",
+      "chonks_description": "Bayangkan angin di rambut Rainbow Anda, mengemudi menyusuri 101, merasakan Chonky.",
+      "chonks_title": "Anda telah membuka\n Ikon Chonkiest",
+      "mog_description": "Dominasi dunia kosmik yang mudah, berpakaian dalam warna.",
+      "mog_title": "Anda telah membuka\nRainbow Mogs",
+      "rnbw_description": "Evolusi berkilau dari ikon Rainbow, ditempa dari 420oz keyakinan murni.",
+      "rnbw_title": "Anda telah membuka\n $RNBW Emas",
+      "button": "Ambil ikon"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "Untuk %{fromNetwork}, Rainbow tidak bisa menyiapkan tukaran berdasarkan jumlah %{outputToken} yang ingin Anda terima. \n\n Coba masukkan jumlah %{inputToken} yang ingin Anda tukar.",
+        "title": "Masukkan %{inputToken} Sebagai Gantinya",
+        "title_crosschain": "Masukkan %{fromNetwork} %{inputToken} Sebagai Gantinya",
+        "text_crosschain": "Rainbow tidak dapat menyiapkan pertukaran berdasarkan jumlah %{outputToken} yang ingin Anda terima. \n\n Coba masukkan jumlah %{inputToken} yang ingin Anda tukar.",
+        "text_bridge": "Rainbow tidak dapat menyiapkan jembatan berdasarkan jumlah %{outputToken} yang ingin Anda terima di tujuan %{toNetwork} . \n\n Coba masukkan jumlah %{fromNetwork} %{inputToken} yang ingin Anda jembatani.",
+        "title_empty": "Pilih Token"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} tersedia di %{networks}. Untuk memindahkan %{tokenSymbol} antar jaringan, gunakan Jembatan seperti Hop.",
+        "title_plural": "Tersedia di %{length} Jaringan",
+        "title_singular": "Tersedia di Jaringan %{network}"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} adalah jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan cepat sambil tetap mendapatkan manfaat dari keamanan dasar Ethereum.",
+        "title": "Apa itu %{chainName}?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum adalah jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan lebih cepat sambil tetap mendapatkan keuntungan dari keamanan dasar Ethereum.\n\nIni mengelompokkan banyak transaksi bersama dalam suatu \"roll up\" sebelum mengirimkannya ke bawah untuk tinggal secara permanen di Ethereum.",
+        "title": "Apa itu Arbitrum?"
+      },
+      "add_to_backups": {
+        "title": "Mencadangkan %{walletName}"
+      },
+      "backup": {
+        "title": "Penting"
+      },
+      "base_fee": {
+        "text_falling": "\n\nBiaya sedang turun sekarang!",
+        "text_prefix": "Biaya dasar ditetapkan oleh jaringan Ethereum dan berubah tergantung seberapa sibuk jaringan tersebut.",
+        "text_rising": "\n\nBiaya sedang naik sekarang! Lebih baik menggunakan biaya dasar maksimal yang lebih tinggi untuk menghindari transaksi yang terjebak.",
+        "text_stable": "\n\nLalu lintas jaringan stabil sekarang. Selamat bersenang-senang!",
+        "text_surging": "\n\nBiaya sangat tinggi saat ini! Kecuali transaksi Anda mendesak, lebih baik menunggu biaya turun.",
+        "title": "Biaya dasar saat ini"
+      },
+      "failed_walletconnect": {
+        "text": "Uh oh, ada yang salah! Situs mungkin mengalami gangguan koneksi. Silakan coba lagi nanti atau hubungi tim situs untuk lebih jelasnya.",
+        "title": "Koneksi gagal"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "Dapp meminta metode penandatanganan dompet (RPC) yang tidak didukung oleh Rainbow.",
+        "title": "Koneksi gagal"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "Dapp meminta jaringan yang tidak didukung oleh Rainbow.",
+        "title": "Koneksi gagal"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "Jaringan yang ditentukan dalam permintaan ini tidak didukung oleh Rainbow.",
+        "title": "Penanganan gagal"
+      },
+      "floor_price": {
+        "text": "Harga lantai koleksi adalah harga permintaan terendah di antara semua item yang saat ini dijual dalam suatu koleksi.",
+        "title": "Harga lantai koleksi"
+      },
+      "gas": {
+        "text": "Ini adalah \"biaya gas\" yang digunakan oleh blockchain %{networkName} untuk memvalidasi transaksi Anda dengan aman.\n\nBiaya ini bervariasi tergantung pada kompleksitas transaksi Anda dan seberapa sibuk jaringan tersebut!",
+        "title": "Biaya jaringan %{networkName}"
+      },
+      "smart_wallet_activation": {
+        "text": "Transaksi ini mencakup aktivasi Smart Wallet satu kali di %{networkName}. Ini meningkatkan dompet Anda agar mendukung transaksi batch dan fitur akun pintar lainnya.\n\nBiaya aktivasi sudah termasuk dalam biaya jaringan untuk swap ini.",
+        "title": "Aktivasi Smart Wallet"
+      },
+      "max_base_fee": {
+        "text": "Ini adalah biaya dasar maksimum yang Anda bersedia bayar untuk transaksi ini.\n\nMengatur biaya dasar maksimum yang lebih tinggi mencegah transaksi Anda macet jika biaya naik.",
+        "title": "Biaya dasar maksimum"
+      },
+      "miner_tip": {
+        "text": "Tip penambang langsung menuju ke penambang yang mengonfirmasi transaksi Anda di jaringan.\n\nTip yang lebih tinggi membuat transaksi Anda lebih mungkin untuk dikonfirmasi dengan cepat.",
+        "title": "Tip penambang"
+      },
+      "apechain": {
+        "text": "ApeChain adalah jaringan Layer 3 yang berjalan di atas Arbitrum Orbit dan Ethereum.\n\nIni secara signifikan meningkatkan utilitas ApeCoin, memfasilitasi ekonomi yang kuat dan dinamis yang didorong oleh $APE.",
+        "title": "Apa itu ApeChain?"
+      },
+      "avalanche": {
+        "text": "Avalanche adalah sidechain, jaringan terpisah yang berjalan di samping Ethereum dan kompatibel dengannya.\n\nIni memungkinkan transaksi yang lebih murah dan cepat, tetapi tidak seperti jaringan Layer 2, Avalanche memiliki mekanisme keamanan dan konsensus sendiri yang berbeda dari Ethereum.",
+        "title": "Apa itu Avalanche?"
+      },
+      "base": {
+        "text": "Base adalah Jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan cepat sambil tetap mendapatkan keuntungan dari keamanan bawah Ethereum.\n\nIt mengemas banyak transaksi bersama dalam \"roll up\" sebelum mengirimkan mereka turun untuk hidup secara permanen di Ethereum.",
+        "title": "Apa itu Base?"
+      },
+      "blast": {
+        "text": "Blast adalah jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan cepat sambil tetap mendapatkan manfaat dari keamanan dasar Ethereum.\n\nIni menggabungkan banyak transaksi bersama dalam \"roll up\" sebelum mengirimkannya untuk hidup secara permanen di Ethereum.",
+        "title": "Apa itu Blast?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) adalah blockchain untuk platform perdagangan Binance. \n\nBSC memungkinkan untuk transaksi yang lebih murah dan cepat, tetapi tidak seperti Jaringan Layer 2, ia memiliki mekanisme keamanan dan konsensusnya sendiri yang berbeda dari Ethereum.",
+        "title": "Apa itu Binance Smart Chain?"
+      },
+      "degen": {
+        "text": "Degen Chain adalah jaringan Layer 3 yang berjalan di atas Arbitrum Orbit dan Ethereum.",
+        "title": "Apa itu Degen Chain?"
+      },
+      "gravity": {
+        "text": "Gravity adalah blockchain Layer 1 berkinerja tinggi yang dibangun oleh Galxe, mencapai lebih dari satu gigagas per detik throughput dan finalitas sub-detik.\n\nIni memanfaatkan mesin konsensus AptosBFT yang di-pipeline dan waktu jalankan EVM paralel, menjaga keamanan Proof-of-Stake melalui teknologi restaking.",
+        "title": "Apa itu Gravity?"
+      },
+      "gnosis": {
+        "text": "Gnosis Chain adalah sidechain Ethereum milik komunitas yang dioperasikan oleh berbagai validator global.\n\nIni berfokus pada ketahanan dan netralitas yang dapat dipercaya, menyediakan transaksi yang lebih murah dan lebih cepat sambil mempertahankan mekanisme keamanan dan konsensusnya sendiri.",
+        "title": "Apa itu Gnosis?"
+      },
+      "ink": {
+        "text": "Ink adalah jaringan Layer 2 yang dibangun di atas OP Stack, dirancang untuk meningkatkan skala Ethereum dengan menyediakan waktu blok sub-detik dan biaya transaksi rendah.\n\nDiluncurkan oleh Kraken, dan bagian dari Superchain, Ink bertujuan untuk meningkatkan kinerja dan aksesibilitas untuk aplikasi keuangan terdesentralisasi (DeFi).",
+        "title": "Apa itu Ink?"
+      },
+      "linea": {
+        "text": "Linea adalah blockchain Layer 2 yang setara dengan Ethereum yang aman dan berbiaya rendah yang dikembangkan oleh ConsenSys.\n\nIni memungkinkan transaksi yang lebih cepat dan lebih terjangkau tanpa mengorbankan keamanan dan desentralisasi, bertujuan untuk membawa satu miliar pengguna berikutnya ke web3.",
+        "title": "Apa itu Linea?"
+      },
+      "opmainnet": {
+        "text": "Optimisme adalah jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan lebih cepat sambil masih mendapat manfaat dari keamanan dasar Ethereum.\n\nPenggabungan banyak transaksi bersama dalam \"roll up\" sebelum mengirimkannya ke Ethereum untuk ditetapkan secara permanen.",
+        "title": "Apa itu Optimisme?"
+      },
+      "polygon": {
+        "text": "Polygon adalah sidechain, jaringan berbeda yang berjalan sejajar dengan Ethereum dan kompatibel dengannya.\n\nIt memungkinkan untuk transaksi yang lebih murah dan cepat, tetapi tidak seperti Jaringan Layer 2, Polygon memiliki mekanisme keamanan dan konsensus sendiri yang berbeda dari Ethereum.",
+        "title": "Apa itu Polygon?"
+      },
+      "scroll": {
+        "text": "Scroll adalah solusi Layer 2 yang dibangun di atas Ethereum, bertujuan untuk meningkatkan skalabilitas dan efisiensi transaksi.\n\nIni memanfaatkan teknologi roll-up untuk mengikat transaksi, yang kemudian diserahkan ke Ethereum, memanfaatkan infrastruktur keamanannya.",
+        "title": "Apa itu Scroll?"
+      },
+      "sanko": {
+        "text": "Sanko adalah jaringan Layer 3 yang berjalan di atas Arbitrum dan Ethereum, berfokus pada NFT dan permainan.\n\nIni menggunakan ketersediaan data AnyTrust dan bukti penipuan untuk validasi status, memungkinkan transaksi yang lebih cepat dan lebih murah sambil memanfaatkan keamanan Ethereum. Sanko menampilkan token asli bernama DMT dan menggunakan validator daftar putih untuk mengusulkan dan menantang akar status.",
+        "title": "Apa itu Sanko?"
+      },
+      "zksync": {
+        "text": "ZKsync adalah protokol Layer 2 yang dirancang untuk meningkatkan skala Ethereum menggunakan bukti kriptografi pengetahuan nol canggih.\n\nIni meningkatkan throughput Ethereum sambil mempertahankan desentralisasi dan keamanan, memungkinkan transaksi yang lebih cepat dan lebih murah.",
+        "title": "Apa itu Zksync?"
+      },
+      "zora": {
+        "text": "Zora adalah Jaringan Layer 2 yang berjalan di atas Ethereum, memungkinkan transaksi yang lebih murah dan cepat sambil tetap mendapatkan keuntungan dari keamanan bawah Ethereum.\n\nIt mengemas banyak transaksi bersama dalam \"roll up\" sebelum mengirimkan mereka turun untuk hidup secara permanen di Ethereum.",
+        "title": "Apa itu Zora?"
+      },
+      "read_more": "Baca Lebih Lanjut",
+      "learn_more": "Pelajari Lebih Lanjut",
+      "sending_to_contract": {
+        "text": "Alamat yang Anda masukkan adalah untuk kontrak pintar.\n\nKecuali pada situasi langka, Anda mungkin tidak seharusnya melakukan ini. Anda bisa kehilangan aset Anda atau mereka mungkin pergi ke tempat yang salah.\n\nPeriksa kembali alamat, verifikasikan dengan penerima, atau hubungi dukungan terlebih dahulu.",
+        "title": "Tahan dulu!"
+      },
+      "verified": {
+        "text": "Token dengan lencana terverifikasi berarti mereka telah muncul di setidaknya 3 daftar token lainnya.\n\nSelalu lakukan penelitian Anda sendiri untuk memastikan Anda berinteraksi dengan token yang Anda percayai.",
+        "title": "Token Terverifikasi"
+      },
+      "unverified": {
+        "fragment1": "Rainbow menampilkan sebanyak mungkin token, tetapi siapa saja bisa membuat token, atau mengklaim mewakili proyek dengan kontrak palsu. \n\n Harap tinjau ",
+        "fragment2": "kontrak token",
+        "fragment3": " dan selalu melakukan penelitian untuk memastikan bahwa Anda berinteraksi dengan token yang Anda percaya.",
+        "title": "%{symbol} Belum diverifikasi",
+        "go_back": "Kembali"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "Anda harus mendapatkan token lain di %{networkName} untuk ditukar dengan %{networkName} %{tokenName}. \n\n Membuat jembatan untuk token ke %{networkName} itu mudah menggunakan jembatan seperti Hop. Masih penasaran? ",
+        "fragment2": "Baca lebih lanjut",
+        "fragment3": " tentang jembatan.",
+        "title": "Tidak ada Token di %{networkName}"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "Bursa tidak memiliki cukup token yang Anda minta untuk menyelesaikan transaksi ini. \n\n Masih penasaran? ",
+        "fragment2": "Baca lebih lanjut",
+        "fragment3": " tentang AMM dan likuiditas token.",
+        "title": "Likuiditas Tidak Cukup"
+      },
+      "fee_on_transfer": {
+        "fragment1": "Pertukaran ini akan gagal di Rainbow karena kontrak %{tokenName} menambahkan biaya ekstra.  \n\n Baca ",
+        "fragment2": "panduan kami",
+        "fragment3": " untuk membantu pertukaran token ini!",
+        "title": "Biaya pada Token Transfer"
+      },
+      "no_route_found": {
+        "fragment1": "Kami tidak dapat menemukan rute untuk penukaran ini. ",
+        "fragment2": "Rute mungkin tidak ada untuk penukaran ini, atau jumlahnya terlalu kecil.",
+        "title": "Tidak ada rute yang ditemukan"
+      },
+      "no_quote": {
+        "title": "Tidak ada penawaran yang tersedia",
+        "text": "Kami tidak dapat menemukan penawaran untuk penukaran ini. Ini bisa karena tidak cukup likuiditas untuk penukaran atau ada masalah dengan implementasi token."
+      },
+      "cross_chain_swap": {
+        "title": "Harapkan Keterlambatan Jembatan",
+        "text": "Penukaran ini mungkin membutuhkan waktu lebih lama dari yang diharapkan untuk diselesaikan. \n\n Penukaran lintas rantai memerlukan pendanaan jembatan ke jaringan tujuan, dan jembatan kadang-kadang membutuhkan waktu lebih lama dari yang diharapkan untuk mentransfer dana. Dana Anda akan tetap aman selama waktu ini."
+      },
+      "go_to_hop_with_icon": {
+        "text": "Pergi ke Jembatan Hop 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "Rainbow mengambil biaya %{feePercentage} dari swap. Itu adalah bagian dari apa yang memungkinkan kami memberikan Anda pengalaman Ethereum terbaik yang mungkin."
+      },
+      "swap_routing": {
+        "text": "Secara default, Rainbow memilih rute termurah yang mungkin untuk swap Anda. Jika Anda lebih suka menggunakan 0x atau 1inch secara spesifik, Anda juga bisa melakukan itu.",
+        "title": "Rute Swap",
+        "still_curious": {
+          "fragment1": "Masih penasaran? ",
+          "fragment2": "Baca lebih lanjut",
+          "fragment3": " tentang pendekatan kami dalam merutekan swaps."
+        }
+      },
+      "slippage": {
+        "text": "Slippage terjadi ketika harga sebuah swap berubah dalam waktu antara Anda mengajukan transaksi dan konfirmasinya. \n\nMenetapkan toleransi slippage yang lebih tinggi meningkatkan kemungkinan swap Anda akan berhasil, tetapi mungkin mengakibatkan Anda mendapatkan harga yang lebih buruk.",
+        "title": "Slippage",
+        "still_curious": {
+          "fragment1": "Masih penasaran? ",
+          "fragment2": "Baca lebih lanjut",
+          "fragment3": " tentang slippage dan bagaimana dampaknya pada swap."
+        }
+      },
+      "swap_refuel": {
+        "title": "Tidak ada %{networkName} %{gasToken} terdeteksi",
+        "text": "Anda tidak akan dapat menggunakan %{networkName} tanpa %{networkName} %{gasToken}. Kami dapat menyatukannya dengan jembatan ini menggunakan sekitar $3 ETH dari dompet Anda.",
+        "button": "Tambahkan $3 dari %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "Tidak ada %{networkName} %{gasToken} terdeteksi",
+        "text": "Anda tidak akan bisa menggunakan %{networkName} tanpa %{networkName} %{gasToken}. Kami dapat dengan mulus membundelnya dengan jembatan ini menggunakan sekitar $3 ETH yang dikurangi dari swap ini.",
+        "button": "Sesuaikan dan tambahkan $3 dari %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "Tidak ada %{networkName} %{gasToken} terdeteksi",
+        "text": "Anda tidak akan bisa menggunakan %{networkName} tanpa %{networkName} %{gasToken}. Jika Anda melanjutkan transaksi ini, Anda tidak akan bisa swap, bridge, atau transfer token %{networkName} Anda tanpa menambahkan %{networkName} %{gasToken} ke dompet Anda.",
+        "button": "Lanjutkan saja"
+      },
+      "ens_primary_name": {
+        "title": "Apa arti dari mengatur nama ENS saya?",
+        "text": "Orang-orang dapat mengetikkan nama .eth Anda ke dalam dApps alih-alih alamat Ethereum lengkap Anda ketika mereka ingin mengirim sesuatu kepada Anda, dan dApps dapat menggunakan nama .eth dan profil Anda untuk menampilkan informasi tentang Anda. Ini juga dikenal sebagai mengatur nama ENS Anda menjadi \"utama.\""
+      },
+      "ens_on_chain_data_warning": {
+        "title": "Perhatian!",
+        "text": "Data yang Anda berikan di sini akan disimpan di blockchain Ethereum – yang berarti akan terlihat oleh semua orang dan dapat diakses oleh siapa saja. Jangan bagikan data apa pun yang Anda merasa tidak nyaman jika dipublikasikan."
+      },
+      "ens_manager": {
+        "title": "Apa itu pengelola .eth?",
+        "text": "Pengelola nama .eth dapat mengatur dan memperbarui catatan mereka, membuat subdomain dari nama tersebut atau mengelola konfigurasinya. Pengelola ditetapkan oleh pemilik nama .eth dan juga dikenal sebagai pengendali nama ENS."
+      },
+      "ens_owner": {
+        "title": "Apa itu pemilik nama .eth?",
+        "text": "Pemilik nama .eth memiliki kontrol penuh dan mutlak atas nama tersebut. Mereka dapat mentransfer kepemilikan nama dan mengizinkan orang lain untuk mengelola nama itu untuk mereka jika mereka memilihnya (mengatur catatan dll). Pemilik juga dikenal sebagai pendaftar nama ENS."
+      },
+      "ens_resolver": {
+        "title": "Apa itu resolver .eth? ",
+        "text": "Resolver adalah kontrak yang memetakan dari nama ke sumber daya (misalnya, alamat cryptocurrency, konten hash, dll). Resolver diarahkan oleh bidang resolver dari registri."
+      },
+      "ens_configuration": {
+        "title": "Apa maksud opsi-opsi ini?",
+        "text": "Saat mengirimkan nama ENS kepada orang lain dan menjadikan mereka pemilik nama ENS yang baru, Anda mungkin ingin mengkonfigurasinya untuk mereka di muka dan menyimpan mereka dari transaksi di masa depan. Rainbow memungkinkan Anda untuk menghapus informasi profil apa pun yang saat ini diatur untuk nama tersebut, mengkonfigurasi nama ENS untuk diarahkan ke alamat penerima, dan menjadikan alamat penerima sebagai pengelola nama tersebut."
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "Tidak bisa memverifikasi bundel! Ini mungkin adalah penipuan. Penginstalan diblokir.",
+      "error": "GALAT",
+      "fedora": "Fedora",
+      "this_will_override_bundle": "Ini akan menimpa bundel Anda. Hati-hati. Apakah Anda seorang karyawan Rainbow?",
+      "wait": "tunggu"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "Nama, ENS, atau alamat",
+        "short_placeholder": "ENS atau alamat"
+      }
+    },
+    "gas": {
+      "gas_settings": "Pengaturan Gas",
+      "card": {
+        "falling": "Menurun",
+        "rising": "Meningkat",
+        "stable": "Stabil",
+        "surging": "Meningkat tajam"
+      },
+      "speeds": {
+        "slow": "Lambat",
+        "normal": "Normal",
+        "fast": "Cepat",
+        "urgent": "Mendesak",
+        "custom": "Kustom"
+      },
+      "unable_to_determine_selected_gas": "Tidak dapat menentukan gas yang dipilih",
+      "network_fee": "Perk. Biaya Jaringan",
+      "current_base_fee": "Biaya dasar saat ini",
+      "max_base_fee": "Biaya dasar maksimum",
+      "miner_tip": "Tip penambang",
+      "gas_price": "Harga Gas",
+      "max_transaction_fee": "Biaya transaksi maksimum",
+      "warning_separator": "·",
+      "lower_than_suggested": "Rendah · mungkin terjebak",
+      "higher_than_suggested": "Tinggi · membayar lebih",
+      "likely_to_fail": "Rendah · cenderung gagal",
+      "max_base_fee_too_low_error": "Rendah · cenderung gagal",
+      "tip_too_low_error": "Rendah · cenderung gagal",
+      "alert_message_higher_miner_tip_needed": "Mengatur tip penambang yang lebih tinggi direkomendasikan untuk menghindari masalah.",
+      "alert_message_higher_max_base_fee_needed": "Menetapkan nilai maksimal base fee yang lebih tinggi disarankan untuk menghindari masalah.",
+      "alert_message_lower": "Periksa dua kali bahwa Anda telah memasukkan jumlah yang benar—Anda kemungkinan membayar lebih dari yang Anda butuhkan!",
+      "alert_title_higher_max_base_fee_needed": "Max base fee rendah–transaksi mungkin macet!",
+      "alert_title_higher_miner_tip_needed": "Miner tip rendah–transaksi mungkin macet!",
+      "alert_title_lower_max_base_fee_needed": "Max base fee tinggi!",
+      "alert_title_lower_miner_tip_needed": "Miner tip tinggi!",
+      "proceed_anyway": "Lanjutkan Saja",
+      "edit_max_bass_fee": "Edit Max Base Fee",
+      "edit_miner_tip": "Edit Miner Tip"
+    },
+    "homepage": {
+      "back": "Kembali ke rainbow.me",
+      "coming_soon": "Segera hadir.",
+      "connect_ledger": {
+        "button": "Hubungkan ke Ledger",
+        "description": "Hubungkan dan tanda tangani dengan ",
+        "link_text": "Dompet perangkat keras Ledger",
+        "link_title": "Beli dompet keras Ledger"
+      },
+      "connect_metamask": {
+        "button": "Hubungkan ke MetaMask",
+        "description": "Hubungkan ke ",
+        "link_text": "Dompet browser MetaMask",
+        "link_title": "Dompet browser MetaMask"
+      },
+      "connect_trezor": {
+        "button": "Hubungkan ke Trezor",
+        "description": "Hubungkan dan tanda tangani dengan ",
+        "link_text": "Dompet keras Trezor",
+        "link_title": "Beli dompet keras Trezor"
+      },
+      "connect_trustwallet": {
+        "button": "Hubungkan ke Trust Wallet",
+        "description_part_one": "Gunakan ",
+        "description_part_three": " aplikasi untuk terhubung.",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "browser dapp",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "Temukan Browser DApp Trust",
+        "link_title_wallet": "Temukan Trust Wallet"
+      },
+      "connect_walletconnect": {
+        "button": "Gunakan WalletConnect",
+        "button_mobile": "Hubungkan dengan WalletConnect",
+        "description": "Pindai kode QR untuk menghubungkan dompet mobile Anda ",
+        "description_mobile": "Hubungkan ke dompet apa pun yang mendukung ",
+        "link_text": "menggunakan WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "Gunakan WalletConnect",
+        "link_title_mobile": "Hubungkan dengan WalletConnect"
+      },
+      "reassurance": {
+        "access_link": "Tidak ada akses ke dana Anda",
+        "assessment": "Hasil dari penilaian keamanan kami",
+        "security": "Kami bekerja sangat keras untuk memastikan dana Anda aman. Alat ini tidak pernah menyentuh kunci pribadi Anda, sehingga sangat mengurangi area serangan. Jika anda familiar dengan pemrograman, anda bisa mengecek kode kami di GitHub.",
+        "security_title": "Seberapa aman Manager ini?",
+        "source": "Lihat kode sumber kami",
+        "text_mobile": "Anda perlu menggunakan Wallet Ethereum untuk mengakses Balance Manager untuk melihat, mengirim, dan menukarkan Ether dan token berbasis Ethereum Anda.",
+        "tracking_link": "Kami tidak melacak Anda",
+        "work": "Ini adalah alat berbasis web untuk membantu Anda mengelola dana di dompet Anda. Alat ini melakukan ini dengan terhubung ke dompet Anda melalui Antarmuka Pemrograman Aplikasinya (API). Berikut adalah beberapa poin penting tentang bagaimana kami merancang Manajer Saldo:",
+        "work_title": "Bagaimana Manager bekerja?"
+      },
+      "discover_web3": "Temukan Web3"
+    },
+    "image_picker": {
+      "cancel": "Batal",
+      "confirm": "Aktifkan akses perpustakaan",
+      "message": "Ini memungkinkan Rainbow untuk menggunakan foto Anda dari perpustakaan Anda",
+      "title": "Rainbow ingin mengakses foto Anda"
+    },
+    "input": {
+      "asset_amount": "Jumlah",
+      "donation_address": "Alamat Manajer Saldo",
+      "email": "Email",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "Ketik di sini",
+      "input_text": "Masukan",
+      "password": "Kata Sandi",
+      "password_placeholder": "••••••••••",
+      "private_key": "Kunci Pribadi",
+      "recipient_address": "Alamat Penerima"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "Lihat kolektibel saya di 🌈 Rainbow di %{showcaseUrl}",
+        "check_out_this_wallet": "Lihat kolektibel dompet ini di 🌈 Rainbow di %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "Mencadangkan...",
+      "creating_wallet": "Membuat dompet...",
+      "importing_wallet": "Impor...",
+      "restoring": "Memulihkan..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "Klik untuk menyalin ke clipboard",
+      "coming_soon": "Segera hadir...",
+      "exchange_not_available": "Kami tidak lagi mendukung Shapeshift karena persyaratan KYC baru mereka. Kami sedang mengupayakan dukungan untuk berbagai penyedia pertukaran lainnya.",
+      "failed_ledger_connection": "Gagal terhubung ke Ledger, silakan periksa perangkat Anda",
+      "failed_request": "Permintaan gagal, silakan segarkan",
+      "failed_trezor_connection": "Gagal terhubung ke Trezor, silakan periksa perangkat Anda",
+      "failed_trezor_popup_blocked": "Silakan izinkan popup pada Balance untuk menggunakan Trezor Anda",
+      "learn_more": "Pelajari lebih lanjut",
+      "no_interactions": "Tidak ada interaksi yang ditemukan untuk akun ini",
+      "no_transactions": "Tidak ada transaksi yang ditemukan untuk akun ini",
+      "no_unique_tokens": "Tidak ada token unik yang ditemukan untuk akun ini",
+      "opensea_footer": " adalah pasar untuk token unik (atau 'non-fungible'). Orang berdagang di pasar dan itu memberi mereka nilai. Anda bisa gadai token Anda untuk mendapatkan uang. Semuanya ini berjalan di Ethereum. ",
+      "opensea_header": "Bagaimana ini bekerja di balik layar?",
+      "page_not_found": "404 Halaman Tidak Ditemukan",
+      "please_connect_ledger": "Silakan hubungkan dan buka kunci Ledger lalu pilih Ethereum",
+      "please_connect_trezor": "Harap hubungkan Trezor Anda dan ikuti instruksinya",
+      "power_by": "Didukung oleh",
+      "walletconnect_not_unlocked": "Harap hubungkan menggunakan WalletConnect",
+      "web3_not_available": "Harap pasang ekstensi Chrome MetaMask",
+      "web3_not_unlocked": "Harap buka kunci dompet MetaMask Anda",
+      "web3_unknown_network": "Jaringan tidak dikenal, silakan beralih ke yang lain"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "Permen",
+        "no_data_found": "Tidak ada data yang ditemukan.",
+        "card": {
+          "x_ago": "%{timeElapsed} lalu",
+          "one_mint_past_hour": "1 permen berlalu jam",
+          "x_mints_past_hour": "%{numMints} permen berlalu jam",
+          "x_mints": "%{numMints} permen",
+          "mint": "Permen",
+          "free": "GRATIS"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "Lihat Semua Permen",
+        "mints": "Permen",
+        "collection_cell": {
+          "free": "GRATIS"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "Permen Unggulan",
+        "one_mint": "1 permen",
+        "x_mints": "%{numMints} permen",
+        "x_past_hour": "%{numMints} berlalu jam"
+      },
+      "filter": {
+        "all": "Semua",
+        "free": "Gratis",
+        "paid": "Berbayar"
+      }
+    },
+    "modal": {
+      "approve_tx": "Setujui transaksi di %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "Sepertinya iCloud drive tidak diaktifkan di perangkat Anda.\n\n Apakah Anda ingin melihat cara mengaktifkannya?",
+            "label": "iCloud Tidak Diaktifkan",
+            "no_thanks": "Tidak, terima kasih",
+            "show_me": "Ya, Tunjukkan kepada saya"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "Cadangkan dompet Anda",
+            "cloud_platform": "Backup ke %{cloudPlatformName}",
+            "manual": "Cadangkan secara manual"
+          },
+          "description": "Jangan hilangkan dompet Anda! Simpan salinan terenkripsi ke %{cloudPlatformName}",
+          "title": "Bagaimana Anda ingin mencadangkan dompet Anda?"
+        },
+        "existing": {
+          "button": {
+            "later": "Mungkin nanti",
+            "now": "Cadangkan sekarang"
+          },
+          "description": "Anda memiliki dompet yang belum dicadangkan. Cadangkan mereka untuk jaga-jaga jika Anda kehilangan perangkat ini.",
+          "title": "Apakah Anda ingin mencadangkan?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "Backup ke %{cloudPlatformName}",
+            "no_thanks": "Tidak, terima kasih"
+          },
+          "description": "Jangan hilangkan dompet Anda! Simpan salinan terenkripsi ke %{cloudPlatformName}.",
+          "title": "Apakah Anda ingin membuat cadangan?"
+        }
+      },
+      "confirm_tx": "Konfirmasi transaksi dari %{walletName}",
+      "default_wallet": " Dompet",
+      "deposit_dropdown_label": "Tukar milik saya",
+      "deposit_input_label": "Bayar",
+      "donate_title": "Kirim dari %{walletName} ke Manajer Saldo",
+      "exchange_fee": "Biaya Pertukaran",
+      "exchange_max": "Maksimal Pertukaran",
+      "exchange_title": "Tukar dari %{walletName}",
+      "external_link_warning": {
+        "go_back": "Kembali",
+        "visit_external_link": "Kunjungi tautan eksternal?",
+        "you_are_attempting_to_visit": "Anda sedang mencoba mengunjungi tautan yang tidak berafiliasi dengan Rainbow."
+      },
+      "gas_average": "Rata-rata",
+      "gas_fast": "Cepat",
+      "gas_fee": "Biaya",
+      "gas_slow": "Lambat",
+      "helper_max": "Maks",
+      "helper_min": "Min",
+      "helper_price": "Harga",
+      "helper_rate": "Rate",
+      "helper_value": "Nilai",
+      "invalid_address": "Alamat tidak valid",
+      "new": "Baru",
+      "previous_short": "Sebelumnya.",
+      "receive_title": "Terima ke %{walletName}",
+      "send_max": "Maksimal Kirim",
+      "send_title": "Kirim dari %{walletName}",
+      "tx_confirm_amount": "Jumlah",
+      "tx_confirm_fee": "Biaya Transaksi",
+      "tx_confirm_recipient": "Penerima",
+      "tx_confirm_sender": "Pengirim",
+      "tx_fee": "Biaya Transaksi",
+      "tx_hash": "Hash Transaksi",
+      "tx_verify": "Verifikasi transaksi Anda di sini",
+      "withdrawal_dropdown_label": "Untuk",
+      "withdrawal_input_label": "Dapatkan"
+    },
+    "minting": {
+      "hold_to_mint": "Tahan Menghasilkan",
+      "minting": "Minting...",
+      "minted": "Dicetak",
+      "mint_unavailable": "Pemintahan Tidak Tersedia",
+      "mint_on_mintdotfun": "􀮶 Pemintahan di mint.fun",
+      "error_minting": "Kesalahan Mencetak",
+      "mint_price": "Harga Pemintahan",
+      "free": "Gratis",
+      "by": "Oleh",
+      "unknown": "tidak diketahui",
+      "max": "Maks",
+      "nft_count": "%{number} NFT",
+      "description": "Deskripsi",
+      "total_minted": "Total Terpintakan",
+      "first_event": "Acara Pertama",
+      "last_event": "Acara Terakhir",
+      "max_supply": "Persediaan Maks",
+      "contract": "Kontrak",
+      "network": "Jaringan",
+      "could_not_find_collection": "Tidak dapat menemukan koleksi",
+      "unable_to_find_check_again": "Kami tidak dapat menemukan koleksi ini, periksa kembali alamat dan jaringan atau coba lagi nanti",
+      "mintdotfun_unsupported_network": "Mint.fun tidak mendukung jaringan ini"
+    },
+    "nfts": {
+      "selling": "Menjual",
+      "sort": {
+        "ABC": "Abjad",
+        "abc": "Abjad",
+        "MOST_RECENT": "Baru-baru ini",
+        "most_recent": "Terbaru",
+        "FLOOR_PRICE": "Harga Dasar",
+        "floor_price": "Harga Dasar",
+        "order": {
+          "asc": "Urutan menaik",
+          "desc": "Urutan menurun"
+        }
+      },
+      "empty": "Koleksi",
+      "collect_now": "Koleksi Sekarang",
+      "will_appear_here": "Koleksi Anda Akan Muncul di Sini"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 Penawaran",
+          "plural": "%{numOffers} Penawaran"
+        },
+        "button": "Lihat Semua Penawaran",
+        "expired": "Kadaluarsa"
+      },
+      "sheet": {
+        "title": "Penawaran",
+        "total": "Total",
+        "above_floor": "di atas lantai",
+        "below_floor": "di bawah lantai",
+        "no_offers_found": "Tidak ada penawaran yang ditemukan"
+      },
+      "sort_menu": {
+        "highest": "Tertinggi",
+        "from_floor": "Dari Lantai",
+        "recent": "Baru-baru ini"
+      },
+      "single_offer_sheet": {
+        "title": "Penawaran",
+        "expires_in": "Kadaluarsa dalam %{timeLeft}",
+        "floor_price": "Harga Dasar",
+        "marketplace": "Pasar",
+        "marketplace_fees": "%{marketplace} Biaya",
+        "creator_royalties": "Royalti Pencipta",
+        "receive": "Terima",
+        "proceeds": "Hasil",
+        "view_offer": "Lihat Penawaran",
+        "offer_expired": "Penawaran Kedaluwarsa",
+        "expired": "Kadaluarsa",
+        "hold_to_sell": "Tahan untuk Menjual",
+        "selling": "Menjual",
+        "error": {
+          "title": "Kesalahan menjual NFT",
+          "message": "Silakan hubungi dukungan Rainbow untuk bantuan."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "Gagal mendapatkan transaksi Akun",
+        "failed_get_gas_prices": "Gagal mendapatkan harga Gas Ethereum",
+        "failed_get_tx_fee": "Gagal mengestimasi biaya Transaksi",
+        "failed_scanning_qr_code": "Gagal memindai kode QR, silahkan coba lagi",
+        "generic_error": "Terjadi kesalahan, silahkan coba lagi",
+        "insufficient_balance": "Saldo tidak cukup di akun ini",
+        "insufficient_for_fees": "Saldo tidak cukup untuk menutupi biaya transaksi",
+        "invalid_address": "Alamat tidak valid, silahkan periksa lagi",
+        "invalid_address_scanned": "Alamat yang dipindai tidak valid, silahkan coba lagi",
+        "invalid_private_key_scanned": "Kunci Pribadi yang dipindai tidak valid, silahkan coba lagi",
+        "no_accounts_found": "Tidak ada Akun Ethereum yang ditemukan"
+      },
+      "info": {
+        "address_copied_to_clipboard": "Alamat disalin ke papan klip"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "Aktivitas",
+        "trades_count": "%{count} TRANSAKSI",
+        "no_previous_trades": "Tidak Ada Transaksi Sebelumnya"
+      },
+      "common": {
+        "not_available": "N/A",
+        "current_price": "Harga Saat Ini",
+        "title": "Perps",
+        "error_submitting_order": "Kesalahan mengirimkan pesanan",
+        "submitting": "Mengajukan...",
+        "more": "Lebih",
+        "error": "Kesalahan",
+        "cancel": "Batal",
+        "close": "Tutup",
+        "add": "Tambah",
+        "liq_price": "harga liq.",
+        "liq": "liq"
+      },
+      "add_to_position": {
+        "title": "Tambahkan ke Posisi",
+        "new_total": "Total Baru"
+      },
+      "feature_card": {
+        "title": "Perps",
+        "subtitle": "Perdagangan berisiko tinggi, imbalan tinggi"
+      },
+      "actions": {
+        "fund_wallet": "Isi Saldo Dompet Saya",
+        "new_position": "Posisi Baru",
+        "close_position": "Tutup Posisi",
+        "open_position": "Buka Posisi"
+      },
+      "account": {
+        "available_balance": "Saldo Tersedia"
+      },
+      "markets": {
+        "title": "Pasar",
+        "view_all": "Lihat Semua",
+        "up_to": "HINGGA",
+        "already_open": "Sudah Terbuka"
+      },
+      "deposit": {
+        "title": "Deposit",
+        "no_balance": "Tidak Ada Saldo",
+        "receive": "Terima",
+        "slider_label": "Menyetor",
+        "zero_amount_error": "Masukkan jumlah untuk deposit",
+        "confirm_button_text": "Tahan untuk Deposit",
+        "confirm_button_loading_text": "Menyetor...",
+        "confirm_button_zero_text": "Masukkan Jumlah",
+        "confirm_button_over_balance_text": "Dana Tidak Cukup",
+        "confirm_button_error_text": "Kesalahan Kutipan",
+        "quote_error": "􀇿 Tidak ada penawaran yang tersedia",
+        "insufficient_balance": "􀫲 Dana Tidak Cukup",
+        "insufficient_gas": "Gas Tidak Cukup",
+        "gas_sponsored": "Gratis",
+        "invalid_route_recipient_error": "Rute bridge tidak mengarah ke akun Anda. Silakan coba lagi.",
+        "missing_recipient_error": "Alamat penerima tidak ada",
+        "no_wallet_connected": "Tidak ada wallet yang terhubung",
+        "unknown_execution_error": "Terjadi kesalahan tidak diketahui saat memproses deposit"
+      },
+      "withdraw": {
+        "title": "Tarik",
+        "slider_label": "Menarik",
+        "confirm_button_text": "Tahan untuk Tarik",
+        "confirm_button_loading_text": "Menarik...",
+        "available_balance_suffix": " Tersedia",
+        "confirm_button_zero_text": "Masukkan Jumlah",
+        "confirm_button_over_balance_text": "Dana Tidak Cukup",
+        "info_card_title_prefix": "Menarik ke ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "Jaringan tambahan segera hadir. Penarikan saat ini termasuk biaya Hyperliquid sebesar $1.00."
+      },
+      "position_side": {
+        "long": "Panjang",
+        "short": "Pendek"
+      },
+      "positions": {
+        "entry": "ENTRI",
+        "mark_price": "HARGA PASAR",
+        "mark_price_full": "Harga Pasar",
+        "open_positions": "Posisi Terbuka",
+        "no_open_positions": "Tidak Ada Posisi Terbuka",
+        "position_value": "Nilai Posisi",
+        "entry_price": "Harga Entri",
+        "funding": "Pendanaan",
+        "liquidation_price": "Harga Likuidasi",
+        "total": "Total",
+        "learn_more_about_perps": "Pelajari lebih lanjut tentang Perps",
+        "open": "Buka",
+        "close": "Tutup"
+      },
+      "new_position": {
+        "hold_to_long": "Tahan untuk Panjang",
+        "hold_to_short": "Tahan untuk Pendek",
+        "liquidated_at": "Dilikuidasi pada",
+        "from_current_price": "dari harga saat ini",
+        "details": "Rincian",
+        "funding_rate": "Tingkat Pendanaan",
+        "max_slippage": "Slippage Maksimum",
+        "no_liquidation_risk": "Tidak Ada Risiko Likuidasi",
+        "trading_without_leverage": "Perdagangan tanpa leverage"
+      },
+      "inputs": {
+        "amount": "Jumlah",
+        "available": "Tersedia",
+        "max": "Maks",
+        "maximum_amount_is": "Jumlah maksimum adalah",
+        "minimum": "Minimal",
+        "minimum_amount_is": "Jumlah minimum adalah",
+        "no_balance": "Tidak Ada Saldo"
+      },
+      "about": {
+        "title": "Tentang",
+        "read_more": "Baca lebih lanjut",
+        "volume_24h": "Volume 24h",
+        "open_interest": "Minat Terbuka",
+        "funding": "Pendanaan"
+      },
+      "history": {
+        "title": "Riwayat",
+        "no_trades": "Tidak ada perdagangan",
+        "trade_execution": {
+          "take_profit_executed": "Ambil Untung Dieksekusi",
+          "stop_loss_executed": "Stop Loss Dieksekusi",
+          "long_opened": "Panjang Dibuka",
+          "short_opened": "Pendek Dibuka",
+          "long_closed": "Panjang Ditutup",
+          "short_closed": "Pendek Ditutup",
+          "long_liquidated": "Panjang Dilikuasikan",
+          "short_liquidated": "Pendek Dilikuasikan"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "Pasar",
+        "entry_price": "Harga Masuk",
+        "close_price": "Harga Tutup",
+        "date": "Tanggal",
+        "profit": "Keuntungan",
+        "loss": "Kerugian",
+        "outcome": {
+          "liquidated": "Dilikwidasi",
+          "opened": "Dibuka",
+          "lost": "Kalah",
+          "earned": "Diperoleh"
+        }
+      },
+      "trigger_orders": {
+        "title": "Pesanan Trigger",
+        "take_profit": "Ambil Untung",
+        "stop_loss": "Stop Loss",
+        "sell": "Jual",
+        "cancel_failed": "Gagal membatalkan pesanan",
+        "add_stop_loss": "Tambah Stop Loss",
+        "add_take_profit": "Tambah Ambil Untung",
+        "price": "Harga",
+        "projected_profit": "Keuntungan Proyeksi",
+        "projected_loss": "Kerugian Proyeksi",
+        "add": "Tambah",
+        "adding": "Menambahkan...",
+        "above": "atas",
+        "below": "di bawah",
+        "must_be": "Harus",
+        "failed_to_create": "Gagal membuat pesanan trigger",
+        "gain": "Keuntungan",
+        "loss": "Kerugian"
+      },
+      "search": {
+        "search_markets": "Cari pasar",
+        "markets_count": "%{count} PASAR",
+        "choose_a_market": "PILIH MARKAS",
+        "no_markets_found": "Tidak ada pasar yang ditemukan"
+      },
+      "close_position": {
+        "estimated_loss": "Kerugian Estimasi",
+        "estimated_profit": "Keuntungan Estimasi",
+        "minimum_amount_is": "Jumlah minimum adalah",
+        "closing": "Menutup...",
+        "hold_to_close": "Tahan untuk Menutup"
+      },
+      "explain_sheet": {
+        "next": "Selanjutnya",
+        "got_it": "Mengerti",
+        "title": "Perps",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "Futures Perpetual"
+            ],
+            "subtitle_parts": [
+              "Bertaruh pada pergerakan harga. Buka dan tutup posisi kapan saja, tanpa kadaluarsa.\nDidukung oleh Hyperliquid."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "Mulai",
+              "Panjang",
+              "atau",
+              "Pendek"
+            ],
+            "subtitle_parts": [
+              "Panjang saat Anda berpikir harga akan naik. Pendek saat Anda berpikir akan turun. Untung jika Anda memanggil arah yang benar."
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "Berdagang dengan Leverage"
+            ],
+            "subtitle_parts": [
+              "Leverage memperbesar risiko Anda. Keuntungan lebih besar saat Anda benar. Kerugian lebih cepat, dan likuidasi, saat Anda salah."
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "Berdasarkan Volume",
+        "by_change": "Berdasarkan Perubahan",
+        "by_price": "Berdasarkan Harga"
+      },
+      "leverage": "Leverage",
+      "up_to": "Hingga"
+    },
+    "points": {
+      "points": {
+        "try_again": "Coba Lagi"
+      }
+    },
+    "pools": {
+      "deposit": "Deposit",
+      "pools_title": "Kolam",
+      "withdraw": "Tarik"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "Ubah profil",
+        "unwatch_ens": "Tidak ditonton %{ensName}",
+        "unwatch_ens_title": "Apakah Anda yakin ingin tidak ditonton lagi %{ensName}?",
+        "watch": "Menonton",
+        "watching": "Menonton"
+      },
+      "banner": {
+        "register_name": "Buat profil ENS Anda",
+        "and_create_ens_profile": "Cari nama .eth yang tersedia"
+      },
+      "select_ens_name": "Nama ENS Saya",
+      "confirm": {
+        "confirm_registration": "Konfirmasi Pendaftaran",
+        "confirm_updates": "Konfirmasi Pembaruan",
+        "duration_plural": "%{content} tahun",
+        "duration_singular": "1 tahun",
+        "estimated_fees": "Estimasi biaya jaringan",
+        "estimated_total": "Estimasi total",
+        "estimated_total_eth": "Estimasi total dalam ETH",
+        "extend_by": "Diperpanjang oleh",
+        "extend_registration": "Perpanjang Pendaftaran",
+        "hold_to_begin": "Tahan untuk Memulai",
+        "hold_to_confirm": "Tahan untuk Konfirmasi",
+        "hold_to_extend": "Tahan untuk Perpanjang",
+        "hold_to_register": "Tahan untuk Mendaftar",
+        "insufficient_bnb": "BNB Tidak Cukup",
+        "insufficient_eth": "ETH Tidak Cukup",
+        "last_step": "Satu langkah lagi",
+        "last_step_description": "Konfirmasikan di bawah untuk mendaftarkan nama Anda dan mengkonfigurasi profil Anda",
+        "new_expiration_date": "Tanggal kedaluwarsa baru",
+        "registration_cost": "Biaya pendaftaran",
+        "registration_details": "Detail Pendaftaran",
+        "registration_duration": "Daftarkan nama untuk",
+        "requesting_register": "Meminta untuk Mendaftar",
+        "reserving_name": "Menyimpan Nama Anda",
+        "set_ens_name": "Tetapkan sebagai nama ENS utama saya",
+        "set_name_registration": "Tetapkan sebagai Nama Utama",
+        "speed_up": "Percepat",
+        "suggestion": "Beli lebih banyak tahun sekarang untuk hemat biaya",
+        "transaction_pending": "Transaksi tertunda",
+        "transaction_pending_description": "Anda akan dibawa ke langkah berikutnya secara otomatis saat transaksi ini dikonfirmasi di blockchain",
+        "wait_one_minute": "Tunggu selama satu menit",
+        "wait_one_minute_description": "Periode tunggu ini menjamin bahwa orang lain tidak dapat mendaftarkan nama ini sebelum Anda"
+      },
+      "create": {
+        "add_cover": "Tambah Penutup",
+        "back": "􀆉 Kembali",
+        "bio": "Bio",
+        "bio_placeholder": "Tambahkan bio ke profil Anda",
+        "btc": "Bitcoin",
+        "cancel": "Batal",
+        "choose_nft": "Pilih sebuah NFT",
+        "content": "Konten",
+        "content_placeholder": "Tambahkan hash konten",
+        "discord": "Discord",
+        "doge": "Dogecoin",
+        "email": "Email",
+        "invalid_email": "Email tidak valid",
+        "email_placeholder": "Tambahkan email Anda",
+        "invalid_username": "Nama pengguna %{app} tidak valid",
+        "eth": "Ethereum",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "Alamat %{coin} tidak valid",
+        "invalid_content_hash": "Hash konten tidak valid",
+        "keywords": "Kata kunci",
+        "keywords_placeholder": "Tambahkan kata kunci",
+        "label": "Buat profil Anda",
+        "ltc": "Litecoin",
+        "name": "Nama",
+        "name_placeholder": "Tambahkan nama tampilan",
+        "notice": "Pemberitahuan",
+        "notice_placeholder": "Tambahkan pemberitahuan",
+        "pronouns": "Pronouns",
+        "pronouns_placeholder": "Tambahkan pronouns",
+        "reddit": "Reddit",
+        "remove": "Hapus",
+        "review": "Tinjau",
+        "skip": "Lewat",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X (Twitter)",
+        "upload_photo": "Unggah Foto",
+        "uploading": "Mengunggah",
+        "username_placeholder": "nama pengguna",
+        "wallet_placeholder": "Tambahkan alamat %{coin}",
+        "website": "Situs Web",
+        "invalid_website": "URL Tidak Valid",
+        "website_placeholder": "Tambahkan situs web anda"
+      },
+      "details": {
+        "add_to_contacts": "Tambahkan ke Kontak",
+        "copy_address": "Salin Alamat",
+        "open_wallet": "Buka Dompet",
+        "remove_from_contacts": "Hapus dari Kontak",
+        "share": "Bagikan",
+        "view_on_etherscan": "Tampilkan di Etherscan"
+      },
+      "edit": {
+        "label": "Edit profil anda"
+      },
+      "intro": {
+        "choose_another_name": "Pilih nama ENS lainnya",
+        "create_your": "Buat Milik Anda",
+        "ens_profile": "Profil ENS",
+        "find_your_name": "Temukan nama anda",
+        "my_ens_names": "Nama ENS Saya",
+        "portable_identity_info": {
+          "description": "Bawa nama dan profil ENS anda di antara situs web. Tidak perlu lagi mendaftar.",
+          "title": "Identitas digital yang portabel"
+        },
+        "search_new_ens": "Temukan Nama Baru",
+        "search_new_name": "Cari nama ENS baru",
+        "stored_on_blockchain_info": {
+          "description": "Profil Anda disimpan langsung di Ethereum dan dimiliki oleh Anda.",
+          "title": "Disimpan di Ethereum"
+        },
+        "edit_name": "Edit %{name}",
+        "use_existing_name": "Gunakan nama ENS yang telah ada",
+        "use_name": "Gunakan %{name}",
+        "wallet_address_info": {
+          "description": "Kirim ke nama ENS bukan ke alamat dompet yang sulit diingat.",
+          "title": "Alamat dompet yang lebih baik"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "Batal",
+        "alert_confirm": "Lanjutkan Saja",
+        "alert_message": "`Anda akan menghentikan proses pendaftaran.\n  Anda perlu memulainya lagi yang berarti Anda perlu mengirim transaksi tambahan.`",
+        "alert_title": "Apakah Anda yakin?",
+        "finish": "Selesai",
+        "in_progress": "Sedang Berlangsung"
+      },
+      "profile_avatar": {
+        "choose_from_library": "Pilih dari Perpustakaan",
+        "create_profile": "Buat Profil",
+        "edit_profile": "Edit Profil",
+        "pick_emoji": "Pilih Emoji",
+        "shuffle_emoji": "Acak Emoji",
+        "remove_photo": "Hapus Foto",
+        "view_profile": "Lihat Profil"
+      },
+      "search": {
+        "header": "Temukan nama anda",
+        "description": "Cari Nama ENS yang tersedia",
+        "available": "🥳 Tersedia",
+        "taken": "😭 Sudah diambil",
+        "registered_on": "Nama ini terakhir kali didaftarkan pada %{content}",
+        "price": "%{content} / Tahun",
+        "expiration": "Sampai %{content}",
+        "3_char_min": "Minimum 3 karakter",
+        "already_registering_name": "Anda sudah mendaftarkan nama ini",
+        "estimated_total_cost_1": "Perkiraan total biaya dari",
+        "estimated_total_cost_2": "dengan biaya jaringan saat ini",
+        "loading_fees": "Memuat biaya jaringan…",
+        "clear": "􀅉 Hapus",
+        "continue": "Lanjutkan 􀆊",
+        "finish": "Selesai 􀆊",
+        "and_create_ens_profile": "Cari nama .eth yang tersedia",
+        "register_name": "Buat profil ENS Anda"
+      },
+      "search_validation": {
+        "invalid_domain": "Ini adalah domain yang tidak valid",
+        "tld_not_supported": "TLD ini tidak didukung",
+        "subdomains_not_supported": "Subdomain tidak didukung",
+        "invalid_length": "Nama Anda harus memiliki setidaknya 3 karakter",
+        "invalid_special_characters": "Nama Anda tidak bisa mengandung karakter khusus"
+      },
+      "records": {
+        "since": "Sejak"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "Konfigurasi",
+          "permissions_not_enabled": "Aktifkan"
+        },
+        "secondary_button": "Bukan Sekarang",
+        "info_row_1": {
+          "title": "Untuk semua aktivitas dompet Anda",
+          "description": "Dapatkan pemberitahuan tentang aktivitas di dompet Anda atau dompet yang Anda pantau."
+        },
+        "info_row_2": {
+          "title": "Sangat cepat",
+          "description": "Ketahui saat transaksi dikonfirmasi di blockchain."
+        },
+        "info_row_3": {
+          "title": "Dapat disesuaikan",
+          "description": "Kirim, terima, jual, cetak, tukar, dan lainnya. Pilih apa yang Anda inginkan."
+        },
+        "header": "Notifikasi",
+        "subheader": "MEMPERKENALKAN"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "Apakah Anda menikmati Rainbow? 🥰",
+        "leave_a_review": "Tinggalkan ulasan di App Store!",
+        "no": "Tidak",
+        "yes": "Ya"
+      }
+    },
+    "poaps": {
+      "title": "Anda menemukan POAP!",
+      "view_on_poap": "Lihat di POAP 􀮶",
+      "mint_poap": "􀑒 Mint POAP",
+      "minting": "Minting...",
+      "minted": "POAP Dicetak!",
+      "error": "Kesalahan Mencetak",
+      "error_messages": {
+        "limit_exceeded": "POAP ini sudah sepenuhnya dicetak!",
+        "event_expired": "Cetakan POAP ini sudah kedaluwarsa!",
+        "unknown": "Kesalahan Tidak Diketahui"
+      }
+    },
+    "rewards": {
+      "total_earnings": "Total Penghasilan",
+      "you_earned": "Anda telah menghasilkan ",
+      "pending_earnings": "Penghasilan Tertunda",
+      "next_airdrop": "Airdrop Selanjutnya",
+      "last_airdrop": "Airdrop Terakhir",
+      "my_stats": "Statistik Saya",
+      "swapped": "Ditukar",
+      "bridged": "Dijembatani",
+      "position": "Posisi",
+      "leaderboard": "Papan Peringkat",
+      "leaderboard_data_refresh_notice": "Diperbarui secara berkala sepanjang hari. Periksa kembali segera jika aktivitas terkini Anda tidak terpantulkan.",
+      "program_paused": "􀊗 Dijeda",
+      "program_paused_description": "Kontes saat ini sedang dijeda dan akan dilanjutkan lagi segera. Periksa kembali nanti untuk pembaruan.",
+      "program_finished": "􀜪 Berakhir",
+      "program_finished_description": "Kontes pertama telah berakhir. Papan peringkat akhir dan bonus hadiah ditampilkan di bawah ini.",
+      "days_left": "%{days} hari tersisa",
+      "data_powered_by": "Data didukung oleh",
+      "current_value": "Nilai Saat Ini",
+      "rewards_claimed": "Hadiah Mingguan Diklaim",
+      "refreshes_next_week": "Diperbarui minggu depan",
+      "all_rewards_claimed": "Semua hadiah telah diklaim minggu ini",
+      "rainbow_users_claimed": "Pengguna Rainbow mengklaim %{amount}",
+      "refreshes_in_with_days": "Menyegarkan dalam %{days} hari %{hours} jam",
+      "refreshes_in_without_days": "Menyegarkan dalam %{hours} jam",
+      "percent": "%{percent}% hadiah",
+      "error_title": "Ada yang salah",
+      "error_text": "Harap periksa koneksi internet Anda dan cek kembali nanti.",
+      "ended_title": "Program berakhir",
+      "ended_text": "Tetap sintonik untuk apa yang kami siapkan untuk Anda selanjutnya!",
+      "info": {
+        "title": "Dapatkan OP untuk pertukaran dan penghubung",
+        "description": "Dapatkan pengembalian uang dengan menukarkan atau menghubungkan ke Optimism. Hadiah didistribusikan setiap bulan."
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "Airdrops Setiap Minggu",
+          "text": "Tukar pada Optimisme atau jembatan ke Optimisme untuk mendapatkan hadiah OP. Pada akhir setiap minggu, hadiah yang Anda dapatkan akan di-airdrop ke dompet Anda."
+        },
+        "amount_distributed": {
+          "title": "67,850 OP Setiap Minggu",
+          "text": "Hingga 67,850 OP dalam hadiah akan dibagikan setiap minggu. Jika hadiah mingguan habis, hadiah akan sementara ditunda dan dilanjutkan minggu berikutnya."
+        },
+        "bridge": {
+          "title": "Dapatkan 0.125% di Bridging",
+          "text": "Sementara hadiah masih berlangsung, menjembatani token yang telah diverifikasi ke Optimism akan memberi Anda sekitar 0.125% kembali dalam OP.\n\nStatistik diperbarui secara berkala sepanjang hari. Periksa kembali segera jika Anda tidak melihat penjembatan terakhir Anda tercetak di sini."
+        },
+        "swap": {
+          "title": "Dapatkan 0.425% pada Swaps",
+          "text": "Sementara hadiah masih berlangsung, menukar token yang telah diverifikasi di Optimism akan memberi Anda sekitar 0.425% kembali dalam OP.\n\nStatistik diperbarui secara berkala sepanjang hari. Periksa kembali segera jika Anda tidak melihat penukaran terakhir Anda tercetak di sini."
+        },
+        "position": {
+          "title": "Posisi Leaderboard",
+          "text": "Semakin banyak OP yang Anda dapatkan dengan penukaran dan penjembatan, semakin tinggi Anda akan naik di leaderboard. Jika Anda berada di top 100 di akhir kontes, Anda akan mendapatkan bonus hadiah hingga 8,000 OP."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "Kisaran Penuh",
+        "out_of_range": "Di Luar Jangkauan",
+        "in_range": "Dalam Jangkauan"
+      },
+      "lp_allocation": {
+        "other": "Lainnya"
+      },
+      "open_dapp": "Buka 􀮶",
+      "deposits": "Deposit",
+      "borrows": "Meminjam",
+      "stakes": "Disimpan",
+      "rewards": "Hadiah",
+      "pools": "Kolam"
+    },
+    "profile": {
+      "title": "Aktivitas"
+    },
+    "savings": {
+      "deposit": "Deposit",
+      "deposit_from_wallet": "Deposit dari Dompet",
+      "earned_lifetime_interest": "Diperoleh %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100-Tahun",
+        "10_year": "10-Tahun",
+        "20_year": "20-Tahun",
+        "50_year": "50-Tahun",
+        "5_year": "5-Tahun",
+        "est": "Est.",
+        "label": "Pendapatan",
+        "monthly": "Bulanan",
+        "yearly": "Tahunan"
+      },
+      "get_prefix": "Dapatkan",
+      "label": "Tabungan",
+      "on_your_dollars_suffix": "pada dolar anda",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "Dengan dolar digital seperti Dai, menabung",
+      "with_digital_dollars_line_2": "menghasilkan lebih banyak daripada sebelumnya",
+      "withdraw": "Tarik",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "Salin alamat email",
+      "email_error": {
+        "description": "Apakah Anda ingin menyalin alamat email umpan balik kita ke papan klip Anda secara manual?",
+        "title": "Kesalahan membuka klien email"
+      },
+      "no_thanks": "Tidak, terima kasih"
+    },
+    "settings": {
+      "backup": "Dompet & Cadangan",
+      "delete_backups": "Hapus Semua Cadangan %{cloudPlatform}",
+      "confirm_delete_backups": "Konfirmasi dan Hapus Cadangan",
+      "manage_backups": "Kelola Cadangan %{cloudPlatformOrEmail}",
+      "confirm_delete_backups_description": "Apakah Anda yakin ingin menghapus cadangan dompet %{cloudPlatform} Anda?",
+      "google_account_used": "Akun Google yang digunakan untuk cadangan",
+      "backup_switch_google_account": "Ganti Akun Google",
+      "backup_sign_out": "Keluar",
+      "backup_sign_in": "Masuk",
+      "backup_loading": "Memuat...",
+      "backup_google_account": "Akun Google",
+      "currency": {
+        "title": "Mata Uang",
+        "ETH": {
+          "label": "Ethereum",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "Dolar Amerika Serikat",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "Euro",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "Pound Inggris",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "Dolar Australia",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "Yuan Tiongkok",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "Won Korea Selatan",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "Yen Jepang",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "Rubel Rusia",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "Rupee India",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "Lira Turki",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "Dolar Kanada",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "Dolar Selandia Baru",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "Rand Afrika Selatan",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "Ikon Aplikasi",
+      "developer": "Pengaturan Pengembang",
+      "done": "Selesai",
+      "feedback_and_reports": "Umpan Balik & Laporan Bug",
+      "follow_us_on_twitter": "Ikuti kami di X",
+      "hey_friend_message": "👋️ Hai teman! Anda harus mengunduh Rainbow, dompet Ethereum favorit saya 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "Pengaturan",
+      "language": "Bahasa",
+      "learn": "Pelajari tentang Ethereum",
+      "network": "Jaringan",
+      "notifications": "Notifikasi",
+      "notifications_section": {
+        "my_wallets": "Dompet Saya",
+        "points": "Poin",
+        "watched_wallets": "Dompet yang Diawasi",
+        "allow_notifications": "Izinkan Notifikasi",
+        "sent": "Dikirim",
+        "received": "Diterima",
+        "purchased": "Dibeli",
+        "sold": "Dijual",
+        "minted": "Dicetak",
+        "swapped": "Ditukar",
+        "approvals": "Disetujui",
+        "other": "Kontrak & Lainnya",
+        "all": "Semua",
+        "off": "Mati",
+        "plus_n_more": "+ %{n} lebih",
+        "no_permissions": "Sepertinya izin notifikasi Anda dinonaktifkan. Harap aktifkan mereka di Pengaturan untuk menerima notifikasi dari Rainbow.",
+        "no_watched_wallets": "Anda tidak sedang mengawasi dompet apa pun.",
+        "no_owned_wallets": "Anda tidak memiliki dompet apa pun di Rainbow. Buat dompet atau impor satu dengan frasa rahasia Anda.",
+        "open_system_settings": "Buka Pengaturan",
+        "unsupported_network": "Notifikasi hanya tersedia untuk transaksi Ethereum Mainnet saat ini.",
+        "change_network": "Ubah Jaringan Anda",
+        "no_first_time_permissions": "Harap izinkan Rainbow untuk mengirimkan notifikasi kepada Anda.",
+        "first_time_allow_notifications": "Izinkan Notifikasi",
+        "error_alert_title": "Berlangganan Gagal",
+        "error_alert_content": "Silakan coba lagi nanti.",
+        "offline_alert_content": "Sepertinya Anda tidak memiliki koneksi internet.\n\nSilakan coba lagi nanti.",
+        "no_settings_for_address_title": "Tidak ada pengaturan untuk dompet ini",
+        "no_settings_for_address_content": "Tidak ada pengaturan untuk dompet ini.\nSilakan coba memulai ulang aplikasi atau coba lagi nanti."
+      },
+      "privacy": "Privasi",
+      "privacy_section": {
+        "public_showcase": "Pameran Publik",
+        "when_public": "Ketika publik, Pameran NFT Anda akan terlihat di profil Rainbow Anda!",
+        "when_public_prefix": "Ketika publik, Pameran NFT Anda akan terlihat di profil web Rainbow Anda! Anda dapat melihat profil Anda di",
+        "view_profile": "Lihat profil Anda",
+        "analytics_toggle": "Analitik",
+        "analytics_toggle_description": "Bantu Rainbow meningkatkan produk dan layanannya dengan memungkinkan analitik dari data penggunaan. Data yang dikumpulkan tidak terkait dengan Anda atau akun Anda."
+      },
+      "restore": "Kembalikan ke penyebaran asli",
+      "review": "Ulas Rainbow",
+      "share_rainbow": "Bagikan Rainbow",
+      "theme": "Tema",
+      "theme_section": {
+        "system": "Sistem",
+        "dark": "Gelap",
+        "light": "Terang"
+      },
+      "icon_change": {
+        "title": "Konfirmasi perubahan ikon",
+        "warning": "Mengubah ikon Anda mungkin menyebabkan Rainbow untuk restart.",
+        "confirm": "Konfirmasi",
+        "cancel": "Batal"
+      },
+      "support": {
+        "title": "Dukungan dan Masukan",
+        "entry": {
+          "contact_support": "Hubungi Dukungan",
+          "contact_support_description": "Dukungan email yang dipersonalisasi untuk masalah, pertanyaan, atau kekhawatiran mendesak",
+          "get_started": "Mulai",
+          "category_picker_description": "Apa yang kamu butuhkan bantuannya?",
+          "share_feedback": "Bagikan Masukan",
+          "share_feedback_description": "Kirim ide lewat email atau sekadar menyapa",
+          "faqs_and_guides": "FAQ & Panduan"
+        },
+        "category": {
+          "getting_started": {
+            "name": "Memulai",
+            "description": "Penyiapan, dasar-dasar, jaringan"
+          },
+          "backup_recovery": {
+            "name": "Cadangan & Pemulihan",
+            "description": "Pulihkan, buat cadangan"
+          },
+          "tokens_transactions": {
+            "name": "Token & Transaksi",
+            "description": "Token hilang, saldo"
+          },
+          "bridge_swap": {
+            "name": "Bridge & Swap",
+            "description": "Lintas-chain, masalah swap"
+          },
+          "rewards": {
+            "name": "Hadiah",
+            "description": "Hadiah, airdrop, peluncuran"
+          },
+          "security": {
+            "name": "Kekhawatiran Keamanan",
+            "description": "Dompet dibobol, frasa hilang"
+          },
+          "partnership": {
+            "name": "Pertanyaan Kemitraan",
+            "description": "Bisnis, integrasi"
+          },
+          "other": {
+            "name": "Hal Lain",
+            "description": "Pertanyaan lain"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "Maaf, Anda sudah mendaftar dengan email ini",
+      "generic_error": "Ups, ada yang salah",
+      "sending": "Mengirim...",
+      "successful": "Periksa email Anda",
+      "too_many_signup_request": "Terlalu banyak permintaan pendaftaran, silakan coba lagi nanti"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "Tahan untuk Tukar",
+        "hold_to_bridge": "Tahan untuk Jembatan",
+        "earning_rewards": "Mendapatkan Hadiah",
+        "save": "Simpan",
+        "enter_amount": "Masukkan Jumlah",
+        "review": "Tinjau",
+        "fetching_prices": "Mengambil Data",
+        "swapping": "Menukar",
+        "select_token": "Pilih Token",
+        "insufficient_funds": "Dana Tidak Cukup",
+        "insufficient": "Kurangnya",
+        "quote_error": "Kesalahan Kutipan"
+      },
+      "aggregators": {
+        "rainbow": "Biaya Rainbow"
+      },
+      "bridging": "Membuat Jembatan",
+      "swapping": "Menukar",
+      "max": "Maks",
+      "select": "Pilih",
+      "token_to_get": "Token untuk Dapatkan",
+      "token_to_swap": "Token untuk Tukar",
+      "no_balance": "Tidak Ada Saldo",
+      "find_a_token_to_buy": "Cari token untuk beli",
+      "search_your_tokens": "Cari token Anda",
+      "error_executing_swap": "Kesalahan saat melakukan swap",
+      "sponsorship_unavailable": "Swap gratis untuk sementara tidak tersedia di jaringan ini. Silakan coba lagi dengan biaya jaringan.",
+      "tokens_input": {
+        "tokens": "Token",
+        "sort": "Urutkan",
+        "available": "tersedia",
+        "token_balance": "Saldo Token",
+        "networks": "Jaringan",
+        "filter_by_network": "Filter berdasarkan Jaringan",
+        "switch_networks": "Ganti Jaringan",
+        "nothing_found_description": "Beberapa token tidak memiliki cukup likuiditas untuk melakukan %{action}yang sukses.",
+        "nothing_found_description_l2": "Beberapa token tidak memiliki cukup likuiditas layer 2 untuk melakukan %{action}yang sukses.",
+        "output_quotes_disabled": "Kutipan keluaran dinonaktifkan"
+      },
+      "choose_token": "Pilih Token",
+      "gas": {
+        "custom": "Kustom",
+        "edit_price": "Edit Harga Gas",
+        "enter_price": "Masukkan Harga Gas",
+        "estimated_fee": "Perkiraan biaya",
+        "fast": "Cepat",
+        "network_fee": "Biaya Jaringan",
+        "normal": "Normal",
+        "slow": "Lambat",
+        "gas_sponsored": "Gratis"
+      },
+      "loading": "Memuat...",
+      "modal_types": {
+        "bridge": "Jembatan",
+        "confirm": "Konfirmasi",
+        "deposit": "Deposit",
+        "receive": "Terima",
+        "swap": "Tukar",
+        "get_symbol_with": "Dapatkan %{symbol} dengan",
+        "withdraw": "Tarik",
+        "withdraw_symbol": "Tarik %{symbol}"
+      },
+      "unknown": "Tidak Diketahui",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "Apakah Anda yakin?",
+          "this_transaction_will_cost_you_more": "Transaksi ini akan biaya lebih dari nilai yang Anda tukar, yakin ingin melanjutkan?"
+        },
+        "edit_price": "Edit Harga Gas",
+        "invalid_price": {
+          "message": "Anda perlu memasukkan jumlah yang valid",
+          "title": "Harga Gas Tidak Valid"
+        },
+        "too_high": {
+          "message": "Periksa dua kali bahwa Anda telah memasukkan jumlah yang benar—Anda kemungkinan membayar lebih dari yang Anda butuhkan!",
+          "title": "Harga gas tinggi!"
+        },
+        "too_low": {
+          "message": "Direkomendasikan untuk menetapkan harga gas yang lebih tinggi untuk menghindari masalah.",
+          "title": "Harga gas rendah–transaksi mungkin macet!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "Tidak ada yang ditemukan",
+      "section_header": {
+        "recent": "Baru-baru ini",
+        "popular": "Populer di Rainbow",
+        "favorites": "Favorit",
+        "bridge": "Jembatan",
+        "verified": "Terverifikasi",
+        "unverified": "Tidak Terverifikasi",
+        "on_other_networks": "Di jaringan lain"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "Tambahkan ke Kontak",
+        "cancel": "☠️ Batalkan",
+        "close": "Tutup",
+        "speedUp": "🚀 Percepat",
+        "trySwapAgain": "Coba Tukar Lagi",
+        "viewContact": "Lihat Kontak"
+      },
+      "pending_title": "Tertunda",
+      "dropped_title": "Dibatalkan",
+      "type": {
+        "savings": "Tabungan",
+        "cancelled": "Transaksi Dibatalkan",
+        "burn": {
+          "pending": "Membakar",
+          "confirmed": "Terbakar",
+          "failed": "Gagal Membakar"
+        },
+        "cancel": {
+          "pending": "Membatalkan",
+          "confirmed": "Dibatalkan",
+          "failed": "Gagal Membatalkan"
+        },
+        "speed_up": {
+          "pending": "Percepat",
+          "confirmed": "Dipercepat",
+          "failed": "Percepatan Gagal"
+        },
+        "send": {
+          "pending": "Mengirim",
+          "confirmed": "Dikirim",
+          "failed": "Gagal Mengirim"
+        },
+        "receive": {
+          "pending": "Menerima",
+          "confirmed": "Diterima",
+          "failed": "Terima Gagal"
+        },
+        "withdraw": {
+          "pending": "Menarik",
+          "confirmed": "Ditarik",
+          "failed": "Penarikan Gagal"
+        },
+        "deposit": {
+          "pending": "Menyetor",
+          "confirmed": "Disetor",
+          "failed": "Penyetoran Gagal"
+        },
+        "mint": {
+          "pending": "Pencetakan",
+          "confirmed": "Dicetak",
+          "failed": "Pencetakan Gagal"
+        },
+        "approve": {
+          "pending": "Menyetujui",
+          "confirmed": "Disetujui",
+          "failed": "Penyetujuan Gagal"
+        },
+        "contract_interaction": {
+          "pending": "Interaksi Tertunda",
+          "confirmed": "Berinteraksi",
+          "failed": "Interaksi Gagal"
+        },
+        "launch": {
+          "pending": "Meluncur",
+          "confirmed": "Diluncurkan",
+          "failed": "Peluncuran Gagal"
+        },
+        "swap": {
+          "pending": "Menukar",
+          "confirmed": "Ditukar",
+          "failed": "Penukaran Gagal"
+        },
+        "borrow": {
+          "pending": "Meminjam",
+          "confirmed": "Dipinjam",
+          "failed": "Peminjaman Gagal"
+        },
+        "claim": {
+          "pending": "Mengklaim",
+          "confirmed": "Diklaim",
+          "failed": "Klaim Gagal"
+        },
+        "deployment": {
+          "pending": "Menyebarkan",
+          "confirmed": "Disebarkan",
+          "failed": "Penyebaran Gagal"
+        },
+        "repay": {
+          "pending": "Membayar",
+          "confirmed": "Dibayar",
+          "failed": "Pembayaran Gagal"
+        },
+        "stake": {
+          "pending": "Menyimpan",
+          "confirmed": "Disimpan",
+          "failed": "Penyimpanan Gagal"
+        },
+        "unstake": {
+          "pending": "Menghilangkan Simpanan",
+          "confirmed": "Simpanan Dihilangkan",
+          "failed": "Penghapusan Simpanan Gagal"
+        },
+        "purchase": {
+          "pending": "Membeli",
+          "confirmed": "Dibeli",
+          "failed": "Pembelian Gagal"
+        },
+        "revoke": {
+          "pending": "Mencabut",
+          "confirmed": "Dicabut",
+          "failed": "Pencabutan Gagal"
+        },
+        "delegate": {
+          "pending": "Mendelegasikan",
+          "confirmed": "Disetujui",
+          "failed": "Delegasi Gagal"
+        },
+        "revoke_delegation": {
+          "pending": "Mencabut",
+          "confirmed": "Dicabut",
+          "failed": "Pencabutan Gagal"
+        },
+        "sale": {
+          "pending": "Menjual",
+          "confirmed": "Dijual",
+          "failed": "Penjualan Gagal"
+        },
+        "bridge": {
+          "pending": "Membuat Jembatan",
+          "confirmed": "Dijembatani",
+          "failed": "Pembuatan Jembatan Gagal"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "Ditaburkan",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "Membungkus",
+          "confirmed": "Dibungkus",
+          "failed": "Pembungkusan Gagal"
+        },
+        "unwrap": {
+          "pending": "Membuka Bungkus",
+          "confirmed": "Bungkus Dibuka",
+          "failed": "Gagal Membuka Kembali"
+        },
+        "bid": {
+          "pending": "Menawar",
+          "confirmed": "Tawaran",
+          "failed": "Tawaran Gagal"
+        }
+      },
+      "approvals": {
+        "no_allowance": "Tanpa Kuota",
+        "unlimited": "Tidak terbatas"
+      },
+      "no_value": "Tidak ada nilai",
+      "savings": "Tabungan",
+      "signed": "Ditandatangani",
+      "contract_interaction": "Interaksi Kontrak",
+      "delegate_description": "Delegasi Dompet",
+      "revoke_delegation_description": "Delegasi Dompet",
+      "deposited_with_token": "Menyetor %{name}",
+      "withdrew_with_token": "Menarik %{name}"
+    },
+    "transaction_details": {
+      "from": "Dari",
+      "to": "Ke",
+      "value": "Nilai",
+      "hash": "Tx Hash",
+      "you": "Anda",
+      "network_fee": "Biaya Jaringan",
+      "hash_copied": "􀁣 Hash transaksi disalin",
+      "address_copied": "􀁣 Alamat disalin",
+      "smart_account": "Akun Pintar",
+      "try_again": "􀅉 Coba lagi",
+      "context_menu": {
+        "copy_address": "Salin Alamat",
+        "send": "Kirim",
+        "add_contact": "Tambahkan ke Kontak",
+        "edit_contact": "Edit Kontak"
+      },
+      "actions_menu": {
+        "speed_up": "Percepat",
+        "cancel": "Batal",
+        "remove": "Hapus"
+      }
+    },
+    "time": {
+      "today_caps": "Hari Ini",
+      "today": "hari ini",
+      "yesterday_caps": "Kemarin",
+      "yesterday": "kemarin",
+      "this_month_caps": "Bulan Ini",
+      "days": {
+        "long": {
+          "plural": "hari",
+          "singular": "hari"
+        },
+        "micro": "d",
+        "short": {
+          "plural": "hari",
+          "singular": "hari"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "jam",
+          "singular": "jam"
+        },
+        "micro": "h",
+        "short": {
+          "plural": "jam",
+          "singular": "jam"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "milidetik",
+          "singular": "milidetik"
+        },
+        "micro": "ms",
+        "short": {
+          "plural": "ms",
+          "singular": "ms"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "menit",
+          "singular": "menit"
+        },
+        "micro": "m",
+        "short": {
+          "plural": "menit",
+          "singular": "menit"
+        }
+      },
+      "now": "Sekarang",
+      "seconds": {
+        "long": {
+          "plural": "detik",
+          "singular": "detik"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "dtk",
+          "singular": "dtk"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "Salin \"%{copiedText}\"",
+      "invalid_paste": "Anda tidak bisa menempelkan itu di sini"
+    },
+    "tokens_tab": {
+      "unknown_token": "Token Tidak Dikenal"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "Pasangkan Nano X Anda",
+      "connect_your_ledger": "Hubungkan Ledger Nano X Anda ke Rainbow melalui Bluetooth. Jika ini adalah kali pertama Anda, Rainbow akan meminta akses Bluetooth.",
+      "learn_more_about_ledger": "Pelajari lebih lanjut tentang Ledger",
+      "pair_a_new_ledger": "Pasangkan Ledger baru",
+      "looking_for_devices": "Mencari perangkat",
+      "confirm_on_device": "Konfirmasi di perangkat",
+      "transaction_rejected": "Transaksi ditolak",
+      "please_try_again": "Silahkan coba lagi jika Anda ingin melanjutkan",
+      "connected_and_ready": "Buku besar Anda terhubung, silakan tinjau dan konfirmasi transaksi pada perangkat Anda.",
+      "make_sure_bluetooth_enabled": "Pastikan Anda telah mengaktifkan Bluetooth dan Ledger Nano X Anda terbuka.",
+      "device_connected": "Perangkat terhubung",
+      "almost_done": "Hampir selesai. Sebelum Anda menyelesaikan, Anda perlu mengaktifkan penandatanganan buta di perangkat Ledger Anda.",
+      "enable_blind_signing": "Aktifkan penandatanganan buta",
+      "blind_signing_enabled": "Penandatanganan buta diaktifkan",
+      "blind_signing_description": "Penandatanganan buta memungkinkan perangkat Anda untuk menyetujui penandatanganan transaksi kontrak pintar.",
+      "learn_more": "Pelajari Lebih Lanjut",
+      "finish_importing": "Selesaikan import",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "Di Ledger, buka aplikasi ETH",
+          "description": "Hubungkan dan buka kunci perangkat Anda dan buka aplikasi Ethereum (ETH)."
+        },
+        "step_2": {
+          "title": "Menuju ke pengaturan",
+          "description": "Tekan tombol kanan untuk navigasi ke Pengaturan. Lalu tekan kedua tombol untuk mengesahkan perangkat Ledger Anda menampilkan Tanda Tangan Buta."
+        },
+        "step_3": {
+          "title": "Aktifkan penandatanganan buta",
+          "description": "Tekan kedua tombol untuk mengaktifkan tanda tangan buta untuk transaksi. Jika perangkat menampilkan Diaktifkan, Anda siap untuk melanjutkan."
+        }
+      },
+      "unlock_ledger": "Buka Ledger",
+      "open_eth_app": "Buka aplikasi ETH",
+      "open_eth_app_description": "Aplikasi Ethereum perlu dibuka pada Ledger Anda untuk melanjutkan transaksi.",
+      "enter_passcode": "Masukkan kode sandi Anda untuk membuka Ledger Anda. Setelah dibuka, buka aplikasi Ethereum dengan menekan kedua tombol sekaligus.",
+      "errors": {
+        "off_or_locked": "Pastikan perangkat Anda tidak dikunci",
+        "no_eth_app": "Buka aplikasi Eth di perangkat Anda",
+        "unknown": "Kesalahan tidak diketahui, tutup dan buka kembali lembar ini"
+      },
+      "pairing_error_alert": {
+        "title": "Kesalahan Menghubungkan",
+        "body": "Silakan coba lagi, jika masalah terus berlanjut tutup aplikasi dan coba lagi"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "Tambahkan dompet lain",
+        "cancel": "Batal",
+        "copy_contract_address": "Salin Alamat Kontrak",
+        "delete": "Hapus Dompet",
+        "delete_confirm": "Anda yakin ingin menghapus dompet ini?",
+        "edit": "Edit Dompet",
+        "hide": "Sembunyikan",
+        "create_wallet_group": "Buat Dompet",
+        "create_wallet_group_placeholder": "Grup Dompet %{numWalletGroups}",
+        "import_wallet": "Tambah Dompet",
+        "input": "Input Transaksi",
+        "notifications": {
+          "action_title": "Pengaturan Notifikasi",
+          "alert_title": "Tidak ada pengaturan untuk dompet ini",
+          "alert_message": "Tidak ada pengaturan untuk dompet ini.\nSilakan coba memulai ulang aplikasi atau coba lagi nanti."
+        },
+        "pair_hardware_wallet": "Pasangkan Ledger Nano X",
+        "paste": "Tempel",
+        "pin": "Pin",
+        "reject": "Tolak",
+        "remove": "Hapus Dompet",
+        "remove_confirm": "Anda yakin ingin menghapus dompet ini?",
+        "send": "Kirim",
+        "to": "Ke",
+        "unhide": "Batal Sembunyikan",
+        "unpin": "Lepaskan Pin",
+        "value": "Nilai",
+        "view_on": "Tampilkan di %{blockExplorerName}"
+      },
+      "add_cash": {
+        "card_notice": "Bekerja dengan sebagian besar kartu debit",
+        "interstitial": {
+          "other_amount": "Jumlah lain"
+        },
+        "need_help_button_email_subject": "dukungan",
+        "need_help_button_label": "Dapatkan Dukungan",
+        "on_the_way_line_1": "Your %{currencySymbol} dalam perjalanan",
+        "on_the_way_line_2": "dan akan tiba sebentar lagi",
+        "purchase_failed_order_id": "ID Pesanan: %{orderId}",
+        "purchase_failed_subtitle": "Anda tidak dikenakan biaya.",
+        "purchase_failed_support_subject": "Pembelian Gagal",
+        "purchase_failed_support_subject_with_order_id": "Pembelian Gagal - Pesanan %{orderId}",
+        "purchase_failed_title": "Maaf, pembelian anda gagal.",
+        "purchasing_dai_requires_eth_message": "Sebelum Anda dapat membeli DAI, Anda harus memiliki beberapa ETH di dompet Anda!",
+        "purchasing_dai_requires_eth_title": "Anda tidak memiliki ETH sama sekali!",
+        "running_checks": "Menjalankan pemeriksaan...",
+        "success_message": "Itu di sini 🥳",
+        "watching_mode_confirm_message": "Dompet yang Anda buka hanya bisa dibaca, jadi Anda tidak bisa mengontrol apa yang ada di dalamnya. Anda yakin ingin menambahkan uang ke %{truncatedAddress}?",
+        "watching_mode_confirm_title": "Anda sedang dalam Modus Melihat"
+      },
+      "add_cash_v2": {
+        "sheet_title": "Pilih opsi pembayaran untuk membeli kripto",
+        "fees_title": "Biaya",
+        "instant_title": "Instan",
+        "method_title": "Metode",
+        "methods_title": "Metode",
+        "network_title": "Jaringan",
+        "networks_title": "Jaringan",
+        "generic_error": {
+          "title": "Ada yang salah",
+          "message": "Tim kami telah diberitahu dan akan segera menyelidiki.",
+          "button": "OK"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "Kami minta maaf, autentikasi Anda gagal",
+          "message": "Demi keamanan Anda, Anda harus melakukan autentikasi sebelum Anda dapat membeli kripto dengan Ratio."
+        },
+        "support_emails": {
+          "help": "Saya Butuh Bantuan Membeli Kripto Dengan %{provider}",
+          "account_recovery": "Pemulihan Akun untuk Pembelian Kripto"
+        },
+        "sheet_empty_state": {
+          "title": "Tidak dapat menemukan penyedia pilihan Anda?",
+          "description": "Cek kembali segera untuk pilihan lebih banyak"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "Pembelian sukses!",
+            "text": "Kami belum sepenuhnya mendukung aset ini, tetapi kami sedang mengerjakannya! Anda seharusnya melihatnya muncul di dompet Anda segera."
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "Selesaikan Impor",
+        "looks_like_imported_public_address": "\nSepertinya Anda mengimpor dompet ini hanya dengan alamat publiknya. Untuk mengendalikan apa yang ada di dalamnya, Anda perlu mengimpor kunci pribadi atau frasa rahasia terlebih dahulu.",
+        "nevermind": "Tidak apa-apa",
+        "this_wallet_in_watching_mode": "Dompet ini saat ini dalam mode \"Pemantauan\"!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "Kelihatannya Anda tidak memiliki aset itu di dompet Anda...",
+        "invalid_ethereum_url": "Url ethereum tidak valid",
+        "ooops": "Ups!",
+        "this_action_not_supported": "Tindakan ini saat ini tidak didukung :("
+      },
+      "assets": {
+        "no_price": "Saldo Kecil"
+      },
+      "authenticate": {
+        "please": "Silakan otentifikasi"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} dompet",
+        "wallet_count_gt_one": "%{numAccounts} dompet",
+        "and_more_wallets": "Dan %{moreWalletCount} dompet lagi",
+        "create_new_wallet": "Buat Dompet Baru",
+        "create_new_wallet_description": "Buat dompet baru menggunakan Frasa Rahasia ini",
+        "backed_up": "Dibackup",
+        "backed_up_manually": "Dibackup secara manual",
+        "imported": "Diimport",
+        "cloud_backup_title": "Backup Cloud",
+        "not_backed_up": "Belum dicadangkan",
+        "not_backed_up_to_cloud_message": "Yang %{backupType} ini tidak ada di backup terakhir Anda. Backup ke %{cloudPlatform} sekarang untuk memulihkannya jika Anda kehilangan perangkat atau mendapatkan yang baru.",
+        "not_backed_up_message": "Yang %{backupType} ini belum dibackup. Backup sekarang untuk memulihkannya jika Anda kehilangan perangkat atau mendapatkan yang baru.",
+        "backed_up_message": "Anda memilih untuk menyimpan yang %{backupType} ini sendiri. Pastikan Anda menyimpannya di tempat yang aman.",
+        "backed_up_to_cloud_message": "Semua dompet Anda dibackup ke %{cloudPlatform}. Jika Anda kehilangan perangkat atau mendapatkan yang baru, Anda akan dapat memulihkan dompet yang ditampilkan di bawah.",
+        "cloud_backup_out_of_date_description": "Beberapa dompet Anda tidak ada di backup terakhir Anda. Backup ke %{cloudPlatform} sekarang untuk memulihkannya jika Anda kehilangan perangkat atau mendapatkan yang baru.",
+        "cloud_backup_description": "Backup dompet Anda dengan aman ke %{cloudPlatform} sehingga Anda dapat memulihkannya jika Anda kehilangan perangkat atau mendapatkan yang baru.",
+        "cloud_backup_link": "Pelajari lebih lanjut…",
+        "view_secret_phrase": "Lihat Frasa Rahasia",
+        "view_private_key": "Lihat Kunci Pribadi",
+        "copy_wallet_address": "Salin Alamat",
+        "edit_smart_wallet": "Edit Smart Wallet"
+      },
+      "delegations": {
+        "active": "Aktif",
+        "not_active": "Tidak aktif",
+        "smart_wallet": "Smart Wallet",
+        "smart_wallet_description": "Smart wallet memungkinkan pengalaman dompet yang lebih cepat, lebih murah, dan lebih andal.",
+        "activated_networks": "Jaringan yang Diaktifkan",
+        "other_smart_accounts": "Akun Pintar Lainnya",
+        "delegated_to": "Didelegasikan ke %{name}",
+        "delegated_to_another_wallet": "Didelegasikan ke dompet lain",
+        "enable_smart_wallet": "Aktifkan Smart Wallet",
+        "disable_smart_wallet": "Nonaktifkan Smart Wallet",
+        "enabled_description": "Anda akan kehilangan transaksi yang lebih cepat dan biaya jaringan yang lebih rendah",
+        "disabled_description": "Pembaruan akan berlaku pada swap Anda berikutnya",
+        "will_delegate_callout": "Mencakup aktivasi smart wallet",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "Nonaktifkan Smart Wallet",
+          "disable_smart_wallet_subtitle": "Ini akan mencabut semua delegasi aktif dan menonaktifkan fitur Smart Wallet.",
+          "disable_smart_wallet_button": "Tahan untuk Menonaktifkan",
+          "disable_single_network_title": "Nonaktifkan di %{network}",
+          "disable_single_network_subtitle": "Ini akan menghapus delegasi Smart Wallet untuk jaringan ini.",
+          "disable_single_network_button": "Tahan untuk Menonaktifkan",
+          "disable_third_party_title": "Nonaktifkan Akun",
+          "disable_third_party_subtitle": "Dompet Anda didelegasikan ke Smart Wallet yang berbeda. Nonaktifkan untuk menggunakan Rainbow.",
+          "disable_third_party_button": "Tahan untuk Menonaktifkan",
+          "alert_vulnerability_title": "Keamanan Smart Wallet",
+          "alert_vulnerability_subtitle": "Kerentanan terdeteksi di kontrak Smart Wallet Anda. Cabut sebagai tindakan pencegahan untuk melindungi aset Anda.",
+          "alert_vulnerability_button": "Tahan untuk Mencabut",
+          "alert_bug_title": "Masalah Smart Wallet",
+          "alert_bug_subtitle": "Masalah terdeteksi pada kontrak Smart Wallet Anda. Cabut untuk meningkatkan pengalaman dompet Anda.",
+          "alert_bug_button": "Tahan untuk Mencabut",
+          "alert_unrecognized_title": "Delegasi Berisiko",
+          "alert_unrecognized_subtitle": "Kontrak delegasi yang tidak dikenali dan berisiko terdeteksi. Cabut untuk mengamankan dompet Anda.",
+          "alert_unrecognized_button": "Tahan untuk Mencabut",
+          "alert_unspecified_title": "Masalah Delegasi",
+          "alert_unspecified_subtitle": "Dompet Anda saat ini didelegasikan ke kontrak pintar yang berisiko. Cabut untuk mengamankan dompet Anda.",
+          "alert_unspecified_button": "Tahan untuk Mencabut",
+          "revoking": "Mencabut...",
+          "done": "Selesai",
+          "next": "Selanjutnya",
+          "try_again": "Coba Lagi",
+          "gas_fee": "untuk mencabut di %{chainName}"
+        }
+      },
+      "balance_title": "Saldo",
+      "buy": "Beli",
+      "change_wallet": {
+        "loading_balance": "Memuat Saldo...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "Menonton",
+        "ledger": "Ledger",
+        "delegated": "Didelegasikan",
+        "alt_delegation": "Delegasi Alt",
+        "not_delegated": "Tidak Didelegasikan",
+        "disabled": "Nonaktif",
+        "wallets": "Dompet",
+        "all_wallets": "Semua Dompet",
+        "total_balance": "Total Saldo",
+        "edit_hint_tooltip": {
+          "title": "Sesuaikan Dompet Anda",
+          "subtitle": {
+            "prefix": "Ketuk",
+            "action": "Edit",
+            "suffix": "tombol di atas untuk mengatur"
+          }
+        },
+        "address_menu": {
+          "edit": "Edit Dompet",
+          "copy": "Salin Alamat",
+          "settings": "Pengaturan Dompet",
+          "notifications": "Pengaturan Notifikasi",
+          "remove": "Hapus Dompet"
+        }
+      },
+      "connected_apps": "Aplikasi Terhubung",
+      "copy": "Salin",
+      "copy_address": "Salin Alamat",
+      "diagnostics": {
+        "authenticate_with_pin": "Otentikasi dengan PIN",
+        "restore": {
+          "address": "Alamat",
+          "created_at": "Dibuat pada",
+          "heads_up_title": "Perhatian!",
+          "key": "Kunci",
+          "label": "Label",
+          "restore": "Pulihkan",
+          "secret": "Rahasia",
+          "this_action_will_completely_replace": "Tindakan ini akan sepenuhnya menggantikan dompet ini. Anda yakin?",
+          "type": "Jenis",
+          "yes_i_understand": "Ya, saya mengerti"
+        },
+        "secret": {
+          "copy_secret": "Salin Rahasia",
+          "okay_i_understand": "Oke, saya mengerti",
+          "reminder_title": "Pengingat",
+          "these_words_are_for_your_eyes_only": "Kata-kata ini hanya untuk mata Anda saja. Frase rahasia Anda memberikan akses ke seluruh dompet Anda. \n\n       Berhati-hatilah dengan itu."
+        },
+        "uuid": "UUID Anda",
+        "uuid_copied": "􀁣 UUID disalin",
+        "uuid_description": "Pengidentifikasi ini memungkinkan kami untuk menemukan laporan kesalahan aplikasi dan crash Anda.",
+        "loading": "Memuat...",
+        "app_state_diagnostics_title": "Kondisi Aplikasi",
+        "app_state_diagnostics_description": "Memungkinkan Anda untuk mengambil foto instant dari kondisi aplikasi sehingga Anda dapat membagikannya dengan tim dukungan kami.",
+        "wallet_diagnostics_title": "Dompet",
+        "sheet_title": "Diagnostik",
+        "pin_auth_title": "Otentikasi PIN",
+        "you_need_to_authenticate_with_your_pin": "Anda perlu mengautentikasi dengan PIN Anda untuk mengakses rahasia Dompet Anda",
+        "share_application_state": "Bagikan status aplikasi dump",
+        "wallet_details_title": "Detail Dompet",
+        "wallet_details_description": "Di bawah ini adalah detail dari semua dompet yang ditambahkan ke Rainbow."
+      },
+      "error_displaying_address": "Kesalahan menampilkan alamat",
+      "feedback": {
+        "cancel": "Tidak, terima kasih",
+        "choice": "Apakah Anda ingin menyalin alamat email umpan balik kita ke papan klip Anda secara manual?",
+        "copy_email_address": "Salin alamat email",
+        "email_subject": "📱 Masukan Beta Rainbow",
+        "error": "Kesalahan membuka klien email",
+        "send": "Kirim Masukan"
+      },
+      "import_failed_invalid_private_key": "Impor gagal karena kunci pribadi tidak valid. Silakan coba lagi.",
+      "intro": {
+        "create_wallet": "Buat Dompet",
+        "instructions": "Harap jangan menyimpan lebih banyak di dompet Anda daripada yang Anda bersedia untuk kehilangan.",
+        "warning": "Ini adalah perangkat lunak alpha.",
+        "welcome": "Selamat datang di Rainbow"
+      },
+      "invalid_address_title": "Alamat tidak valid",
+      "invalid_address_message": "Periksa kembali kapitalisasi hurufnya dan coba lagi.",
+      "invalid_ens_name": "Ini bukan nama ENS yang valid",
+      "invalid_unstoppable_name": "Ini bukan nama Unstoppable yang valid",
+      "label": "Dompet",
+      "loading": {
+        "error": "Telah terjadi kesalahan saat memuat dompet. Silakan tutup aplikasi dan coba lagi.",
+        "message": "Memuat"
+      },
+      "message_signing": {
+        "failed_signing": "Gagal menanda tangani pesan",
+        "message": "Pesan",
+        "request": "Permintaan Penandatanganan Pesan",
+        "sign": "Tandatangan Pesan"
+      },
+      "my_account_address": "Alamat akun saya:",
+      "network_title": "Jaringan",
+      "new": {
+        "choose_wallet_group": {
+          "title": "Pilih Grup Dompet",
+          "description": "Pilih grup dompet yang ingin Anda buat dompet baru di dalamnya, atau buat yang baru."
+        },
+        "new_wallet_group": {
+          "title": "Grup Dompet Baru",
+          "description": "Buat grup dompet baru"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "Jika Anda sebelumnya telah backup ke %{cloudPlatform}, ketuk di sini untuk mengembalikannya.",
+              "description_with_latest_backup_date": "Backup terbaru %{fromNow} di %{time}",
+              "title": "Pulihkan dari %{platform}",
+              "no_backups": "Tidak ada cadangan yang ditemukan",
+              "no_google_backups": "Kami tidak dapat menemukan cadangan apa pun di Google Drive. Pastikan Anda masuk dengan akun yang benar."
+            },
+            "create_new": {
+              "description": "Buat dompet baru di salah satu frase seed Anda",
+              "title": "Buat dompet baru"
+            },
+            "hardware_wallet": {
+              "description": "Tambahkan akun dari dompet hardware Bluetooth Anda",
+              "title": "Hubungkan dompet hardware Anda"
+            },
+            "seed": {
+              "description": "Gunakan Frasa Rahasia Anda dari Rainbow, MetaMask, atau dompet lainnya",
+              "title": "Impor Frasa Rahasia atau Kunci Pribadi"
+            },
+            "watch": {
+              "description": "Pantau nama ENS atau alamat publik",
+              "title": "Pantau dompet"
+            }
+          },
+          "first_wallet": {
+            "description": "Impor dompet Anda sendiri atau pantau milik orang lain",
+            "title": "Tambahkan dompet pertama Anda"
+          },
+          "additional_wallet": {
+            "description": "Buat dompet baru atau tambahkan yang sudah ada",
+            "title": "Tambahkan dompet lain"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "Tempel",
+          "continue": "Lanjutkan",
+          "import": {
+            "title": "Pulihkan dompet",
+            "description": "Pulihkan dengan frase pemulihan atau kunci pribadi dari Rainbow atau dompet kripto lainnya",
+            "placeholder": "Masukkan frase pemulihan atau kunci pribadi",
+            "button": "Impor"
+          },
+          "watch": {
+            "title": "Pantau alamat",
+            "placeholder": "Masukkan alamat Ethereum atau nama ENS",
+            "button": "Menonton"
+          },
+          "watch_or_import": {
+            "title": "Tambahkan dompet",
+            "placeholder": "Masukkan frase rahasia, kunci pribadi, alamat Ethereum, atau nama ENS"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "Sepertinya Anda sudah mengimpor dompet ini!",
+          "oops": "Ups!"
+        },
+        "already_have_wallet": "Saya sudah memiliki satu",
+        "create_wallet": "Buat Dompet",
+        "enter_seeds_placeholder": "Frase rahasia, kunci pribadi, alamat Ethereum, atau nama ENS",
+        "get_new_wallet": "Dapatkan dompet baru",
+        "import_wallet": "Impor Dompet",
+        "name_wallet": "Berikan nama dompet Anda",
+        "terms": "Dengan melanjutkan, Anda setuju dengan Rainbow’s ",
+        "terms_link": "Syarat Penggunaan"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "Pilih PIN Anda",
+        "confirm_your_pin": "Konfirmasi PIN Anda",
+        "still_blocked": "Masih diblokir",
+        "too_many_tries": "Terlalu banyak percobaan!",
+        "type_your_pin": "Ketik PIN Anda",
+        "you_need_to_wait_minutes_plural": "Anda perlu menunggu %{minutesCount} menit sebelum mencoba lagi",
+        "you_still_need_to_wait": "Anda masih perlu menunggu ~ %{timeAmount} %{unitName} sebelum mencoba lagi"
+      },
+      "push_notifications": {
+        "please_enable_body": "Sepertinya Anda menggunakan WalletConnect. Tolong aktifkan notifikasi push untuk mendapatkan pemberitahuan permintaan transaksi dari WalletConnect.",
+        "please_enable_title": "Rainbow ingin mengirimkan notifikasi push kepada Anda"
+      },
+      "qr": {
+        "camera_access_needed": "Akses kamera diperlukan untuk memindai!",
+        "enable_camera_access": "Aktifkan akses kamera",
+        "error_mounting_camera": "Kesalahan saat memasang kamera",
+        "find_a_code": "Temukan kode untuk dipindai",
+        "qr_1_app_connected": "1 Aplikasi Terhubung",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} Aplikasi Terhubung",
+        "scan_to_connect": "Pindai untuk Terhubung",
+        "scan_to_pay_or_connect": "Pindai untuk membayar atau terhubung",
+        "simulator_mode": "Mode Simulator",
+        "sorry_could_not_be_recognized": "Maaf, kode QR ini tidak bisa dikenali.",
+        "unrecognized_qr_code_title": "Kode QR Tidak Dikenali"
+      },
+      "settings": {
+        "copy_address": "Salin alamat",
+        "copy_address_capitalized": "Salin Alamat",
+        "copy_seed_phrase": "Salin Frasa Rahasia",
+        "hide_seed_phrase": "Sembunyikan Frasa Rahasia",
+        "show_seed_phrase": "Tampilkan Frasa Rahasia"
+      },
+      "something_went_wrong_importing": "Ada kesalahan saat mengimpor. Silahkan coba lagi!",
+      "sorry_cannot_add_ens": "Maaf, kami tidak bisa menambahkan nama ENS ini saat ini. Silahkan coba lagi nanti!",
+      "sorry_cannot_add_unstoppable": "Maaf, kami tidak bisa menambahkan nama Unstoppable ini saat ini. Silahkan coba lagi nanti!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "Ada masalah saat mengambil data transaksi. Silakan coba lagi...",
+        "unable_to_speed_up": "Tidak bisa mempercepat transaksi"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "Otentikasi Gagal",
+          "cancelled_transaction": "Gagal mengirim transaksi yang dibatalkan ke WalletConnect",
+          "connection_expired": "Koneksi Berakhir",
+          "failed_sign_message": "Gagal menanda tangani pesan",
+          "failed_transaction": "Gagal mengirim transaksi",
+          "failed_transaction_status": "Gagal mengirim status transaksi yang gagal",
+          "invalid_transaction": "Transaksi tidak valid",
+          "please_go_back_and_reconnect": "Silakan kembali ke dapp dan sambungkan kembali ke dompet Anda",
+          "transaction_status": "Gagal mengirim status transaksi"
+        },
+        "speed_up": {
+          "speed_up_title": "Percepat transaksi",
+          "cancel_tx_title": "Batalkan transaksi",
+          "speed_up_text": "Ini akan mencoba untuk membatalkan transaksi tertunda Anda. Butuh penyiaran transaksi lain!",
+          "cancel_tx_text": "Ini akan mempercepat transaksi tertunda Anda dengan menggantikannya. Masih ada kemungkinan transaksi asli Anda akan dikonfirmasi terlebih dahulu!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "Hapus informasi profil",
+          "point_name_to_recipient": "Arahkan nama ini ke alamat dompet penerima",
+          "transfer_control": "Alihkan kontrol ke penerima",
+          "has_a_wallet_that_supports": "Alamat yang saya kirim mendukung %{networkName}",
+          "im_not_sending_to_an_exchange": "Saya tidak mengirim ke bursa"
+        },
+        "errors": {
+          "unpredictable_gas": "Oh tidak! Kami tidak dapat memperkirakan batas gas. Silakan coba lagi.",
+          "insufficient_funds": "Oh tidak! Harga gas berubah dan Anda tidak lagi memiliki dana cukup untuk transaksi ini. Silakan coba lagi dengan jumlah yang lebih rendah.",
+          "generic": "Oh tidak! Ada masalah saat mengirimkan transaksi. Silakan coba lagi."
+        },
+        "complete_check": "Lengkapi pemeriksaan",
+        "ens_configuration_options": "Pilihan konfigurasi ENS",
+        "confirm": "Konfirmasi transaksi",
+        "max": "Maks",
+        "placeholder_title": "Placeholder",
+        "request": "Permintaan Transaksi",
+        "send": "Kirim Transaksi",
+        "sending_title": "Mengirim",
+        "you_own_this_wallet": "Anda memiliki dompet ini",
+        "first_time_send": "Pengiriman pertama",
+        "previous_send": "%{number} pengiriman sebelumnya",
+        "previous_sends": "%{number} pengiriman sebelumnya"
+      },
+      "wallet_connect": {
+        "error": "Kesalahan saat menginisialisasi dengan WalletConnect",
+        "failed_to_disconnect": "Gagal memutuskan semua sesi WalletConnect",
+        "failed_to_send_request_status": "Gagal mengirim status permintaan ke WalletConnect.",
+        "missing_fcm": "Tidak dapat menginisialisasi WalletConnect: token notifikasi push hilang. Silakan coba lagi.",
+        "walletconnect_session_has_expired_while_trying_to_send": "Sesi WalletConnect telah kadaluarsa saat mencoba mengirim status permintaan. Silakan sambungkan kembali."
+      },
+      "wallet_title": "Dompet"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "Salin alamat email",
+        "no_thanks": "Tidak, terima kasih",
+        "message": "Apakah Anda ingin menyalin manual alamat email dukungan kami ke clipboard Anda?",
+        "title": "Kesalahan membuka klien email",
+        "subject": "Dukungan Rainbow"
+      },
+      "wallet_alert": {
+        "message_support": "Pesan Dukungan",
+        "close": "Tutup",
+        "learn_more": "Pelajari Lebih Lanjut",
+        "message": "Untuk bantuan, silakan hubungi dukungan! \nKami akan segera menghubungi Anda!",
+        "title": "Terjadi kesalahan"
+      }
+    },
+    "walletconnect": {
+      "connecting": "Menghubungkan",
+      "loading": "Memuat",
+      "wants_to_connect": "ingin terhubung ke dompet Anda",
+      "wants_to_connect_to_network": "ingin terhubung ke jaringan %{network}",
+      "available_networks": "Jaringan yang Tersedia",
+      "change_network": "Ubah Jaringan",
+      "connected_apps": "Aplikasi yang Terhubung",
+      "no_connected_apps": "Belum ada aplikasi terhubung 😢",
+      "disconnect": "Putuskan Sambungan",
+      "go_back_to_your_browser": "Kembali ke browser Anda",
+      "paste_uri": {
+        "button": "Tempel URI sesi",
+        "message": "Tempelkan URI WalletConnect di bawah ini",
+        "title": "Sesi WalletConnect Baru"
+      },
+      "none": "Tidak ada",
+      "switch_network": "Ganti Jaringan",
+      "switch_wallet": "Ganti Dompet",
+      "titles": {
+        "connect": "Anda sudah terhubung!",
+        "reject": "Koneksi dibatalkan",
+        "sign": "Pesan ditandatangani!",
+        "sign_canceled": "Transaksi dibatalkan!",
+        "transaction_canceled": "Transaksi dibatalkan!",
+        "transaction_sent": "Transaksi telah dikirim!"
+      },
+      "unknown_application": "Aplikasi Tidak Diketahui",
+      "connection_failed": "Koneksi gagal",
+      "failed_to_connect_to": "Gagal terhubung ke %{appName}",
+      "go_back": "Kembali",
+      "requesting_network": "Minta %{num} jaringan",
+      "requesting_networks": "Minta %{num} jaringan",
+      "unknown_dapp": "Dapp Tidak Diketahui",
+      "unknown_url": "URL Tidak Diketahui",
+      "approval_sheet_network": "Jaringan",
+      "approval_sheet_networks": "%{length} Jaringan",
+      "auth": {
+        "signin_title": "Masuk",
+        "signin_prompt": "Apakah Anda ingin masuk ke %{name} dengan dompet Anda?",
+        "signin_with": "Masuk dengan",
+        "signin_button": "Lanjutkan",
+        "signin_notice": "Dengan melanjutkan, Anda akan menandatangani pesan gratis yang membuktikan Anda memiliki dompet ini",
+        "error_alert_title": "Autentikasi gagal",
+        "error_alert_description": "Ada yang salah. Silakan coba lagi, atau hubungi tim dukungan kami."
+      },
+      "menu_options": {
+        "disconnect": "Putuskan Sambungan",
+        "connect": "Hubungkan",
+        "switch_wallet": "Ganti Dompet",
+        "switch_network": "Ganti Jaringan",
+        "available_networks": "Jaringan yang Tersedia"
+      },
+      "errors": {
+        "go_back": "Kembali",
+        "generic_title": "Koneksi gagal",
+        "generic_error": "Ada yang salah. Silakan coba lagi, atau hubungi tim dukungan kami.",
+        "pairing_timeout": "Sesi ini habis waktu sebelum koneksi dapat dibuat. Biasanya ini disebabkan oleh kesalahan jaringan. Silakan coba lagi.",
+        "pairing_unsupported_methods": "Beranda meminta metode RPC dompet yang tidak didukung oleh Rainbow.",
+        "pairing_unsupported_networks": "Dapp meminta jaringan yang tidak didukung oleh Rainbow.",
+        "read_only_wallet_on_signing_method": "Sepertinya Anda menggunakan dompet hanya untuk membaca, yang tidak diizinkan untuk permintaan ini.",
+        "namespaces_invalid": "Terdapat masalah dengan namespace yang diminta oleh dapp. Silakan coba lagi atau hubungi tim dukungan Rainbow dan/atau dapp.",
+        "request_invalid": "Permintaan berisi parameter yang tidak valid. Silakan coba lagi atau hubungi tim dukungan Rainbow dan/atau beranda.",
+        "eth_sign": "Rainbow tidak mendukung eth_sign lama karena pertimbangan keamanan.  \n Silakan Hubungi tim dukungan Rainbow dan/atau dapp jika Anda memiliki pertanyaan.",
+        "request_unsupported_network": "Jaringan yang ditentukan dalam permintaan ini tidak didukung oleh Rainbow.",
+        "request_unsupported_methods": "Metode RPC yang ditentukan dalam permintaan ini tidak didukung oleh Rainbow.",
+        "no_accounts_found": "Tidak ada akun yang ditemukan di ruang nama yang disetujui."
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "Aplikasi ini kemungkinan berbahaya",
+          "description": "Menandatangani pesan atau transaksi dari aplikasi ini bisa menyebabkan kehilangan aset Anda"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "Permintaan Pesan",
+          "transaction_request": "Permintaan Transaksi"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "Tidak Cukup %{symbol}",
+            "likely_to_fail": "Rendah · cenderung gagal",
+            "simulation_unavailable": "Simulasi Tidak Tersedia",
+            "simulation_result": "Hasil Simulasi",
+            "simulating": "Pemodelan",
+            "proceed_carefully": "Lanjutkan dengan Hati-Hati",
+            "suspicious_transaction": "Transaksi Mencurigakan"
+          },
+          "messages": {
+            "no_changes": "Tidak Ada Perubahan Terdeteksi",
+            "need_more_native": "Anda membutuhkan lebih banyak %{symbol} pada %{network} untuk membayar transaksi ini. Dapatkan beberapa %{symbol} di bawah ini untuk melanjutkan permintaan ini.",
+            "unavailable_personal_sign": "Simulasi untuk tanda pribadi belum didukung",
+            "unavailable_zora_network": "Simulasi di Zora belum didukung",
+            "failed_to_simulate": "Simulasi gagal, yang menunjukkan bahwa transaksi Anda kemungkinan akan gagal. Ini mungkin masalah dengan aplikasi yang Anda gunakan.",
+            "tx_api_error": "Kami tidak dapat menentukan apakah transaksi Anda akan berhasil atau gagal. Lanjutkan dengan hati-hati.",
+            "warning": "Tidak ada perilaku jahat yang terdeteksi, namun transaksi ini memiliki karakteristik yang mungkin berisiko bagi dompet Anda.",
+            "malicious": "Menandatangani transaksi ini bisa mengakibatkan kehilangan akses ke seluruh isi dompet Anda."
+          },
+          "event_row": {
+            "unlimited": "Tidak terbatas",
+            "types": {
+              "send": "Kirim",
+              "receive": "Terima",
+              "approve": "Disetujui",
+              "revoke": "Mencabut"
+            }
+          }
+        },
+        "details_card": {
+          "title": "Rincian",
+          "types": {
+            "chain": "Jaringan",
+            "contract": "Kontrak",
+            "contract_created": "Kontrak Dibuat",
+            "to": "Ke",
+            "function": "Fungsi",
+            "source_code": "Kode Sumber",
+            "nonce": "Nonce"
+          },
+          "unknown": "Tidak Diketahui"
+        },
+        "message_card": {
+          "title": "Pesan",
+          "copy": "Salin"
+        },
+        "profile_section": {
+          "signing_with": "Tanda tangan dengan",
+          "free_to_sign": "Bebas untuk menandatangani",
+          "no_native_balance": "Tidak ada %{symbol}",
+          "on_network": "pada %{network}"
+        },
+        "buttons": {
+          "cancel": "Batal",
+          "confirm": "􀎽 Kirim Transaksi",
+          "confirming": "Konfirmasi",
+          "get_native_token": "Dapatkan %{symbol}",
+          "buy_native_token": "Beli %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "minit yang lalu",
+          "minutes_ago": "minit yang lalu",
+          "hour_ago": "jam yang lalu",
+          "hours_ago": "jam yang lalu",
+          "today": "Hari Ini",
+          "day_ago": "hari yang lalu",
+          "days_ago": "hari yang lalu",
+          "week_ago": "seminggu yang lalu",
+          "weeks_ago": "minggu yang lalu",
+          "month_ago": "sebulan yang lalu",
+          "months_ago": "bulan yang lalu"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "Koneksi offline, silakan periksa koneksi internet Anda",
+      "user_is_online": "Terkoneksi! Anda sudah kembali online"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "Cari atau masukkan situs web"
+      },
+      "control_panel": {
+        "connected": "Terhubung",
+        "not_connected": "Tidak terhubung",
+        "switch_wallet": "Ganti Dompet",
+        "switch_network": "Ganti Jaringan",
+        "disconnect": "Putuskan Sambungan",
+        "favorite": "Favorit",
+        "undo_favorite": "Urungkan",
+        "connect": "Hubungkan",
+        "swap": "Tukar",
+        "bridge": "Jembatan",
+        "more": "Lebih"
+      },
+      "error": {
+        "title": "Ada yang salah",
+        "default_msg": "Terjadi kesalahan saat memuat halaman. Silakan coba lagi."
+      },
+      "no_wc_needed": {
+        "title": "Ups!",
+        "description": "Tampaknya Anda mencoba untuk menghubungkan ke dapp ini melalui WalletConnect. Ini tidak lagi diperlukan dengan browser dalam aplikasi Rainbow. Kembali dan pilih \"MetaMask\" dan semuanya akan berfungsi dengan baik.",
+        "cta": "Mengerti"
+      },
+      "provider_error": {
+        "unsupported_chain": "Chain Tidak Didukung",
+        "no_active_session": "Anda perlu terhubung ke dapp sebelum mencoba beralih chain"
+      },
+      "homepage": {
+        "trending": "Tren",
+        "recents": "Terkini",
+        "favorites": "Favorit"
+      },
+      "search": {
+        "find_apps_and_more": "Temukan aplikasi dan lainnya",
+        "more_results": "Lebih Banyak Hasil",
+        "search": "Cari"
+      },
+      "menus": {
+        "favorite": "Favorit",
+        "home": "Beranda",
+        "undo_favorite": "Urungkan Favorit",
+        "remove": "Hapus",
+        "forward": "Maju",
+        "back": "Kembali",
+        "share": "Bagikan",
+        "close_all_tabs": "Tutup Semua %{numberOfClosableTabs} Tab",
+        "close_both_tabs": "Tutup Kedua Tab",
+        "close_this_tab": "Tutup Tab Ini",
+        "close_tab": "Tutup Tab",
+        "new_tab": "Tab Baru"
+      }
+    },
+    "trending_tokens": {
+      "all": "Semua",
+      "no_results": {
+        "title": "Tidak ada hasil",
+        "body": "Cobalah menjelajah dalam rentang waktu yang lebih besar atau jaringan atau kategori yang berbeda."
+      },
+      "and": "dan",
+      "and_others": {
+        "one": "dan %{count} lainnya",
+        "other": "dan %{count} lainnya"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "Tren",
+          "RAINBOW": "Biaya Rainbow",
+          "NEW": "Baru",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "Urutkan",
+            "menuOption": "Standar"
+          },
+          "VOLUME": "Volume",
+          "MARKET_CAP": "Kap Pasar",
+          "TOP_GAINERS": "Pemenang Tertinggi",
+          "TOP_LOSERS": "Pecundang Tertinggi"
+        },
+        "time": {
+          "H12": "12 Jam",
+          "H12_ABBREVIATED": "12h",
+          "H24": "24 Jam",
+          "H24_ABBREVIATED": "24h",
+          "D7": "1 Minggu",
+          "D3": "3 Hari"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "Sesuaikan Jaringan",
+        "tap_the": "Ketuk",
+        "button_to_set_up": "tombol di bawah untuk mengatur"
+      },
+      "drop_here_to_unpin": "Jatuhkan Di Sini untuk Membatalkan Pinned",
+      "edit": "Edit",
+      "network": "Jaringan",
+      "networks": "Jaringan",
+      "drag_to_rearrange": "Seret untuk Menyusun Ulang",
+      "show_less": "Tampilkan Lebih Sedikit",
+      "more": "Lebih",
+      "show_more": "Lebih Banyak Jaringan",
+      "all_networks": "Semua Jaringan",
+      "search": "Cari"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "Alamat atau ENS",
+        "suggested_users": "PENGGUNA YANG DIUSULKAN",
+        "airdrop_lists": "DAFTAR AIRDROP",
+        "max_recipients_reached": "Maksimum %{maxRecipientCount} penerima tercapai"
+      },
+      "image_upload_error": {
+        "title": "Maaf, terjadi kesalahan saat mengunggah gambar Anda.",
+        "subtitle": "Silakan coba lagi."
+      },
+      "network_field": {
+        "balance": "Saldo: %{balance}",
+        "not_enough_funds": "Dana tidak cukup untuk meluncurkan token"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "Saldo Tersedia: %{balance}",
+        "title": "Pra-beli token"
+      },
+      "review": {
+        "token_allocation": "Pembagian token",
+        "your_share": "Bagian Anda",
+        "airdropping": "Air Dropping",
+        "about": "Tentang",
+        "total_cost": "Total biaya",
+        "initial_price": "Harga Awal",
+        "market_cap": "Kap pasar",
+        "total_supply": "Total pasokan",
+        "network": "Jaringan"
+      },
+      "creating": {
+        "deploying": "Memilih %{symbol}..."
+      },
+      "success": {
+        "title": "%{symbol} sudah aktif!",
+        "congrats": "Selamat, Anda baru saja meluncurkan %{name} ke dunia! Bagikan untuk menyebarkan suasana."
+      },
+      "input_errors": {
+        "too_long": "Terlalu lama, teman.",
+        "invalid_input": "Masukan tidak valid",
+        "symbol_required": "Kode diperlukan",
+        "name_required": "Nama diperlukan",
+        "too_big": "Terlalu besar.",
+        "must_be_greater_than_0": "Harus lebih besar dari 0",
+        "amount_is_greater_than_balance": "Jumlah lebih besar dari saldo",
+        "amount_is_greater_than_max_prebuy_amount": "Melebihi jumlah pra-beli maksimum %{maxPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_is_less_than_min_prebuy_amount": "Harus melebihi jumlah pra-beli minimum %{minPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_too_small": "Jumlah terlalu kecil! Cobalah sedikit lebih banyak!"
+      },
+      "titles": {
+        "total_supply": "Total pasokan",
+        "ticker": "Kode saham",
+        "name": "Nama",
+        "network": "Jaringan",
+        "description": "Deskripsi",
+        "airdrop": "Airdrop ke teman",
+        "required_info": "INFO YANG DIPERLUKAN",
+        "about": "TENTANG",
+        "token_allocation": "ALOKASI TOKEN",
+        "token_allocation_breakdown": "Pemecahan Alokasi Token",
+        "mcap": "MCAP"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "Masukkan nama koin",
+        "describe_your_coin": "Jelaskan koin Anda"
+      },
+      "buttons": {
+        "hold_to_create": "Tekan dan Tahan untuk Membuat",
+        "creating": "Membuat...",
+        "share_link": "Bagikan Tautan",
+        "token_allocation_info": "Info lebih lanjut",
+        "got_it": "Mengerti",
+        "cancel": "Batal"
+      },
+      "header": {
+        "new_coin": "Koin Baru",
+        "review": "Tinjau",
+        "creating": "Membuat"
+      },
+      "links": {
+        "x": {
+          "name": "X (Twitter)",
+          "placeholder": "Nama pengguna"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "Saluran"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "Nama pengguna"
+        },
+        "website": {
+          "name": "Situs Web",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "Lainnya",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "Tambahkan Lebih Banyak"
+      },
+      "discard_and_exit": "Buang & Keluar",
+      "airdrops_sheet": {
+        "claim_button_text": "Klaim",
+        "empty_state_title": "Belum Ada Airdrop",
+        "title": "Klaim Koin Pelangi"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "MEMUAT",
+          "subtitle_has_airdrops": "TERSEDIA UNTUK DIKLAIM",
+          "subtitle_no_airdrops": "BELUM ADA AIRDROP",
+          "title": "Airdrop",
+          "title_singular": "Airdrop"
+        },
+        "launch": {
+          "line_one": "Luncurkan\n",
+          "line_two": "koin Anda"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "oleh",
+        "claiming": "Mengklaim",
+        "created_by": "Dibuat oleh %{name}",
+        "gifted_to": "Diberikan kepada",
+        "hold_to_claim": "Tahan untuk Mengklaim",
+        "hold_to_retry": "Tahan untuk Mencoba Lagi",
+        "successfully_claimed": "Berhasil Diklaim",
+        "title": "Klaim $%{symbol}",
+        "to_claim_on": "untuk diklaim di %{network}",
+        "view_coin": "Lihat Koin",
+        "you": "Anda"
+      },
+      "errors": {
+        "header": "Kesalahan meluncurkan token",
+        "contract_interaction_failed": "Interaksi kontrak gagal",
+        "gas_estimation_failed": "Estimasi gas gagal",
+        "insufficient_funds": "Dana Tidak Cukup",
+        "unknown_error": "Kesalahan Tidak Diketahui",
+        "transaction_failed": "Transaksi gagal",
+        "wallet_connection_error": "Kesalahan koneksi dompet",
+        "invalid_params": "Parameter tidak valid",
+        "missing_required_param": "Parameter wajib hilang",
+        "unsupported_network": "Peluncuran token tidak didukung di jaringan ini"
+      }
+    },
+    "done": "Selesai",
+    "copy": "Salin",
+    "paste": "Tempel",
+    "new": "Baru",
+    "market_data": {
+      "vol": "VOL",
+      "price": "HARGA",
+      "mcap": "MCAP"
+    },
+    "king_of_hill": {
+      "title": "Peluncuran",
+      "launch": "Luncurkan",
+      "current_king": "RAJA SAAT INI",
+      "last_winner": "Pemenang terakhir",
+      "no_previous_winner": "Tidak ada pemenang sebelumnya",
+      "round_ends_in": "Putaran berakhir dalam",
+      "how_it_works": "Cara kerjanya",
+      "starting_next_round": "Memulai putaran berikutnya",
+      "left": "TERSISA",
+      "king_of_the_hill": "Raja Bukit",
+      "name": "Nama",
+      "explain_sheet": {
+        "next": "Selanjutnya",
+        "got_it": "Mengerti",
+        "steps": {
+          "step_1": {
+            "title": "Perlombaan langsung",
+            "subtitle_parts": [
+              "Raja saat ini adalah token yang dibuat dalam 30 hari terakhir dengan yang paling",
+              " volume pembelian ",
+              "hari ini."
+            ]
+          },
+          "step_2": {
+            "title": "Satu mahkota sehari",
+            "subtitle_parts": [
+              "Pada",
+              " tengah malam (12:00 AM UTC), ",
+              "token terdepan dinobatkan sebagai pemenang harian."
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "Prediksi",
+        "subtitle": "Taruhan pada acara di dunia nyata"
+      },
+      "explain_sheet": {
+        "next": "Selanjutnya",
+        "get_started": "Mulai",
+        "title": "Prediksi",
+        "steps": {
+          "step_1": {
+            "title": "Prediksi",
+            "subtitle_parts": [
+              "Coba cara baru untuk mengikuti apa yang terjadi di pasar. Didukung oleh Polymarket"
+            ]
+          },
+          "step_2": {
+            "title": "Taruhan pada Hampir Apa Saja",
+            "subtitle_parts": [
+              "Pilih pasar yang Anda suka, tempatkan posisi Anda, dan lihat perkembangannya."
+            ]
+          },
+          "step_3": {
+            "title": "Pilih Hasil Anda",
+            "subtitle_parts": [
+              "Setiap pasar memiliki opsi yang jelas. Pilih yang Anda yakin dan pantau kinerja."
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "Prediksi"
+      },
+      "new_position": {
+        "title": "Pasang Taruhan",
+        "amount": "Jumlah",
+        "chance_of_outcome": "Kemungkinan Hasil",
+        "to_win": "Untuk Menang",
+        "spread": "Penyebaran",
+        "hold_to_place_bet": "Tahan untuk Pasang Taruhan",
+        "placing_bet": "Memasang Taruhan...",
+        "approving_trading": "Menyetujui Perdagangan...",
+        "converting_collateral": "Mengonversi Jaminan...",
+        "confirming_order": "Mengonfirmasi Pesanan...",
+        "deposit_funds": "Deposit Dana",
+        "average_price": "Harga Rata-rata",
+        "no_liquidity_title": "Tidak Ada Likuiditas",
+        "no_liquidity_description": "Tidak ada penjual untuk hasil ini.",
+        "insufficient_liquidity_title": "Likuiditas Tidak Cukup",
+        "insufficient_liquidity_description": "Coba jumlah yang lebih kecil untuk pesanan ini.",
+        "errors": {
+          "not_enough_liquidity": "Likuiditas tidak cukup untuk melakukan pemesanan penuh.",
+          "please_lower_amount": "Silakan kurangi jumlahnya dan coba lagi.",
+          "no_liquidity_at_price": "Tidak ada likuiditas pada harga ini.",
+          "trading_approval_failed_title": "Tidak Dapat Menyetujui Perdagangan",
+          "trading_approval_failed_message": "Silakan coba lagi.",
+          "collateral_conversion_failed_title": "Tidak Dapat Mengonversi Jaminan",
+          "collateral_conversion_failed_message": "Silakan coba lagi."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "Tahan untuk Mengklaim",
+        "hold_to_clear": "Tahan untuk Menghapus",
+        "hold_to_cash_out": "Tahan untuk Mencairkan",
+        "claiming": "Mengklaim...",
+        "clearing": "Menghapus...",
+        "cashing_out": "Mencairkan...",
+        "confirming_order": "Mengonfirmasi Pesanan...",
+        "position_value": "Nilai Posisi"
+      },
+      "cash_out": {
+        "title": "Cairkan Taruhan",
+        "current_price": "Harga Saat Ini",
+        "average_price": "Harga Rata-rata",
+        "profit_loss": "Keuntungan / Kerugian",
+        "receive": "Terima",
+        "spread": "Penyebaran",
+        "cash_out": "Cairkan",
+        "no_liquidity_title": "Tidak Ada Likuiditas",
+        "no_liquidity_description": "Tidak ada pembeli untuk hasil ini.",
+        "insufficient_liquidity_title": "Likuiditas Tidak Cukup",
+        "insufficient_liquidity_description": "Coba jumlah yang lebih kecil untuk mencairkan."
+      },
+      "search": {
+        "placeholder": "Cari pasar prediksi",
+        "input_placeholder": "Cari pasar",
+        "no_results": "Tidak ada hasil ditemukan"
+      },
+      "event": {
+        "outcomes": "Hasil",
+        "about": "Tentang",
+        "show_rules": "Tampilkan Aturan",
+        "rules": "Aturan",
+        "end_date": "Tanggal Berakhir",
+        "resolution_source": "Sumber Resolusi",
+        "category": "Kategori",
+        "hide_resolved": "Sembunyikan yang Terjawab",
+        "show_resolved": "Tampilkan yang Terjawab",
+        "open_positions": "Posisi Terbuka",
+        "market_resolved": "PASAR YANG TERJAWAB",
+        "volume_suffix": "VOL",
+        "show_less": "Tampilkan Lebih Sedikit",
+        "show_more": "Tampilkan Lebih Banyak",
+        "resolved": "Terjawab"
+      },
+      "position": {
+        "outcome": "Hasil",
+        "odds": "Peluang",
+        "bet": "Taruhan",
+        "won": "Menang",
+        "to_win": "Untuk Menang",
+        "claim": "Klaim",
+        "clear": "Hapus",
+        "cash_out": "Cairkan",
+        "no_open_positions": "Tidak ada posisi terbuka",
+        "won_badge": "MENANG",
+        "lost_badge": "KALAH",
+        "learn_more": "Pelajari lebih lanjut tentang Prediksi"
+      },
+      "tabs": {
+        "browse": "Jelajahi",
+        "portfolio": "Portofolio"
+      },
+      "market": {
+        "buy_outcome": "Beli %{outcome}"
+      },
+      "bet_types": {
+        "winner": "Pemenang",
+        "spreads": "Penyebaran",
+        "totals": "Jumlah Total",
+        "other": "Lainnya"
+      },
+      "sports": {
+        "vs": "vs",
+        "live": "Langsung",
+        "game_best_of": "Permainan %{currentPeriod} - Terbaik dari %{bestOf}",
+        "final": "Final",
+        "no_games": "Tidak ada permainan hari ini atau besok"
+      },
+      "outcomes": {
+        "yes": "Ya",
+        "yes_badge": "YA",
+        "no_badge": "TIDAK"
+      },
+      "errors": {
+        "title": "Kesalahan",
+        "failed_to_place_bet": "Gagal memasang taruhan. Silakan coba lagi.",
+        "failed_to_cash_out": "Gagal mencairkan posisi. Silakan coba lagi.",
+        "failed_to_claim": "Gagal mengklaim posisi. Silakan coba lagi."
+      },
+      "account": {
+        "hide_lost_bets": "Sembunyikan Taruhan yang Kalah",
+        "show_lost_bets": "Tampilkan Taruhan yang Kalah",
+        "lost_bets_dont_clear": "Taruhan yang kalah tidak dihapus secara otomatis. Anda dapat menghapusnya di bawah ini."
+      },
+      "in_review": "Dalam Peninjauan"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "Memperkenalkan",
+        "rainbow_token": "Token Rainbow",
+        "description_prefix": "Sapa ",
+        "description_suffix": " Periksa apakah kamu memenuhi syarat untuk airdrop sekarang.",
+        "check_eligibility": "Periksa Kelayakan"
+      },
+      "feature_card": {
+        "subtitle": "Sapa $RNBW, periksa kelayakanmu sekarang."
+      },
+      "claim": {
+        "claim_title": "Klaim $RNBW",
+        "available_to_claim": "Tersedia untuk Diklaim",
+        "your_airdrop": "Airdrop Kamu",
+        "your_airdrop_description": "Terima kasih telah menggunakan Rainbow. Airdrop kamu dihitung berdasarkan aktivitas kamu sebelumnya.",
+        "claim_failed_title": "Error saat Mengklaim Hadiah",
+        "claim_failed_message": "Silakan coba lagi.",
+        "claim_later": "Klaim Nanti",
+        "almost_there": "Hampir selesai..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "Airdrop Diklaim",
+        "you_claimed": "Kamu mengklaim"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "Hadiah Diklaim",
+        "you_claimed": "Kamu mengklaim"
+      },
+      "airdrop": {
+        "no_airdrop": "Tidak Ada Airdrop",
+        "no_airdrop_description": "Dompet ini tidak menerima airdrop.",
+        "already_claimed": "Sudah Diklaim",
+        "already_claimed_description": "Kamu sudah mengklaim airdrop kamu."
+      },
+      "airdrop_card": {
+        "your_airdrop": "Airdrop Kamu"
+      },
+      "how_to_earn": {
+        "earn_rewards": "Dapatkan Hadiah",
+        "description": "Dapatkan $RNBW dengan melakukan swap token. Lebih banyak cara untuk mendapatkan akan segera hadir."
+      },
+      "loading_labels": {
+        "checking_historical_activity": "Memeriksa Aktivitas Historis...",
+        "checking_eligibility": "Memeriksa Kelayakan...",
+        "claiming_rewards": "Mengklaim Hadiah...",
+        "submitting_transaction": "Mengirimkan Transaksi...",
+        "claiming_airdrop": "Mengklaim Airdrop...",
+        "counting_your_points": "Menghitung Poin kamu...",
+        "oh_i_see": "Oh begitu..."
+      },
+      "longer_than_usual": "Proses klaim memakan waktu lebih lama dari biasanya. Ini bisa memakan waktu hingga satu menit."
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "Airdrop",
+        "rewards": "Hadiah"
+      },
+      "shared": {
+        "tier_label": "Tingkat %{tierName}",
+        "loyalty_progress": "Progres Loyalti",
+        "fee_cashback": "Cashback Biaya"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "Stake untuk naik ke tingkat berikutnya"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "Stake untuk membuka"
+      },
+      "staking_card": {
+        "stake": "Stake",
+        "enable_staking": "Aktifkan staking",
+        "buy_rnbw": "Beli RNBW",
+        "unstake": "Unstake",
+        "available_to_stake": "tersedia untuk stake",
+        "available_to_add": "tersedia untuk ditambahkan",
+        "minimum_stake_amount_required": "Anda memerlukan setidaknya %{minStakeAmount} RNBW untuk staking"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "Pendapatan Seumur Hidup",
+        "exit_fee_rewards": "Hadiah Biaya Keluar"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "Titik impas tercapai!",
+        "earned_prefix": "Anda telah menghasilkan ",
+        "earned_middle": " dari pool. Tinggal ",
+        "earned_suffix": " lagi untuk mencapai keuntungan murni."
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "Tahan untuk Stake",
+        "confirm_button_error": "Tidak dapat melakukan stake",
+        "confirm_button_loading": "Staking...",
+        "confirm_button_over_balance": "RNBW Tidak Cukup",
+        "confirm_button_zero_amount": "Masukkan jumlah",
+        "execution_error_title": "Kesalahan Staking",
+        "insufficient_gas": "Gas tidak cukup",
+        "quote_error": "Tidak dapat menyiapkan stake",
+        "receive": "Hadiah akan diklaim secara otomatis",
+        "title": "Stake $RNBW",
+        "minimum_amount": "Minimal 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "MEMPERKENALKAN",
+        "title": "Menyimpan",
+        "description": "Staking RNBW untuk membuka tingkatan status dan manfaat anggota eksklusif.",
+        "fee_cashback": "Cashback Biaya",
+        "fee_cashback_subtitle": "Terima hingga 100% biaya sebagai RNBW yang di-stake.",
+        "exit_fee_title": "Biaya Keluar %{exitFeePercentage}%",
+        "exit_fee_subtitle": "Anda dapat melakukan unstake kapan saja. Cukup bayar biaya keluar %{exitFeePercentage}% yang didistribusikan kepada staker lainnya.",
+        "stay_in_to_earn_more": "Tetap staking untuk mendapatkan lebih banyak",
+        "stay_in_to_earn_more_subtitle": "Saat seseorang melakukan unstake RNBW mereka, biaya keluar akan kembali kepada mereka yang masih berada di pool.",
+        "enable_staking": "Aktifkan staking"
+      },
+      "unstake_sheet": {
+        "exit_fee": "Biaya Keluar",
+        "warning_description": "Unstake akan membebankan biaya %{exitFeePercentage}% pada saldo yang saat ini Anda stake.",
+        "unstake_failed_title": "Penghapusan Simpanan Gagal",
+        "unstake_failed_message": "Terjadi kesalahan saat melakukan unstake RNBW Anda. Silakan coba lagi.",
+        "unstake_title": "Unstake $%{symbol}",
+        "receive": "Terima",
+        "total_return": "Total Pengembalian",
+        "hold_to_unstake": "Tahan untuk Unstake",
+        "unstaking": "Unstaking..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "Pulihkan dompet Anda",
+      "restore": "Pulihkan",
+      "dismiss": "Tutup",
+      "cause_passcode_disabled": "Sepertinya Anda mungkin telah menonaktifkan kode sandi Anda.",
+      "cause_switched_devices": "Sepertinya Anda mungkin telah mengganti perangkat.",
+      "resolution_enable_passcode": "Untuk menggunakan dompet Anda, aktifkan kembali di pengaturan perangkat Anda.",
+      "resolution_restore_backup": "Untuk menggunakan dompet Anda, pulihkan dari cadangan atau impor ulang frasa pemulihan rahasia Anda."
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "Mendapatkan Hadiah",
+      "this_transaction_will_earn": "Transaksi ini akan menghasilkan sekitar "
+    }
+  }
+}

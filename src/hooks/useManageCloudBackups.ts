@@ -1,0 +1,143 @@
+import { useCallback, useEffect, useState } from 'react';
+import { Platform } from 'react-native';
+
+import { useDispatch } from 'react-redux';
+
+import { backupsStore, CloudBackupState } from '@/features/backup/stores/backupsStore';
+import * as keychain from '@/features/local-auth/keychain';
+import { showActionSheetWithOptions } from '@/framework/ui/utils/actionsheet';
+import {
+  deleteAllBackups,
+  getGoogleAccountUserData,
+  login,
+  logoutFromGoogleDrive as logout,
+  type GoogleDriveUserData,
+} from '@/handlers/cloudBackup';
+import { WrappedAlert as Alert } from '@/helpers/alert';
+import * as i18n from '@/languages';
+import { logger, RainbowError } from '@/logger';
+import { clearAllWalletsBackupStatus } from '@/state/wallets/walletsStore';
+
+import { cloudPlatform } from '../utils/platform';
+
+export default function useManageCloudBackups() {
+  const dispatch = useDispatch();
+  const [accountDetails, setAccountDetails] = useState<GoogleDriveUserData | undefined>(undefined);
+
+  useEffect(() => {
+    getGoogleAccountUserData()
+      .then(accountDetails => {
+        setAccountDetails(accountDetails ?? undefined);
+      })
+      .catch(error => {
+        logger.error(new RainbowError(`[useManageCloudBackups]: Error Fetching google account data for Backups Section`), {
+          error: (error as Error).message,
+        });
+      });
+  }, []);
+
+  const manageCloudBackups = useCallback(() => {
+    const buttons = [
+      i18n.t(i18n.l.settings.delete_backups, { cloudPlatform }),
+      Platform.OS === 'android' ? i18n.t(i18n.l.settings.backup_switch_google_account) : undefined,
+      i18n.t(i18n.l.button.cancel),
+    ].filter(Boolean);
+
+    const getTitleForPlatform = () => {
+      if (Platform.OS === 'android' && accountDetails?.email) {
+        return i18n.t(i18n.l.settings.manage_backups, {
+          cloudPlatformOrEmail: accountDetails.email,
+        });
+      }
+      return i18n.t(i18n.l.settings.manage_backups, {
+        cloudPlatformOrEmail: cloudPlatform,
+      });
+    };
+
+    const removeBackupStateFromAllWallets = () => {
+      clearAllWalletsBackupStatus();
+    };
+
+    const logoutFromGoogleDrive = async () => {
+      await logout();
+      backupsStore.setState({
+        backupProvider: undefined,
+        backups: { files: [] },
+        mostRecentBackup: undefined,
+        status: CloudBackupState.NotAvailable,
+      });
+    };
+
+    const loginToGoogleDrive = async () => {
+      try {
+        await login();
+        const accountDetails = await getGoogleAccountUserData();
+        backupsStore.getState().syncAndFetchBackups();
+        setAccountDetails(accountDetails ?? undefined);
+      } catch (error) {
+        logger.error(new RainbowError(`[useManageCloudBackups]: Logging into Google Drive failed.`), {
+          error: (error as Error).message,
+        });
+      }
+    };
+
+    showActionSheetWithOptions(
+      {
+        cancelButtonIndex: Platform.OS === 'android' ? 2 : 1,
+        destructiveButtonIndex: Platform.OS === 'android' ? 0 : 1,
+        options: buttons,
+        title: getTitleForPlatform(),
+      },
+      async buttonIndex => {
+        if (buttonIndex === 0) {
+          showActionSheetWithOptions(
+            {
+              cancelButtonIndex: 1,
+              destructiveButtonIndex: 0,
+              message: i18n.t(i18n.l.settings.confirm_delete_backups_description, { cloudPlatform }),
+              options: [i18n.t(i18n.l.settings.confirm_delete_backups), i18n.t(i18n.l.button.cancel)],
+            },
+            async nextButtonIndex => {
+              if (nextButtonIndex === 0) {
+                try {
+                  try {
+                    await keychain.maybeAuthenticateWithPIN();
+                  } catch (e) {
+                    Alert.alert(i18n.t(i18n.l.back_up.wrong_pin));
+                    return;
+                  }
+
+                  // Prompt for authentication before allowing them to delete backups
+                  await keychain.getAllKeys();
+
+                  if (Platform.OS === 'android') {
+                    logoutFromGoogleDrive();
+                    setAccountDetails(undefined);
+                  }
+                  removeBackupStateFromAllWallets();
+
+                  await deleteAllBackups();
+                  Alert.alert(i18n.t(i18n.l.back_up.backup_deleted_successfully));
+                } catch (e) {
+                  logger.error(new RainbowError(`[useManageCloudBackups]: Error deleting all backups`), {
+                    error: (e as Error).message,
+                  });
+
+                  Alert.alert(i18n.t(i18n.l.back_up.errors.keychain_access));
+                }
+              }
+            }
+          );
+        }
+
+        if (buttonIndex === 1 && Platform.OS === 'android') {
+          logoutFromGoogleDrive();
+          setAccountDetails(undefined);
+          loginToGoogleDrive();
+        }
+      }
+    );
+  }, [dispatch, accountDetails]);
+
+  return { manageCloudBackups };
+}

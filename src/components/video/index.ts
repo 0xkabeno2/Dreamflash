@@ -1,0 +1,1 @@
+export { SimpleVideo } from './SimpleVideo';

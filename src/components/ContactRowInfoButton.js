@@ -1,0 +1,140 @@
+import React from 'react';
+import { View } from 'react-native';
+
+import { startCase } from 'lodash';
+import RadialGradient from 'react-native-radial-gradient';
+import { triggerHaptics } from 'react-native-turbo-haptics';
+
+import ContextMenuButton from '@/components/native-context-menu/contextMenu';
+import { opacity } from '@/design-system/utils/opacity';
+import { IS_TEST } from '@/env';
+import { formatAddressForDisplay } from '@/features/address/core/formatAddress';
+import styled from '@/framework/ui/styled-thing';
+import { setClipboard } from '@/hooks/useClipboard';
+import * as i18n from '@/languages';
+import { fonts, fontWithWidth, padding } from '@/styles';
+import ethereumUtils from '@/utils/ethereumUtils';
+
+import { ButtonPressAnimation } from './animations/ButtonPressAnimation';
+import { CoinRowHeight } from './coin-row/CoinRow';
+import { Centered } from './layout';
+import { Text } from './text';
+
+const InfoButton = styled(Centered)({
+  alignItems: 'center',
+  flex: 0,
+  height: CoinRowHeight,
+  justifyContent: 'center',
+  left: -5,
+  position: 'absolute',
+  top: -15,
+  width: 68,
+  ...padding.object(0, 0),
+});
+
+const Circle = styled(IS_TEST ? View : RadialGradient).attrs(({ theme: { colors } }) => ({
+  center: [0, 15],
+  colors: colors.gradients.lightestGrey,
+}))({
+  borderRadius: 15,
+  height: 30,
+  margin: 10,
+  overflow: 'hidden',
+  width: 30,
+});
+
+const Icon = styled(Text).attrs(({ theme: { colors } }) => ({
+  align: 'center',
+  color: opacity(colors.blueGreyDark, 0.3),
+  letterSpacing: 'zero',
+  size: 'lmedium',
+  weight: 'bold',
+}))({
+  height: '100%',
+  lineHeight: 29,
+  width: '100%',
+  ...fontWithWidth(fonts.weight.bold),
+});
+
+const ContactRowActionsEnum = {
+  blockExplorer: 'blockExplorer',
+  copyAddress: 'copyAddress',
+};
+
+const ContactRowActions = {
+  [ContactRowActionsEnum.copyAddress]: {
+    actionKey: ContactRowActionsEnum.copyAddress,
+    get actionTitle() {
+      return i18n.t(i18n.l.wallet.copy_address);
+    },
+    icon: {
+      iconType: 'SYSTEM',
+      iconValue: 'doc.on.doc',
+    },
+  },
+};
+
+const buildBlockExplorerAction = chainId => {
+  const blockExplorerText = i18n.t(i18n.l.wallet.action.view_on, {
+    blockExplorerName: startCase(ethereumUtils.getBlockExplorer({ chainId })),
+  });
+
+  return {
+    actionKey: ContactRowActionsEnum.blockExplorer,
+    actionTitle: blockExplorerText,
+    icon: {
+      iconType: 'SYSTEM',
+      iconValue: 'link',
+    },
+  };
+};
+
+const ContactRowInfoButton = ({ children, item, chainId, scaleTo }) => {
+  const handleCopyAddress = useCallback(address => {
+    triggerHaptics('selection');
+    setClipboard(address);
+  }, []);
+
+  const menuConfig = useMemo(() => {
+    const blockExplorerAction = buildBlockExplorerAction(chainId);
+    return {
+      menuItems: [
+        blockExplorerAction,
+        {
+          ...ContactRowActions[ContactRowActionsEnum.copyAddress],
+          discoverabilityTitle: formatAddressForDisplay(item?.address),
+        },
+      ],
+      menuTitle: `${item?.name}`,
+    };
+  }, [chainId, item?.address, item?.name]);
+
+  const handlePressMenuItem = useCallback(
+    ({ nativeEvent: { actionKey } }) => {
+      if (actionKey === ContactRowActionsEnum.copyAddress) {
+        handleCopyAddress(item?.address);
+      } else if (actionKey === ContactRowActionsEnum.blockExplorer) {
+        ethereumUtils.openAddressInBlockExplorer({ address: item?.address, chainId });
+      }
+    },
+    [handleCopyAddress, item?.address, chainId]
+  );
+
+  const Container = children ? Centered : InfoButton;
+
+  return (
+    <Container>
+      <ContextMenuButton menuConfig={menuConfig} onPressMenuItem={handlePressMenuItem}>
+        <ButtonPressAnimation scaleTo={scaleTo}>
+          {children || (
+            <Circle>
+              <Icon>􀅳</Icon>
+            </Circle>
+          )}
+        </ButtonPressAnimation>
+      </ContextMenuButton>
+    </Container>
+  );
+};
+
+export default ContactRowInfoButton;

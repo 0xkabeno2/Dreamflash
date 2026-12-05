@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "隐藏",
+      "label_24h": "24小时",
+      "label_asset": "资产",
+      "label_price": "价格",
+      "label_quantity": "数量",
+      "label_status": "状态",
+      "label_total": "总计",
+      "low_market_value": "市值低",
+      "no_market_value": "无市值",
+      "show": "显示",
+      "show_all": "全部显示",
+      "show_less": "显示更少",
+      "tab_tokens": "代币",
+      "tab_balances_empty_state": "余额",
+      "tab_balances_tooltip": "以太坊和代币余额",
+      "tab_claimables": "可领取",
+      "tab_collectibles": "收藏品",
+      "tab_interactions": "交互",
+      "tab_interactions_tooltip": "智能合约交互",
+      "tab_investments": "池",
+      "tab_savings": "储蓄",
+      "tab_showcase": "展示",
+      "tab_perps": "Perps",
+      "tab_polymarket": "预测",
+      "tab_positions": "持仓",
+      "tab_rewards": "奖励",
+      "tab_transactions": "交易",
+      "tab_transactions_tooltip": "交易和代币转账",
+      "tab_uniquetokens": "唯一代币",
+      "tab_uniquetokens_tooltip": "唯一代币",
+      "token": "代币",
+      "tokens": "代币",
+      "tx_failed": "失败",
+      "tx_fee": "费用",
+      "tx_from": "来自",
+      "tx_from_lowercase": "来自",
+      "tx_hash": "交易哈希",
+      "tx_pending": "待处理",
+      "tx_received": "已收到",
+      "tx_self": "自己",
+      "tx_sent": "已发送",
+      "tx_timestamp": "时间戳",
+      "tx_to": "至",
+      "tx_to_lowercase": "至",
+      "unknown_token": "未知代币"
+    },
+    "activity_list": {
+      "title": "活动",
+      "empty_state": {
+        "default_label": "暂无交易记录",
+        "recycler_label": "暂无交易记录",
+        "testnet_label": "您的测试网交易历史记录从现在开始！"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "或者通过Coinbase或其他交易所向您的钱包发送ETH",
+        "send_from_another_source": "从Coinbase或其他交易所发送，或者向朋友请教！"
+      },
+      "limit_left_this_week": "本周剩余$%{remainingLimit}",
+      "limit_left_this_year": "今年剩余$%{remainingLimit}",
+      "test_eth": {
+        "add_from_faucet": "从水龙头添加",
+        "or_send_test_eth": "或者通过水龙头向您的钱包发送测试ETH",
+        "request_test_eth": "通过 %{testnetName} 水龙头请求测试ETH",
+        "send_test_eth_from_another_source": "从其他 %{testnetName} 钱包发送测试ETH，或者向朋友请教！"
+      },
+      "to_get_started_android": "要开始，请购买一些ETH",
+      "to_get_started_ios": "要开始，请使用Apple Pay购买一些ETH",
+      "weekly_limit_reached": "已达到每周限额",
+      "yearly_limit_reached": "年度限制已达上限"
+    },
+    "assets": {
+      "unkown_token": "未知代币"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "活动",
+        "animals": "动物与自然",
+        "flags": "旗帜",
+        "food": "食物与饮料",
+        "objects": "物体",
+        "smileys": "笑脸与人物",
+        "symbols": "符号",
+        "travel": "旅行与地点"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "您需要进行身份验证才能继续备份过程",
+        "decrypting_data": "密码错误！请再试一次。",
+        "no_backups_found": "我们找不到您之前的备份！",
+        "cant_get_encrypted_data": "我们现在无法访问您的备份。请稍后再试。",
+        "missing_pin": "在处理您的PIN码时出错了。请稍后再试。",
+        "generic": "尝试备份时出错。错误代码： %{errorCodes}",
+        "no_keys_found": "未找到密钥。请再试一次。",
+        "backup_not_found": "未找到备份。请再试一次。",
+        "no_account_found": "无法检索备份文件。请确保您已登录。",
+        "damaged_wallet": "无法备份钱包。缺少钥匙链数据。"
+      },
+      "wrong_pin": "您输入的PIN码有误，我们无法进行备份。请使用正确的PIN码再试一次。",
+      "already_backed_up": {
+        "backed_up": "已备份",
+        "backed_up_manually": "已手动备份",
+        "backed_up_message": "您的钱包已备份",
+        "imported": "已导入",
+        "imported_message": "您的钱包已导入"
+      },
+      "wallet_group_title_plural": "钱包组 %{walletGroupNumber}",
+      "wallet_group_title_singular": "钱包组",
+      "private_key_plural": "私钥 %{privateKeyNumber}",
+      "private_key_singluar": "私钥",
+      "backup_deleted_successfully": "备份已成功删除",
+      "cloud": {
+        "no_backups": "未找到备份",
+        "failed_to_fetch_backups": "获取备份失败",
+        "retry": "重试",
+        "refresh": "刷新",
+        "syncing_cloud_store": "正在同步到%{cloudPlatformName}",
+        "fetching_backups": "正在从 %{cloudPlatformName} 检索备份",
+        "back_up_to_platform": "备份到 %{cloudPlatformName}",
+        "restore_from_platform": "从 %{cloudPlatformName} 恢复",
+        "restoration_in_progress": "恢复进行中",
+        "how_would_you_like_to_backup": "你想如何备份你的钱包？",
+        "manage_platform_backups": "查看 %{cloudPlatformName} 备份",
+        "cloud_platform_backup_settings": "%{cloudPlatformName} 备份设置",
+        "cloud_backup": "云备份",
+        "backing_up": "正在备份...",
+        "backup_success": "备份成功",
+        "backup_failed": "备份失败",
+        "manual_backup": "手动备份",
+        "back_to_cloud_platform_now": "立即备份到 %{cloudPlatform}",
+        "add_wallet_to_cloud_backups": "将此钱包添加到您的云备份中？",
+        "enable_cloud_backups": "启用云备份",
+        "mayber_later": "稍后再说",
+        "recommended_for_beginners": "推荐给初学者。",
+        "choose_backup": "选择您要恢复的备份",
+        "backup_to_cloud_now": "立即备份到 %{cloudPlatformName}",
+        "choose_backup_cloud_description": "安全地将您的钱包备份到 %{cloudPlatform}，以便在丢失设备或更换新设备时可以恢复。",
+        "choose_backup_manual_description": "通过将您的秘密短语保存在安全位置手动备份您的钱包。",
+        "enable_cloud_backups_description": "如果你更喜欢手动备份钱包，你可以在下面进行。",
+        "latest_backup": "最新备份：%{date}",
+        "back_up_all_wallets_to_cloud": "将所有钱包备份到 %{cloudPlatformName}",
+        "most_recent_backup": "最新备份",
+        "out_of_date": "过期",
+        "up_to_date": "最新",
+        "older_backups": "旧备份",
+        "no_older_backups": "没有旧备份",
+        "older_backups_title": "%{date} 在 %{time}",
+        "statuses": {
+          "not_enabled": "未启用",
+          "syncing": "正在同步",
+          "out_of_date": "过期",
+          "up_to_date": "最新"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "这个密码是",
+          "not": "不可恢复的。请确保您选择一个您会记住的密码。",
+          "a_password_youll_remember_part_two": "确保您选择一个您会记住的密码。",
+          "backup_password": "密码",
+          "choose_a_password": "创建一个密码来保护您的备份",
+          "confirm_backup": "确认备份",
+          "enter_backup_password": "输入您的备份密码",
+          "to_restore_from_backup": "要从此备份恢复，请输入您备份时创建的密码",
+          "confirm_password": "确认密码",
+          "confirm_placeholder": "重新输入密码",
+          "it_cant_be_recovered": "无法恢复！",
+          "minimum_characters": "最少 %{minimumLength} 个字符",
+          "passwords_dont_match": "密码不匹配",
+          "strength": {
+            "level1": "弱密码",
+            "level2": "良好密码",
+            "level3": "很强密码",
+            "level4": "强密码"
+          },
+          "use_a_longer_password": "使用更长的密码"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "添加到 %{cloudPlatformName} 的备份",
+        "backup_password_placeholder": "备份密码",
+        "confirm_backup": "确认备份",
+        "enter_backup_description": "要将此钱包添加到您的 %{cloudPlatformName} 备份中，请输入您现有的备份密码",
+        "enter_backup_password": "输入备份密码"
+      },
+      "explainers": {
+        "backup": "不要忘记此密码！它与您的 %{cloudPlatformName} 密码是分开的，您应该将其保存在一个安全的地方。\n\n将来您需要它来从备份中恢复您的钱包。",
+        "add_to_backups": "您有多个钱包需要备份。出于安全原因，我们目前只能一次备份一个钱包。",
+        "if_lose_cloud": "如果您丢失此设备，您可以从 %{cloudPlatformName} 恢复加密的钱包备份。",
+        "if_lose_imported": "如果您丢失此设备，您可以使用最初导入的密钥来恢复您的钱包。",
+        "if_lose_manual": "如果您丢失此设备，您可以使用您保存的秘密短语来恢复您的钱包。"
+      },
+      "manual": {
+        "backup_manually": "手动备份",
+        "label": "保存您的 %{typeName}",
+        "with_your_label": "您的 %{typeName}",
+        "backup_manually_now": "您想要备份此钱包吗？",
+        "back_up_now": "立即备份",
+        "already_backed_up": "已备份",
+        "pkey": {
+          "confirm_save": "􀆅 我已保存此密钥",
+          "save_them": "复制并将其保存在密码管理器或其他安全位置。",
+          "these_keys": "这是您钱包的密钥！",
+          "description": "任何拥有此密钥的人都可以访问您的整个钱包！永远不要分享它。"
+        },
+        "seed": {
+          "confirm_save": "􀆅 我已保存这些单词",
+          "save_them": "将它们写下来或保存在密码管理器中。",
+          "these_keys": "这些单词是您钱包的密钥！",
+          "description": "任何拥有这些单词的人都可以访问您的整个钱包！您永远不应该分享它们。"
+        },
+        "create_new_secret_phrase": "创建新的恢复短语"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "备份您的钱包",
+        "dont_risk": "不要冒险！备份您的钱包，以防丢失此设备时可以恢复它。",
+        "not_backed_up": "未备份"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "备份密码",
+        "confirm_backup": "确认备份",
+        "enter_backup_password": "输入备份密码",
+        "enter_backup_password_description": "要恢复您的钱包，请输入您创建的备份密码",
+        "error_while_restoring": "恢复备份时发生错误",
+        "incorrect_pin_code": "错误的PIN码",
+        "incorrect_password": "密码错误",
+        "restore_from_cloud_platform": "从 %{cloudPlatformName} 恢复"
+      },
+      "secret": {
+        "anyone_who_has_these": "任何拥有这些词语的人都可以访问您的整个钱包！",
+        "biometrically_secured": "您的帐户已通过生物识别数据（如指纹或面部识别）保护。要查看您的恢复短语，请在手机设置中打开生物识别功能。",
+        "no_seed_phrase": "无法检索到您的助记词。请确保您已经正确使用生物识别数据（如指纹或面部识别）进行身份验证，或正确输入了您的PIN码。",
+        "copy_to_clipboard": "复制到剪贴板",
+        "for_your_eyes_only": "仅供您亲自使用",
+        "private_key_title": "私钥",
+        "secret_phrase_title": "秘密短语",
+        "show_recovery": "显示恢复 %{typeName}",
+        "view_private_key": "查看私钥",
+        "view_secret_phrase": "查看秘密短语",
+        "you_need_to_authenticate": "您需要进行身份验证才能访问您的恢复 %{typeName}"
+      },
+      "warning": {
+        "before_you_proceed": "在您继续之前",
+        "title": "查看您的%{typeName}",
+        "never_share": "永远不要分享您的%{typeName}或将其输入应用程序或网站。",
+        "access": "任何拥有您的%{typeName}的人都可以访问您的整个钱包。",
+        "hide": "确保在查看您的%{typeName}时没有人能够查看您的屏幕。",
+        "support": "Rainbow Support永远不会要求您提供%{typeName}。",
+        "button": "􀎽 显示%{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "蓝牙已关闭",
+        "message": "请打开蓝牙以使用此功能",
+        "open_settings": "打开设置",
+        "cancel": "取消"
+      },
+      "permissions_alert": {
+        "title": "蓝牙权限",
+        "message": "请在设置中启用蓝牙权限以使用此功能",
+        "open_settings": "打开设置",
+        "cancel": "取消"
+      }
+    },
+    "button": {
+      "add": "添加",
+      "add_cash": "添加现金",
+      "add_to_list": "添加到列表",
+      "all": "全部",
+      "attempt_cancellation": "尝试取消",
+      "buy_eth": "购买以太币",
+      "cancel": "取消",
+      "close": "关闭",
+      "confirm": "确认",
+      "confirm_exchange": {
+        "deposit": "按住进行存款",
+        "enter_amount": "输入金额",
+        "fetching_quote": "获取报价",
+        "insufficient_eth": "ETH不足",
+        "insufficient_bnb": "BNB不足",
+        "insufficient_funds": "资金不足",
+        "insufficient_liquidity": "􀅵 流动性不足",
+        "fee_on_transfer": "􀅵 转账代币的费用",
+        "no_route_found": "􀅵 未找到路径",
+        "insufficient_matic": "MATIC不足",
+        "insufficient_token": "%{tokenName}不足",
+        "invalid_fee": "无效的费用",
+        "invalid_fee_lowercase": "费用无效",
+        "loading": "载入中...",
+        "no_quote_available": "􀅵 无可用报价",
+        "review": "审阅",
+        "submitting": "提交中",
+        "swap": "按住以交换",
+        "bridge": "按住以桥接",
+        "swap_anyway": "无论如何交换",
+        "symbol_balance_too_low": "%{symbol} 余额过低",
+        "view_details": "查看详情",
+        "withdraw": "按住以取款"
+      },
+      "connect": "连接",
+      "connect_walletconnect": "使用WalletConnect",
+      "continue": "继续",
+      "delete": "删除",
+      "dismiss": "关闭",
+      "disconnect_account": "登出",
+      "donate": "捐赠ETH",
+      "done": "完成",
+      "edit": "编辑",
+      "exchange": "交易",
+      "exchange_again": "再次交易",
+      "exchange_search_placeholder": "搜索代币",
+      "exchange_search_placeholder_network": "在 %{network} 上搜索代币",
+      "favorites": "收藏夹",
+      "go_back": "返回",
+      "go_back_lowercase": "返回",
+      "got_it": "我知道了",
+      "hide": "隐藏",
+      "hold_to_authorize": {
+        "authorizing": "正在授权",
+        "confirming_on_ledger": "在Ledger上确认",
+        "hold_keyword": "持有",
+        "tap_keyword": "点击",
+        "hold_to_claim": "长按领取",
+        "claiming": "认领中..."
+      },
+      "hold_to_send": "长按以发送",
+      "import": "导入",
+      "learn_more": "了解更多",
+      "less": "较少",
+      "loading": "加载中",
+      "more": "更多",
+      "my_qr_code": "我的二维码",
+      "next": "下一步",
+      "no_thanks": "不，谢谢",
+      "notify_me": "获得通知",
+      "offline": "离线",
+      "ok": "确定",
+      "okay": "好的",
+      "paste": "粘贴",
+      "paste_address": "粘贴",
+      "paste_seed_phrase": "粘贴",
+      "pin": "固定",
+      "proceed": "继续",
+      "proceed_anyway": "无论如何进行",
+      "receive": "接收",
+      "remove": "删除",
+      "save": "保存",
+      "skip": "跳过",
+      "send": "发送",
+      "send_another": "发送另一个",
+      "share": "分享",
+      "swap": "交换",
+      "try_again": "再试一次",
+      "unhide": "取消隐藏",
+      "unpin": "取消置顶",
+      "view": "查看",
+      "hidden": "隐藏",
+      "claim": "领取"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "创建你的ENS个人资料",
+        "body": "用完全由您拥有的个人资料替换您的钱包地址。"
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "注册一个.eth名称"
+      },
+      "eth": {
+        "today": "今天"
+      },
+      "gas": {
+        "average": "平均",
+        "gwei": "Gwei",
+        "high": "高",
+        "loading": "加载中…",
+        "low": "低",
+        "network_fees": "网络费用",
+        "surging": "激增",
+        "very_low": "非常低"
+      },
+      "learn": {
+        "learn": "学习",
+        "cards": {
+          "get_started": {
+            "title": "开始使用Rainbow",
+            "description": "欢迎来到Rainbow！我们非常高兴你能来到这里。我们创建了这个指南来帮助你了解Rainbow的基本知识，并帮助你开始新的Web3和以太坊之旅。"
+          },
+          "backups": {
+            "title": "备份的重要性",
+            "description": "保持你的钱包安全，安全，并且备份是钱包拥有权的必要条件。在这里我们会讨论为什么备份你的钱包很重要以及你可以使用的不同备份方法。"
+          },
+          "crypto_and_wallets": {
+            "title": "加密货币和钱包",
+            "description": "在非常简单的层面上，钱包只是一个个人和独特的加密密钥（如下所示）。像Rainbow这样的钱包应用是用户界面，允许你创建，存储，和管理加密密钥，而不需要有技术技能或知识。"
+          },
+          "protect_wallet": {
+            "title": "保护你的钱包",
+            "description": "拥有像Rainbow这样的以太坊钱包的最大优点之一是，你可以完全控制你的钱。与Wells Fargo的银行账户或Coinbase的加密货币交易所不同，我们不会代你持有你的资产。"
+          },
+          "connect_to_dapp": {
+            "title": "连接到网站或应用程序",
+            "description": "现在你已经有了一个以太坊钱包，你可以使用它登录某些网站。不再需要为每一个你互动的网站创建新的账户和密码，只需要连接你的钱包即可。"
+          },
+          "avoid_scams": {
+            "title": "避免加密货币诈骗",
+            "description": "在Rainbow，我们的目标之一就是让探索新的以太坊世界变得有趣、友好和安全。你知道什么是刚好与这些都不符的吗？诈骗。它们是恶劣的，没有人喜欢它们。我们想帮你避免它们，所以我们写了这份简短的指南来帮助你做到这一点！"
+          },
+          "understanding_web3": {
+            "title": "理解Web3",
+            "description": "互联网自诞生以来一直在不断进化，经历了许多时代。Web1始于20世纪90年代，这是一个人们连接到互联网并阅读那里的信息，但不发表或贡献自己看法的时期。"
+          },
+          "manage_connections": {
+            "title": "管理连接和网络",
+            "description": "许多你将钱包连接到的网站或应用都要求你使用特定的网络。目前，大多数网站使用主要的以太坊网络，并且新的连接到你的钱包通常默认采用这个网络。"
+          },
+          "supported_networks": {
+            "title": "支持的网络",
+            "description": "直到最近，Rainbow和许多其他区块链项目只与以太坊兼容 - 这是世界公开的分散式账本。以太坊极其安全且高度可靠，但它并不总是适用于速度和效率。"
+          },
+          "collect_nfts": {
+            "title": "在OpenSea上收藏NFT",
+            "description": "NFT是可以拥有和交易的数字收藏品。 \"NFT\" 是非替代标记 的缩写，他们可以以从数字交易卡到数字艺术等任何形式存在。甚至有一些NFT充当实物项目的真实性证书。"
+          }
+        },
+        "categories": {
+          "essentials": "基础知识",
+          "staying_safe": "保持安全",
+          "beginners_guides": "初学者指南",
+          "blockchains_and_fees": "区块链和费用",
+          "what_is_web3": "什么是Web3?",
+          "apps_and_connections": "应用程序和连接",
+          "navigating_your_wallet": "导航您的钱包"
+        }
+      },
+      "ledger": {
+        "title": "配对硬件钱包",
+        "body": "通过蓝牙将您的Ledger Nano X连接到Rainbow。"
+      },
+      "receive": {
+        "receive_assets": "接收资产",
+        "copy_address": "复制地址",
+        "description": "您也可以长按上面的\n地址来复制。"
+      }
+    },
+    "check_identifier": {
+      "title": "需要认证",
+      "description": "看起来您可能已经更换了设备或重新安装了彩虹钱包。请进行认证，以便我们可以验证您的密钥链数据是否仍处于健康状态。",
+      "action": "认证",
+      "dismiss": "关闭",
+      "error_alert": {
+        "title": "密钥链验证错误",
+        "message": "我们在验证您的密钥链数据时遇到了错误。请再试一次。如果问题仍然存在，请联系支持人员。",
+        "contact_support": "联系支持",
+        "cancel": "取消"
+      },
+      "failure_alert": {
+        "title": "无效的密钥链数据",
+        "message": "我们无法验证您的密钥链数据的完整性。请恢复您的钱包并重试。如果问题仍然存在，请联系支持人员。",
+        "action": "继续"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "正在估算Gas费用...",
+        "gas_error": "燃气错误",
+        "quote_error": "报价错误",
+        "no_route_found": "找不到路由",
+        "fetching_quote": "正在获取报价...",
+        "merkl_claimable": "%{dappName} 金库",
+        "merkl_claimable_description": "%{assetSymbols} 策略",
+        "select_a_network": "选择一个网络",
+        "select_a_token": "选择一个代币",
+        "amount_to_claim_on_network": "%{amount} 可在 %{network} 领取",
+        "claim": "领取",
+        "claiming": "认领中",
+        "claim_in_progress": "领取进行中...",
+        "claimed": "已认领!",
+        "claiming_failed": "认领失败",
+        "insufficient_funds": "资金不足",
+        "hold_to_claim": "长按领取",
+        "creator_lp_fees": "创作者LP费用",
+        "rainbow_token_launcher": "Rainbow 代币发行",
+        "claim_amount": "领取 %{amount}",
+        "done": "完成",
+        "try_again": "再试一次",
+        "tokens_on_the_way": "代币正在路上！",
+        "a_token": "一个代币",
+        "a_network": "一个网络",
+        "swap_failed": "交换失败",
+        "receive": "接收",
+        "on": "在",
+        "reset": "重置"
+      }
+    },
+    "cloud": {
+      "backup_success": "您的钱包已成功备份！"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "联系人",
+      "input_placeholder": "名称",
+      "my_wallets": "我的钱包",
+      "options": {
+        "add": "添加联系人",
+        "cancel": "取消",
+        "delete": "删除联系人",
+        "edit": "编辑联系人",
+        "view": "查看个人资料"
+      },
+      "send_header": "发送",
+      "suggestions": "建议",
+      "to_header": "至",
+      "watching": "正在关注"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "哎呀！我们无法识别这个网址！",
+      "tried_to_use_android": "试图使用Android集",
+      "tried_to_use_ios": "试图使用iOS集"
+    },
+    "developer_settings": {
+      "alert": "警报",
+      "analyze_env_variables": "分析环境变量",
+      "analyze_react_query": "分析 React Query",
+      "analyze_user_assets_query": "分析用户资产查询",
+      "applied": "已应用",
+      "backups_deleted_successfully": "备份已成功删除",
+      "clear_async_storage": "清除异步存储",
+      "clear_pending_txs": "清除待处理的交易",
+      "clear_image_cache": "清除图片缓存",
+      "clear_image_metadata_cache": "清除图片内元数据缓存",
+      "clear_local_storage": "清除本地存储",
+      "clear_mmkv_storage": "清空MMKV存储",
+      "clear_react_query_cache": "清除 React Query 缓存",
+      "connect_to_anvil": "连接到 Anvil",
+      "copy_fcm_token": "复制 FCM 令牌",
+      "copy_log_lines": "复制日志行",
+      "copy_signing_wallet_address": "复制签名钱包地址",
+      "disconnect_to_anvil": "断开与 Anvil 的连接",
+      "crash_app_render_error": "崩溃应用（渲染错误）",
+      "enable_testnets": "启用Testnets",
+      "installing_update": "正在安装更新",
+      "navigation_entry_point": "导航入口点",
+      "no_update": "无更新",
+      "not_applied": "未应用",
+      "notifications_debug": "通知调试",
+      "remove_all_backups": "删除所有备份",
+      "keychain": {
+        "menu_title": "重置密钥链",
+        "delete_wallets": "删除所有钱包",
+        "alert_title": "小心！",
+        "alert_body": "🚨🚨🚨 \n这将永久删除所有的钱包私钥&数据，请确保在继续操作前已经备份了所有数据！ \n🚨🚨🚨"
+      },
+      "restart_app": "重新启动应用",
+      "reset_experimental_config": "重置实验配置",
+      "status": "状态",
+      "sync_codepush": "同步 CodePush",
+      "simulate_device_transfer": "模拟设备传输",
+      "headers": {
+        "normie_settings": "普通用户设置",
+        "rainbow_developer_settings": "Rainbow 开发者设置",
+        "feature_flags": "功能标志",
+        "delegation_settings": "委托设置"
+      },
+      "delegation_settings": {
+        "clear_store": "清除委托存储",
+        "simulate_disable_smart_wallet": "模拟禁用智能钱包",
+        "simulate_disable_single_network": "模拟禁用单网络",
+        "simulate_disable_third_party": "模拟禁用第三方",
+        "simulate_alert_vulnerability": "模拟警报漏洞",
+        "simulate_alert_bug": "模拟警报漏洞",
+        "simulate_alert_unrecognized": "模拟警报未识别",
+        "simulate_alert_unspecified": "模拟警报未指定"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "所有顶级DeFi代币汇总",
+        "today_suffix": "今天",
+        "trading_at_prefix": "交易于"
+      },
+      "search": {
+        "search_ethereum": "搜索所有以太坊",
+        "search_ethereum_short": "搜索以太坊",
+        "search": "搜索",
+        "discover": "发现"
+      },
+      "strategies": {
+        "strategies_title": "策略",
+        "yearn_finance_description": "来自yearn.finance的智能收益策略"
+      },
+      "title_discover": "发现",
+      "title_search": "搜索",
+      "top_movers": {
+        "disabled_testnets": "测试网络上禁用热门移动者",
+        "top_movers_title": "热门移动者"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "年度费用",
+          "pool_size": "池大小",
+          "profit_30_days": "30天利润",
+          "volume_24_hours": "24小时交易量"
+        },
+        "disabled_testnets": "测试网络上禁用池",
+        "error_loading_uniswap": "加载Uniswap池数据时发生错误",
+        "show_more": "显示更多",
+        "title_pools": "Uniswap 池"
+      },
+      "op_rewards": {
+        "card_subtitle": "每次你通过 Optimism 进行桥接或交换时，都会赚取 OP 代币。",
+        "card_title": "$OP 奖励",
+        "button_title": "􀐚 查看我的收益"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "糟糕！",
+      "restart_rainbow": "重启 Rainbow",
+      "something_went_wrong": "出了点问题。",
+      "wallets_are_safe": "别担心，你的钱包是安全的！只需重启应用程序就可以回到运营状态。"
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "在 %{minutes}分钟后过期",
+        "from_divider": "来自",
+        "to_divider": "至",
+        "token": "代币",
+        "view_on": "在 %{blockExplorerName}查看",
+        "view_on_etherscan": "在 Etherscan 上查看",
+        "copy_contract_address": "复制合约地址"
+      },
+      "all_networks": "所有网络",
+      "filter_by_network": "按网络筛选",
+      "my_tokens": "我的代币",
+      "flip": "翻转",
+      "max": "最大",
+      "movers": {
+        "loser": "失败者",
+        "mover": "移动者"
+      },
+      "long_wait": {
+        "prefix": "长时间等待",
+        "time": "最多 %{estimatedWaitTime} 来交换"
+      },
+      "no_results": {
+        "description": "有些代币没有足够的流动性来进行成功的交换。",
+        "description_l2": "有些代币没有足够的第二层流动性来进行成功的交换。",
+        "description_no_assets": "你没有任何代币来 %{action}。",
+        "nothing_found": "没找到什么",
+        "nothing_here": "这里什么都没有！",
+        "nothing_to_send": "无物发送"
+      },
+      "quote_errors": {
+        "501": "没有报价可用",
+        "no_quote_available": "没有报价可用",
+        "502": "流动性不足",
+        "insufficient_liquidity": "流动性不足",
+        "503": "转账代币的费用",
+        "fee_on_transfer": "转账代币的费用",
+        "504": "找不到路由",
+        "no_route_found": "找不到路由"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "等待时间较长",
+          "description": "大约%{time}",
+          "description_prefix": "约"
+        },
+        "unknown_price": {
+          "title": "市场价值未知",
+          "description": "如果您决定继续，请确保您对所引用的金额感到满意。},{"
+        },
+        "losing_prefix": "正在损失",
+        "small_market": "小市场",
+        "small_market_try_smaller_amount": "市场较小—尝试较小的金额",
+        "you_are_losing": "您失去了%{priceImpact}",
+        "you_are_losing_prefix": "您正在损失",
+        "label": "可能的损失"
+      },
+      "source": {
+        "rainbow": "自动",
+        "0x": "0x",
+        "1inch": "1英寸"
+      },
+      "settings": "设置",
+      "use_defaults": "使用默认",
+      "done": "完成",
+      "losing": "正在损失",
+      "high": "高",
+      "slippage_tolerance": "最大滑点",
+      "source_picker": "通过路线交换",
+      "swapping_for_prefix": "交换用于",
+      "view_details": "查看详情",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 桥",
+        "crosschainMatchSection": "􀤆 在其他网络上",
+        "favoriteTokenSection": "􀋃 收藏",
+        "lowLiquidityTokenSection": "􀇿 流动性低",
+        "unverifiedTokenSection": "􀇿 未经验证",
+        "verifiedTokenSection": "􀇻 已验证",
+        "unswappableTokenSection": "􀘰 没有交易路线"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "关于 %{assetName}",
+        "balance": "余额",
+        "get_asset": "获取 %{assetSymbol}",
+        "market_cap": "市值",
+        "l2_disclaimer": "这个 %{symbol} 在 %{network} 网络上",
+        "l2_disclaimer_send": "在 %{network} 网络上发送",
+        "l2_disclaimer_dapp": "这款应用在 %{network} 网络上",
+        "social": {
+          "facebook": "脸书",
+          "homepage": "主页",
+          "website": "网站",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X（推特）",
+          "farcaster": "Farcaster",
+          "other": "其他",
+          "search_on_twitter": "在X上搜索"
+        },
+        "uniswap_liquidity": "Uniswap 流动性",
+        "value": "价值",
+        "volume_24_hours": "24小时交易量",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "数值低于",
+          "due_to_low_liquidity": "由于流动性低"
+        },
+        "menu": {
+          "view_on": "在 %{blockExplorerName}查看",
+          "share": "分享",
+          "copy_contract_address": "复制合约地址",
+          "pin": "固定",
+          "unpin": "取消置顶",
+          "hide": "隐藏",
+          "unhide": "取消隐藏"
+        },
+        "no_data_available": "无可用数据"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "市场统计",
+          "circulating_supply": "流通供应",
+          "max_supply": "最大供给量",
+          "fully_diluted_valuation": "全面稀释估值",
+          "created_by": "创建者",
+          "market_cap": "市值",
+          "created": "创建",
+          "volume_24_hours": "24小时交易量",
+          "rank": "排名"
+        },
+        "buy": {
+          "title": "购买",
+          "pay_with": "购买方式",
+          "available_balance": "可用余额",
+          "open_swaps": "打开的互换",
+          "low_balance": "余额不足"
+        },
+        "claim": {
+          "claim_button": "领取空投",
+          "created_by": "由 %{creator} 创建",
+          "title": "领取"
+        },
+        "about": {
+          "title": "关于",
+          "created_by": "创建者",
+          "protocol": "协议",
+          "created_via": "创建方式",
+          "what_is": "%{assetName} 是什么？"
+        },
+        "details": {
+          "title": "详细信息",
+          "what_is": "%{assetName} 是什么？"
+        },
+        "history": {
+          "title": "历史记录",
+          "tabs": {
+            "all": "全部",
+            "buys": "购买",
+            "sells": "卖出"
+          },
+          "more": "更多",
+          "less": "较少",
+          "bought": "已购买",
+          "sold": "已出售",
+          "received": "已收到",
+          "sent": "已发送",
+          "unknown": "未知"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "关闭",
+            "h": "H",
+            "l": "大",
+            "o": "打开",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "无"
+        },
+        "all_time": "全时间",
+        "date": {
+          "months": {
+            "month_00": "一月",
+            "month_01": "二月",
+            "month_02": "三月",
+            "month_03": "四月",
+            "month_04": "五月",
+            "month_05": "六月",
+            "month_06": "七月",
+            "month_07": "八月",
+            "month_08": "九月",
+            "month_09": "十月",
+            "month_10": "十一月",
+            "month_11": "十二月"
+          }
+        },
+        "no_chart_data": "无图表数据",
+        "no_price_data": "无价格数据",
+        "past_timespan": "过去 %{formattedTimespan}",
+        "today": "过去的一天",
+        "token_pool": "%{tokenName} 池"
+      },
+      "contact_profile": {
+        "name": "名称"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "年度费用",
+        "fees_earned": "费用赚取",
+        "half": "一半",
+        "pool_makeup": "池构成",
+        "pool_shares": "池份额",
+        "pool_size": "池大小",
+        "pool_volume_24h": "24小时池量",
+        "total_value": "总价值",
+        "underlying_tokens": "基础代币"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "出售",
+        "last_sale": "最后售价"
+      },
+      "swap": {
+        "swap": "交换",
+        "bridge": "桥接",
+        "losing": "正在损失",
+        "on": "开",
+        "off": "关闭",
+        "price_impact": "价格影响",
+        "price_row_per_token": "每",
+        "slippage_message": "这是一个小市场，所以您的价格不好。尝试较小的交易！",
+        "swapping_via": "通过交换",
+        "unicorn_one": "那个独角兽的",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "在 %{blockExplorerName}查看",
+        "network_switcher": "在 %{network} 网络上交换",
+        "settling_time": "预计结算时间",
+        "swap_max_alert": {
+          "title": "你确定吗？",
+          "message": "你即将交换钱包中所有的 %{inputCurrencyAddress} 。如果你想换回 %{inputCurrencyAddress}，你可能无法承担费用。\n\n你是否希望自动调整余额，以留下一些 %{inputCurrencyAddress}？",
+          "no_thanks": "不，谢谢",
+          "auto_adjust": "自动调整"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "%{symbol}不足",
+          "message": "您的 %{symbol} 不足以支付交换最大金额的费用。"
+        }
+      },
+      "swap_details": {
+        "reward": "奖励",
+        "exchange_rate": "汇率",
+        "rainbow_fee": "包含 Rainbow 费用",
+        "refuel": "额外网络令牌",
+        "review": "审阅",
+        "show_details": "更多详情",
+        "hide_details": "隐藏详情",
+        "price_impact": "价值差异",
+        "minimum_received": "最低接收",
+        "maximum_sold": "最大售出",
+        "token_contract": "%{token} 合约",
+        "number_of_exchanges": "%{number} 交易所",
+        "number_of_steps": "%{number} 步骤",
+        "input_exchange_rate": "1 %{inputSymbol} 兑换至 %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} 兑换至 %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "自动",
+        "degen_mode": "Degen 模式",
+        "degen_mode_description": "跳过审查步骤以更快交换",
+        "maximum_sold": "最大出售量",
+        "minimum_received": "最低接收金额",
+        "preferred_network": "首选网络",
+        "rainbow_fee": "包括彩虹费",
+        "smart_wallet_activation_fee": "预估智能钱包费用",
+        "settings": "设置"
+      },
+      "token_index": {
+        "get_token": "获取 %{assetSymbol}",
+        "makeup_of_token": "1 %{assetSymbol}的构成",
+        "underlying_tokens": "基础代币"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "访问相册被拒绝",
+          "failed_to_save_image": "图片保存失败",
+          "image_download_permission": "图片下载权限",
+          "nft_image": "NFT 图片",
+          "your_permission_is_required": "您需要允许保存图片到您的设备"
+        }
+      },
+      "unique_expanded": {
+        "about": "关于 %{assetFamilyName}",
+        "attributes": "属性",
+        "collection_website": "收藏网站",
+        "configuration": "配置",
+        "copy": "复制",
+        "copy_token_id": "复制令牌 ID",
+        "description": "说明",
+        "discord": "Discord",
+        "edit": "编辑",
+        "expires_in": "过期时间",
+        "expires_on": "过期日期",
+        "floor_price": "底价",
+        "for_sale": "出售",
+        "in_showcase": "在展示中",
+        "last_sale_price": "最后售价",
+        "manager": "经理",
+        "open_in_web_browser": "在网页浏览器中打开",
+        "owner": "所有者",
+        "profile_info": "个人信息",
+        "properties": "属性",
+        "registrant": "注册人",
+        "resolver": "解析器",
+        "save_to_photos": "保存到相册",
+        "sell_for_x": "卖出%{price}",
+        "set_primary_name": "设为我的ENS名称",
+        "share_token_info": "分享 %{uniqueTokenName} 信息",
+        "showcase": "展示",
+        "toast_added_to_showcase": "添加到展示",
+        "toast_removed_from_showcase": "从展示架中移除",
+        "refreshing": "正在刷新元数据...",
+        "reported": "报告为垃圾邮件",
+        "twitter": "X（推特）",
+        "view_all_with_property": "查看所有带有属性的",
+        "view_collection": "查看集合",
+        "view_on_marketplace": "在市场上查看...",
+        "view_on_block_explorer": "在 %{blockExplorerName}查看",
+        "view_on_marketplace_name": "在 %{marketplaceName}上查看",
+        "view_on_platform": "在 %{platform}平台上查看",
+        "view_on_web": "在网页上查看",
+        "refresh": "刷新元数据",
+        "report": "报告为垃圾邮件",
+        "hide": "隐藏",
+        "unhide": "取消隐藏"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "你发现了宝藏！因为您拥有Smolverse NFT，您解锁了一个自定义图标！",
+      "smol_title": "您已解锁\nRainbow 􀆄 SMOL",
+      "optimism_description": "为了庆祝Optimism上的NFT，Rainbow和Optimism合作为像你这样的乐观探险者推出了限量版应用图标！",
+      "optimism_title": "您已解锁\nRainbow 􀆄 Optimism",
+      "zora_description": "特别版Rainbow Zorb图标，让您沉思其妙。",
+      "zora_title": "您已解锁\nRainbow 􀆄 Zora",
+      "finiliar_description": "特别版Rainbow Fini图标，让您随时掌握燃气费的最新情况，无论晴雨。",
+      "finiliar_title": "您已解锁\nRainbow Fini",
+      "golddoge_description": "限量版金色Rainbow应用图标，庆祝Kabosu 17岁生日。",
+      "golddoge_title": "您已解锁\nRainbow 􀆄 DOGE",
+      "raindoge_description": "限量版Rainbow应用图标，庆祝Kabosu 17岁生日。",
+      "raindoge_title": "您已解锁\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "特别版Rainbow Pooly图标，为自由支持者准备。",
+      "pooly_title": "你已解锁\nRainbow Pooly",
+      "zorb_description": "特别版Rainbow Zorb：\n100%你所爱的，更快更高效。",
+      "zorb_title": "你已解锁\nRainbow Zorb Energy!",
+      "poolboy_description": "特别版Rainbow x Poolsuite图标，为链上夏天准备。",
+      "poolboy_title": "你已解锁\nRainbow Poolboy!",
+      "adworld_description": "作为Rainbow世界公民，您现在可以解锁特别版\nAdWorld x Rainbow应用图标。",
+      "adworld_title": "欢迎来到Rainbow世界！",
+      "farcaster_description": "我们最无聊的应用图标，灵感来自Farcaster的极简风。",
+      "farcaster_title": "你已解锁\nRainbowcast",
+      "redacted_description": "一个专属的 Rainbow 图标，供真正的 Gdupi 爱好者使用。",
+      "redacted_title": "您已解锁\n Redacted Rainbow",
+      "baggy_description": "从街头到链，这个小袋子承载了你的便携彩虹氛围。品尝颜色，感受不同。",
+      "baggy_title": "您已解锁\n Rainbow Baggy",
+      "chonks_description": "想象一下，风在你的Rainbow发型中飞舞，驾驶在101号公路上，感受Chonky。",
+      "chonks_title": "您已解锁\n 最巨大的图标",
+      "mog_description": "轻松地征服宇宙，以缤纷的色彩令人惊艳。",
+      "mog_title": "您已解锁\nRainbow Mogs",
+      "rnbw_description": "Rainbow 图标的闪耀进化，由 420 盎司纯粹信念锻造而成。",
+      "rnbw_title": "你已解锁\n金色 $RNBW",
+      "button": "解锁图标"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "对于 %{fromNetwork}，Rainbow无法根据您希望收到的 %{outputToken} 的数量准备交换。 \n\n 试着输入你想要交换的 %{inputToken} 的数量。",
+        "title": "输入 %{inputToken} 代替",
+        "title_crosschain": "输入 %{fromNetwork} %{inputToken} 代替",
+        "text_crosschain": "Rainbow无法根据您希望收到的 %{outputToken} 的数量准备交换。 \n\n 试着输入你想要交换的 %{inputToken} 的数量。",
+        "text_bridge": "彩虹无法根据您在目标 %{toNetwork} 地址想要接收的 %{outputToken} 金额准备桥接。 \n\n 请尝试输入您想要桥接的 %{fromNetwork} %{inputToken} 金额。",
+        "title_empty": "选择一种代币"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} 在 %{networks}上可用。若要在网络间转移 %{tokenSymbol} ，请使用像Hop这样的桥接器。",
+        "title_plural": "可用于 %{length} 个网络",
+        "title_singular": "可用于 %{network} 网络"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} 是一个基于以太坊的二层网络，能够实现更便宜、更快速的交易，同时又能从以太坊的底层安全性中受益。",
+        "title": "什么是%{chainName}？"
+      },
+      "arbitrum": {
+        "text": "Arbitrum是运行在以太坊之上的第2层网络，可以实现更便宜、更快速的交易，同时享受以太坊底层安全性的好处。\n\n它会将许多交易捆绑在一起，然后将它们发送到以太坊上永久存储。",
+        "title": "什么是Arbitrum？"
+      },
+      "add_to_backups": {
+        "title": "正在备份 %{walletName}"
+      },
+      "backup": {
+        "title": "重要"
+      },
+      "base_fee": {
+        "text_falling": "\n\n费用正在下降！",
+        "text_prefix": "基础费用由以太坊网络设置，根据网络使用情况而变化。",
+        "text_rising": "\n\n费用正在上涨！最好使用较高的最大基础费用以避免交易卡住。",
+        "text_stable": "\n\n网络流量现在稳定。尽情享受吧！",
+        "text_surging": "\n\n费用现在异常高！除非您的交易紧急，最好等待费用降低。",
+        "title": "当前基本费用"
+      },
+      "failed_walletconnect": {
+        "text": "哎呀，出了点问题！该网站可能正在经历连接中断。请稍后再试或联系网站团队获取更多详情。",
+        "title": "连接失败"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "该dapp请求了Rainbow不支持的钱包签名（RPC）方法。",
+        "title": "连接失败"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "该dapp请求的网络不受Rainbow支持。",
+        "title": "连接失败"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "该请求中指定的网络不受Rainbow支持。",
+        "title": "处理失败"
+      },
+      "floor_price": {
+        "text": "一个集合的底价是该集合中目前所有待售商品中的最低要价。",
+        "title": "收藏品底价"
+      },
+      "gas": {
+        "text": "这是 %{networkName} 区块链用来安全验证你的交易的\"燃气费\"。\n\n这个费用视你的交易复杂度和网络繁忙程度而定！",
+        "title": "%{networkName} 网络费"
+      },
+      "smart_wallet_activation": {
+        "text": "此交易包含在 %{networkName} 上一次性的智能钱包激活。这会升级你的钱包，以支持批量交易和其他智能账户功能。\n\n激活费用已包含在本次兑换的网络费用中。",
+        "title": "智能钱包激活"
+      },
+      "max_base_fee": {
+        "text": "这是你愿意为这笔交易支付的最高基础费用。\n\n设置更高的最大基础费用可以在费用上升时防止你的交易被卡住。",
+        "title": "最大基础费用"
+      },
+      "miner_tip": {
+        "text": "矿工小费直接支付给在网络上确认你的交易的矿工。\n\n较高的小费使你的交易更有可能被快速确认。",
+        "title": "矿工小费"
+      },
+      "apechain": {
+        "text": "ApeChain是一个在Arbitrum Orbit和以太坊之上运行的Layer <b>3</b>网络。<br/><br/>它显著增强了ApeCoin的实用性，促进了由$APE驱动的强大而动态的经济。",
+        "title": "什么是ApeChain？"
+      },
+      "avalanche": {
+        "text": "Avalanche 是一个侧链，它是一个与以太坊并行运行的独立网络，并且兼容以太坊。\n\n它支持更便宜和更快速的交易，但与Layer 2网络不同，Avalanche具有自己的安全性和共识机制，与以太坊不同。",
+        "title": "Avalanche是什么？"
+      },
+      "base": {
+        "text": "Base是在以太坊之上运行的2层网络，使得交易更便宜更快速，同时仍然受益于以太坊的底层安全性。\n\n在将交易永久地发送到以太坊之前，它会将许多交易一起打包成一个“上卷”。",
+        "title": "什么是Base?"
+      },
+      "blast": {
+        "text": "Blast 是一个运行在以太坊之上的第二层网络，可以实现更便宜和更快的交易，同时仍能从以太坊的底层安全性中受益。\n\n它将许多交易捆绑在一个“roll up”中，然后将其永久发送到以太坊。",
+        "title": "什么是Blast?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain（BSC）是交易平台Binance的区块链。 \n\nBSC提供了更便宜更快速的交易，但与2层网络不同，它有自己独特的安全和共识机制，这与以太坊不同。",
+        "title": "什么是Binance Smart Chain？"
+      },
+      "degen": {
+        "text": "Degen链是一个在Arbitrum Orbit和以太坊之上运行的Layer <b>3</b>网络。",
+        "title": "什么是Degen Chain?"
+      },
+      "gravity": {
+        "text": "Gravity 是一个由 Galxe 构建的高性能 Layer 1 区块链，实现了每秒超过一吉盖的吞吐量和亚秒级的确定性。\n\n它利用了管道化的 AptosBFT 共识引擎和并行 EVM 运行时，通过重置技术保持权益证明的安全性。",
+        "title": "什么是 Gravity？"
+      },
+      "gnosis": {
+        "text": "Gnosis Chain 是一个由多个全球验证者运营的社区拥有的 Ethereum 侧链。\n\n它专注于弹性和可靠的中立性，提供更便宜和更快的交易，同时维护其自身的安全和共识机制。",
+        "title": "什么是 Gnosis？"
+      },
+      "ink": {
+        "text": "Ink 是一个基于 OP Stack 构建的 Layer 2 网络，旨在通过提供亚秒级的区块时间和低交易费用来扩展 Ethereum。\n\n由 Kraken 推出，并作为 Superchain 的一部分，Ink 旨在提升去中心化金融 (DeFi) 应用的性能和可访问性。",
+        "title": "什么是 Ink？"
+      },
+      "linea": {
+        "text": "Linea是由ConsenSys开发的安全且低成本的等同于Ethereum的Layer 2区块链。\n\n它能实现更快且更实惠的交易，同时不影响安全性和去中心化，旨在将下一个十亿用户引入web3。",
+        "title": "什么是 Linea？"
+      },
+      "opmainnet": {
+        "text": "Optimism是一个在以太坊之上运行的第二层网络，它能同时利用到以太坊的底层安全性，实现更便宜、更快的交易。\n\n它在发送到以太坊永久存储前将大量交易打包在一个\"滚动更新\"中。",
+        "title": "什么是Optimism？"
+      },
+      "polygon": {
+        "text": "Polygon是一个并行链，一个于以太坊并行运行且与之兼容的区别网络。\n\n它提供了更便宜更快速的交易，但和2层网络不同，Polygon有其自己的安全和共识机制，这与以太坊不同。",
+        "title": "什么是Polygon?"
+      },
+      "scroll": {
+        "text": "Scroll 是一个建立在 Ethereum 之上的 Layer 2 解决方案，旨在增强可扩展性和交易效率。\n\n它使用汇总技术来捆绑交易，然后将其提交给 Ethereum，从中受益于其安全基础设施。",
+        "title": "什么是 Scroll？"
+      },
+      "sanko": {
+        "text": "Sanko 是一个运行在 Arbitrum 和 Ethereum 之上的 Layer 3 网络，专注于 NFT 和游戏。\n\n它使用 AnyTrust 数据可用性和欺诈证明进行状态验证，允许更快和更便宜的交易，同时利用 Ethereum 的安全性。Sanko 具有一个原生代币叫 DMT，并雇用白名单验证者来提议和挑战状态根。",
+        "title": "什么是 Sanko？"
+      },
+      "zksync": {
+        "text": "ZKsync 是一个 Layer 2 协议，旨在通过使用高级零知识密码证明来扩展 Ethereum。\n\n它在维持去中心化和安全性的同时提高 Ethereum 的吞吐量，使交易更快更便宜。",
+        "title": "什么是 Zksync？"
+      },
+      "zora": {
+        "text": "Zora是一个运行在以太坊之上的2层网络，它使得交易更加便宜且更快，同时仍然从以太坊的底层安全中受益。\n\n在将他们永久地发到以太坊之前，它会将许多交易一起打包成一个“上卷”。",
+        "title": "什么是Zora？"
+      },
+      "read_more": "阅读更多",
+      "learn_more": "了解详情",
+      "sending_to_contract": {
+        "text": "您输入的地址是一个智能合约。\n\n除非特殊情况，您可能不应该这样做。您可能会丢失您的资产或者它们可能会发错地方。\n\n请仔细检查地址，与收件人核实，或者先联系支持。",
+        "title": "请稍等！"
+      },
+      "verified": {
+        "text": "具有验证徽章的代币意味着它们已经出现在至少3个其他外部代币列表中。\n\n始终要进行自己的研究，以确保与您信任的代币进行互动。",
+        "title": "已验证的代币"
+      },
+      "unverified": {
+        "fragment1": "Rainbow 会尽可能表面化很多代币，但任何人都可以创建一个代币，或者假装代表一个项目并使用虚假的合同。 \n\n 请查看 ",
+        "fragment2": "代币合同",
+        "fragment3": " 并始终进行研究，以确保你与你信任的代币进行互动。",
+        "title": "%{symbol} 是未经验证的",
+        "go_back": "返回"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "你需要获取 %{networkName} 上的其他代币以进行 %{networkName} %{tokenName}的交换。 \n\n 使用像 Hop 这样的桥梁可以很容易地将代币桥接到 %{networkName} 。还在好奇？ ",
+        "fragment2": "阅读更多",
+        "fragment3": " 关于桥梁。",
+        "title": "%{networkName}上没有代币"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "交易所没有足够的您请求的代币来完成此次交易。 \n\n 还有疑问吗？ ",
+        "fragment2": "阅读更多",
+        "fragment3": " 关于AMMs和代币流动性。",
+        "title": "流动性不足"
+      },
+      "fee_on_transfer": {
+        "fragment1": "这次在彩虹中的兑换将会失败，因为 %{tokenName} 合同添加了额外的费用。  \n\n 阅读 ",
+        "fragment2": "我们的指南",
+        "fragment3": " 以获取交换此代币的帮助！",
+        "title": "转账代币的费用"
+      },
+      "no_route_found": {
+        "fragment1": "我们无法为此次兑换找到路径。 ",
+        "fragment2": "这次兑换可能不存在路径，或者金额可能太小。",
+        "title": "未找到路径"
+      },
+      "no_quote": {
+        "title": "没有报价可用",
+        "text": "我们无法为此次交换找到报价。这可能是因为没有足够的流动性进行交换或者代币实施方式有问题。"
+      },
+      "cross_chain_swap": {
+        "title": "预计桥接延迟",
+        "text": "这次交换可能会比预期的时间要长。 \n\n 跨链交换需要将资金桥接到目标网络，而桥接有时可能需要比预期的时间更长来转移资金。在此期间，您的资金将保持安全。"
+      },
+      "go_to_hop_with_icon": {
+        "text": "前往跃点桥 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "彩虹从交换中取走 %{feePercentage} 的费用。这是我们能为您提供最佳以太坊体验的一部分。"
+      },
+      "swap_routing": {
+        "text": "默认情况下，彩虹为您的交换选择最便宜的路径。如果您更喜欢特别使用0x或1inch，您也可以这么做。",
+        "title": "交换路由",
+        "still_curious": {
+          "fragment1": "还感到好奇吗？ ",
+          "fragment2": "阅读更多",
+          "fragment3": " 关于我们对路由交换的方法。"
+        }
+      },
+      "slippage": {
+        "text": "滑点发生在您提交交易和其确认之间的时间内，如果交换的价格发生变化。 \n\n设置更高的滑点容忍度会增加您的交换成功的可能性，但可能会导致您得到的价格更糟糕。",
+        "title": "滑点",
+        "still_curious": {
+          "fragment1": "还感到好奇吗？ ",
+          "fragment2": "阅读更多",
+          "fragment3": " 关于滑点和它如何影响交换。"
+        }
+      },
+      "swap_refuel": {
+        "title": "没有检测到 %{networkName} %{gasToken}",
+        "text": "如果没有 %{networkName} %{gasToken}，您将无法使用 %{networkName} 。我们可以使用您钱包中大约3美元的ETH无缝打包它与这个桥梁。",
+        "button": "添加 $3 的 %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "没有检测到 %{networkName} %{gasToken}",
+        "text": "您将无法在没有 %{networkName} 的情况下使用 %{networkName} %{gasToken}。 我们可以使用大约 $3 的 ETH 平滑地将其与此桥梁捆绑在一起，这些 ETH 会从此次交换中扣除。",
+        "button": "调整并添加 $3 的 %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "没有检测到 %{networkName} %{gasToken}",
+        "text": "如果您继续进行此交易，您将无法使用 %{networkName} ， %{networkName} ， %{gasToken}来进行互换、跨链或转账您的 %{networkName} 代币，除非您将 %{networkName} 和 %{gasToken} 添加到您的钱包中。",
+        "button": "无论如何都要继续"
+      },
+      "ens_primary_name": {
+        "title": "设置我的 ENS 名称意味着什么？",
+        "text": "人们可以在 dApps 中输入您的 .eth 名称，而不是您的完整 Ethereum 地址来向您发送东西，dApps 也可以使用您的 .eth 名称和个人资料来显示您的信息。这也被称为将 ENS 名称设置为“primary”。"
+      },
+      "ens_on_chain_data_warning": {
+        "title": "注意！",
+        "text": "您在此提供的数据将存储在 Ethereum 区块链上——这意味着它对所有人可见，任何人都可访问。请勿分享您不愿公开的数据。"
+      },
+      "ens_manager": {
+        "title": ".eth 管理器是什么？",
+        "text": ".eth 名称的管理器可以设置和更新其记录，创建该名称的子域或管理其配置。管理器由 .eth 名称的所有者设置，也被称为 ENS 名称的控制器。"
+      },
+      "ens_owner": {
+        "title": ".eth 名称的所有者是什么？",
+        "text": "一个.eth 名称的所有者对该名称拥有完全和最终的控制权。他们可以转让该名称的所有权，并根据需要允许其他人代表他们管理该名称（设置记录等）。所有者也被称为 ENS 名称的注册人。"
+      },
+      "ens_resolver": {
+        "title": "什么是 .eth 解析器？",
+        "text": "解析器是一个合约，它将名称映射到资源（例如，加密货币地址、内容哈希等）。解析器通过注册表的解析器字段被指向。"
+      },
+      "ens_configuration": {
+        "title": "这些选项是什么意思？",
+        "text": "当将 ENS 名称发送给他人并使其成为新的 ENS 名称所有者时，您可能希望预先为他们配置它，以节省未来的交易。Rainbow 允许您清除当前设置的名称的任何配置文件信息，将 ENS 名称指向接收者的地址，并使接收者地址成为名称的管理者。"
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "无法验证该包！ 这可能是一种欺诈手段。 安装已被阻止。",
+      "error": "错误",
+      "fedora": "Fedora",
+      "this_will_override_bundle": "此操作将覆盖您的捆绑包。请小心。你是彩虹公司的员工吗？",
+      "wait": "等待"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "名称，ENS或地址",
+        "short_placeholder": "ENS或地址"
+      }
+    },
+    "gas": {
+      "gas_settings": "费用设置",
+      "card": {
+        "falling": "下降",
+        "rising": "上升",
+        "stable": "稳定",
+        "surging": "激增"
+      },
+      "speeds": {
+        "slow": "慢速",
+        "normal": "正常",
+        "fast": "快速",
+        "urgent": "紧急",
+        "custom": "自定义"
+      },
+      "unable_to_determine_selected_gas": "无法确定选择的Gas",
+      "network_fee": "估计网络费用",
+      "current_base_fee": "当前基本费用",
+      "max_base_fee": "最大基础费用",
+      "miner_tip": "矿工小费",
+      "gas_price": "Gas价格",
+      "max_transaction_fee": "最大交易费用",
+      "warning_separator": "·",
+      "lower_than_suggested": "低·可能会卡住",
+      "higher_than_suggested": "高·过度支付",
+      "likely_to_fail": "低·可能会失败",
+      "max_base_fee_too_low_error": "低·可能会失败",
+      "tip_too_low_error": "低·可能会失败",
+      "alert_message_higher_miner_tip_needed": "建议设置更高的矿工小费以避免问题。",
+      "alert_message_higher_max_base_fee_needed": "建议设置较高的最大基础费用，以避免问题。",
+      "alert_message_lower": "请再次检查您输入的金额-您可能付的比需要的多！",
+      "alert_title_higher_max_base_fee_needed": "最大基础费用低-交易可能会卡住！",
+      "alert_title_higher_miner_tip_needed": "矿工小费低-交易可能会卡住！",
+      "alert_title_lower_max_base_fee_needed": "最大基础费用高！",
+      "alert_title_lower_miner_tip_needed": "矿工小费高！",
+      "proceed_anyway": "无论如何进行",
+      "edit_max_bass_fee": "编辑最大基础费用",
+      "edit_miner_tip": "编辑矿工小费"
+    },
+    "homepage": {
+      "back": "返回rainbow.me",
+      "coming_soon": "即将推出。",
+      "connect_ledger": {
+        "button": "连接到Ledger",
+        "description": "使用您的 ",
+        "link_text": "Ledger硬件钱包进行连接和签名",
+        "link_title": "购买Ledger硬件钱包"
+      },
+      "connect_metamask": {
+        "button": "连接到MetaMask",
+        "description": "连接到 ",
+        "link_text": "MetaMask浏览器钱包",
+        "link_title": "MetaMask浏览器钱包"
+      },
+      "connect_trezor": {
+        "button": "连接到Trezor",
+        "description": "使用您的 ",
+        "link_text": "Trezor硬件钱包",
+        "link_title": "购买Trezor硬件钱包"
+      },
+      "connect_trustwallet": {
+        "button": "连接到Trust Wallet",
+        "description_part_one": "使用 ",
+        "description_part_three": " 应用程序进行连接。",
+        "description_part_two": " 以太坊 ",
+        "link_text_browser": "dapp浏览器",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "探索Trust DApp浏览器",
+        "link_title_wallet": "发现 Trust 钱包"
+      },
+      "connect_walletconnect": {
+        "button": "使用WalletConnect",
+        "button_mobile": "用 WalletConnect 连接",
+        "description": "扫描二维码链接你的移动钱包 ",
+        "description_mobile": "连接任何支持的钱包 ",
+        "link_text": "使用 WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "使用WalletConnect",
+        "link_title_mobile": "用 WalletConnect 连接"
+      },
+      "reassurance": {
+        "access_link": "无法获取你的资金",
+        "assessment": "我们的安全评估结果",
+        "security": "我们工作非常努力确保你的资金安全。这个工具从不接触你的私钥，从而大大降低了攻击面。如果你熟悉编程，你可以在 GitHub 上查看我们的代码。",
+        "security_title": "管理者的安全性如何？",
+        "source": "查看我们的源代码",
+        "text_mobile": "你需要使用一个以太坊钱包来访问 Balance Manager，以查看，发送和交换你的 Ether 和基于以太坊的代币。",
+        "tracking_link": "我们不追踪您",
+        "work": "这是一个基于网络的工具，帮助你管理钱包里的资金。它通过连接到你的钱包的应用程序编程接口（API）来实现这一点。以下是关于我们设计余额管理器的一些重要点：",
+        "work_title": "管理器是如何工作的？"
+      },
+      "discover_web3": "发现Web3"
+    },
+    "image_picker": {
+      "cancel": "取消",
+      "confirm": "启用图书馆访问",
+      "message": "这允许Rainbow使用您库中的照片",
+      "title": "Rainbow希望访问您的照片"
+    },
+    "input": {
+      "asset_amount": "金额",
+      "donation_address": "余额管理器地址",
+      "email": "电子邮件",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "在这里输入",
+      "input_text": "输入",
+      "password": "密码",
+      "password_placeholder": "••••••••••",
+      "private_key": "私钥",
+      "recipient_address": "收件人地址"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "在🌈 Rainbow上看看我的收藏品 %{showcaseUrl}",
+        "check_out_this_wallet": "在🌈 Rainbow上查看这个钱包的收藏品 %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "正在备份...",
+      "creating_wallet": "创建钱包...",
+      "importing_wallet": "正在导入...",
+      "restoring": "恢复中..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "点击复制到剪贴板",
+      "coming_soon": "即将上线...",
+      "exchange_not_available": "由于Shapeshift的新的KYC要求，我们不再提供支持。我们正在为不同的交易提供商开发支持。",
+      "failed_ledger_connection": "无法连接到Ledger，请检查您的设备",
+      "failed_request": "请求失败，请刷新",
+      "failed_trezor_connection": "无法连接到Trezor，请检查您的设备",
+      "failed_trezor_popup_blocked": "请在Balance上允许弹出窗口以使用您的Trezor",
+      "learn_more": "了解更多",
+      "no_interactions": "未找到此账户的交互",
+      "no_transactions": "未找到此账户的交易",
+      "no_unique_tokens": "未找到此账户的唯一代币",
+      "opensea_footer": " 是一个独特（或'非可替换'）代币的市场。人们在市场上交易，这使它们具有价值。你可以抵押你的代币以获取金钱。所有这些都在以太坊上运行。 ",
+      "opensea_header": "这个在底层是如何工作的？",
+      "page_not_found": "404页面未找到",
+      "please_connect_ledger": "请连接并解锁Ledger，然后选择以太坊",
+      "please_connect_trezor": "请连接您的Trezor并按照指示操作",
+      "power_by": "由...提供",
+      "walletconnect_not_unlocked": "请使用WalletConnect进行连接",
+      "web3_not_available": "请安装MetaMask Chrome扩展",
+      "web3_not_unlocked": "请解锁您的MetaMask钱包",
+      "web3_unknown_network": "未知网络，请切换至其它网络"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "薄荷糖",
+        "no_data_found": "未找到数据。",
+        "card": {
+          "x_ago": "%{timeElapsed} 之前",
+          "one_mint_past_hour": "1 个小时前铸币",
+          "x_mints_past_hour": "%{numMints} 个小时前的薄荷糖",
+          "x_mints": "%{numMints} 薄荷糖",
+          "mint": "铸币",
+          "free": "免费"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "查看所有铸币",
+        "mints": "薄荷糖",
+        "collection_cell": {
+          "free": "免费"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "特色铸币",
+        "one_mint": "1 薄荷糖",
+        "x_mints": "%{numMints} 薄荷糖",
+        "x_past_hour": "%{numMints} 过去的小时"
+      },
+      "filter": {
+        "all": "全部",
+        "free": "免费",
+        "paid": "付费"
+      }
+    },
+    "modal": {
+      "approve_tx": "批准在 %{walletType}的交易",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "您的设备好像没有启用iCloud驱动器。\n\n 你想知道如何启用它吗？",
+            "label": "未启用iCloud",
+            "no_thanks": "不，谢谢",
+            "show_me": "是的，告诉我"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "备份您的钱包",
+            "cloud_platform": "备份到 %{cloudPlatformName}",
+            "manual": "手动备份"
+          },
+          "description": "别丢了您的钱包！保存一个加密副本到 %{cloudPlatformName}",
+          "title": "你想如何备份你的钱包？"
+        },
+        "existing": {
+          "button": {
+            "later": "稍后再说",
+            "now": "立即备份"
+          },
+          "description": "您有尚未备份的钱包。备份它们以防丢失此设备。",
+          "title": "你想要备份吗？"
+        },
+        "imported": {
+          "button": {
+            "back_up": "备份到 %{cloudPlatformName}",
+            "no_thanks": "不，谢谢"
+          },
+          "description": "不要丢失您的钱包！将加密副本保存到 %{cloudPlatformName}。",
+          "title": "你想要备份吗？"
+        }
+      },
+      "confirm_tx": "确认来自 %{walletName}的交易",
+      "default_wallet": " 钱包",
+      "deposit_dropdown_label": "兑换我的",
+      "deposit_input_label": "支付",
+      "donate_title": "从 %{walletName} 发送到余额管理器",
+      "exchange_fee": "兑换费用",
+      "exchange_max": "最大交换",
+      "exchange_title": "从 %{walletName}兑换",
+      "external_link_warning": {
+        "go_back": "返回",
+        "visit_external_link": "访问外部链接？",
+        "you_are_attempting_to_visit": "您正在尝试访问一个与Rainbow无关的链接。"
+      },
+      "gas_average": "平均",
+      "gas_fast": "快速",
+      "gas_fee": "费用",
+      "gas_slow": "慢速",
+      "helper_max": "最大",
+      "helper_min": "最小",
+      "helper_price": "价格",
+      "helper_rate": "率",
+      "helper_value": "价值",
+      "invalid_address": "无效地址",
+      "new": "新的",
+      "previous_short": "上一步。",
+      "receive_title": "接送至 %{walletName}",
+      "send_max": "最大发送",
+      "send_title": "从 %{walletName}发送",
+      "tx_confirm_amount": "金额",
+      "tx_confirm_fee": "交易费用",
+      "tx_confirm_recipient": "收件人",
+      "tx_confirm_sender": "寄件人",
+      "tx_fee": "交易费用",
+      "tx_hash": "交易哈希",
+      "tx_verify": "在这里验证您的交易",
+      "withdrawal_dropdown_label": "对于",
+      "withdrawal_input_label": "获取"
+    },
+    "minting": {
+      "hold_to_mint": "按住以造币",
+      "minting": "正在建造...",
+      "minted": "已铸造",
+      "mint_unavailable": "造币不可用",
+      "mint_on_mintdotfun": "􀮶 在mint.fun上造币",
+      "error_minting": "建造错误",
+      "mint_price": "造币价格",
+      "free": "免费",
+      "by": "由",
+      "unknown": "未知",
+      "max": "最大",
+      "nft_count": "%{number} NFTs",
+      "description": "说明",
+      "total_minted": "总共造币",
+      "first_event": "首次事件",
+      "last_event": "最后事件",
+      "max_supply": "最大供给量",
+      "contract": "合约",
+      "network": "网络",
+      "could_not_find_collection": "找不到收藏品",
+      "unable_to_find_check_again": "我们无法找到这个收藏品，请再次检查地址和网络或稍后重试",
+      "mintdotfun_unsupported_network": "Mint.fun不支持此网络"
+    },
+    "nfts": {
+      "selling": "出售",
+      "sort": {
+        "ABC": "字母顺序",
+        "abc": "字母顺序",
+        "MOST_RECENT": "最近",
+        "most_recent": "最新的",
+        "FLOOR_PRICE": "底价",
+        "floor_price": "底价",
+        "order": {
+          "asc": "升序",
+          "desc": "降序"
+        }
+      },
+      "empty": "收藏品",
+      "collect_now": "立即收藏",
+      "will_appear_here": "您的收藏品将会出现在这里"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1个报价",
+          "plural": "%{numOffers} 个报价"
+        },
+        "button": "查看所有报价",
+        "expired": "已过期"
+      },
+      "sheet": {
+        "title": "报价",
+        "total": "总计",
+        "above_floor": "超过底价",
+        "below_floor": "低于底价",
+        "no_offers_found": "未找到报价"
+      },
+      "sort_menu": {
+        "highest": "最高",
+        "from_floor": "从底价开始",
+        "recent": "最近"
+      },
+      "single_offer_sheet": {
+        "title": "报价",
+        "expires_in": "过期在 %{timeLeft}",
+        "floor_price": "底价",
+        "marketplace": "市场",
+        "marketplace_fees": "%{marketplace} 费用",
+        "creator_royalties": "创作者版税",
+        "receive": "接收",
+        "proceeds": "收益",
+        "view_offer": "查看报价",
+        "offer_expired": "报价过期",
+        "expired": "已过期",
+        "hold_to_sell": "持有以待售",
+        "selling": "出售",
+        "error": {
+          "title": "出售NFT出错",
+          "message": "请联系Rainbow支持以获取帮助。"
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "获取账户交易失败",
+        "failed_get_gas_prices": "无法获取以太坊Gas价格",
+        "failed_get_tx_fee": "无法预估交易费用",
+        "failed_scanning_qr_code": "无法扫描二维码，请再试一次",
+        "generic_error": "出了点问题，请再试一次",
+        "insufficient_balance": "此账户余额不足",
+        "insufficient_for_fees": "余额不足以支付交易费用",
+        "invalid_address": "地址无效，请再次检查",
+        "invalid_address_scanned": "扫描的地址无效，请再试一次",
+        "invalid_private_key_scanned": "扫描的私钥无效，请再试一次",
+        "no_accounts_found": "未找到以太坊账户"
+      },
+      "info": {
+        "address_copied_to_clipboard": "地址已复制到剪贴板"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "活动",
+        "trades_count": "%{count} 笔交易",
+        "no_previous_trades": "无之前的交易记录"
+      },
+      "common": {
+        "not_available": "N/A",
+        "current_price": "当前价格",
+        "title": "Perps",
+        "error_submitting_order": "提交订单出错",
+        "submitting": "提交中...",
+        "more": "更多",
+        "error": "错误",
+        "cancel": "取消",
+        "close": "关闭",
+        "add": "添加",
+        "liq_price": "清算价",
+        "liq": "清算"
+      },
+      "add_to_position": {
+        "title": "添加到仓位",
+        "new_total": "新总数"
+      },
+      "feature_card": {
+        "title": "Perps",
+        "subtitle": "高风险，高回报交易"
+      },
+      "actions": {
+        "fund_wallet": "为我的钱包充值",
+        "new_position": "新建位置",
+        "close_position": "关闭位置",
+        "open_position": "打开位置"
+      },
+      "account": {
+        "available_balance": "可用余额"
+      },
+      "markets": {
+        "title": "市场",
+        "view_all": "查看所有",
+        "up_to": "最多",
+        "already_open": "已打开"
+      },
+      "deposit": {
+        "title": "存款",
+        "no_balance": "无余额",
+        "receive": "接收",
+        "slider_label": "正在存款",
+        "zero_amount_error": "输入存款金额",
+        "confirm_button_text": "按住进行存款",
+        "confirm_button_loading_text": "正在存款...",
+        "confirm_button_zero_text": "输入金额",
+        "confirm_button_over_balance_text": "资金不足",
+        "confirm_button_error_text": "报价错误",
+        "quote_error": "􀇿 没有报价可用",
+        "insufficient_balance": "􀫲 资金不足",
+        "insufficient_gas": "Gas不足",
+        "gas_sponsored": "免费",
+        "invalid_route_recipient_error": "跨链桥路线未指向你的账户。请重试。",
+        "missing_recipient_error": "缺少收件人地址",
+        "no_wallet_connected": "未连接钱包",
+        "unknown_execution_error": "处理存入时发生未知错误"
+      },
+      "withdraw": {
+        "title": "提款",
+        "slider_label": "正在提现",
+        "confirm_button_text": "按住以取款",
+        "confirm_button_loading_text": "正在提现...",
+        "available_balance_suffix": " 可用",
+        "confirm_button_zero_text": "输入金额",
+        "confirm_button_over_balance_text": "资金不足",
+        "info_card_title_prefix": "正在提现至 ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "更多网络即将支持。目前提现包含1.00美元Hyperliquid费用。"
+      },
+      "position_side": {
+        "long": "做多",
+        "short": "做空"
+      },
+      "positions": {
+        "entry": "入口",
+        "mark_price": "标价",
+        "mark_price_full": "标记价格",
+        "open_positions": "持仓",
+        "no_open_positions": "没有未平仓位",
+        "position_value": "仓位价值",
+        "entry_price": "入场价",
+        "funding": "资金",
+        "liquidation_price": "清算价格",
+        "total": "总计",
+        "learn_more_about_perps": "了解更多关于Perps的信息",
+        "open": "打开",
+        "close": "关闭"
+      },
+      "new_position": {
+        "hold_to_long": "长按以做多",
+        "hold_to_short": "长按以做空",
+        "liquidated_at": "在以下位置清算",
+        "from_current_price": "从当前价格",
+        "details": "详细信息",
+        "funding_rate": "资金费率",
+        "max_slippage": "最大滑点",
+        "no_liquidation_risk": "无清算风险",
+        "trading_without_leverage": "无杠杆交易"
+      },
+      "inputs": {
+        "amount": "金额",
+        "available": "可用",
+        "max": "最大",
+        "maximum_amount_is": "最大额度是",
+        "minimum": "最低",
+        "minimum_amount_is": "最低金额是",
+        "no_balance": "无余额"
+      },
+      "about": {
+        "title": "关于",
+        "read_more": "阅读更多",
+        "volume_24h": "24小时交易量",
+        "open_interest": "未平仓量",
+        "funding": "资金"
+      },
+      "history": {
+        "title": "历史记录",
+        "no_trades": "没有交易",
+        "trade_execution": {
+          "take_profit_executed": "止盈已执行",
+          "stop_loss_executed": "止损已执行",
+          "long_opened": "做多已开仓",
+          "short_opened": "做空已开仓",
+          "long_closed": "做多已平仓",
+          "short_closed": "做空已平仓",
+          "long_liquidated": "做多已清算",
+          "short_liquidated": "做空已清算"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "市场",
+        "entry_price": "入场价格",
+        "close_price": "收盘价",
+        "date": "日期",
+        "profit": "利润",
+        "loss": "亏损",
+        "outcome": {
+          "liquidated": "清算",
+          "opened": "已开",
+          "lost": "亏损",
+          "earned": "赚取"
+        }
+      },
+      "trigger_orders": {
+        "title": "触发订单",
+        "take_profit": "止盈",
+        "stop_loss": "止损",
+        "sell": "卖出",
+        "cancel_failed": "无法取消订单",
+        "add_stop_loss": "添加止损",
+        "add_take_profit": "添加止盈",
+        "price": "价格",
+        "projected_profit": "预计收益",
+        "projected_loss": "预计损失",
+        "add": "添加",
+        "adding": "正在添加...",
+        "above": "以上",
+        "below": "以下",
+        "must_be": "必须是",
+        "failed_to_create": "创建触发订单失败",
+        "gain": "收益",
+        "loss": "亏损"
+      },
+      "search": {
+        "search_markets": "搜索市场",
+        "markets_count": "%{count}个市场",
+        "choose_a_market": "选择一个市场",
+        "no_markets_found": "未找到市场"
+      },
+      "close_position": {
+        "estimated_loss": "预估损失",
+        "estimated_profit": "预估收益",
+        "minimum_amount_is": "最低金额是",
+        "closing": "正在关闭...",
+        "hold_to_close": "长按以关闭"
+      },
+      "explain_sheet": {
+        "next": "下一步",
+        "got_it": "我知道了",
+        "title": "Perps",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "永久期货"
+            ],
+            "subtitle_parts": [
+              "押注价格变动。随时打开和关闭仓位，无过期日。\n由Hyperliquid提供支持。"
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "走",
+              "做多",
+              "或",
+              "做空"
+            ],
+            "subtitle_parts": [
+              "当您认为价格会上涨时做多。当价格会下跌时做空。当您方向正确时获得收益。"
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "杠杆交易"
+            ],
+            "subtitle_parts": [
+              "杠杆会放大您的风险。当您正确时，收益更大。当您错误时，损失和清算更快。"
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "按交易量",
+        "by_change": "按变化",
+        "by_price": "按价格"
+      },
+      "leverage": "杠杆",
+      "up_to": "最多"
+    },
+    "points": {
+      "points": {
+        "try_again": "再试一次"
+      }
+    },
+    "pools": {
+      "deposit": "存款",
+      "pools_title": "池",
+      "withdraw": "提款"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "编辑个人信息",
+        "unwatch_ens": "取消观看 %{ensName}",
+        "unwatch_ens_title": "您确定要取消观看 %{ensName}吗？",
+        "watch": "观看",
+        "watching": "正在关注"
+      },
+      "banner": {
+        "register_name": "创建您的ENS个人资料",
+        "and_create_ens_profile": "搜索可用的.eth名字"
+      },
+      "select_ens_name": "我的ENS名字",
+      "confirm": {
+        "confirm_registration": "确认注册",
+        "confirm_updates": "确认更新",
+        "duration_plural": "%{content} 年",
+        "duration_singular": "1年",
+        "estimated_fees": "预计网络费用",
+        "estimated_total": "预计总额",
+        "estimated_total_eth": "以ETH估计的总额",
+        "extend_by": "延长",
+        "extend_registration": "延长注册",
+        "hold_to_begin": "按住开始",
+        "hold_to_confirm": "按住以确认",
+        "hold_to_extend": "按住以延长",
+        "hold_to_register": "按住以注册",
+        "insufficient_bnb": "BNB不足",
+        "insufficient_eth": "ETH不足",
+        "last_step": "最后一步",
+        "last_step_description": "确认以下内容以注册您的姓名并配置您的配置文件",
+        "new_expiration_date": "新的到期日期",
+        "registration_cost": "注册费用",
+        "registration_details": "注册详情",
+        "registration_duration": "为 ______ 注册姓名",
+        "requesting_register": "请求注册",
+        "reserving_name": "保留您的姓名",
+        "set_ens_name": "设为我的主要ENS名",
+        "set_name_registration": "设为主要姓名",
+        "speed_up": "加速",
+        "suggestion": "现在购买更多年份以节省费用",
+        "transaction_pending": "交易待定",
+        "transaction_pending_description": "当此交易在区块链上确认后，您将自动进入下一步",
+        "wait_one_minute": "等待一分钟",
+        "wait_one_minute_description": "这个等待期确保其他人不能在你之前注册这个名字"
+      },
+      "create": {
+        "add_cover": "添加封面",
+        "back": "􀆉 返回",
+        "bio": "简介",
+        "bio_placeholder": "为你的个人资料添加个人简介",
+        "btc": "比特币",
+        "cancel": "取消",
+        "choose_nft": "选择一个NFT",
+        "content": "内容",
+        "content_placeholder": "添加内容哈希",
+        "discord": "Discord",
+        "doge": "狗狗币",
+        "email": "电子邮件",
+        "invalid_email": "无效的电子邮件",
+        "email_placeholder": "添加您的电子邮件",
+        "invalid_username": "无效的 %{app} 用户名",
+        "eth": "以太坊",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "无效的 %{coin} 地址",
+        "invalid_content_hash": "无效的内容哈希",
+        "keywords": "关键词",
+        "keywords_placeholder": "添加关键词",
+        "label": "创建您的个人资料",
+        "ltc": "莱特币",
+        "name": "名称",
+        "name_placeholder": "添加显示名称",
+        "notice": "通知",
+        "notice_placeholder": "添加通知",
+        "pronouns": "代词",
+        "pronouns_placeholder": "添加代词",
+        "reddit": "Reddit",
+        "remove": "删除",
+        "review": "审阅",
+        "skip": "跳过",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X（推特）",
+        "upload_photo": "上传照片",
+        "uploading": "上传中",
+        "username_placeholder": "用户名",
+        "wallet_placeholder": "添加一个 %{coin} 地址",
+        "website": "网站",
+        "invalid_website": "无效的URL",
+        "website_placeholder": "添加您的网站"
+      },
+      "details": {
+        "add_to_contacts": "添加到联系人",
+        "copy_address": "复制地址",
+        "open_wallet": "打开钱包",
+        "remove_from_contacts": "从联系人中移除",
+        "share": "分享",
+        "view_on_etherscan": "在 Etherscan 上查看"
+      },
+      "edit": {
+        "label": "编辑您的个人资料"
+      },
+      "intro": {
+        "choose_another_name": "选择另一个ENS名称",
+        "create_your": "创建您的",
+        "ens_profile": "ENS个人资料",
+        "find_your_name": "找到您的名字",
+        "my_ens_names": "我的ENS名字",
+        "portable_identity_info": {
+          "description": "在网站间携带您的ENS名称和个人资料。再也不需要注册。",
+          "title": "一个可携带的数字身份"
+        },
+        "search_new_ens": "寻找一个新的名称",
+        "search_new_name": "搜索新的ENS名称",
+        "stored_on_blockchain_info": {
+          "description": "您的个人资料直接存储在以太坊上，并由您拥有。",
+          "title": "存储在以太坊上"
+        },
+        "edit_name": "编辑 %{name}",
+        "use_existing_name": "使用现有的ENS名称",
+        "use_name": "使用 %{name}",
+        "wallet_address_info": {
+          "description": "发送到ENS名称，而不是难以记住的钱包地址。",
+          "title": "更好的钱包地址"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "取消",
+        "alert_confirm": "无论如何进行",
+        "alert_message": "`您将要停止注册过程。\n  您需要重新启动注册，就意味着您需要发送额外的交易。`",
+        "alert_title": "你确定吗？",
+        "finish": "完成",
+        "in_progress": "进行中"
+      },
+      "profile_avatar": {
+        "choose_from_library": "从图书馆选择",
+        "create_profile": "创建配置文件",
+        "edit_profile": "编辑配置文件",
+        "pick_emoji": "选择一个表情",
+        "shuffle_emoji": "调整表情",
+        "remove_photo": "移除照片",
+        "view_profile": "查看个人资料"
+      },
+      "search": {
+        "header": "找到您的名字",
+        "description": "搜索可用ENS名称",
+        "available": "🥳 可用",
+        "taken": "😭 已被占用",
+        "registered_on": "这个名字最后一次被注册在 %{content}",
+        "price": "%{content} / 年",
+        "expiration": "直到 %{content}",
+        "3_char_min": "最少3个字符",
+        "already_registering_name": "您已经正在注册此名称",
+        "estimated_total_cost_1": "预计总成本",
+        "estimated_total_cost_2": "与当前网络费用",
+        "loading_fees": "加载网络费用…",
+        "clear": "􀅉 清除",
+        "continue": "继续 􀆊",
+        "finish": "完成 􀆊",
+        "and_create_ens_profile": "搜索可用的.eth名字",
+        "register_name": "创建您的ENS个人资料"
+      },
+      "search_validation": {
+        "invalid_domain": "这是无效的域名",
+        "tld_not_supported": "不支持此顶级域名",
+        "subdomains_not_supported": "不支持子域名",
+        "invalid_length": "您的名字必须至少有3个字符",
+        "invalid_special_characters": "您的名字不能包含特殊字符"
+      },
+      "records": {
+        "since": "自从"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "配置",
+          "permissions_not_enabled": "启用"
+        },
+        "secondary_button": "现在不",
+        "info_row_1": {
+          "title": "针对您所有的钱包活动",
+          "description": "得知您的钱包或者您关注的钱包里的活动。"
+        },
+        "info_row_2": {
+          "title": "快如闪电",
+          "description": "知道交易在区块链上得到确认的瞬间。"
+        },
+        "info_row_3": {
+          "title": "可定制",
+          "description": "发送、接收、销售、铸造、交换等等。选择你想要的。"
+        },
+        "header": "通知",
+        "subheader": "介绍"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "你喜欢Rainbow吗？🥰",
+        "leave_a_review": "在App Store上留下评论！",
+        "no": "不",
+        "yes": "是"
+      }
+    },
+    "poaps": {
+      "title": "你找到了POAP！",
+      "view_on_poap": "在 POAP上查看 􀮶",
+      "mint_poap": "􀑒 建造 POAP",
+      "minting": "正在建造...",
+      "minted": "已建成的POAP！",
+      "error": "建造错误",
+      "error_messages": {
+        "limit_exceeded": "这个 POAP 已经全部建成！",
+        "event_expired": "这个 POAP 的建造已经过期！",
+        "unknown": "未知错误"
+      }
+    },
+    "rewards": {
+      "total_earnings": "总收入",
+      "you_earned": "你赚到了 ",
+      "pending_earnings": "待收取收益",
+      "next_airdrop": "下一次空投",
+      "last_airdrop": "最后一次空投",
+      "my_stats": "我的统计数据",
+      "swapped": "已交换",
+      "bridged": "已建立桥接",
+      "position": "位置",
+      "leaderboard": "排行榜",
+      "leaderboard_data_refresh_notice": "全天候定期更新。如果您的最近活动尚未反映，请稍后再查看。",
+      "program_paused": "􀊗已暂停",
+      "program_paused_description": "比赛目前已暂停，将很快再次恢复。请稍后返回查看更新。",
+      "program_finished": "􀜪已结束",
+      "program_finished_description": "第一场比赛已经结束。以下展示的是最后的排行榜和额外奖励。",
+      "days_left": "%{days} 天剩余",
+      "data_powered_by": "数据由...提供",
+      "current_value": "当前价值",
+      "rewards_claimed": "已领取的每周奖励",
+      "refreshes_next_week": "下周刷新",
+      "all_rewards_claimed": "本周的所有奖励已被领取",
+      "rainbow_users_claimed": "彩虹用户已领取 %{amount}",
+      "refreshes_in_with_days": "%{days} 天 %{hours} 小时后刷新",
+      "refreshes_in_without_days": "%{hours} 小时后刷新",
+      "percent": "%{percent}% 的奖励",
+      "error_title": "出了些问题",
+      "error_text": "请检查您的网络连接，稍后再试。",
+      "ended_title": "计划已结束",
+      "ended_text": "敬请期待我们为您准备的下一步计划！",
+      "info": {
+        "title": "通过交换和桥接获取OP",
+        "description": "通过在Optimism上进行交换或桥接来获得现金返还。奖励每月分发。"
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "每周空投",
+          "text": "在Optimism上交换或转到Optimism以赚取OP奖励。每周结束时，您所赚取的奖励将会空投至您的钱包。"
+        },
+        "amount_distributed": {
+          "title": "每周分发67,850 OP",
+          "text": "每周最多可以分发67,850 OP的奖励。如果每周奖励用完，则奖励将暂停，并在下周恢复"
+        },
+        "bridge": {
+          "title": "桥接可以赚取0.125%的奖励",
+          "text": "当奖励生效后，将经过验证的代币转换为Optimism将赚取约0.125%的OP回馈。\n\n统计数据会在一天中定期更新。如果你看不到最近的转桥反映在这里，稍后再来查看。"
+        },
+        "swap": {
+          "title": "在Swaps上赚取0.425%",
+          "text": "当奖励生效时，通过Optimism交换经过验证的代币，可以赚取大约0.425%的OP回馈。\n\n统计数据会在一天中不定时更新。如果你看不到最近的交换反映在这里，请稍后再来查看。"
+        },
+        "position": {
+          "title": "排名位置",
+          "text": "通过交换和转桥赚取的OP越多，你在排行榜上的位置就越高。如果你在比赛结束时在前100名，你将获得高达8,000 OP的额外奖励。"
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "全范围",
+        "out_of_range": "超出范围",
+        "in_range": "在范围内"
+      },
+      "lp_allocation": {
+        "other": "其他"
+      },
+      "open_dapp": "打开 􀮶",
+      "deposits": "存款",
+      "borrows": "借款",
+      "stakes": "已质押",
+      "rewards": "奖励",
+      "pools": "池"
+    },
+    "profile": {
+      "title": "活动"
+    },
+    "savings": {
+      "deposit": "存款",
+      "deposit_from_wallet": "从钱包存款",
+      "earned_lifetime_interest": "赚了 %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100年",
+        "10_year": "10年",
+        "20_year": "20年",
+        "50_year": "50年",
+        "5_year": "5年",
+        "est": "估计",
+        "label": "收入",
+        "monthly": "月度",
+        "yearly": "年度"
+      },
+      "get_prefix": "获取",
+      "label": "储蓄",
+      "on_your_dollars_suffix": "在你的美元上",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "用像Dai这样的数字货币存款，可以节省",
+      "with_digital_dollars_line_2": "比以前赚更多",
+      "withdraw": "提款",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "复制电子邮件地址",
+      "email_error": {
+        "description": "您是否想要手动将我们的反馈电子邮件地址复制到您的剪贴板？",
+        "title": "启动电子邮件客户端错误"
+      },
+      "no_thanks": "不，谢谢"
+    },
+    "settings": {
+      "backup": "钱包和备份",
+      "delete_backups": "删除所有%{cloudPlatform}备份",
+      "confirm_delete_backups": "确认并删除备份",
+      "manage_backups": "管理%{cloudPlatformOrEmail}备份",
+      "confirm_delete_backups_description": "您确定要删除您的%{cloudPlatform}钱包备份吗？",
+      "google_account_used": "用于备份的Google账户",
+      "backup_switch_google_account": "切换Google账户",
+      "backup_sign_out": "登出",
+      "backup_sign_in": "登入",
+      "backup_loading": "载入中...",
+      "backup_google_account": "Google账户",
+      "currency": {
+        "title": "货币",
+        "ETH": {
+          "label": "以太坊",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "美元",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "欧元",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "英镑",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "澳大利亚元",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "人民币",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "韩元",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "日元",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "卢布",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "印度卢比",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "土耳其里拉",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "加拿大元",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "新西兰元",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "南非兰特",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "应用图标",
+      "developer": "开发者设置",
+      "done": "完成",
+      "feedback_and_reports": "反馈和错误报告",
+      "follow_us_on_twitter": "在X上关注我们",
+      "hey_friend_message": "👋️ 嘿，朋友！你应该下载Rainbow，这是我最喜欢的以太坊钱包 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "设置",
+      "language": "语言",
+      "learn": "了解以太坊",
+      "network": "网络",
+      "notifications": "通知",
+      "notifications_section": {
+        "my_wallets": "我的钱包",
+        "points": "积分",
+        "watched_wallets": "监控的钱包",
+        "allow_notifications": "允许通知",
+        "sent": "已发送",
+        "received": "已收到",
+        "purchased": "已购买",
+        "sold": "已出售",
+        "minted": "已铸造",
+        "swapped": "已交换",
+        "approvals": "已批准",
+        "other": "合同和其他",
+        "all": "全部",
+        "off": "关闭",
+        "plus_n_more": "+ %{n} 更多",
+        "no_permissions": "看来您的通知权限已被禁用。请在设置中启用它们以从Rainbow接收通知。",
+        "no_watched_wallets": "您没有关注任何钱包。",
+        "no_owned_wallets": "您在Rainbow中没有任何钱包。创建一个钱包或使用您的秘密短语导入一个。",
+        "open_system_settings": "打开设置",
+        "unsupported_network": "此时通知只对以太坊主网事务可用。",
+        "change_network": "更改您的网络",
+        "no_first_time_permissions": "请允许Rainbow发送通知给您。",
+        "first_time_allow_notifications": "允许通知",
+        "error_alert_title": "订阅失败",
+        "error_alert_content": "请稍后重试。",
+        "offline_alert_content": "似乎您没有连接互联网。\n\n请稍后再试。",
+        "no_settings_for_address_title": "此钱包没有设置",
+        "no_settings_for_address_content": "此钱包没有设置。\n请尝试重新启动应用程序或稍后再试。"
+      },
+      "privacy": "隐私",
+      "privacy_section": {
+        "public_showcase": "公开展示",
+        "when_public": "公开时，您的 NFT 展示将在您的 Rainbow 个人资料中可见！",
+        "when_public_prefix": "公开时，您的 NFT 展示将在您的 Rainbow 网页个人资料中可见！您可以在以下网址查看您的个人资料：",
+        "view_profile": "查看您的个人资料",
+        "analytics_toggle": "分析",
+        "analytics_toggle_description": "通过允许使用数据分析来帮助Rainbow改善其产品和服务。收集的数据与您或您的帐户无关。"
+      },
+      "restore": "恢复到原始部署",
+      "review": "评价Rainbow",
+      "share_rainbow": "分享Rainbow",
+      "theme": "主题",
+      "theme_section": {
+        "system": "系统",
+        "dark": "黑暗",
+        "light": "明亮"
+      },
+      "icon_change": {
+        "title": "确认图标更改",
+        "warning": "更改您的图标可能会导致Rainbow重新启动。",
+        "confirm": "确认",
+        "cancel": "取消"
+      },
+      "support": {
+        "title": "支持与反馈",
+        "entry": {
+          "contact_support": "联系支持",
+          "contact_support_description": "针对问题、疑问或紧急情况提供个性化的电子邮件支持",
+          "get_started": "开始",
+          "category_picker_description": "您需要什么帮助？",
+          "share_feedback": "分享反馈",
+          "share_feedback_description": "通过电子邮件告诉我们想法，或只是打个招呼",
+          "faqs_and_guides": "常见问题与指南"
+        },
+        "category": {
+          "getting_started": {
+            "name": "入门",
+            "description": "设置、基础知识、网络"
+          },
+          "backup_recovery": {
+            "name": "备份与恢复",
+            "description": "恢复、创建备份"
+          },
+          "tokens_transactions": {
+            "name": "代币与交易",
+            "description": "缺失的代币、余额"
+          },
+          "bridge_swap": {
+            "name": "桥接与兑换",
+            "description": "跨链、兑换问题"
+          },
+          "rewards": {
+            "name": "奖励",
+            "description": "奖励、空投、上线活动"
+          },
+          "security": {
+            "name": "安全问题",
+            "description": "钱包被入侵、助记词丢失"
+          },
+          "partnership": {
+            "name": "合作咨询",
+            "description": "业务、集成"
+          },
+          "other": {
+            "name": "其他",
+            "description": "其他问题"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "对不起，您已经使用这个电子邮件注册过了",
+      "generic_error": "哎呀，出错了",
+      "sending": "发送中...",
+      "successful": "检查您的电子邮件",
+      "too_many_signup_request": "过多的注册请求，请稍后再试"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "按住以交换",
+        "hold_to_bridge": "按住以桥接",
+        "earning_rewards": "赚取奖励",
+        "save": "保存",
+        "enter_amount": "输入金额",
+        "review": "审阅",
+        "fetching_prices": "获取中",
+        "swapping": "交换中",
+        "select_token": "选择代币",
+        "insufficient_funds": "资金不足",
+        "insufficient": "不足",
+        "quote_error": "报价错误"
+      },
+      "aggregators": {
+        "rainbow": "Rainbow"
+      },
+      "bridging": "桥接中",
+      "swapping": "交换中",
+      "max": "最大",
+      "select": "选择",
+      "token_to_get": "获取的代币",
+      "token_to_swap": "交换的代币",
+      "no_balance": "无余额",
+      "find_a_token_to_buy": "找一个要购买的代币",
+      "search_your_tokens": "搜索你的代币",
+      "error_executing_swap": "执行交换时出错",
+      "sponsorship_unavailable": "此网络上的免费兑换暂时不可用。请使用网络费重试。",
+      "tokens_input": {
+        "tokens": "代币",
+        "sort": "排序",
+        "available": "可用",
+        "token_balance": "代币余额",
+        "networks": "网络",
+        "filter_by_network": "按网络筛选",
+        "switch_networks": "切换网络",
+        "nothing_found_description": "一些代币没有足够的流动性来执行成功的 %{action}。",
+        "nothing_found_description_l2": "一些代币没有足够的第二层流动性来执行成功的 %{action}。",
+        "output_quotes_disabled": "禁用输出报价"
+      },
+      "choose_token": "选择代币",
+      "gas": {
+        "custom": "自定义",
+        "edit_price": "编辑气价",
+        "enter_price": "输入气价",
+        "estimated_fee": "预计费用",
+        "fast": "快速",
+        "network_fee": "网络费用",
+        "normal": "正常",
+        "slow": "慢速",
+        "gas_sponsored": "免费"
+      },
+      "loading": "载入中...",
+      "modal_types": {
+        "bridge": "桥接",
+        "confirm": "确认",
+        "deposit": "存款",
+        "receive": "接收",
+        "swap": "交换",
+        "get_symbol_with": "获取 %{symbol} 用",
+        "withdraw": "提款",
+        "withdraw_symbol": "取款 %{symbol}"
+      },
+      "unknown": "未知",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "你确定吗？",
+          "this_transaction_will_cost_you_more": "这次交易的成本将超过您的换得的价值，你确定要继续吗？"
+        },
+        "edit_price": "编辑气价",
+        "invalid_price": {
+          "message": "你需要输入一个有效的数量",
+          "title": "无效的气价"
+        },
+        "too_high": {
+          "message": "请再次检查您输入的金额-您可能付的比需要的多！",
+          "title": "气价过高！"
+        },
+        "too_low": {
+          "message": "建议设置更高的燃气价格以避免问题。",
+          "title": "低燃气价格-交易可能会卡住！"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "没找到什么",
+      "section_header": {
+        "recent": "最近",
+        "popular": "在 Rainbow 中流行",
+        "favorites": "收藏夹",
+        "bridge": "桥接",
+        "verified": "已验证",
+        "unverified": "未验证",
+        "on_other_networks": "其他网络上"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "添加到联系人",
+        "cancel": "☠️ 取消",
+        "close": "关闭",
+        "speedUp": "🚀 加速",
+        "trySwapAgain": "再次尝试交换",
+        "viewContact": "查看联系人"
+      },
+      "pending_title": "待处理",
+      "dropped_title": "已掉落",
+      "type": {
+        "savings": "储蓄",
+        "cancelled": "交易已取消",
+        "burn": {
+          "pending": "正在销毁",
+          "confirmed": "已销毁",
+          "failed": "销毁失败"
+        },
+        "cancel": {
+          "pending": "正在取消",
+          "confirmed": "已取消",
+          "failed": "取消失败"
+        },
+        "speed_up": {
+          "pending": "加快中",
+          "confirmed": "已加快",
+          "failed": "加快失败"
+        },
+        "send": {
+          "pending": "发送中",
+          "confirmed": "已发送",
+          "failed": "发送失败"
+        },
+        "receive": {
+          "pending": "接收中",
+          "confirmed": "已收到",
+          "failed": "接收失败"
+        },
+        "withdraw": {
+          "pending": "正在提现",
+          "confirmed": "已提现",
+          "failed": "提现失败"
+        },
+        "deposit": {
+          "pending": "正在存款",
+          "confirmed": "已存款",
+          "failed": "存款失败"
+        },
+        "mint": {
+          "pending": "正在铸币",
+          "confirmed": "已铸造",
+          "failed": "铸币失败"
+        },
+        "approve": {
+          "pending": "正在授权",
+          "confirmed": "已批准",
+          "failed": "授权失败"
+        },
+        "contract_interaction": {
+          "pending": "交互待定",
+          "confirmed": "已交互",
+          "failed": "交互失败"
+        },
+        "launch": {
+          "pending": "正在启动",
+          "confirmed": "已启动",
+          "failed": "启动失败"
+        },
+        "swap": {
+          "pending": "交换中",
+          "confirmed": "已交换",
+          "failed": "交换失败"
+        },
+        "borrow": {
+          "pending": "借款中",
+          "confirmed": "已借款",
+          "failed": "借款失败"
+        },
+        "claim": {
+          "pending": "认领中",
+          "confirmed": "已认领",
+          "failed": "认领失败"
+        },
+        "deployment": {
+          "pending": "部署中",
+          "confirmed": "已部署",
+          "failed": "部署失败"
+        },
+        "repay": {
+          "pending": "偿还中",
+          "confirmed": "已偿还",
+          "failed": "偿还失败"
+        },
+        "stake": {
+          "pending": "质押中",
+          "confirmed": "已质押",
+          "failed": "质押失败"
+        },
+        "unstake": {
+          "pending": "撤销质押中",
+          "confirmed": "已撤销质押",
+          "failed": "撤销质押失败"
+        },
+        "purchase": {
+          "pending": "购买中",
+          "confirmed": "已购买",
+          "failed": "购买失败"
+        },
+        "revoke": {
+          "pending": "撤销中",
+          "confirmed": "已撤销",
+          "failed": "撤销失败"
+        },
+        "delegate": {
+          "pending": "委托中",
+          "confirmed": "已批准",
+          "failed": "委托失败"
+        },
+        "revoke_delegation": {
+          "pending": "撤销中",
+          "confirmed": "已撤销",
+          "failed": "撤销失败"
+        },
+        "sale": {
+          "pending": "出售",
+          "confirmed": "已出售",
+          "failed": "销售失败"
+        },
+        "bridge": {
+          "pending": "桥接中",
+          "confirmed": "已建立桥接",
+          "failed": "桥接失败"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "已空投",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "包装中",
+          "confirmed": "已包装",
+          "failed": "包装失败"
+        },
+        "unwrap": {
+          "pending": "解包中",
+          "confirmed": "已解包",
+          "failed": "取消包装失败"
+        },
+        "bid": {
+          "pending": "出价中",
+          "confirmed": "出价",
+          "failed": "出价失败"
+        }
+      },
+      "approvals": {
+        "no_allowance": "无额度权限",
+        "unlimited": "无限"
+      },
+      "no_value": "无价值",
+      "savings": "储蓄",
+      "signed": "已签署",
+      "contract_interaction": "合同互动",
+      "delegate_description": "钱包委托",
+      "revoke_delegation_description": "钱包委托",
+      "deposited_with_token": "存款 %{name}",
+      "withdrew_with_token": "取款 %{name}"
+    },
+    "transaction_details": {
+      "from": "来自",
+      "to": "至",
+      "value": "价值",
+      "hash": "交易哈希",
+      "you": "你",
+      "network_fee": "网络费用",
+      "hash_copied": "􀁣 已复制交易哈希",
+      "address_copied": "􀁣 已复制地址",
+      "smart_account": "智能账户",
+      "try_again": "􀅉 重试",
+      "context_menu": {
+        "copy_address": "复制地址",
+        "send": "发送",
+        "add_contact": "添加到联系人",
+        "edit_contact": "编辑联系人"
+      },
+      "actions_menu": {
+        "speed_up": "加速",
+        "cancel": "取消",
+        "remove": "删除"
+      }
+    },
+    "time": {
+      "today_caps": "今天",
+      "today": "今天",
+      "yesterday_caps": "昨天",
+      "yesterday": "昨天",
+      "this_month_caps": "本月",
+      "days": {
+        "long": {
+          "plural": "天",
+          "singular": "天"
+        },
+        "micro": "天",
+        "short": {
+          "plural": "天",
+          "singular": "天"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "小时",
+          "singular": "小时"
+        },
+        "micro": "小时",
+        "short": {
+          "plural": "小时",
+          "singular": "小时"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "毫秒",
+          "singular": "毫秒"
+        },
+        "micro": "毫秒",
+        "short": {
+          "plural": "毫秒",
+          "singular": "毫秒"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "分钟",
+          "singular": "分钟"
+        },
+        "micro": "m",
+        "short": {
+          "plural": "分钟",
+          "singular": "分钟"
+        }
+      },
+      "now": "现在",
+      "seconds": {
+        "long": {
+          "plural": "秒",
+          "singular": "秒"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "秒",
+          "singular": "秒"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "已复制\"%{copiedText}\"",
+      "invalid_paste": "您不能在此处粘贴"
+    },
+    "tokens_tab": {
+      "unknown_token": "未知代币"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "配对您的Nano X",
+      "connect_your_ledger": "通过蓝牙将您的Ledger Nano X与Rainbow连接。如果这是您第一次使用，Rainbow将要求使用蓝牙访问权限。",
+      "learn_more_about_ledger": "了解更多关于Ledger的信息",
+      "pair_a_new_ledger": "配对新的Ledger",
+      "looking_for_devices": "正在查找设备",
+      "confirm_on_device": "在设备上确认",
+      "transaction_rejected": "交易被拒绝",
+      "please_try_again": "如果您想继续，请重新尝试",
+      "connected_and_ready": "您的分类帐已连接，请在您的设备上审查并确认交易。",
+      "make_sure_bluetooth_enabled": "确保您已启用蓝牙且已解锁您的Ledger Nano X。",
+      "device_connected": "设备已连接",
+      "almost_done": "马上就完成了。在你结束之前，你需要在你的Ledger设备上启用盲签。",
+      "enable_blind_signing": "启用盲签",
+      "blind_signing_enabled": "盲签已启用",
+      "blind_signing_description": "盲签允许您的设备批准签署智能合约交易。",
+      "learn_more": "了解详情",
+      "finish_importing": "完成导入",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "在Ledger上，打开ETH应用程序",
+          "description": "连接并解锁您的设备，然后打开以太坊（ETH）应用程序。"
+        },
+        "step_2": {
+          "title": "导航至设置",
+          "description": "按右侧按钮导航至设置。然后按下两个按钮，确认你的Ledger设备显示盲签。"
+        },
+        "step_3": {
+          "title": "启用盲签",
+          "description": "按下两个按钮以启用交易的盲签。如果设备显示已启用，即表示一切準备就绪。"
+        }
+      },
+      "unlock_ledger": "解锁Ledger",
+      "open_eth_app": "打开ETH应用",
+      "open_eth_app_description": "进行交易时，你的Ledger需要开启以太坊应用。",
+      "enter_passcode": "输入密码解锁你的Ledger。解锁后，同时按下两个按钮打开以太坊应用。",
+      "errors": {
+        "off_or_locked": "确保你的设备已解锁",
+        "no_eth_app": "在你的设备上打开Eth应用",
+        "unknown": "未知错误，关闭并重新打开此表"
+      },
+      "pairing_error_alert": {
+        "title": "连接错误",
+        "body": "请再试一次，如果问题继续出现，请关闭应用并重试"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "添加另一个钱包",
+        "cancel": "取消",
+        "copy_contract_address": "复制合约地址",
+        "delete": "删除钱包",
+        "delete_confirm": "您确定要删除这个钱包吗？",
+        "edit": "编辑钱包",
+        "hide": "隐藏",
+        "create_wallet_group": "创建钱包组",
+        "create_wallet_group_placeholder": "钱包组 %{numWalletGroups}",
+        "import_wallet": "添加钱包",
+        "input": "交易输入",
+        "notifications": {
+          "action_title": "通知设置",
+          "alert_title": "此钱包没有设置",
+          "alert_message": "此钱包没有设置。\n请尝试重新启动应用程序或稍后再试。"
+        },
+        "pair_hardware_wallet": "配对Ledger Nano X",
+        "paste": "粘贴",
+        "pin": "固定",
+        "reject": "拒绝",
+        "remove": "移除钱包",
+        "remove_confirm": "您确定要移除这个钱包吗？",
+        "send": "发送",
+        "to": "至",
+        "unhide": "取消隐藏",
+        "unpin": "取消置顶",
+        "value": "价值",
+        "view_on": "在 %{blockExplorerName}查看"
+      },
+      "add_cash": {
+        "card_notice": "适用于大多数借记卡",
+        "interstitial": {
+          "other_amount": "其他金额"
+        },
+        "need_help_button_email_subject": "支持",
+        "need_help_button_label": "获取支持",
+        "on_the_way_line_1": "您的 %{currencySymbol} 已在路上",
+        "on_the_way_line_2": "将短期内到达",
+        "purchase_failed_order_id": "订单 ID: %{orderId}",
+        "purchase_failed_subtitle": "您未被收取费用。",
+        "purchase_failed_support_subject": "购买失败",
+        "purchase_failed_support_subject_with_order_id": "购买失败 - 订单 %{orderId}",
+        "purchase_failed_title": "对不起，您的购买失败了。",
+        "purchasing_dai_requires_eth_message": "在您购买DAI之前，您的钱包中必须有一些ETH！",
+        "purchasing_dai_requires_eth_title": "您没有任何ETH！",
+        "running_checks": "正在检查...",
+        "success_message": "终于到了 🥳",
+        "watching_mode_confirm_message": "您所打开的钱包是只读的，因此您无法控制其中的内容。您确定要向 %{truncatedAddress}添加金额吗？",
+        "watching_mode_confirm_title": "您处于“观察模式”"
+      },
+      "add_cash_v2": {
+        "sheet_title": "选择一种支付方式购买加密货币",
+        "fees_title": "费用",
+        "instant_title": "即时",
+        "method_title": "方法",
+        "methods_title": "方法",
+        "network_title": "网络",
+        "networks_title": "网络",
+        "generic_error": {
+          "title": "出了些问题",
+          "message": "我们的团队已经收到通知，将尽快进行查看。",
+          "button": "确定"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "很抱歉，您的身份验证失败",
+          "message": "为了您的安全，您必须在使用Ratio购买加密货币之前进行身份验证。"
+        },
+        "support_emails": {
+          "help": "我需要帮助购买加密货币 %{provider}",
+          "account_recovery": "加密货币购买的账户恢复"
+        },
+        "sheet_empty_state": {
+          "title": "找不到您喜欢的提供商吗？",
+          "description": "请稍后再来查看更多选项"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "购买成功！",
+            "text": "我们还没有完全支持这个资产，但我们正在努力中！您应该很快就能在您的钱包里看到它。"
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "完成导入",
+        "looks_like_imported_public_address": "\n看起来你只用公共地址导入了这个钱包。如果想要控制里面的内容，你需要首先导入私钥或秘密短语。",
+        "nevermind": "没关系",
+        "this_wallet_in_watching_mode": "这个钱包目前处于\"监视\"模式!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "看起来你的钱包中没有这个资产...",
+        "invalid_ethereum_url": "无效的以太坊url",
+        "ooops": "哎呀!",
+        "this_action_not_supported": "这个操作目前不被支持 :("
+      },
+      "assets": {
+        "no_price": "小额余额"
+      },
+      "authenticate": {
+        "please": "请进行身份验证"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} 钱包",
+        "wallet_count_gt_one": "%{numAccounts} 个钱包",
+        "and_more_wallets": "还有 %{moreWalletCount} 个更多的钱包",
+        "create_new_wallet": "创建新钱包",
+        "create_new_wallet_description": "使用此秘密短语创建一个新钱包",
+        "backed_up": "已备份",
+        "backed_up_manually": "已手动备份",
+        "imported": "已导入",
+        "cloud_backup_title": "云备份",
+        "not_backed_up": "未备份",
+        "not_backed_up_to_cloud_message": "此 %{backupType} 没有在您的上次备份中。立即备份到 %{cloudPlatform} ，这样当您丢失设备或获得新设备时就可以恢复它。",
+        "not_backed_up_message": "此 %{backupType} 尚未备份。现在备份，以便在您丢失设备或获得新设备时进行恢复。",
+        "backed_up_message": "您选择自己保存此 %{backupType} 。请确保将其存放在安全的地方。",
+        "backed_up_to_cloud_message": "您的所有钱包已备份到 %{cloudPlatform} 。如果您丢失设备或获得新设备，您将能够恢复下面显示的钱包。",
+        "cloud_backup_out_of_date_description": "您的某些钱包没有在您的上次备份中。立即备份到 %{cloudPlatform} ，这样当您丢失设备或获得新设备时就可以恢复它们。",
+        "cloud_backup_description": "将您的钱包安全备份到 %{cloudPlatform} ，这样当您丢失设备或获得新设备时可以恢复它们。",
+        "cloud_backup_link": "了解更多…",
+        "view_secret_phrase": "查看秘密短语",
+        "view_private_key": "查看私钥",
+        "copy_wallet_address": "复制地址",
+        "edit_smart_wallet": "编辑智能钱包"
+      },
+      "delegations": {
+        "active": "已激活",
+        "not_active": "未激活",
+        "smart_wallet": "智能钱包",
+        "smart_wallet_description": "智能钱包可带来更快、更便宜且更可靠的钱包体验。",
+        "activated_networks": "已激活的网络",
+        "other_smart_accounts": "其他智能账户",
+        "delegated_to": "委托给 %{name}",
+        "delegated_to_another_wallet": "委托给另一个钱包",
+        "enable_smart_wallet": "启用智能钱包",
+        "disable_smart_wallet": "禁用智能钱包",
+        "enabled_description": "你将错过更快的交易和更低的网络成本",
+        "disabled_description": "更新将在你的下一次兑换时生效",
+        "will_delegate_callout": "包含智能钱包激活",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "禁用智能钱包",
+          "disable_smart_wallet_subtitle": "这将撤销所有活跃的委托并禁用智能钱包功能。",
+          "disable_smart_wallet_button": "长按禁用",
+          "disable_single_network_title": "在 %{network} 上禁用",
+          "disable_single_network_subtitle": "这将移除此网络的智能钱包委托。",
+          "disable_single_network_button": "长按禁用",
+          "disable_third_party_title": "禁用账户",
+          "disable_third_party_subtitle": "你的钱包已委托给另一个智能钱包。禁用后即可使用 Rainbow。",
+          "disable_third_party_button": "长按禁用",
+          "alert_vulnerability_title": "智能钱包安全",
+          "alert_vulnerability_subtitle": "在你的智能钱包合约中检测到一个漏洞。作为预防措施，请撤销它以保护你的资产。",
+          "alert_vulnerability_button": "长按撤销",
+          "alert_bug_title": "智能钱包问题",
+          "alert_bug_subtitle": "在你的智能钱包合约中检测到一个问题。撤销它以改善你的钱包体验。",
+          "alert_bug_button": "长按撤销",
+          "alert_unrecognized_title": "高风险委托",
+          "alert_unrecognized_subtitle": "检测到一个未识别且高风险的委托合约。撤销它以保障你的钱包安全。",
+          "alert_unrecognized_button": "长按撤销",
+          "alert_unspecified_title": "委托问题",
+          "alert_unspecified_subtitle": "你的钱包当前委托给了一个高风险的智能合约。撤销它以保障你的钱包安全。",
+          "alert_unspecified_button": "长按撤销",
+          "revoking": "撤销中...",
+          "done": "完成",
+          "next": "下一步",
+          "try_again": "再试一次",
+          "gas_fee": "用于在 %{chainName} 上撤销"
+        }
+      },
+      "balance_title": "余额",
+      "buy": "购买",
+      "change_wallet": {
+        "loading_balance": "正在加载余额...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "正在关注",
+        "ledger": "分类账",
+        "delegated": "已委托",
+        "alt_delegation": "替代委托",
+        "not_delegated": "未委托",
+        "disabled": "已禁用",
+        "wallets": "钱包",
+        "all_wallets": "所有钱包",
+        "total_balance": "总余额",
+        "edit_hint_tooltip": {
+          "title": "自定义您的钱包",
+          "subtitle": {
+            "prefix": "点击",
+            "action": "编辑",
+            "suffix": "按钮以设置"
+          }
+        },
+        "address_menu": {
+          "edit": "编辑钱包",
+          "copy": "复制地址",
+          "settings": "钱包设置",
+          "notifications": "通知设置",
+          "remove": "移除钱包"
+        }
+      },
+      "connected_apps": "已连接的应用程序",
+      "copy": "复制",
+      "copy_address": "复制地址",
+      "diagnostics": {
+        "authenticate_with_pin": "用PIN进行身份验证",
+        "restore": {
+          "address": "地址",
+          "created_at": "创建于",
+          "heads_up_title": "注意！",
+          "key": "键",
+          "label": "标签",
+          "restore": "恢复",
+          "secret": "秘密",
+          "this_action_will_completely_replace": "此操作将完全替换此钱包。确定吗？",
+          "type": "类型",
+          "yes_i_understand": "是的，我明白"
+        },
+        "secret": {
+          "copy_secret": "复制密钥",
+          "okay_i_understand": "好的，我明白",
+          "reminder_title": "提醒",
+          "these_words_are_for_your_eyes_only": "这些文字只供您阅读。您的密语可以访问整个钱包。请小心使用。 \n\n"
+        },
+        "uuid": "您的UUID",
+        "uuid_copied": "􀁣 已复制UUID",
+        "uuid_description": "此标识符允许我们找到您的应用错误和崩溃报告。",
+        "loading": "载入中...",
+        "app_state_diagnostics_title": "应用状态",
+        "app_state_diagnostics_description": "允许您对应用程序状态进行快照，以便与我们的支持团队共享。",
+        "wallet_diagnostics_title": "钱包",
+        "sheet_title": "诊断",
+        "pin_auth_title": "PIN验证",
+        "you_need_to_authenticate_with_your_pin": "您需要使用PIN进行验证才能查看您的钱包秘密",
+        "share_application_state": "分享应用状态信息",
+        "wallet_details_title": "钱包详细信息",
+        "wallet_details_description": "以下是添加到Rainbow的所有钱包的详细信息。"
+      },
+      "error_displaying_address": "显示地址错误",
+      "feedback": {
+        "cancel": "不，谢谢",
+        "choice": "您是否想要手动将我们的反馈电子邮件地址复制到您的剪贴板？",
+        "copy_email_address": "复制电子邮件地址",
+        "email_subject": "📱 Rainbow Beta 反馈",
+        "error": "启动电子邮件客户端错误",
+        "send": "发送反馈"
+      },
+      "import_failed_invalid_private_key": "由于私钥无效，导入失败。请再试一次。",
+      "intro": {
+        "create_wallet": "创建钱包",
+        "instructions": "请不要在钱包中存放超过您愿意失去的金额。",
+        "warning": "这是 alpha 版软件。",
+        "welcome": "欢迎来到 Rainbow"
+      },
+      "invalid_address_title": "无效地址",
+      "invalid_address_message": "请仔细检查大小写，然后重试。",
+      "invalid_ens_name": "这不是有效的 ENS 名称",
+      "invalid_unstoppable_name": "这不是有效的 Unstoppable 名称",
+      "label": "钱包",
+      "loading": {
+        "error": "加载钱包时出现错误。请关闭应用程序并重试。",
+        "message": "加载中"
+      },
+      "message_signing": {
+        "failed_signing": "消息签名失败",
+        "message": "消息",
+        "request": "消息签名请求",
+        "sign": "签名消息"
+      },
+      "my_account_address": "我的账户地址:",
+      "network_title": "网络",
+      "new": {
+        "choose_wallet_group": {
+          "title": "选择钱包组",
+          "description": "选择您希望在其中创建新钱包的钱包组，或创建一个新的。"
+        },
+        "new_wallet_group": {
+          "title": "新钱包组",
+          "description": "创建新钱包组"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "如果您以前备份到 %{cloudPlatform}，请点击这里进行恢复。",
+              "description_with_latest_backup_date": "最新备份 %{fromNow} 于 %{time}",
+              "title": "从 %{platform}中恢复",
+              "no_backups": "未找到备份",
+              "no_google_backups": "我们在Google云盘上找不到任何备份。请确保您使用的是正确的帐户进行登录的。"
+            },
+            "create_new": {
+              "description": "在您的种子短语中创建一个新的钱包",
+              "title": "创建一个新钱包"
+            },
+            "hardware_wallet": {
+              "description": "从您的蓝牙硬件钱包中添加账户",
+              "title": "连接您的硬件钱包"
+            },
+            "seed": {
+              "description": "使用 Rainbow、MetaMask 或其他钱包的秘密短语",
+              "title": "导入秘密短语或私钥"
+            },
+            "watch": {
+              "description": "观察 ENS 名称或公共地址",
+              "title": "观察钱包"
+            }
+          },
+          "first_wallet": {
+            "description": "导入您自己的钱包或观察别人的钱包",
+            "title": "添加您的第一个钱包"
+          },
+          "additional_wallet": {
+            "description": "创建一个新钱包或添加一个已存在的钱包",
+            "title": "添加另一个钱包"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "粘贴",
+          "continue": "继续",
+          "import": {
+            "title": "恢复一个钱包",
+            "description": "从Rainbow或其他加密钱包恢复，使用恢复短语或私钥",
+            "placeholder": "输入恢复短语或私钥",
+            "button": "导入"
+          },
+          "watch": {
+            "title": "查看一个地址",
+            "placeholder": "输入一个以太坊地址或ENS名称",
+            "button": "观看"
+          },
+          "watch_or_import": {
+            "title": "添加一个钱包",
+            "placeholder": "输入秘密短语、私钥、以太坊地址或ENS名称"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "看起来您已经导入了这个钱包！",
+          "oops": "糟糕！"
+        },
+        "already_have_wallet": "我已经有一个了",
+        "create_wallet": "创建钱包",
+        "enter_seeds_placeholder": "秘密短语、私钥、以太坊地址或ENS名称",
+        "get_new_wallet": "获取一个新钱包",
+        "import_wallet": "导入钱包",
+        "name_wallet": "命名您的钱包",
+        "terms": "继续进行，即表示您同意Rainbow的 ",
+        "terms_link": "使用条款"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "选择您的PIN码",
+        "confirm_your_pin": "确认您的PIN码",
+        "still_blocked": "仍然被阻止",
+        "too_many_tries": "尝试次数过多！",
+        "type_your_pin": "输入你的PIN码",
+        "you_need_to_wait_minutes_plural": "你需要等待 %{minutesCount} 分钟后再试",
+        "you_still_need_to_wait": "您还需要等待~ %{timeAmount} %{unitName} 在试一次前"
+      },
+      "push_notifications": {
+        "please_enable_body": "看起来你正在使用WalletConnect。请启用推送通知，以便收到WalletConnect的交易请求通知。",
+        "please_enable_title": "Rainbow希望向您发送推送通知"
+      },
+      "qr": {
+        "camera_access_needed": "需要访问摄像头以进行扫描！",
+        "enable_camera_access": "启用摄像头访问",
+        "error_mounting_camera": "安装摄像头时出错",
+        "find_a_code": "查找要扫描的代码",
+        "qr_1_app_connected": "1个已连接的应用",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} 个已连接的应用",
+        "scan_to_connect": "扫描以连接",
+        "scan_to_pay_or_connect": "扫描以支付或连接",
+        "simulator_mode": "模拟器模式",
+        "sorry_could_not_be_recognized": "对不起，无法识别该二维码。",
+        "unrecognized_qr_code_title": "无法识别的二维码"
+      },
+      "settings": {
+        "copy_address": "复制地址",
+        "copy_address_capitalized": "复制地址",
+        "copy_seed_phrase": "复制秘密短语",
+        "hide_seed_phrase": "隐藏秘密短语",
+        "show_seed_phrase": "显示秘密短语"
+      },
+      "something_went_wrong_importing": "导入时出了点问题。请再试一次！",
+      "sorry_cannot_add_ens": "对不起，我们现在无法添加这个ENS名称。请稍后再试！",
+      "sorry_cannot_add_unstoppable": "对不起，我们现在无法添加这个Unstoppable名称。请稍后再试！",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "获取交易数据时出现问题。请再试一次...",
+        "unable_to_speed_up": "无法加速交易"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "身份验证失败",
+          "cancelled_transaction": "发送被取消的交易到WalletConnect失败",
+          "connection_expired": "连接已过期",
+          "failed_sign_message": "消息签名失败",
+          "failed_transaction": "发送交易失败",
+          "failed_transaction_status": "无法发送失败的交易状态信息",
+          "invalid_transaction": "无效的交易",
+          "please_go_back_and_reconnect": "请返回到dapp并重新连接您的钱包",
+          "transaction_status": "无法发送交易状态"
+        },
+        "speed_up": {
+          "speed_up_title": "加速交易",
+          "cancel_tx_title": "取消交易",
+          "speed_up_text": "这将试图取消您的待处理交易。它需要广播另一笔交易！",
+          "cancel_tx_text": "这将通过替换来加速您的待处理交易。您的原始交易仍有可能首先得到确认！"
+        },
+        "checkboxes": {
+          "clear_profile_information": "清除个人资料信息",
+          "point_name_to_recipient": "将此名称指向接收者的钱包地址",
+          "transfer_control": "将控制权转交给接收者",
+          "has_a_wallet_that_supports": "我发送到的地址支持 %{networkName}",
+          "im_not_sending_to_an_exchange": "我没有向交易所发送"
+        },
+        "errors": {
+          "unpredictable_gas": "哦不！我们无法估计燃气限制。请再试一次。",
+          "insufficient_funds": "哦不！燃气价格改变，您的资金不再足够进行此交易。请尝试使用较低的金额再试一次。",
+          "generic": "哦不！提交交易时出现问题。请再试一次。"
+        },
+        "complete_check": "完成检查",
+        "ens_configuration_options": "ENS配置选项",
+        "confirm": "确认交易",
+        "max": "最大",
+        "placeholder_title": "占位符",
+        "request": "交易请求",
+        "send": "发送交易",
+        "sending_title": "发送中",
+        "you_own_this_wallet": "您拥有这个钱包",
+        "first_time_send": "首次发送",
+        "previous_send": "%{number} 之前的发送",
+        "previous_sends": "%{number} 之前的发送"
+      },
+      "wallet_connect": {
+        "error": "初始化WalletConnect出错",
+        "failed_to_disconnect": "断开所有WalletConnect会话失败",
+        "failed_to_send_request_status": "无法发送请求状态到WalletConnect。",
+        "missing_fcm": "无法初始化WalletConnect：缺少推送通知令牌。请再试一次。",
+        "walletconnect_session_has_expired_while_trying_to_send": "尝试发送请求状态时WalletConnect会话已过期。请重新连接。"
+      },
+      "wallet_title": "钱包"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "复制电子邮件地址",
+        "no_thanks": "不，谢谢",
+        "message": "您想要手动将我们的支持邮箱地址复制到剪贴板吗？",
+        "title": "启动电子邮件客户端错误",
+        "subject": "彩虹支持"
+      },
+      "wallet_alert": {
+        "message_support": "消息支持",
+        "close": "关闭",
+        "learn_more": "了解详情",
+        "message": "如需帮助，请联系支持！ \n我们会尽快回复您！",
+        "title": "发生错误"
+      }
+    },
+    "walletconnect": {
+      "connecting": "正在连接",
+      "loading": "加载中",
+      "wants_to_connect": "愿意连接到您的钱包",
+      "wants_to_connect_to_network": "想要连接到 %{network} 网络",
+      "available_networks": "可用网络",
+      "change_network": "更改网络",
+      "connected_apps": "已连接的应用",
+      "no_connected_apps": "尚未连接任何应用 😢",
+      "disconnect": "断开连接",
+      "go_back_to_your_browser": "返回到您的浏览器",
+      "paste_uri": {
+        "button": "粘贴会话URI",
+        "message": "将 WalletConnect URI 粘贴在下方",
+        "title": "新的 WalletConnect 会话"
+      },
+      "none": "无",
+      "switch_network": "切换网络",
+      "switch_wallet": "切换钱包",
+      "titles": {
+        "connect": "您已连接！",
+        "reject": "连接已取消",
+        "sign": "信息已签名！",
+        "sign_canceled": "交易已取消！",
+        "transaction_canceled": "交易已取消！",
+        "transaction_sent": "交易已发送！"
+      },
+      "unknown_application": "未知应用",
+      "connection_failed": "连接失败",
+      "failed_to_connect_to": "无法连接到 %{appName}",
+      "go_back": "返回",
+      "requesting_network": "请求 %{num} 网络",
+      "requesting_networks": "请求 %{num} 网络",
+      "unknown_dapp": "未知Dapp",
+      "unknown_url": "未知URL",
+      "approval_sheet_network": "网络",
+      "approval_sheet_networks": "%{length} 网络",
+      "auth": {
+        "signin_title": "登陆",
+        "signin_prompt": "你想要用你的钱包登陆 %{name} 吗？",
+        "signin_with": "用...登陆",
+        "signin_button": "继续",
+        "signin_notice": "继续后，您将签署一条免费信息，证明你拥有这个钱包",
+        "error_alert_title": "身份验证失败",
+        "error_alert_description": "出现了问题。请重试，或联系我们的支持团队。"
+      },
+      "menu_options": {
+        "disconnect": "断开连接",
+        "connect": "连接",
+        "switch_wallet": "切换钱包",
+        "switch_network": "切换网络",
+        "available_networks": "可用网络"
+      },
+      "errors": {
+        "go_back": "返回",
+        "generic_title": "连接失败",
+        "generic_error": "出现了问题。请重试，或联系我们的支持团队。",
+        "pairing_timeout": "此会话因未能建立连接而超时。这通常是由于网络错误。请再试一次。",
+        "pairing_unsupported_methods": "dapp请求的钱包RPC方法不受Rainbow支持。",
+        "pairing_unsupported_networks": "该dapp请求的网络不受Rainbow支持。",
+        "read_only_wallet_on_signing_method": "看起来您正在使用只读钱包，该请求不允许使用只读钱包。",
+        "namespaces_invalid": "DApp请求的命名空间有问题。请再试一次或联系Rainbow和/或DApp支持团队。",
+        "request_invalid": "请求中包含无效的参数。请再试一次或联系Rainbow和/或dapp支持团队。",
+        "eth_sign": "由于安全考虑，Rainbow不支持旧版eth_sign。  \n 如果你有任何问题，请联系Rainbow和/或dapp支持团队。",
+        "request_unsupported_network": "该请求中指定的网络不受Rainbow支持。",
+        "request_unsupported_methods": "请求中指定的RPC方法不受Rainbow支持。",
+        "no_accounts_found": "在批准的命名空间中未找到账户。"
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "此应用可能是恶意的",
+          "description": "从此应用程序签署消息或交易可能会导致资产丢失"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "消息请求",
+          "transaction_request": "交易请求"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "%{symbol}不够",
+            "likely_to_fail": "可能失败",
+            "simulation_unavailable": "模拟不可用",
+            "simulation_result": "模拟结果",
+            "simulating": "正在模拟",
+            "proceed_carefully": "请谨慎操作",
+            "suspicious_transaction": "可疑交易"
+          },
+          "messages": {
+            "no_changes": "未检测到任何更改",
+            "need_more_native": "你需要更多的 %{symbol} 在 %{network} 上支付这笔交易。获得下面的 %{symbol} 继续进行这个请求。",
+            "unavailable_personal_sign": "尚不支持个人签名的模拟",
+            "unavailable_zora_network": "尚不支持Zora的模拟",
+            "failed_to_simulate": "模拟失败，您的交易可能会失败。这可能与您正在使用的应用有关。",
+            "tx_api_error": "我们无法确定您的交易是否会成功或失败。请谨慎进行。",
+            "warning": "没有检测到已知的恶意行为，但此交易具有可能对您的钱包构成风险的特点。",
+            "malicious": "签署此交易可能会导致您失去钱包中的所有内容。"
+          },
+          "event_row": {
+            "unlimited": "无限",
+            "types": {
+              "send": "发送",
+              "receive": "接收",
+              "approve": "批准",
+              "revoke": "撤销"
+            }
+          }
+        },
+        "details_card": {
+          "title": "详细信息",
+          "types": {
+            "chain": "网络",
+            "contract": "合约",
+            "contract_created": "合约已创建",
+            "to": "至",
+            "function": "功能",
+            "source_code": "源代码",
+            "nonce": "Nonce"
+          },
+          "unknown": "未知"
+        },
+        "message_card": {
+          "title": "消息",
+          "copy": "复制"
+        },
+        "profile_section": {
+          "signing_with": "签名使用",
+          "free_to_sign": "可自由签名",
+          "no_native_balance": "没有 %{symbol}",
+          "on_network": "在 %{network}上"
+        },
+        "buttons": {
+          "cancel": "取消",
+          "confirm": "􀎽 发送交易",
+          "confirming": "确认中",
+          "get_native_token": "获取 %{symbol}",
+          "buy_native_token": "购买 %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "一分钟前",
+          "minutes_ago": "分钟前",
+          "hour_ago": "一小时前",
+          "hours_ago": "小时前",
+          "today": "今天",
+          "day_ago": "day ago",
+          "days_ago": "days ago",
+          "week_ago": "week ago",
+          "weeks_ago": "weeks ago",
+          "month_ago": "month ago",
+          "months_ago": "months ago"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "连接已断开，请检查您的互联网连接",
+      "user_is_online": "已连接！您已恢复在线"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "搜索或输入网站"
+      },
+      "control_panel": {
+        "connected": "已连接",
+        "not_connected": "未连接",
+        "switch_wallet": "切换钱包",
+        "switch_network": "切换网络",
+        "disconnect": "断开连接",
+        "favorite": "收藏",
+        "undo_favorite": "撤消",
+        "connect": "连接",
+        "swap": "交换",
+        "bridge": "桥接",
+        "more": "更多"
+      },
+      "error": {
+        "title": "出了些问题",
+        "default_msg": "加载页面时出错。请重试。"
+      },
+      "no_wc_needed": {
+        "title": "哎呀!",
+        "description": "您似乎正在通过WalletConnect连接到这个dapp。使用Rainbow的应用内浏览器不再需要这样做。返回并选择\"MetaMask\"，一切都会正常工作。",
+        "cta": "我知道了"
+      },
+      "provider_error": {
+        "unsupported_chain": "不支持的链",
+        "no_active_session": "在尝试切换链之前，您需要先连接到dapp。"
+      },
+      "homepage": {
+        "trending": "趋势",
+        "recents": "最近",
+        "favorites": "收藏夹"
+      },
+      "search": {
+        "find_apps_and_more": "查找应用程序等",
+        "more_results": "更多结果",
+        "search": "搜索"
+      },
+      "menus": {
+        "favorite": "收藏",
+        "home": "主页",
+        "undo_favorite": "撤消收藏",
+        "remove": "删除",
+        "forward": "前进",
+        "back": "返回",
+        "share": "分享",
+        "close_all_tabs": "关闭全部%{numberOfClosableTabs}个标签页",
+        "close_both_tabs": "关闭两个标签页",
+        "close_this_tab": "关闭此标签页",
+        "close_tab": "关闭标签页",
+        "new_tab": "新标签页"
+      }
+    },
+    "trending_tokens": {
+      "all": "全部",
+      "no_results": {
+        "title": "没有结果",
+        "body": "尝试在更大的时间范围或不同的网络或类别中浏览。"
+      },
+      "and": "和",
+      "and_others": {
+        "one": "和%{count}个其他",
+        "other": "和%{count}个其他"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "趋势",
+          "RAINBOW": "Rainbow",
+          "NEW": "新的",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "排序",
+            "menuOption": "默认"
+          },
+          "VOLUME": "交易量",
+          "MARKET_CAP": "市值",
+          "TOP_GAINERS": "最高涨幅",
+          "TOP_LOSERS": "最大跌幅"
+        },
+        "time": {
+          "H12": "12小时",
+          "H12_ABBREVIATED": "12小时",
+          "H24": "24小时",
+          "H24_ABBREVIATED": "24小时",
+          "D7": "1周",
+          "D3": "3天"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "自定义网络",
+        "tap_the": "点击",
+        "button_to_set_up": "按钮以设置"
+      },
+      "drop_here_to_unpin": "在此处拖动以解锁",
+      "edit": "编辑",
+      "network": "网络",
+      "networks": "网络",
+      "drag_to_rearrange": "拖动以重新排列",
+      "show_less": "显示较少",
+      "more": "更多",
+      "show_more": "更多网络",
+      "all_networks": "所有网络",
+      "search": "搜索"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "地址或 ENS",
+        "suggested_users": "建议用户",
+        "airdrop_lists": "空投列表",
+        "max_recipients_reached": "最大 %{maxRecipientCount} 收件人已达到"
+      },
+      "image_upload_error": {
+        "title": "抱歉，上传图片时出错。",
+        "subtitle": "请再试一次。"
+      },
+      "network_field": {
+        "balance": "余额: %{balance}",
+        "not_enough_funds": "资金不足，无法启动代币"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "可用余额: %{balance}",
+        "title": "预购代币"
+      },
+      "review": {
+        "token_allocation": "代币分配",
+        "your_share": "您的份额",
+        "airdropping": "空投中",
+        "about": "关于",
+        "total_cost": "总成本",
+        "initial_price": "初始价格",
+        "market_cap": "市值",
+        "total_supply": "总供应量",
+        "network": "网络"
+      },
+      "creating": {
+        "deploying": "部署 %{symbol}……"
+      },
+      "success": {
+        "title": "%{symbol} 已上线！",
+        "congrats": "恭喜，您刚刚将 %{name} 发布到世界！分享以传播美好氛围。"
+      },
+      "input_errors": {
+        "too_long": "太长了，朋友。",
+        "invalid_input": "输入无效",
+        "symbol_required": "需要 Ticker",
+        "name_required": "需要名称",
+        "too_big": "太大了。",
+        "must_be_greater_than_0": "必须大于 0",
+        "amount_is_greater_than_balance": "金额超过余额",
+        "amount_is_greater_than_max_prebuy_amount": "超过 %{maxPrebuyAmount} %{chainNativeAssetSymbol} 的最大预购金额",
+        "amount_is_less_than_min_prebuy_amount": "必须超过 %{minPrebuyAmount} %{chainNativeAssetSymbol} 的最小预购金额",
+        "amount_too_small": "金额太小！尝试多一点！"
+      },
+      "titles": {
+        "total_supply": "总供应量",
+        "ticker": "代码",
+        "name": "名称",
+        "network": "网络",
+        "description": "说明",
+        "airdrop": "空投给朋友",
+        "required_info": "必填信息",
+        "about": "关于",
+        "token_allocation": "代币分配",
+        "token_allocation_breakdown": "代币分配细节",
+        "mcap": "市值"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "输入币名",
+        "describe_your_coin": "描述您的代币"
+      },
+      "buttons": {
+        "hold_to_create": "长按创建",
+        "creating": "创建中……",
+        "share_link": "分享链接",
+        "token_allocation_info": "更多信息",
+        "got_it": "我知道了",
+        "cancel": "取消"
+      },
+      "header": {
+        "new_coin": "新代币",
+        "review": "审阅",
+        "creating": "创建"
+      },
+      "links": {
+        "x": {
+          "name": "X（推特）",
+          "placeholder": "用户名"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "频道"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "用户名"
+        },
+        "website": {
+          "name": "网站",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "其他",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "添加更多"
+      },
+      "discard_and_exit": "放弃并退出",
+      "airdrops_sheet": {
+        "claim_button_text": "领取",
+        "empty_state_title": "尚无空投",
+        "title": "领取彩虹币"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "载入中",
+          "subtitle_has_airdrops": "可领取",
+          "subtitle_no_airdrops": "尚无空投",
+          "title": "空投",
+          "title_singular": "空投"
+        },
+        "launch": {
+          "line_one": "推出\n",
+          "line_two": "您的代币"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "由",
+        "claiming": "认领中",
+        "created_by": "由 %{name} 创建",
+        "gifted_to": "赠送给",
+        "hold_to_claim": "长按领取",
+        "hold_to_retry": "长按重试",
+        "successfully_claimed": "领取成功",
+        "title": "领取 $%{symbol}",
+        "to_claim_on": "在 %{network} 上领取",
+        "view_coin": "查看代币",
+        "you": "你"
+      },
+      "errors": {
+        "header": "发行代币失败",
+        "contract_interaction_failed": "合约互动失败",
+        "gas_estimation_failed": "燃气估算失败",
+        "insufficient_funds": "资金不足",
+        "unknown_error": "未知错误",
+        "transaction_failed": "交易失败",
+        "wallet_connection_error": "钱包连接错误",
+        "invalid_params": "参数无效",
+        "missing_required_param": "缺少必需的参数",
+        "unsupported_network": "此网络不支持代币发行"
+      }
+    },
+    "done": "完成",
+    "copy": "复制",
+    "paste": "粘贴",
+    "new": "新的",
+    "market_data": {
+      "vol": "交易量",
+      "price": "价格",
+      "mcap": "市值"
+    },
+    "king_of_hill": {
+      "title": "发射台",
+      "launch": "推出",
+      "current_king": "当前霸主",
+      "last_winner": "上轮赢家",
+      "no_previous_winner": "没有上轮赢家",
+      "round_ends_in": "此轮结束于",
+      "how_it_works": "如何运作",
+      "starting_next_round": "开始下一轮",
+      "left": "剩余",
+      "king_of_the_hill": "山中之王",
+      "name": "名称",
+      "explain_sheet": {
+        "next": "下一步",
+        "got_it": "我知道了",
+        "steps": {
+          "step_1": {
+            "title": "比赛进行中",
+            "subtitle_parts": [
+              "现任之王是最近 30 天内创建并具有最多数量的代币",
+              "买入量",
+              "今天。"
+            ]
+          },
+          "step_2": {
+            "title": "每天一个王冠",
+            "subtitle_parts": [
+              "在",
+              "午夜（UTC时间12:00），",
+              "领先的代币被加冕为每日赢家。"
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "预测",
+        "subtitle": "对现实世界事件的投注"
+      },
+      "explain_sheet": {
+        "next": "下一步",
+        "get_started": "开始",
+        "title": "预测",
+        "steps": {
+          "step_1": {
+            "title": "预测",
+            "subtitle_parts": [
+              "尝试一种新的方式来跟踪市场动态。由Polymarket提供支持"
+            ]
+          },
+          "step_2": {
+            "title": "几乎可以投注任何事情",
+            "subtitle_parts": [
+              "选择一个喜欢的市场，放下你的立场，看它的走势。"
+            ]
+          },
+          "step_3": {
+            "title": "选择你的结果",
+            "subtitle_parts": [
+              "每个市场都有明确的选项。选择你相信的那个，跟踪它的表现。"
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "预测"
+      },
+      "new_position": {
+        "title": "下注",
+        "amount": "金额",
+        "chance_of_outcome": "结果可能性",
+        "to_win": "赢得",
+        "spread": "差价",
+        "hold_to_place_bet": "按住下注",
+        "placing_bet": "下注中...",
+        "approving_trading": "正在批准交易...",
+        "converting_collateral": "正在转换抵押品...",
+        "confirming_order": "订单确认中...",
+        "deposit_funds": "存款资金",
+        "average_price": "平均价格",
+        "no_liquidity_title": "无流动性",
+        "no_liquidity_description": "此结果没有卖家。",
+        "insufficient_liquidity_title": "流动性不足",
+        "insufficient_liquidity_description": "请尝试用更小的金额下单。",
+        "errors": {
+          "not_enough_liquidity": "没有足够的流动性来完成整个订单。",
+          "please_lower_amount": "请减少金额后再试。",
+          "no_liquidity_at_price": "此价格没有流动性。",
+          "trading_approval_failed_title": "无法批准交易",
+          "trading_approval_failed_message": "请再试一次。",
+          "collateral_conversion_failed_title": "无法转换抵押品",
+          "collateral_conversion_failed_message": "请再试一次。"
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "长按领取",
+        "hold_to_clear": "长按清除",
+        "hold_to_cash_out": "按住兑现",
+        "claiming": "认领中...",
+        "clearing": "清除中...",
+        "cashing_out": "兑现中...",
+        "confirming_order": "订单确认中...",
+        "position_value": "仓位价值"
+      },
+      "cash_out": {
+        "title": "兑现赌注",
+        "current_price": "当前价格",
+        "average_price": "平均价格",
+        "profit_loss": "利润/损失",
+        "receive": "接收",
+        "spread": "差价",
+        "cash_out": "兑现",
+        "no_liquidity_title": "无流动性",
+        "no_liquidity_description": "此结果没有买家。",
+        "insufficient_liquidity_title": "流动性不足",
+        "insufficient_liquidity_description": "请尝试用更小的金额兑现。"
+      },
+      "search": {
+        "placeholder": "搜索预测市场",
+        "input_placeholder": "搜索市场",
+        "no_results": "未找到结果"
+      },
+      "event": {
+        "outcomes": "结果",
+        "about": "关于",
+        "show_rules": "显示规则",
+        "rules": "规则",
+        "end_date": "结束日期",
+        "resolution_source": "分辨率来源",
+        "category": "类别",
+        "hide_resolved": "隐藏已解决",
+        "show_resolved": "显示已解决",
+        "open_positions": "持仓",
+        "market_resolved": "市场已解决",
+        "volume_suffix": "交易量",
+        "show_less": "显示较少",
+        "show_more": "显示更多",
+        "resolved": "已解析"
+      },
+      "position": {
+        "outcome": "结果",
+        "odds": "赔率",
+        "bet": "下注",
+        "won": "赢",
+        "to_win": "赢得",
+        "claim": "领取",
+        "clear": "清除",
+        "cash_out": "兑现",
+        "no_open_positions": "没有开放的头寸",
+        "won_badge": "赢了",
+        "lost_badge": "输了",
+        "learn_more": "了解更多关于预测的信息"
+      },
+      "tabs": {
+        "browse": "浏览",
+        "portfolio": "投资组合"
+      },
+      "market": {
+        "buy_outcome": "购买 %{outcome}"
+      },
+      "bet_types": {
+        "winner": "赢家",
+        "spreads": "差价",
+        "totals": "总计",
+        "other": "其他"
+      },
+      "sports": {
+        "vs": "对",
+        "live": "直播",
+        "game_best_of": "游戏 %{currentPeriod} - 最佳 %{bestOf}",
+        "final": "最终",
+        "no_games": "今天或明天没有比赛"
+      },
+      "outcomes": {
+        "yes": "是",
+        "yes_badge": "是",
+        "no_badge": "否"
+      },
+      "errors": {
+        "title": "错误",
+        "failed_to_place_bet": "下注失败。请再试一次。",
+        "failed_to_cash_out": "兑现头寸失败。请再试一次。",
+        "failed_to_claim": "认领头寸失败。请再试一次。"
+      },
+      "account": {
+        "hide_lost_bets": "隐藏输掉的赌注",
+        "show_lost_bets": "显示输掉的赌注",
+        "lost_bets_dont_clear": "输掉的赌注不会自动清除。您可以在下面清除它们。"
+      },
+      "in_review": "审核中"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "介绍",
+        "rainbow_token": "Rainbow 代币",
+        "description_prefix": "向您介绍 ",
+        "description_suffix": " 立即查看您是否有资格获得空投。",
+        "check_eligibility": "查看资格"
+      },
+      "feature_card": {
+        "subtitle": "向您介绍 $RNBW，立即查看您的资格。"
+      },
+      "claim": {
+        "claim_title": "领取 $RNBW",
+        "available_to_claim": "可领取",
+        "your_airdrop": "您的空投",
+        "your_airdrop_description": "感谢您使用 Rainbow。您的空投将根据您此前的活动来计算。",
+        "claim_failed_title": "领取奖励出错",
+        "claim_failed_message": "请再试一次。",
+        "claim_later": "稍后领取",
+        "almost_there": "快完成了..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "空投已领取",
+        "you_claimed": "您已领取"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "奖励已领取",
+        "you_claimed": "您已领取"
+      },
+      "airdrop": {
+        "no_airdrop": "无空投",
+        "no_airdrop_description": "该钱包未收到空投。",
+        "already_claimed": "已领取",
+        "already_claimed_description": "您已领取过您的空投。"
+      },
+      "airdrop_card": {
+        "your_airdrop": "您的空投"
+      },
+      "how_to_earn": {
+        "earn_rewards": "赚取奖励",
+        "description": "通过兑换代币赚取 $RNBW。更多赚取方式即将推出。"
+      },
+      "loading_labels": {
+        "checking_historical_activity": "正在检查历史活动...",
+        "checking_eligibility": "正在检查资格...",
+        "claiming_rewards": "正在领取奖励...",
+        "submitting_transaction": "正在提交交易...",
+        "claiming_airdrop": "正在领取空投...",
+        "counting_your_points": "正在统计您的积分...",
+        "oh_i_see": "哦，我明白了..."
+      },
+      "longer_than_usual": "领取所需时间比平时更长。可能最多需要一分钟。"
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "空投",
+        "rewards": "奖励"
+      },
+      "shared": {
+        "tier_label": "%{tierName} 等级",
+        "loyalty_progress": "忠诚度进度",
+        "fee_cashback": "手续费返现"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "质押以升至下一等级"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "质押以解锁"
+      },
+      "staking_card": {
+        "stake": "质押",
+        "enable_staking": "启用质押",
+        "buy_rnbw": "购买 RNBW",
+        "unstake": "撤销质押",
+        "available_to_stake": "可用于质押",
+        "available_to_add": "可添加",
+        "minimum_stake_amount_required": "你至少需要质押 %{minStakeAmount} RNBW"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "累计收益",
+        "exit_fee_rewards": "退出手续费奖励"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "已达到盈亏平衡！",
+        "earned_prefix": "你赚到了 ",
+        "earned_middle": "来自资金池。只差 ",
+        "earned_suffix": " 即可达到纯利润。"
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "按住以质押",
+        "confirm_button_error": "无法质押",
+        "confirm_button_loading": "质押中...",
+        "confirm_button_over_balance": "RNBW 不足",
+        "confirm_button_zero_amount": "输入金额",
+        "execution_error_title": "质押出错",
+        "insufficient_gas": "Gas 不足",
+        "quote_error": "无法准备质押",
+        "receive": "奖励将自动领取",
+        "title": "质押 $RNBW",
+        "minimum_amount": "最低 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "介绍",
+        "title": "质押中",
+        "description": "质押 RNBW 以解锁状态等级和专属会员权益。",
+        "fee_cashback": "手续费返现",
+        "fee_cashback_subtitle": "以已质押的 RNBW 形式返还最高 100% 的手续费。",
+        "exit_fee_title": "%{exitFeePercentage}% 退出费",
+        "exit_fee_subtitle": "你可以随时解除质押。只需支付 %{exitFeePercentage}% 的退出手续费，该费用将分配给其他质押者。",
+        "stay_in_to_earn_more": "继续质押，赚得更多",
+        "stay_in_to_earn_more_subtitle": "当有人解除质押其 RNBW 时，退出手续费会返还给仍在池中的人。",
+        "enable_staking": "启用质押"
+      },
+      "unstake_sheet": {
+        "exit_fee": "退出费",
+        "warning_description": "解除质押将对你当前已质押的余额收取 %{exitFeePercentage}% 的手续费。",
+        "unstake_failed_title": "撤销质押失败",
+        "unstake_failed_message": "撤销质押你的 RNBW 时发生错误。请重试。",
+        "unstake_title": "撤销质押 $%{symbol}",
+        "receive": "接收",
+        "total_return": "总回报",
+        "hold_to_unstake": "按住以撤销质押",
+        "unstaking": "撤销质押中..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "恢复你的钱包",
+      "restore": "恢复",
+      "dismiss": "关闭",
+      "cause_passcode_disabled": "看起来你可能已经禁用密码。",
+      "cause_switched_devices": "看起来你可能已经切换设备。",
+      "resolution_enable_passcode": "要使用你的钱包，请在设备设置中重新启用它。",
+      "resolution_restore_backup": "要使用你的钱包，请从备份恢复或重新导入你的秘密恢复短语。"
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "赚取奖励",
+      "this_transaction_will_earn": "此交易将大约赚取 "
+    }
+  }
+}

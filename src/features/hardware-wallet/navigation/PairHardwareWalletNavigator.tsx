@@ -1,0 +1,98 @@
+import React, { useEffect, useState } from 'react';
+
+import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
+import { useRoute, type RouteProp } from '@react-navigation/native';
+import { useRecoilState } from 'recoil';
+
+import { analytics } from '@/analytics';
+import { SimpleSheet } from '@/components/sheet/SimpleSheet';
+import { BackgroundProvider } from '@/design-system';
+import useDimensions from '@/hooks/useDimensions';
+import Routes from '@/navigation/routesNames';
+import { type RootStackParamList } from '@/navigation/types';
+
+import { NanoXDeviceAnimation } from '../components/NanoXDeviceAnimation';
+import { PairHardwareWalletIntroSheet } from '../screens/PairHardwareWalletIntroSheet';
+import { PairHardwareWalletSearchSheet } from '../screens/PairHardwareWalletSearchSheet';
+import { PairHardwareWalletSigningSheet } from '../screens/PairHardwareWalletSigningSheet';
+import { ledgerImportDeviceIdAtom } from '../state/pairHardwareWalletState';
+
+const Swipe = createMaterialTopTabNavigator();
+
+export function PairHardwareWalletNavigator() {
+  const { params } = useRoute<RouteProp<RootStackParamList, typeof Routes.PAIR_HARDWARE_WALLET_INTRO_SHEET>>();
+  const flowContext = params?.flowContext;
+  const { height, width } = useDimensions();
+
+  const [currentRouteName, setCurrentRouteName] = useState<string>(Routes.PAIR_HARDWARE_WALLET_INTRO_SHEET);
+
+  const [deviceId, setDeviceId] = useRecoilState(ledgerImportDeviceIdAtom);
+
+  // reset navigator state on unmount
+  useEffect(() => {
+    return () => {
+      setDeviceId('');
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => analytics.track(analytics.event.pairHwWalletNavEntered, params), []);
+
+  const onDismiss = () =>
+    analytics.track(analytics.event.pairHwWalletNavExited, {
+      step: currentRouteName,
+      ...params,
+    });
+
+  return (
+    <BackgroundProvider color="surfaceSecondary">
+      {({ backgroundColor }) => (
+        <SimpleSheet backgroundColor={backgroundColor as string} onDismiss={onDismiss} scrollEnabled={false} useAdditionalTopPadding>
+          {(currentRouteName === Routes.PAIR_HARDWARE_WALLET_INTRO_SHEET ||
+            currentRouteName === Routes.PAIR_HARDWARE_WALLET_SEARCH_SHEET) && (
+            <NanoXDeviceAnimation
+              state={currentRouteName === Routes.PAIR_HARDWARE_WALLET_SEARCH_SHEET ? 'loading' : 'idle'}
+              isConnected={deviceId !== ''}
+            />
+          )}
+          <Swipe.Navigator
+            initialLayout={{ height, width }}
+            initialRouteName={currentRouteName}
+            sceneContainerStyle={{ backgroundColor: 'transparent' }}
+            screenOptions={{ swipeEnabled: false, lazy: true }}
+            tabBar={() => null}
+          >
+            <Swipe.Screen
+              component={PairHardwareWalletIntroSheet}
+              name={Routes.PAIR_HARDWARE_WALLET_INTRO_SHEET}
+              listeners={{
+                focus: () => {
+                  setCurrentRouteName(Routes.PAIR_HARDWARE_WALLET_INTRO_SHEET);
+                },
+              }}
+            />
+            <Swipe.Screen
+              component={PairHardwareWalletSearchSheet}
+              name={Routes.PAIR_HARDWARE_WALLET_SEARCH_SHEET}
+              listeners={{
+                focus: () => {
+                  setCurrentRouteName(Routes.PAIR_HARDWARE_WALLET_SEARCH_SHEET);
+                },
+              }}
+            />
+            <Swipe.Screen
+              component={PairHardwareWalletSigningSheet}
+              initialParams={{ flowContext }}
+              name={Routes.PAIR_HARDWARE_WALLET_SIGNING_SHEET}
+              listeners={{
+                focus: () => {
+                  setCurrentRouteName(Routes.PAIR_HARDWARE_WALLET_SIGNING_SHEET);
+                },
+              }}
+            />
+          </Swipe.Navigator>
+        </SimpleSheet>
+      )}
+    </BackgroundProvider>
+  );
+}

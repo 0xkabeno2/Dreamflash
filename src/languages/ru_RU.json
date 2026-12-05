@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "Скрыть",
+      "label_24h": "24ч",
+      "label_asset": "Актив",
+      "label_price": "Цена",
+      "label_quantity": "Количество",
+      "label_status": "Статус",
+      "label_total": "Всего",
+      "low_market_value": "с низкой рыночной стоимостью",
+      "no_market_value": "без рыночной стоимости",
+      "show": "Показать",
+      "show_all": "Показать все",
+      "show_less": "Показать меньше",
+      "tab_tokens": "Токены",
+      "tab_balances_empty_state": "Баланс",
+      "tab_balances_tooltip": "Балансы Ethereum и токенов",
+      "tab_claimables": "Доступные к получению",
+      "tab_collectibles": "Коллекционные предметы",
+      "tab_interactions": "Взаимодействия",
+      "tab_interactions_tooltip": "Взаимодействия с смарт-контрактами",
+      "tab_investments": "Пулы",
+      "tab_savings": "Сбережения",
+      "tab_showcase": "Витрина",
+      "tab_perps": "Perps",
+      "tab_polymarket": "Прогнозы",
+      "tab_positions": "Позиции",
+      "tab_rewards": "Награды",
+      "tab_transactions": "Транзакции",
+      "tab_transactions_tooltip": "Транзакции и передачи токенов",
+      "tab_uniquetokens": "Уникальные токены",
+      "tab_uniquetokens_tooltip": "Уникальные токены",
+      "token": "токен",
+      "tokens": "токены",
+      "tx_failed": "Неудачно",
+      "tx_fee": "Комиссия",
+      "tx_from": "Отправитель",
+      "tx_from_lowercase": "отправитель",
+      "tx_hash": "Хэш транзакции",
+      "tx_pending": "В ожидании",
+      "tx_received": "Получено",
+      "tx_self": "Самостоятельно",
+      "tx_sent": "Отправлено",
+      "tx_timestamp": "Отметка времени",
+      "tx_to": "Кому",
+      "tx_to_lowercase": "кому",
+      "unknown_token": "Неизвестный токен"
+    },
+    "activity_list": {
+      "title": "Активность",
+      "empty_state": {
+        "default_label": "Пока нет транзакций",
+        "recycler_label": "Пока нет транзакций",
+        "testnet_label": "Ваша история транзакций на тестовой сети начинается сейчас!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "или отправьте ETH на свой кошелек",
+        "send_from_another_source": "Отправьте с Coinbase или другой биржи - или попросите друга!"
+      },
+      "limit_left_this_week": "Осталось $%{remainingLimit} на этой неделе",
+      "limit_left_this_year": "Осталось $%{remainingLimit} в этом году",
+      "test_eth": {
+        "add_from_faucet": "Добавить с faucet",
+        "or_send_test_eth": "или отправьте тестовые ETH на свой кошелек",
+        "request_test_eth": "Запросите тестовые ETH через %{testnetName} faucet",
+        "send_test_eth_from_another_source": "Отправьте тестовые ETH с другого %{testnetName} кошелька - или попросите друга!"
+      },
+      "to_get_started_android": "Чтобы начать, купите немного ETH",
+      "to_get_started_ios": "Чтобы начать, купите немного ETH с Apple Pay",
+      "weekly_limit_reached": "Недельный лимит достигнут",
+      "yearly_limit_reached": "Аватары"
+    },
+    "assets": {
+      "unkown_token": "Неизвестный токен"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "Деятельность",
+        "animals": "Животные и природа",
+        "flags": "Флаги",
+        "food": "Еда и напитки",
+        "objects": "Предметы",
+        "smileys": "Эмоции и люди",
+        "symbols": "Символы",
+        "travel": "Путешествия и места"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "Вам необходимо аутентифицироваться, чтобы продолжить процесс резервного копирования",
+        "decrypting_data": "Неправильный пароль! Пожалуйста, попробуйте снова.",
+        "no_backups_found": "Мы не смогли найти вашу предыдущую резервную копию!",
+        "cant_get_encrypted_data": "Мы не можем получить доступ к вашей резервной копии на данный момент. Пожалуйста, попробуйте снова позже.",
+        "missing_pin": "Что-то пошло не так при обработке вашего PIN-кода. Пожалуйста, попробуйте снова позже.",
+        "generic": "Ошибка при попытке создать резервную копию. Код ошибки: %{errorCodes}",
+        "no_keys_found": "Ключи не найдены. Пожалуйста, попробуйте снова.",
+        "backup_not_found": "Резервная копия не найдена. Пожалуйста, попробуйте снова.",
+        "no_account_found": "Не удалось получить файлы резервной копии. Убедитесь, что вы вошли в систему.",
+        "damaged_wallet": "Не удается создать резервную копию кошелька. Отсутствуют данные связки ключей."
+      },
+      "wrong_pin": "Вы ввели неверный ПИН-код, и мы не можем сделать резервную копию. Пожалуйста, попробуйте снова с правильным кодом.",
+      "already_backed_up": {
+        "backed_up": "Резервная копия создана",
+        "backed_up_manually": "Резервная копия создана вручную",
+        "backed_up_message": "Ваш кошелек резервируется",
+        "imported": "Импортировано",
+        "imported_message": "Ваш кошелек был импортирован"
+      },
+      "wallet_group_title_plural": "Группа кошельков %{walletGroupNumber}",
+      "wallet_group_title_singular": "Группа кошельков",
+      "private_key_plural": "Закрытый ключ %{privateKeyNumber}",
+      "private_key_singluar": "Приватный ключ",
+      "backup_deleted_successfully": "Резервные копии успешно удалены",
+      "cloud": {
+        "no_backups": "Резервные копии не найдены",
+        "failed_to_fetch_backups": "Не удалось получить резервные копии",
+        "retry": "Повтор",
+        "refresh": "Обновить",
+        "syncing_cloud_store": "Синхронизация с %{cloudPlatformName}",
+        "fetching_backups": "Получение резервных копий с %{cloudPlatformName}",
+        "back_up_to_platform": "Создайте резервную копию %{cloudPlatformName}",
+        "restore_from_platform": "Восстановить из %{cloudPlatformName}",
+        "restoration_in_progress": "Процесс восстановления продолжается",
+        "how_would_you_like_to_backup": "Как вы хотите создать резервную копию вашего кошелька?",
+        "manage_platform_backups": "Просмотреть резервные копии %{cloudPlatformName}",
+        "cloud_platform_backup_settings": "Настройки резервного копирования %{cloudPlatformName}",
+        "cloud_backup": "Облачная резервная копия",
+        "backing_up": "Создание резервной копии...",
+        "backup_success": "Резервное копирование успешно",
+        "backup_failed": "Ошибка резервного копирования",
+        "manual_backup": "Ручное резервное копирование",
+        "back_to_cloud_platform_now": "Создать резервную копию в %{cloudPlatform} сейчас",
+        "add_wallet_to_cloud_backups": "Добавить этот кошелек в вашу облачную резервную копию?",
+        "enable_cloud_backups": "Включить облачную резервную копию",
+        "mayber_later": "Возможно позже",
+        "recommended_for_beginners": "Рекомендуется для начинающих.",
+        "choose_backup": "Выберите резервную копию, которую вы хотите восстановить",
+        "backup_to_cloud_now": "Создать резервную копию в %{cloudPlatformName} сейчас",
+        "choose_backup_cloud_description": "Защитите ваш кошелек резервной копией в %{cloudPlatform}, чтобы вы могли восстановить его в случае потери устройства или приобретения нового.",
+        "choose_backup_manual_description": "Создайте резервную копию вашего кошелька вручную, сохранив секретную фразу в безопасном месте.",
+        "enable_cloud_backups_description": "Если вы предпочитаете создавать резервные копии ваших кошельков вручную, вы можете сделать это ниже.",
+        "latest_backup": "Последнее резервное копирование: %{date}",
+        "back_up_all_wallets_to_cloud": "Создать резервные копии всех кошельков в %{cloudPlatformName}",
+        "most_recent_backup": "Самая недавняя резервная копия",
+        "out_of_date": "Просрочено",
+        "up_to_date": "Актуально",
+        "older_backups": "Старые резервные копии",
+        "no_older_backups": "Нет старых резервных копий",
+        "older_backups_title": "%{date} в %{time}",
+        "statuses": {
+          "not_enabled": "Не включено",
+          "syncing": "Синхронизация",
+          "out_of_date": "Просрочено",
+          "up_to_date": "Актуально"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "Этот пароль",
+          "not": "не",
+          "a_password_youll_remember_part_two": "восстанавливается. Убедитесь, что вы выбрали пароль, который запомните.",
+          "backup_password": "Пароль",
+          "choose_a_password": "Создайте пароль для защиты вашей резервной копии",
+          "confirm_backup": "Подтвердите резервную копию",
+          "enter_backup_password": "Введите пароль резервной копии",
+          "to_restore_from_backup": "Чтобы восстановить из этой резервной копии, введите пароль, который вы создали во время резервного копирования",
+          "confirm_password": "Подтвердите пароль",
+          "confirm_placeholder": "Повторите пароль",
+          "it_cant_be_recovered": "Он не может быть восстановлен!",
+          "minimum_characters": "Минимум %{minimumLength} символов",
+          "passwords_dont_match": "Пароли не совпадают",
+          "strength": {
+            "level1": "Слабый пароль",
+            "level2": "Хороший пароль",
+            "level3": "Отличный пароль",
+            "level4": "Сильный пароль"
+          },
+          "use_a_longer_password": "Используйте более длинный пароль"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "Добавить в %{cloudPlatformName} резервную копию",
+        "backup_password_placeholder": "Резервный пароль",
+        "confirm_backup": "Подтвердите резервную копию",
+        "enter_backup_description": "Чтобы добавить этот кошелек в вашу %{cloudPlatformName} резервную копию, введите ваш текущий пароль резервной копии",
+        "enter_backup_password": "Введите пароль резервной копии"
+      },
+      "explainers": {
+        "backup": "Не забудьте этот пароль! Он отличается от вашего пароля %{cloudPlatformName} , и вы должны сохранить его в надежном месте.\n\nВам понадобится его, чтобы восстановить ваш кошелек из резервной копии в будущем.",
+        "add_to_backups": "У вас есть несколько кошельков, которые нуждаются в резервном копировании. По соображениям безопасности, в настоящее время мы можем делать резервную копию только одного кошелька за раз.",
+        "if_lose_cloud": "Если вы потеряете это устройство, вы можете восстановить зашифрованную резервную копию вашего кошелька из %{cloudPlatformName}.",
+        "if_lose_imported": "Если вы потеряете это устройство, вы сможете восстановить свой кошелек с использованием ключа, который вы импортировали изначально.",
+        "if_lose_manual": "Если вы потеряете это устройство, вы сможете восстановить свой кошелек с использованием секретной фразы, которую вы сохранили."
+      },
+      "manual": {
+        "backup_manually": "Сделать резервную копию вручную",
+        "label": "Сохраните ваш %{typeName}",
+        "with_your_label": "Ваш %{typeName}",
+        "backup_manually_now": "Хотите ли вы сделать резервную копию этого кошелька?",
+        "back_up_now": "Создать резервную копию сейчас",
+        "already_backed_up": "Уже сохранено в резервной копии",
+        "pkey": {
+          "confirm_save": "􀆅 Я сохранил ключ",
+          "save_them": "Скопируйте его и сохраните в менеджере паролей или в другом безопасном месте.",
+          "these_keys": "Это ключ от вашего кошелька!",
+          "description": "Любой, у кого есть этот ключ, может получить доступ ко всему вашему кошельку! Никогда не делитесь им."
+        },
+        "seed": {
+          "confirm_save": "􀆅 Я сохранил эти слова",
+          "save_them": "Запишите их или сохраните в менеджере паролей.",
+          "these_keys": "Эти слова являются ключами к вашему кошельку!",
+          "description": "Кто угодно, у кого есть эти слова, может получить доступ ко всему вашему кошельку! Никогда не делитесь ими."
+        },
+        "create_new_secret_phrase": "Создать новую фразу восстановления"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "Сделайте резервную копию своего кошелька",
+        "dont_risk": "Не рискуйте своими деньгами! Сделайте резервную копию своего кошелька, чтобы восстановить его в случае потери этого устройства.",
+        "not_backed_up": "Не сделано резервное копирование"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "Резервный пароль",
+        "confirm_backup": "Подтвердите резервную копию",
+        "enter_backup_password": "Введите пароль резервной копии",
+        "enter_backup_password_description": "Для восстановления кошелька введите пароль для резервной копии, который вы создали",
+        "error_while_restoring": "Ошибка при восстановлении резервной копии",
+        "incorrect_pin_code": "Неверный PIN код",
+        "incorrect_password": "Неверный пароль",
+        "restore_from_cloud_platform": "Восстановить из %{cloudPlatformName}"
+      },
+      "secret": {
+        "anyone_who_has_these": "Кто угодно, у кого есть эти слова, может получить доступ ко всему вашему кошельку!",
+        "biometrically_secured": "Ваш аккаунт был защищен биометрическими данными, такими как отпечаток пальца или распознавание лица. Чтобы увидеть вашу фразу для восстановления, включите биометрию в настройках вашего телефона.",
+        "no_seed_phrase": "Мы не смогли получить вашу фразу для восстановления. Пожалуйста, убедитесь, что вы правильно прошли аутентификацию с использованием биометрических данных, таких как отпечаток пальца или распознавание лица, или правильно ввели ваш PIN код.",
+        "copy_to_clipboard": "Скопировать в буфер обмена",
+        "for_your_eyes_only": "Только для вас",
+        "private_key_title": "Приватный ключ",
+        "secret_phrase_title": "Секретная фраза",
+        "show_recovery": "Показать фразу для восстановления %{typeName}",
+        "view_private_key": "Просмотр приватного ключа",
+        "view_secret_phrase": "Просмотр секретной фразы",
+        "you_need_to_authenticate": "Чтобы получить доступ к вашей фразе для восстановления %{typeName}, вам необходимо аутентифицироваться"
+      },
+      "warning": {
+        "before_you_proceed": "Перед тем, как продолжить",
+        "title": "Посмотреть на %{typeName}",
+        "never_share": "Никогда не делитесь вашим %{typeName} и не вводите его в какие-либо приложения или сайты.",
+        "access": "Любой, у кого есть ваш %{typeName}, может получить доступ ко всему вашему кошельку.",
+        "hide": "Убедитесь, что никто не может видеть ваш экран при просмотре вашего %{typeName}.",
+        "support": "Служба поддержки Rainbow никогда не попросит ваш %{typeName}.",
+        "button": "􀎽 Показать %{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "Bluetooth выключен",
+        "message": "Пожалуйста, включите Bluetooth, чтобы использовать эту функцию",
+        "open_settings": "Открыть настройки",
+        "cancel": "Отменить"
+      },
+      "permissions_alert": {
+        "title": "Разрешения Bluetooth",
+        "message": "Пожалуйста, включите разрешения Bluetooth в настройках, чтобы использовать эту функцию",
+        "open_settings": "Открыть настройки",
+        "cancel": "Отменить"
+      }
+    },
+    "button": {
+      "add": "Добавить",
+      "add_cash": "Добавить наличные",
+      "add_to_list": "Добавить в список",
+      "all": "Все",
+      "attempt_cancellation": "Попытаться отменить",
+      "buy_eth": "Купить Ethereum",
+      "cancel": "Отменить",
+      "close": "Закрыть",
+      "confirm": "Подтвердить",
+      "confirm_exchange": {
+        "deposit": "Удерживайте для внесения депозита",
+        "enter_amount": "Введите сумму",
+        "fetching_quote": "Получение котировки",
+        "insufficient_eth": "Недостаточно ETH",
+        "insufficient_bnb": "Недостаточно BNB",
+        "insufficient_funds": "Недостаточно средств",
+        "insufficient_liquidity": "􀅵 Недостаточная ликвидность",
+        "fee_on_transfer": "Плата за перевод токена",
+        "no_route_found": "􀅵 Маршрут не найден",
+        "insufficient_matic": "Недостаточно MATIC",
+        "insufficient_token": "Недостаточно %{tokenName}",
+        "invalid_fee": "Некорректная комиссия",
+        "invalid_fee_lowercase": "Некорректная комиссия",
+        "loading": "Загрузка...",
+        "no_quote_available": "􀅵 Котировка недоступна",
+        "review": "Просмотр",
+        "submitting": "Отправка",
+        "swap": "Удерживайте для обмена",
+        "bridge": "Удерживайте для моста",
+        "swap_anyway": "Так или иначе обмен",
+        "symbol_balance_too_low": "%{symbol} баланс слишком низкий",
+        "view_details": "Просмотреть детали",
+        "withdraw": "Удерживайте для снятия"
+      },
+      "connect": "Подключиться",
+      "connect_walletconnect": "Использовать WalletConnect",
+      "continue": "Продолжить",
+      "delete": "Удалить",
+      "dismiss": "Отклонить",
+      "disconnect_account": "Выйти",
+      "donate": "Пожертвовать ETH",
+      "done": "Готово",
+      "edit": "Редактировать",
+      "exchange": "Обмен",
+      "exchange_again": "Обменять снова",
+      "exchange_search_placeholder": "Искать токены",
+      "exchange_search_placeholder_network": "Искать токены на %{network}",
+      "favorites": "Избранное",
+      "go_back": "Назад",
+      "go_back_lowercase": "назад",
+      "got_it": "Понятно",
+      "hide": "Скрыть",
+      "hold_to_authorize": {
+        "authorizing": "Авторизация",
+        "confirming_on_ledger": "Подтверждение на Ledger",
+        "hold_keyword": "Удерживать",
+        "tap_keyword": "Коснуться",
+        "hold_to_claim": "Удерживайте, чтобы получить",
+        "claiming": "Получение..."
+      },
+      "hold_to_send": "Удерживать для отправки",
+      "import": "Импорт",
+      "learn_more": "Узнать больше",
+      "less": "Меньше",
+      "loading": "Загрузка",
+      "more": "Больше",
+      "my_qr_code": "Мой QR-код",
+      "next": "Далее",
+      "no_thanks": "Нет, спасибо",
+      "notify_me": "Получать оповещения",
+      "offline": "Офлайн",
+      "ok": "ОК",
+      "okay": "Хорошо",
+      "paste": "Вставить",
+      "paste_address": "Вставить",
+      "paste_seed_phrase": "Вставить",
+      "pin": "ПИН-код",
+      "proceed": "Продолжить",
+      "proceed_anyway": "Продолжить",
+      "receive": "Получить",
+      "remove": "Удалить",
+      "save": "Сохранить",
+      "skip": "Пропустить",
+      "send": "Отправить",
+      "send_another": "Отправить еще",
+      "share": "Поделиться",
+      "swap": "Обменять",
+      "try_again": "Попробуйте еще раз",
+      "unhide": "Показать",
+      "unpin": "Открепить",
+      "view": "Просмотреть",
+      "hidden": "Скрытый",
+      "claim": "Получить"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "Создайте свой профиль ENS",
+        "body": "Замените адрес своего кошелька профилем, принадлежащим исключительно вам."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "Зарегистрируйте имя .eth"
+      },
+      "eth": {
+        "today": "сегодня"
+      },
+      "gas": {
+        "average": "Средний",
+        "gwei": "Гвей",
+        "high": "Высокий",
+        "loading": "Загрузка…",
+        "low": "Низкий",
+        "network_fees": "Сетевые комиссии",
+        "surging": "Резкий рост",
+        "very_low": "Очень низкий"
+      },
+      "learn": {
+        "learn": "Изучать",
+        "cards": {
+          "get_started": {
+            "title": "Начать с Радуги",
+            "description": "Добро пожаловать в Радугу! Мы так рады, что вы здесь. Мы создали этот руководство, чтобы помочь вам с основами Радуги и начать ваш путь в Web3 и Эфириум."
+          },
+          "backups": {
+            "title": "Важность резервных копий",
+            "description": "Обеспечение сохранности, безопасности и создание резервной копии вашего кошелька является неотъемлемым условием владения кошельком. Здесь мы поговорим о том, почему важно делать резервные копии кошелька и различных методах для их создания."
+          },
+          "crypto_and_wallets": {
+            "title": "Криптовалюта и кошельки",
+            "description": "На самом простом уровне, кошелек - это просто персональный и уникальный криптографический ключ (как показано ниже). Приложения кошельков, такие как Радуга, являются пользовательским интерфейсом, который позволяет вам создавать, хранить и управлять криптографическими ключами, не имея технических навыков или знаний."
+          },
+          "protect_wallet": {
+            "title": "Защитите свой кошелек",
+            "description": "Одна из лучших частей наличия Ethereum-кошелька, такого как Rainbow, заключается в том, что вы полностью контролируете свои деньги. В отличие от банковского счета в Wells Fargo или криптовалютной биржи, такой как Coinbase, мы не удерживаем ваши активы от вашего имени."
+          },
+          "connect_to_dapp": {
+            "title": "Подключение к веб-сайту или приложению",
+            "description": "Теперь, когда у вас есть Ethereum-кошелек, вы можете войти на определенные веб-сайты, используя его. Вместо создания новых учетных записей и паролей для каждого веб-сайта, с которым вы взаимодействуете, вы просто подключаете свой кошелек."
+          },
+          "avoid_scams": {
+            "title": "Избегайте криптовалютных мошенничеств",
+            "description": "Одна из наших целей здесь, в Rainbow, - сделать исследование нового мира Ethereum интересным, дружелюбным и безопасным. А знаете, что не относится ни к одному из этих качеств? Мошенничество. Оно злобное, и никому не нравится. Мы хотим помочь вам избежать его, поэтому написали эту краткую инструкцию, чтобы помочь вам именно в этом!"
+          },
+          "understanding_web3": {
+            "title": "Понимание Web3",
+            "description": "Интернет развивается с момента его создания и прошел много эпох. Web1 начался в 1990-х, и это был период, отмеченный людьми, подключающимися к Интернету и читающими то, что там было, но не публикующими или вносящими свой вклад."
+          },
+          "manage_connections": {
+            "title": "Управление подключениями и сетями",
+            "description": "Многие веб-сайты или приложения, к которым вы подключаете свой кошелек, требуют использования определенной сети. В настоящее время большинство веб-сайтов использует основную сеть Ethereum, и новые подключения к вашему кошельку обычно устанавливаются для этой сети по умолчанию."
+          },
+          "supported_networks": {
+            "title": "Поддерживаемые сети",
+            "description": "До недавнего времени Rainbow и многие другие проекты блокчейна были совместимы только с Ethereum - общим децентрализованным регистром мира. Ethereum чрезвычайно безопасен и надежен, но не всегда подходит для быстроты и эффективности."
+          },
+          "collect_nfts": {
+            "title": "Собирайте NFT на OpenSea",
+            "description": "NFT - это цифровые коллекционные предметы, которые могут быть владены и торгованы. Акроним «NFT» означает несменяемый токен, и они могут иметь форму всего, от цифровых торговых карт до цифрового искусства. Даже существуют NFT, которые действуют как сертификаты подлинности для физических предметов."
+          }
+        },
+        "categories": {
+          "essentials": "Основные понятия",
+          "staying_safe": "Безопасность",
+          "beginners_guides": "Руководства для начинающих",
+          "blockchains_and_fees": "Блокчейны и комиссии",
+          "what_is_web3": "Что такое Web3?",
+          "apps_and_connections": "Приложения и подключения",
+          "navigating_your_wallet": "Навигация в вашем кошельке"
+        }
+      },
+      "ledger": {
+        "title": "Сопоставьте аппаратный кошелек",
+        "body": "Подключите ваш Ledger Nano X к Rainbow через Bluetooth."
+      },
+      "receive": {
+        "receive_assets": "Получить активы",
+        "copy_address": "Скопировать адрес",
+        "description": "Вы также можете долго нажать на ваш адрес\nвыше, чтобы скопировать его."
+      }
+    },
+    "check_identifier": {
+      "title": "Требуется аутентификация",
+      "description": "Похоже, вы сменили устройство или переустановили Rainbow. Пожалуйста, аутентифицируйтесь, чтобы мы могли убедиться, что ваши данные в связке ключей находятся в хорошем состоянии.",
+      "action": "Аутентифицироваться",
+      "dismiss": "Отклонить",
+      "error_alert": {
+        "title": "Ошибка при проверке связки ключей",
+        "message": "Во время проверки данных вашей связки ключей произошла ошибка. Пожалуйста, попробуйте снова. Если ошибка повторяется, обратитесь в службу поддержки.",
+        "contact_support": "Обратитесь в службу поддержки",
+        "cancel": "Отменить"
+      },
+      "failure_alert": {
+        "title": "Неверные данные связки ключей",
+        "message": "Мы не смогли проверить целостность данных вашей связки ключей. Пожалуйста, восстановите свой кошелек и попробуйте снова. Если ошибка повторяется, обратитесь в службу поддержки.",
+        "action": "Продолжить"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "Оценка комиссии за газ...",
+        "gas_error": "Ошибка газа",
+        "quote_error": "Ошибка котировки",
+        "no_route_found": "Маршрут не найден",
+        "fetching_quote": "Получение котировки...",
+        "merkl_claimable": "Хранилище %{dappName}",
+        "merkl_claimable_description": "Стратегия %{assetSymbols}",
+        "select_a_network": "Выберите сеть",
+        "select_a_token": "Выберите токен",
+        "amount_to_claim_on_network": "%{amount} для получения на %{network}",
+        "claim": "Получить",
+        "claiming": "Получение",
+        "claim_in_progress": "Получение в процессе...",
+        "claimed": "Получено!",
+        "claiming_failed": "Получение не удалось",
+        "insufficient_funds": "Недостаточно средств",
+        "hold_to_claim": "Удерживайте, чтобы получить",
+        "creator_lp_fees": "Создательские LP сборы",
+        "rainbow_token_launcher": "Запуск токена Rainbow",
+        "claim_amount": "Получить %{amount}",
+        "done": "Готово",
+        "try_again": "Попробуйте снова",
+        "tokens_on_the_way": "Токены в пути!",
+        "a_token": "токен",
+        "a_network": "сеть",
+        "swap_failed": "Замена не удалась",
+        "receive": "Получить",
+        "on": "на",
+        "reset": "Сбросить"
+      }
+    },
+    "cloud": {
+      "backup_success": "Ваш кошелек успешно создан резервная копия!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "Контакты",
+      "input_placeholder": "Имя",
+      "my_wallets": "Мои кошельки",
+      "options": {
+        "add": "Добавить контакт",
+        "cancel": "Отменить",
+        "delete": "Удалить контакт",
+        "edit": "Изменить контакт",
+        "view": "Просмотреть профиль"
+      },
+      "send_header": "Отправить",
+      "suggestions": "Предложения",
+      "to_header": "Кому",
+      "watching": "Наблюдение"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "Ой! Мы не смогли распознать этот URL!",
+      "tried_to_use_android": "Попытались использовать пакет для Android",
+      "tried_to_use_ios": "Попытались использовать пакет для iOS"
+    },
+    "developer_settings": {
+      "alert": "Внимание",
+      "analyze_env_variables": "Анализировать переменные ENV",
+      "analyze_react_query": "Анализировать запросы React",
+      "analyze_user_assets_query": "Анализировать запрос активов пользователя",
+      "applied": "ПРИМЕНЕНО",
+      "backups_deleted_successfully": "Резервные копии успешно удалены",
+      "clear_async_storage": "Очистить AsyncStorage",
+      "clear_pending_txs": "Очистить ожидающие транзакции",
+      "clear_image_cache": "Очистить кэш изображений",
+      "clear_image_metadata_cache": "Очистить кэш метаданных изображения",
+      "clear_local_storage": "Очистить локальное хранилище",
+      "clear_mmkv_storage": "Очистить хранилище MMKV",
+      "clear_react_query_cache": "Очистить кэш React Query",
+      "connect_to_anvil": "Подключиться к Anvil",
+      "copy_fcm_token": "Копировать FCM-токен",
+      "copy_log_lines": "Копировать строки журнала",
+      "copy_signing_wallet_address": "Скопировать адрес подписания кошелька",
+      "disconnect_to_anvil": "Отключиться от Anvil",
+      "crash_app_render_error": "Сбой приложения (Ошибка рендеринга)",
+      "enable_testnets": "Включить тестовые сети",
+      "installing_update": "Установка обновления",
+      "navigation_entry_point": "Точка входа навигации",
+      "no_update": "Нет обновлений",
+      "not_applied": "НЕ ПРИМЕНЕНО",
+      "notifications_debug": "Отладка уведомлений",
+      "remove_all_backups": "Удалить все резервные копии",
+      "keychain": {
+        "menu_title": "Сбросить цепочку ключей",
+        "delete_wallets": "Удалить все кошельки",
+        "alert_title": "Осторожно!",
+        "alert_body": "🚨🚨🚨 \nЭто навсегда удалит все приватные ключи и данные ваших кошельков. Пожалуйста, убедитесь, что у вас есть резервная копия всей информации перед продолжением!! \n🚨🚨🚨"
+      },
+      "restart_app": "Перезагрузить приложение",
+      "reset_experimental_config": "Сбросить экспериментальную конфигурацию",
+      "status": "Статус",
+      "sync_codepush": "Синхронизировать CodePush",
+      "simulate_device_transfer": "Симуляция передачи устройства",
+      "headers": {
+        "normie_settings": "Настройки для новичков",
+        "rainbow_developer_settings": "Настройки разработчика Rainbow",
+        "feature_flags": "Флаги функций",
+        "delegation_settings": "Настройки делегирования"
+      },
+      "delegation_settings": {
+        "clear_store": "Очистить хранилище делегирования",
+        "simulate_disable_smart_wallet": "Симулировать отключение Smart Wallet",
+        "simulate_disable_single_network": "Симулировать отключение одной сети",
+        "simulate_disable_third_party": "Симулировать отключение стороннего сервиса",
+        "simulate_alert_vulnerability": "Симулировать предупреждение об уязвимости",
+        "simulate_alert_bug": "Симулировать уведомление об ошибке",
+        "simulate_alert_unrecognized": "Симулировать уведомление: не распознано",
+        "simulate_alert_unspecified": "Симулировать уведомление: не указано"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "Все основные токены DeFi в одном месте",
+        "today_suffix": "сегодня",
+        "trading_at_prefix": "Торговля на"
+      },
+      "search": {
+        "search_ethereum": "Искать все Ethereum",
+        "search_ethereum_short": "Искать Ethereum",
+        "search": "Поиск",
+        "discover": "Открыть"
+      },
+      "strategies": {
+        "strategies_title": "Стратегии",
+        "yearn_finance_description": "Умные стратегии доходности от yearn.finance"
+      },
+      "title_discover": "Открыть",
+      "title_search": "Поиск",
+      "top_movers": {
+        "disabled_testnets": "Лидеры отключены на тестовых сетях",
+        "top_movers_title": "Лидеры"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "Доходность с учетом годовой ставки",
+          "pool_size": "Размер пула",
+          "profit_30_days": "Прибыль за 30 дней",
+          "volume_24_hours": "Торговый объем за 24 часа"
+        },
+        "disabled_testnets": "Пулы отключены на тестовых сетях",
+        "error_loading_uniswap": "При загрузке данных о пуле Uniswap произошла ошибка",
+        "show_more": "Показать еще",
+        "title_pools": "Пулы Uniswap"
+      },
+      "op_rewards": {
+        "card_subtitle": "Зарабатывайте токены OP каждый раз при переходе или обмене на Optimism.",
+        "card_title": "$OP Награды",
+        "button_title": "􀐚 Посмотреть мои заработки"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "Упс!",
+      "restart_rainbow": "Перезапустить Rainbow",
+      "something_went_wrong": "Что-то пошло не так.",
+      "wallets_are_safe": "Не волнуйтесь, ваши кошельки в безопасности! Просто перезапустите приложение, чтобы вернуться к делам."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "Истекает через %{minutes}мин",
+        "from_divider": "отправитель",
+        "to_divider": "кому",
+        "token": "Токен",
+        "view_on": "Посмотреть на %{blockExplorerName}",
+        "view_on_etherscan": "Посмотреть на Etherscan",
+        "copy_contract_address": "Скопировать адрес контракта"
+      },
+      "all_networks": "Все сети",
+      "filter_by_network": "Фильтр по сети",
+      "my_tokens": "Мои токены",
+      "flip": "Перевернуть",
+      "max": "Макс.",
+      "movers": {
+        "loser": "Проигравший",
+        "mover": "Перемещение"
+      },
+      "long_wait": {
+        "prefix": "Долгое ожидание",
+        "time": "До %{estimatedWaitTime} для обмена"
+      },
+      "no_results": {
+        "description": "Некоторые токены не имеют достаточной ликвидности для успешного обмена.",
+        "description_l2": "Некоторые токены не имеют достаточной ликвидности уровня 2 для успешного свопа.",
+        "description_no_assets": "У вас нет токенов для %{action}.",
+        "nothing_found": "Ничего не найдено",
+        "nothing_here": "Здесь ничего нет!",
+        "nothing_to_send": "Нет чего отправить"
+      },
+      "quote_errors": {
+        "501": "Нет доступной цитаты",
+        "no_quote_available": "Нет доступной цитаты",
+        "502": "Недостаточная ликвидность",
+        "insufficient_liquidity": "Недостаточная ликвидность",
+        "503": "Плата за перевод токена",
+        "fee_on_transfer": "Плата за перевод токена",
+        "504": "Маршрут не найден",
+        "no_route_found": "Маршрут не найден"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "Длительное ожидание",
+          "description": "Примерно %{time}",
+          "description_prefix": "Примерно"
+        },
+        "unknown_price": {
+          "title": "Рыночная стоимость неизвестна",
+          "description": "Если вы решите продолжить, убедитесь, что вас устраивает указанное количество."
+        },
+        "losing_prefix": "Убыток",
+        "small_market": "Маленький рынок",
+        "small_market_try_smaller_amount": "Небольшой рынок — попробуйте меньшую сумму",
+        "you_are_losing": "Вы теряете %{priceImpact}",
+        "you_are_losing_prefix": "Вы теряете",
+        "label": "Возможная потеря"
+      },
+      "source": {
+        "rainbow": "Авто",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "Настройки",
+      "use_defaults": "Использовать настройки по умолчанию",
+      "done": "Готово",
+      "losing": "Убыток",
+      "high": "Высокий",
+      "slippage_tolerance": "Максимальный скольжение",
+      "source_picker": "Маршрутизация свопов через",
+      "swapping_for_prefix": "Обменять на",
+      "view_details": "Просмотреть детали",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 Мост",
+        "crosschainMatchSection": "􀤆 На других сетях",
+        "favoriteTokenSection": "􀋃 Избранное",
+        "lowLiquidityTokenSection": "􀇿 Низкая ликвидность",
+        "unverifiedTokenSection": "􀇿 Непроверенные",
+        "verifiedTokenSection": "􀇻 Проверенные",
+        "unswappableTokenSection": "􀘰 Нет торговых маршрутов"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "О %{assetName}",
+        "balance": "Баланс",
+        "get_asset": "Получите %{assetSymbol}",
+        "market_cap": "Рыночная капитализация",
+        "l2_disclaimer": "Это %{symbol} находится в сети %{network}",
+        "l2_disclaimer_send": "Отправка в сети %{network}",
+        "l2_disclaimer_dapp": "Это приложение в сети %{network}",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "Домашняя страница",
+          "website": "Веб-сайт",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X (Twitter)",
+          "farcaster": "Farcaster",
+          "other": "Другие",
+          "search_on_twitter": "Искать на X"
+        },
+        "uniswap_liquidity": "Ликвидность Uniswap",
+        "value": "Цена",
+        "volume_24_hours": "Торговый объем за 24 часа",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "Значение ниже чем",
+          "due_to_low_liquidity": "из-за низкой ликвидности"
+        },
+        "menu": {
+          "view_on": "Посмотреть на %{blockExplorerName}",
+          "share": "Поделиться",
+          "copy_contract_address": "Скопировать адрес контракта",
+          "pin": "ПИН-код",
+          "unpin": "Открепить",
+          "hide": "Скрыть",
+          "unhide": "Показать"
+        },
+        "no_data_available": "Нет доступных данных"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "Статистика рынка",
+          "circulating_supply": "Циркулирующее предложение",
+          "max_supply": "Максимальное предложение",
+          "fully_diluted_valuation": "Оценка при полном выпуске",
+          "created_by": "Создано",
+          "market_cap": "Рыночная капитализация",
+          "created": "Создан",
+          "volume_24_hours": "Торговый объем за 24 часа",
+          "rank": "Ранг"
+        },
+        "buy": {
+          "title": "Купить",
+          "pay_with": "Купить с",
+          "available_balance": "Доступный баланс",
+          "open_swaps": "Открытые свапы",
+          "low_balance": "Низкий баланс"
+        },
+        "claim": {
+          "claim_button": "Получить Airdrop",
+          "created_by": "Создано %{creator}",
+          "title": "Получить"
+        },
+        "about": {
+          "title": "О компании",
+          "created_by": "Создатель",
+          "protocol": "Протокол",
+          "created_via": "Создан через",
+          "what_is": "Что такое %{assetName}?"
+        },
+        "details": {
+          "title": "Подробности",
+          "what_is": "Что такое %{assetName}?"
+        },
+        "history": {
+          "title": "История",
+          "tabs": {
+            "all": "Все",
+            "buys": "Покупки",
+            "sells": "Продажи"
+          },
+          "more": "Больше",
+          "less": "Меньше",
+          "bought": "Куплено",
+          "sold": "Проданные",
+          "received": "Получено",
+          "sent": "Отправлено",
+          "unknown": "Неизвестно"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "ЗАКРЫТЬ",
+            "h": "H",
+            "l": "L",
+            "o": "ОТКРЫТЬ",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "Нет"
+        },
+        "all_time": "За все время",
+        "date": {
+          "months": {
+            "month_00": "Янв",
+            "month_01": "Фев",
+            "month_02": "Мар",
+            "month_03": "Апр",
+            "month_04": "Май",
+            "month_05": "Июнь",
+            "month_06": "Июль",
+            "month_07": "Авг",
+            "month_08": "Сен",
+            "month_09": "Окт",
+            "month_10": "Ноя",
+            "month_11": "Дек"
+          }
+        },
+        "no_chart_data": "Нет данных графика",
+        "no_price_data": "Нет данных о цене",
+        "past_timespan": "Прошлое %{formattedTimespan}",
+        "today": "Прошедший день",
+        "token_pool": "%{tokenName} Пул"
+      },
+      "contact_profile": {
+        "name": "Имя"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "Доходность с учетом годовой ставки",
+        "fees_earned": "Заработанные комиссии",
+        "half": "Половина",
+        "pool_makeup": "Состав пула",
+        "pool_shares": "Доли пула",
+        "pool_size": "Размер пула",
+        "pool_volume_24h": "Объем пула за 24 часа",
+        "total_value": "Общая стоимость",
+        "underlying_tokens": "Основные токены"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "На продажу",
+        "last_sale": "Цена последней продажи"
+      },
+      "swap": {
+        "swap": "Обменять",
+        "bridge": "Мост",
+        "losing": "Убыток",
+        "on": "Включено",
+        "off": "Выкл.",
+        "price_impact": "Влияние на цену",
+        "price_row_per_token": "за",
+        "slippage_message": "Это небольшой рынок, поэтому вы получаете плохую цену. Попробуйте сделать меньшую сделку!",
+        "swapping_via": "Обмен через",
+        "unicorn_one": "тот унитазный",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "Посмотреть на %{blockExplorerName}",
+        "network_switcher": "Выполняется обмен в сети %{network}",
+        "settling_time": "Ожидаемое время завершения",
+        "swap_max_alert": {
+          "title": "Вы уверены?",
+          "message": "Вы собираетесь поменять все %{inputCurrencyAddress} , доступное в вашем кошельке. Если вы хотите вернуться к %{inputCurrencyAddress}, вам может не хватить средств на оплату комиссии.\n\nХотели бы вы автоматически скорректировать баланс для оставления %{inputCurrencyAddress}?",
+          "no_thanks": "Нет, спасибо",
+          "auto_adjust": "Автоматическая корректировка"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "Недостаточно %{symbol}",
+          "message": "У вас недостаточно %{symbol} , чтобы оплатить комиссию за обмен максимальной суммы."
+        }
+      },
+      "swap_details": {
+        "reward": "Награда",
+        "exchange_rate": "Обменный курс",
+        "rainbow_fee": "Оплаченная плата за Rainbow",
+        "refuel": "Дополнительные сетевые токены",
+        "review": "Просмотр",
+        "show_details": "Больше деталей",
+        "hide_details": "Скрыть детали",
+        "price_impact": "Разница в стоимости",
+        "minimum_received": "Минимально получено",
+        "maximum_sold": "Максимально продано",
+        "token_contract": "%{token} контракт",
+        "number_of_exchanges": "%{number} Биржи",
+        "number_of_steps": "%{number} Шагов",
+        "input_exchange_rate": "1 %{inputSymbol} по %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} по %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "Авто",
+        "degen_mode": "Режим Degen",
+        "degen_mode_description": "Пропустить этап обзора, чтобы ускорить обмен",
+        "maximum_sold": "Максимум продано",
+        "minimum_received": "Минимальная получаемая",
+        "preferred_network": "Предпочитаемая сеть",
+        "rainbow_fee": "Включена комиссия Rainbow",
+        "smart_wallet_activation_fee": "Оценка комиссии Smart Wallet",
+        "settings": "Настройки"
+      },
+      "token_index": {
+        "get_token": "Получите %{assetSymbol}",
+        "makeup_of_token": "Makeup из 1 %{assetSymbol}",
+        "underlying_tokens": "Основные токены"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "Доступ к фотобиблиотеке был отклонен",
+          "failed_to_save_image": "Не удалось сохранить изображение",
+          "image_download_permission": "Разрешение на загрузку изображений",
+          "nft_image": "Изображение NFT",
+          "your_permission_is_required": "Для сохранения изображений на вашем устройстве требуется ваше разрешение"
+        }
+      },
+      "unique_expanded": {
+        "about": "О %{assetFamilyName}",
+        "attributes": "Атрибуты",
+        "collection_website": "Сайт коллекции",
+        "configuration": "Конфигурация",
+        "copy": "Копировать",
+        "copy_token_id": "Копировать идентификатор токена",
+        "description": "Описание",
+        "discord": "Discord",
+        "edit": "Редактировать",
+        "expires_in": "Срок действия истекает через",
+        "expires_on": "Истекает",
+        "floor_price": "Минимальная цена",
+        "for_sale": "На продажу",
+        "in_showcase": "В витрине",
+        "last_sale_price": "Цена последней продажи",
+        "manager": "Менеджер",
+        "open_in_web_browser": "Открыть веб-браузер",
+        "owner": "Владелец",
+        "profile_info": "Информация профиля",
+        "properties": "Свойства",
+        "registrant": "Регистрант",
+        "resolver": "Разрешающий",
+        "save_to_photos": "Сохранить в Фото",
+        "sell_for_x": "Продать за %{price}",
+        "set_primary_name": "Установить в качестве моего имени ENS",
+        "share_token_info": "Поделиться информацией %{uniqueTokenName}",
+        "showcase": "Витрина",
+        "toast_added_to_showcase": "Добавлено в витрину",
+        "toast_removed_from_showcase": "Удалено из витрины",
+        "refreshing": "Обновление метаданных...",
+        "reported": "Пожаловано как спам",
+        "twitter": "X (Twitter)",
+        "view_all_with_property": "Просмотреть все свойства",
+        "view_collection": "Просмотреть коллекцию",
+        "view_on_marketplace": "Просмотреть на Marketplace...",
+        "view_on_block_explorer": "Посмотреть на %{blockExplorerName}",
+        "view_on_marketplace_name": "Просмотреть на %{marketplaceName}",
+        "view_on_platform": "Просмотреть на %{platform}",
+        "view_on_web": "Просмотр в Интернете",
+        "refresh": "Обновить метаданные",
+        "report": "Сообщить о спаме",
+        "hide": "Скрыть",
+        "unhide": "Показать"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "Вы нашли сокровище! Благодаря тому, что вы владеете Smolverse NFT, вы разблокировали специальную иконку!",
+      "smol_title": "Вы разблокировали\nRainbow 􀆄 SMOL",
+      "optimism_description": "В честь NFT на Optimism, Rainbow и Optimism объединились, чтобы выпустить ограниченную серию иконок для таких исследователей Optimism, как вы!",
+      "optimism_title": "Вы разблокировали\nRainbow 􀆄 Optimism",
+      "zora_description": "Специальная версия иконки Rainbow Zorb, созданная для магических размышлений.",
+      "zora_title": "Вы разблокировали\nRainbow 􀆄 Zora",
+      "finiliar_description": "Специальная версия иконки Rainbow Fini, которая поможет вам следить за стоимостью газа при любой погоде.",
+      "finiliar_title": "Вы разблокировали\nRainbow Fini",
+      "golddoge_description": "Специальная золотая иконка Rainbow в честь 17-го дня рождения Кабосу.",
+      "golddoge_title": "Вы разблокировали\nRainbow 􀆄 DOGE",
+      "raindoge_description": "Ограниченная версия иконки Rainbow в честь 17-го дня рождения Кабосу.",
+      "raindoge_title": "Вы разблокировали\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "Специальная иконка Rainbow Pooly для сторонников свободы.",
+      "pooly_title": "Вы разблокировали\nRainbow Pooly",
+      "zorb_description": "Специальная версия Rainbow Zorb:\n100% из того, что вы любите, быстрее и эффективнее.",
+      "zorb_title": "Вы разблокировали\nRainbow Zorb Energy!",
+      "poolboy_description": "Специальная версия иконки Rainbow x Poolsuite для он-чейн лета.",
+      "poolboy_title": "Вы разблокировали\nRainbow Poolboy!",
+      "adworld_description": "Как гражданин мира Rainbow, вы можете разблокировать специальную иконку\nAdWorld x Rainbow.",
+      "adworld_title": "Добро пожаловать в мир Rainbow!",
+      "farcaster_description": "Наш самый скучный иконка приложения, вдохновленная минимализмом Warpcast.",
+      "farcaster_title": "Вы разблокировали\nRainbowcast",
+      "redacted_description": "Эксклюзивная иконка Rainbow для истинных ценителей Gdupi.",
+      "redacted_title": "Вы разблокировали\nСкрытую Rainbow",
+      "baggy_description": "От улиц до цепи, эта маленькая сумочка хранит вашу переносную дозу атмосфер Rainbow. Почувствуйте цвета — и разницу.",
+      "baggy_title": "Вы разблокировали\nRainbow Baggy",
+      "chonks_description": "Представьте ветер в ваших волосах Rainbow, когда вы мчитесь по дороге 101, чувствуя себя Chonky.",
+      "chonks_title": "Вы разблокировали\n Самую Чонкую Иконку",
+      "mog_description": "Легкое космическое покорение мира, выделение цветов.",
+      "mog_title": "Вы разблокировали\nRainbow Mogs",
+      "rnbw_description": "Сияющая эволюция значка Rainbow, выкованная из 420 унций чистой веры.",
+      "rnbw_title": "Вы разблокировали\n Золотой $RNBW",
+      "button": "Разблокировать значок"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "Для %{fromNetwork}Радуга не может подготовить обмены на основе количества %{outputToken}, которое вы хотели бы получить. \n\n Попробуйте вместо этого ввести количество %{inputToken}, которое вы хотите обменять.",
+        "title": "Введите %{inputToken} Вместо этого",
+        "title_crosschain": "Введите %{fromNetwork} %{inputToken} Вместо этого",
+        "text_crosschain": "Радуга не может подготовить свопы на основе количества %{outputToken}, которое вы хотели бы получить. \n\n Попробуйте вместо этого ввести количество %{inputToken}, которое вы хотели бы обменять.",
+        "text_bridge": "Радуга не может подготовить мост на основе количества %{outputToken}, которое вы хотели бы получить в месте назначения %{toNetwork}. \n\n Попробуйте вместо этого указать количество %{fromNetwork} %{inputToken}, которое вы хотели бы осуществить переход.",
+        "title_empty": "Выберите токен"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} доступно на %{networks}. Чтобы переместить %{tokenSymbol} между сетями, используйте мост, наподобие Hop.",
+        "title_plural": "Доступно на %{length} сетях",
+        "title_singular": "Доступно на %{network} сети"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} — это сеть уровня 2, которая работает поверх Ethereum, позволяя осуществлять более дешевые и быстрые транзакции, при этом сохраняя преимущества основной безопасности Ethereum.",
+        "title": "Что такое %{chainName}?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum - это Layer 2 сеть, работающая поверх Ethereum и обеспечивающая более дешевые и быстрые транзакции при сохранении всей безопасности Ethereum.\n\nОна объединяет множество транзакций вместе в \"бандл\", прежде чем отправить их для постоянного хранения на Ethereum.",
+        "title": "Что такое Arbitrum?"
+      },
+      "add_to_backups": {
+        "title": "Резервное копирование %{walletName}"
+      },
+      "backup": {
+        "title": "Важно"
+      },
+      "base_fee": {
+        "text_falling": "\n\nсборы снижаются прямо сейчас!",
+        "text_prefix": "Базовая комиссия устанавливается сетью Ethereum и изменяется в зависимости от загруженности сети.",
+        "text_rising": "\n\nВ настоящее время комиссии растут! Рекомендуется использовать более высокую максимальную базовую комиссию, чтобы избежать застревания транзакции.",
+        "text_stable": "\n\nСетевой трафик сейчас стабильный. Радуйтесь!",
+        "text_surging": "\n\nВ настоящее время комиссии необычно высоки! Если ваша транзакция не срочная, рекомендуется подождать понижения комиссий.",
+        "title": "Текущая базовая комиссия"
+      },
+      "failed_walletconnect": {
+        "text": "Ой, что-то пошло не так! Сайт может испытывать проблемы с подключением. Попробуйте снова позже или свяжитесь с командой сайта для получения дополнительной информации.",
+        "title": "Ошибка подключения"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "Программа-приложение запросила неподдерживаемые Rainbow методы подписи кошелька (RPC).",
+        "title": "Ошибка подключения"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "Программа-приложение запросила сеть(и), которые не поддерживаются Rainbow.",
+        "title": "Ошибка подключения"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "Сеть, указанная в этом запросе, не поддерживается Rainbow.",
+        "title": "Ошибка обработки"
+      },
+      "floor_price": {
+        "text": "Минимальная цена коллекции - это самая низкая запрашиваемая цена среди всех предметов, в настоящее время находящихся на продаже в коллекции.",
+        "title": "Минимальная цена коллекции"
+      },
+      "gas": {
+        "text": "Это \"плата за газ\", используемая блокчейном %{networkName} для надежной проверки вашей транзакции.\n\nЭта плата может варьироваться в зависимости от сложности вашей транзакции и загруженности сети!",
+        "title": "%{networkName} сетевая комиссия"
+      },
+      "smart_wallet_activation": {
+        "text": "Эта транзакция включает одноразовую активацию Smart Wallet в сети %{networkName}. Это обновляет ваш кошелек, чтобы поддерживать пакетные транзакции и другие функции smart account.\n\nПлата за активацию включена в сетевую комиссию этого свапа.",
+        "title": "Активация Smart Wallet"
+      },
+      "max_base_fee": {
+        "text": "Это максимальная базовая комиссия, которую вы готовы заплатить за эту транзакцию.\n\nУстановка более высокой максимальной базовой комиссии предотвращает застревание вашей транзакции, если комиссии увеличиваются.",
+        "title": "Максимальная базовая комиссия"
+      },
+      "miner_tip": {
+        "text": "Чаевые для майнера идут непосредственно майнеру, который подтверждает вашу транзакцию в сети.\n\nБолее высокая чаевая сумма повышает вероятность быстрого подтверждения вашей транзакции.",
+        "title": "Чаевые для майнера"
+      },
+      "apechain": {
+        "text": "ApeChain — это сеть уровня 3, которая работает поверх Arbitrum Orbit и Ethereum.\n\nОна значительно увеличивает полезность ApeCoin, способствуя созданию мощной и динамичной экономики, управляемой $APE.",
+        "title": "Что такое ApeChain?"
+      },
+      "avalanche": {
+        "text": "Avalanche - это сайдчейн, отдельная сеть, которая работает параллельно с Ethereum и совместима с ним.\n\nОна позволяет проводить более дешёвые и быстрые транзакции, но в отличие от сетей второго уровня, у Avalanche есть свои собственные механизмы безопасности и консенсуса, отличающиеся от Ethereum.",
+        "title": "Что такое Avalanche?"
+      },
+      "base": {
+        "text": "База - это сеть уровня 2, которая работает поверх Ethereum, обеспечивая более дешевые и быстрые транзакции, при этом сохраняя преимущества базовой безопасности Ethereum.\n\nОн собирает много транзакций вместе и",
+        "title": "Что такое Base?"
+      },
+      "blast": {
+        "text": "Blast - это сеть второго уровня, работающая поверх Ethereum, что позволяет проводить более дешёвые и быстрые транзакции, при этом пользуясь преимуществами безопасности Ethereum.\n\nОна объединяет множество транзакций в одно \"свертывание\", прежде чем отправить их для постоянного хранения на Ethereum.",
+        "title": "Что такое Blast?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) - это блокчейн для торговой платформы Binance. \n\nBSC позволяет совершать более дешевые и быстрые транзакции, но в отличие от сети уровня 2, у него есть свои собственные механизмы безопасности и консенсуса, отличные от Ethereum.",
+        "title": "Что такое Binance Smart Chain?"
+      },
+      "degen": {
+        "text": "Degen Chain — это сеть уровня 3, которая работает поверх Arbitrum и Ethereum.",
+        "title": "Что такое Degen Chain?"
+      },
+      "gravity": {
+        "text": "Gravity — это высокопроизводительный блокчейн первого уровня, построенный Galxe, обеспечивающий пропускную способность более одного гигагаза в секунду и подфинальную достоверность менее секунды.\n\nОн использует конвейерный консенсусный механизм AptosBFT и параллельное исполнение EVM, поддерживая безопасность на основе доказательства доли через технологию повторного стекинга.",
+        "title": "Что такое Gravity?"
+      },
+      "gnosis": {
+        "text": "Цепочка Gnosis — это побочная цепочка Ethereum, принадлежащая сообществу и управляемая разнообразным набором валидаторов по всему миру.\n\nОна фокусируется на выносливости и надежной нейтральности, предлагая более дешевые и быстрые транзакции при сохранении собственных механизмов безопасности и консенсуса.",
+        "title": "Что такое Gnosis?"
+      },
+      "ink": {
+        "text": "Ink — это сеть второго уровня, построенная на основе OP Stack, предназначенная для масштабирования Ethereum, обеспечивая время блока менее секунды и низкие транзакционные издержки.\n\nЗапущенная Kraken и являющаяся частью Superchain, Ink направлена на улучшение производительности и доступности для децентрализованных финансовых приложений (DeFi).",
+        "title": "Что такое Ink?"
+      },
+      "linea": {
+        "text": "Linea — это безопасный, экономичный блокчейн второго уровня, эквивалентный Ethereum, разработанный ConsenSys.\n\nОна позволяет осуществлять транзакции быстрее и дешевле без ущерба для безопасности и децентрализации, с целью привлечь следующий миллиард пользователей к web3.",
+        "title": "Что такое Linea?"
+      },
+      "opmainnet": {
+        "text": "Оптимизм - это сеть уровня 2, работающая поверх Ethereum, которая позволяет совершать более дешевые и быстрые транзакции, сохраняя при этом преимущества базовой безопасности Ethereum.\n\nОна объединяет множество транзакций вместе в виде «рулонов», прежде чем отправить их в Ethereum для постоянного хранения.",
+        "title": "Что такое Оптимизм?"
+      },
+      "polygon": {
+        "text": "Polygon - это боковая цепь, отдельная сеть, которая работает параллельно с Ethereum и совместима с ним.\n\nОн позволяет совершать более дешевые и быстрые транзакции, но в отличие от сетей уровня 2, у Polygon есть свои собственные механизмы безопасности и консенсуса, отличные от Ethereum.",
+        "title": "Что такое Polygon?"
+      },
+      "scroll": {
+        "text": "Scroll — это решение второго уровня, построенное на основе Ethereum, направленное на улучшение масштабируемости и эффективности транзакций.\n\nОно использует технологию сверток для объединения транзакций, которые затем передаются в Ethereum, пользуясь его инфраструктурой безопасности.",
+        "title": "Что такое Scroll?"
+      },
+      "sanko": {
+        "text": "Sanko — это сеть третьего уровня, работающая на базе Arbitrum и Ethereum, сосредоточенная на NFT и играх.\n\nОна использует доступность данных AnyTrust и доказательства мошенничества для проверки состояния, позволяя быстрее и дешевле проводить транзакции, извлекая выгоду из безопасности Ethereum. Sanko обладает собственным токеном, называемым DMT, и использует белый список валидаторов для предложения и оспаривания корней состояния.",
+        "title": "Что такое Sanko?"
+      },
+      "zksync": {
+        "text": "ZKsync — это протокол второго уровня (Layer <b>2</b>), разработанный для масштабирования Ethereum с использованием передовых криптографических доказательств с нулевым разглашением.\n\nОн увеличивает пропускную способность Ethereum, сохраняя децентрализацию и безопасность, что позволяет осуществлять более быстрые и дешевые транзакции.",
+        "title": "Что такое Zksync?"
+      },
+      "zora": {
+        "text": "Zora - это сеть уровня 2, которая работает поверх Ethereum, обеспечивая более дешевые и быстрые транзакции, при этом сохраняя преимущества базовой безопасности Ethereum.\n\nОн собирает много транзакций вместе и",
+        "title": "Что такое Zora?"
+      },
+      "read_more": "Узнать больше",
+      "learn_more": "Учиться больше",
+      "sending_to_contract": {
+        "text": "Адрес, который вы ввели, относится к смарт-контракту.\n\nЗа исключением редких ситуаций, вам, скорее всего, не следует этого делать. Вы можете потерять свои активы или они могут попасть не в те руки.\n\nПроверьте адрес, подтвердите его с получателем или сначала свяжитесь с поддержкой.",
+        "title": "Придержите своих лошадей!"
+      },
+      "verified": {
+        "text": "Токены с подтвержденной отметкой означают, что они появились на не менее чем на 3 других внешних списках токенов.\n\nВсегда проводите собственное исследование, чтобы убедиться, что вы взаимодействуете с токеном, которому доверяете.",
+        "title": "Подтвержденные токены"
+      },
+      "unverified": {
+        "fragment1": "Радуга поверхностей как можно больше токенов, но любой может создать токен или утверждать, что представляет проект с поддельным контрактом. \n\n Просьба проверить ",
+        "fragment2": "контракт токена",
+        "fragment3": " и всегда проводить исследования, чтобы удостовериться, что взаимодействуете только с токенами, которым доверяете.",
+        "title": "%{symbol} не подтвержден",
+        "go_back": "назад"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "Вам потребуются другие токены на %{networkName} для обмена на %{networkName} %{tokenName}. \n\n Мост подключения токенов к %{networkName} очень прост с использованием моста, например, Hop. Все еще интересно? ",
+        "fragment2": "Читать далее",
+        "fragment3": " об мостах.",
+        "title": "Нет токенов на %{networkName}"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "У бирж не достаточно запрошенных вами токенов для выполнения этой операции. \n\n Все еще интересно? ",
+        "fragment2": "Читать далее",
+        "fragment3": " о AMM и ликвидности токенов.",
+        "title": "Недостаточная ликвидность"
+      },
+      "fee_on_transfer": {
+        "fragment1": "Этот своп не сработает в Rainbow, потому что контракт %{tokenName} добавляет дополнительные комиссии.  \n\n Читайте ",
+        "fragment2": "наше руководство",
+        "fragment3": " для получения помощи при обмене этого токена!",
+        "title": "Плата за перевод токена"
+      },
+      "no_route_found": {
+        "fragment1": "Мы не смогли найти маршрут для этого обмена. ",
+        "fragment2": "Маршрут для этого обмена может не существовать или сумма может быть слишком маленькой.",
+        "title": "Не найдено маршрутов"
+      },
+      "no_quote": {
+        "title": "Нет доступной цитаты",
+        "text": "Мы не смогли найти цитаты для этого обмена. Это может быть связано с недостаточной ликвидностью для обмена или проблемами с реализацией токена."
+      },
+      "cross_chain_swap": {
+        "title": "Ожидайте задержек с мостом",
+        "text": "Обмен может занять больше времени, чем ожидалось. \n\n Для обмена между цепями требуется перевод денег на целевую сеть, и переводы могут занимать больше времени, чем ожидалось. Ваши средства останутся в безопасности в течение этого времени."
+      },
+      "go_to_hop_with_icon": {
+        "text": "Перейдите на Hop Bridge 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "Rainbow взимает %{feePercentage} комиссию за обмены. Это частично позволяет нам предоставить вам лучший опыт работы с Ethereum."
+      },
+      "swap_routing": {
+        "text": "По умолчанию Rainbow выбирает самый дешевый маршрут для вашего обмена. Если вы предпочитаете использовать 0x или 1inch, вы также можете сделать это.",
+        "title": "Маршрутизация обмена",
+        "still_curious": {
+          "fragment1": "Все еще интересно? ",
+          "fragment2": "Читать далее",
+          "fragment3": " об нашем подходе к маршрутизации обменов."
+        }
+      },
+      "slippage": {
+        "text": "Следопытство возникает, когда цена свопа меняется в течение времени между отправкой вашей транзакции и ее подтверждением. \n\nУстановка большего допустимого отклонения увеличивает вероятность успешного обмена, но может привести к получению более низкой цены.",
+        "title": "Следопытство",
+        "still_curious": {
+          "fragment1": "Все еще интересно? ",
+          "fragment2": "Читать далее",
+          "fragment3": " об следопытстве и о том, как оно влияет на обмены."
+        }
+      },
+      "swap_refuel": {
+        "title": "Нет обнаруженных %{networkName} %{gasToken}",
+        "text": "Вы не сможете использовать %{networkName} без %{networkName} %{gasToken}. Мы можем без проблем объединить его с этим мостом, используя примерно $3 в ETH с вашего кошелька.",
+        "button": "Добавить $3 %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "Нет обнаруженных %{networkName} %{gasToken}",
+        "text": "Вы не сможете использовать %{networkName} без %{networkName} %{gasToken}. Мы можем без проблем объединить его с этим мостом, вычтя примерно $3 в ETH из этого свопа.",
+        "button": "Подстройте и добавьте $3 %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "Нет обнаруженных %{networkName} %{gasToken}",
+        "text": "Вы не сможете использовать %{networkName} без %{networkName} %{gasToken}. Если вы выполните эту операцию, вы не сможете менять, объединять или передавать ваши %{networkName} токены без добавления %{networkName} %{gasToken} в свой кошелек.",
+        "button": "Все равно продолжить"
+      },
+      "ens_primary_name": {
+        "title": "Что значит установить мое ENS имя?",
+        "text": "Люди смогут вводить ваше имя .eth в dApp вместо полного Ethereum-адреса, когда захотят что-то отправить вам, а dApps смогут использовать ваше имя и профиль .eth для отображения информации о вас. Это также называется установкой вашего ENS имени в статус \"основной\"."
+      },
+      "ens_on_chain_data_warning": {
+        "title": "Внимание!",
+        "text": "Данные, которые вы здесь предоставите, будут храниться в блокчейне Ethereum — это значит, что они будут видны всем и доступны любому. Не делитесь данными, которые вы не хотите публично распространять."
+      },
+      "ens_manager": {
+        "title": "Что такое менеджер .eth?",
+        "text": "Менеджер имени .eth может устанавливать и обновлять его записи, создавать поддомены этого имени или управлять его конфигурацией. Менеджер назначается владельцем имени .eth и также известен как контроллер имени ENS."
+      },
+      "ens_owner": {
+        "title": "Кто такой владелец имени .eth?",
+        "text": "Владелец имени .eth имеет полный и окончательный контроль над этим именем. Они могут передать право собственности на это имя и позволить кому-то другому управлять именем по своему усмотрению (например, настраивать записи и т. д.). Владелец также известен как регистрант имени ENS."
+      },
+      "ens_resolver": {
+        "title": "Что такое резолвер .eth?",
+        "text": "Резолвер — это контракт, который сопоставляет имя с ресурсом (например, адреса криптовалюты, хеш содержимого и т. д.). Резолверы указаны в поле резолвера реестра."
+      },
+      "ens_configuration": {
+        "title": "Что означают эти параметры?",
+        "text": "При отправке имени ENS другому человеку и назначении его новым владельцем имени ENS, вы можете заранее настроить его для них и сэкономить им будущее транзакцию. Rainbow позволяет очистить любую информацию профиля, установленную для имени, настроить ENS имя так, чтобы указать на адрес получателя и сделать адрес получателя менеджером имени."
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "Невозможно проверить пакет! Возможно, это мошенничество. Установка заблокирована.",
+      "error": "ОШИБКА",
+      "fedora": "Федора",
+      "this_will_override_bundle": "Это переопределит ваш набор. Будьте осторожны. Вы являетесь сотрудником Rainbow?",
+      "wait": "подождите"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "Имя, ENS или адрес",
+        "short_placeholder": "ENS или адрес"
+      }
+    },
+    "gas": {
+      "gas_settings": "Настройки газа",
+      "card": {
+        "falling": "Падающий",
+        "rising": "Восходящий",
+        "stable": "Стабильный",
+        "surging": "Резкий рост"
+      },
+      "speeds": {
+        "slow": "Медленно",
+        "normal": "Обычный",
+        "fast": "Быстро",
+        "urgent": "Срочный",
+        "custom": "Пользовательский"
+      },
+      "unable_to_determine_selected_gas": "Не удалось определить выбранный газ",
+      "network_fee": "Оценочная сетевая комиссия",
+      "current_base_fee": "Текущая базовая комиссия",
+      "max_base_fee": "Максимальная базовая комиссия",
+      "miner_tip": "Чаевые для майнера",
+      "gas_price": "Цена газа",
+      "max_transaction_fee": "Максимальная комиссия за транзакцию",
+      "warning_separator": "·",
+      "lower_than_suggested": "Низкая · может застрять",
+      "higher_than_suggested": "Высокая · переплата",
+      "likely_to_fail": "Низкая · вероятность сбоя",
+      "max_base_fee_too_low_error": "Низкая · вероятность сбоя",
+      "tip_too_low_error": "Низкая · вероятность сбоя",
+      "alert_message_higher_miner_tip_needed": "Рекомендуется установить более высокий сбор майнера, чтобы избежать проблем.",
+      "alert_message_higher_max_base_fee_needed": "Рекомендуется установить более высокое максимальное основное вознаграждение, чтобы избежать проблем.",
+      "alert_message_lower": "Дважды проверьте, что вы ввели правильную сумму - вы, скорее всего, платите больше, чем нужно!",
+      "alert_title_higher_max_base_fee_needed": "Низкое максимальное основное вознаграждение - транзакция может застрять!",
+      "alert_title_higher_miner_tip_needed": "Низкие вознаграждения майнерам - транзакция может застрять!",
+      "alert_title_lower_max_base_fee_needed": "Высокое максимальное основное вознаграждение!",
+      "alert_title_lower_miner_tip_needed": "Высокие вознаграждения майнерам!",
+      "proceed_anyway": "Продолжить",
+      "edit_max_bass_fee": "Изменить максимальное основное вознаграждение",
+      "edit_miner_tip": "Изменить вознаграждение майнерам"
+    },
+    "homepage": {
+      "back": "Вернуться на rainbow.me",
+      "coming_soon": "Скоро будет.",
+      "connect_ledger": {
+        "button": "Подключить Ledger",
+        "description": "Подключайтесь и подписывайтесь с помощью вашего ",
+        "link_text": "аппаратного кошелька Ledger",
+        "link_title": "Купить аппаратный кошелек Ledger"
+      },
+      "connect_metamask": {
+        "button": "Подключить MetaMask",
+        "description": "Подключайтесь к ",
+        "link_text": "браузерному кошельку MetaMask",
+        "link_title": "браузерному кошельку MetaMask"
+      },
+      "connect_trezor": {
+        "button": "Подключить Trezor",
+        "description": "Подключайтесь и подписывайтесь с помощью вашего ",
+        "link_text": "аппаратному кошельку Trezor",
+        "link_title": "Купить аппаратный кошелек Trezor"
+      },
+      "connect_trustwallet": {
+        "button": "Подключить Trust Wallet",
+        "description_part_one": "Используйте ",
+        "description_part_three": " приложение для подключения.",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "браузер dapp",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "Откройте Trust DApp Browser",
+        "link_title_wallet": "Откройте Trust Wallet"
+      },
+      "connect_walletconnect": {
+        "button": "Использовать WalletConnect",
+        "button_mobile": "Подключитесь с WalletConnect",
+        "description": "Отсканируйте QR-код для связи с мобильным кошельком ",
+        "description_mobile": "Подключитесь к любому кошельку, который поддерживает ",
+        "link_text": "с помощью WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "Использовать WalletConnect",
+        "link_title_mobile": "Подключитесь с WalletConnect"
+      },
+      "reassurance": {
+        "access_link": "Нет доступа к вашим средствам",
+        "assessment": "Результаты нашей оценки безопасности",
+        "security": "Мы работаем надежно, чтобы защитить ваши средства. Этот инструмент никогда не имеет доступа к вашим приватным ключам, что значительно уменьшает возможные точки атак. Если вы знакомы с программированием, вы можете проверить наш код на GitHub.",
+        "security_title": "Насколько безопасен Менеджер?",
+        "source": "Просмотреть исходный код",
+        "text_mobile": "Для доступа к Balance Manager и просмотра, отправки и обмена вашим Эфиром и токенами, основанными на Ethereum, вам нужно использовать Ethereum Wallet.",
+        "tracking_link": "Мы не отслеживаем вас",
+        "work": "Это веб-инструмент для управления средствами на вашем кошельке. Он делает это, подключаясь к вашему кошельку через его интерфейс программирования приложений (API). Вот несколько важных моментов о том, как мы разработали менеджер баланса:",
+        "work_title": "Как работает менеджер?"
+      },
+      "discover_web3": "Откройте Web3"
+    },
+    "image_picker": {
+      "cancel": "Отменить",
+      "confirm": "Разрешить доступ к библиотеке",
+      "message": "Таким образом, Rainbow может использовать ваши фотографии из вашей библиотеки",
+      "title": "Rainbow хотел бы получить доступ к вашим фотографиям"
+    },
+    "input": {
+      "asset_amount": "Сумма",
+      "donation_address": "Адрес менеджера баланса",
+      "email": "Электронная почта",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "Введите здесь",
+      "input_text": "Ввод",
+      "password": "Пароль",
+      "password_placeholder": "••••••••••",
+      "private_key": "Приватный ключ",
+      "recipient_address": "Адрес получателя"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "Проверьте мои коллекционные предметы на 🌈 Rainbow по адресу %{showcaseUrl}",
+        "check_out_this_wallet": "Посмотрите коллекционные предметы этого кошелька на 🌈 Rainbow по адресу %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "Создание резервной копии...",
+      "creating_wallet": "Создать кошелек...",
+      "importing_wallet": "Импортировать...",
+      "restoring": "Восстановление..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "Нажмите, чтобы скопировать в буфер обмена",
+      "coming_soon": "Скоро...",
+      "exchange_not_available": "Мы больше не поддерживаем Shapeshift из-за их новых требований KYC. Мы работаем над поддержкой других поставщиков обмена.",
+      "failed_ledger_connection": "Не удалось подключиться к Ledger, пожалуйста, проверьте ваше устройство",
+      "failed_request": "Не удалось выполнить запрос, пожалуйста, обновите страницу",
+      "failed_trezor_connection": "Не удалось подключиться к Trezor, пожалуйста, проверьте ваше устройство",
+      "failed_trezor_popup_blocked": "Пожалуйста, разрешите всплывающие окна на Balance, чтобы использовать ваш Trezor",
+      "learn_more": "Узнать больше",
+      "no_interactions": "Для этой учетной записи не найдено взаимодействий",
+      "no_transactions": "Для этой учетной записи не найдено транзакций",
+      "no_unique_tokens": "Для этой учетной записи не найдены уникальные токены",
+      "opensea_footer": " это маркетплейс для уникальных (или 'нефункциональных') токенов. Люди торгуют на маркетплейсе и это дает им ценность. Вы можете заложить свои токены, чтобы получить деньги. Все это работает на Ethereum. ",
+      "opensea_header": "Как это работает внутри?",
+      "page_not_found": "Ошибка 404 Страница не найдена",
+      "please_connect_ledger": "Пожалуйста, подключите и разблокируйте Ledger, затем выберите Ethereum",
+      "please_connect_trezor": "Пожалуйста, подключите ваш Trezor и следуйте инструкциям",
+      "power_by": "Работает на",
+      "walletconnect_not_unlocked": "Пожалуйста, подключитесь с помощью WalletConnect",
+      "web3_not_available": "Пожалуйста, установите расширение MetaMask для Chrome",
+      "web3_not_unlocked": "Пожалуйста, разблокируйте ваш кошелек MetaMask",
+      "web3_unknown_network": "Неизвестная сеть, пожалуйста, переключитесь на другую"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "Монеты",
+        "no_data_found": "Данные не найдены.",
+        "card": {
+          "x_ago": "%{timeElapsed} назад",
+          "one_mint_past_hour": "1 монета в прошедший час",
+          "x_mints_past_hour": "%{numMints} монет в прошедший час",
+          "x_mints": "%{numMints} монет",
+          "mint": "Монета",
+          "free": "БЕСПЛАТНО"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "Посмотреть все монеты",
+        "mints": "Монеты",
+        "collection_cell": {
+          "free": "БЕСПЛАТНО"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "Избранная Монета",
+        "one_mint": "1 монета",
+        "x_mints": "%{numMints} монет",
+        "x_past_hour": "%{numMints} в прошедший час"
+      },
+      "filter": {
+        "all": "Все",
+        "free": "Бесплатно",
+        "paid": "Платно"
+      }
+    },
+    "modal": {
+      "approve_tx": "Подтвердите транзакцию на %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "Похоже, iCloud Drive не включен на вашем устройстве.\n\n Хотите узнать, как его включить?",
+            "label": "iCloud Не включен",
+            "no_thanks": "Нет, спасибо",
+            "show_me": "Да, покажите мне"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "Сделайте резервную копию своего кошелька",
+            "cloud_platform": "Создайте резервную копию %{cloudPlatformName}",
+            "manual": "Сделайте резервную копию вручную"
+          },
+          "description": "Не потеряйте свой кошелек! Сохраните зашифрованную копию в %{cloudPlatformName}",
+          "title": "Как вы хотите создать резервную копию вашего кошелька?"
+        },
+        "existing": {
+          "button": {
+            "later": "Возможно позже",
+            "now": "Сделать резервную копию сейчас"
+          },
+          "description": "У вас есть кошельки, которые еще не были резервно скопированы. Сделайте резервную копию, чтобы не потерять нужные данные, если утратите это устройство.",
+          "title": "Вы хотите сделать резервную копию?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "Создайте резервную копию %{cloudPlatformName}",
+            "no_thanks": "Нет, спасибо"
+          },
+          "description": "Не потеряйте свой кошелек! Сохраните зашифрованную копию в %{cloudPlatformName}.",
+          "title": "Вы хотите сделать резервную копию?"
+        }
+      },
+      "confirm_tx": "Подтвердить транзакцию с %{walletName}",
+      "default_wallet": " Кошелек",
+      "deposit_dropdown_label": "Обменять мои",
+      "deposit_input_label": "Оплатить",
+      "donate_title": "Отправить с %{walletName} в Менеджер Баланса",
+      "exchange_fee": "Комиссия за обмен",
+      "exchange_max": "Максимальная сумма обмена",
+      "exchange_title": "Обменять с %{walletName}",
+      "external_link_warning": {
+        "go_back": "назад",
+        "visit_external_link": "Посетить внешнюю ссылку?",
+        "you_are_attempting_to_visit": "Вы пытаетесь посетить ссылку, которая не связана с Rainbow."
+      },
+      "gas_average": "Средний",
+      "gas_fast": "Быстро",
+      "gas_fee": "Комиссия",
+      "gas_slow": "Медленно",
+      "helper_max": "Макс.",
+      "helper_min": "Мин.",
+      "helper_price": "Цена",
+      "helper_rate": "Ставка",
+      "helper_value": "Цена",
+      "invalid_address": "Неверный адрес",
+      "new": "Новый",
+      "previous_short": "Пред.",
+      "receive_title": "Получить на %{walletName}",
+      "send_max": "Отправить макс.",
+      "send_title": "Отправить из %{walletName}",
+      "tx_confirm_amount": "Сумма",
+      "tx_confirm_fee": "Комиссия за транзакцию",
+      "tx_confirm_recipient": "Получатель",
+      "tx_confirm_sender": "Отправитель",
+      "tx_fee": "Комиссия за транзакцию",
+      "tx_hash": "Хэш транзакции",
+      "tx_verify": "Проверьте вашу транзакцию здесь",
+      "withdrawal_dropdown_label": "Для",
+      "withdrawal_input_label": "Получить"
+    },
+    "minting": {
+      "hold_to_mint": "Удерживайте для создания",
+      "minting": "Запуск...",
+      "minted": "Монетизированные",
+      "mint_unavailable": "Недоступное создание",
+      "mint_on_mintdotfun": "􀮶",
+      "error_minting": "Ошибка при запуске",
+      "mint_price": "Стоимость создания",
+      "free": "Бесплатно",
+      "by": "От",
+      "unknown": "неизвестный",
+      "max": "Макс.",
+      "nft_count": "%{number} NFT",
+      "description": "Описание",
+      "total_minted": "Всего создано",
+      "first_event": "Первое событие",
+      "last_event": "Последнее событие",
+      "max_supply": "Максимальное предложение",
+      "contract": "Контракт",
+      "network": "Сеть",
+      "could_not_find_collection": "Не удалось найти коллекцию",
+      "unable_to_find_check_again": "Мы не можем найти эту коллекцию, дважды проверьте адрес и сеть или попробуйте позже",
+      "mintdotfun_unsupported_network": "Mint.fun не поддерживает эту сеть"
+    },
+    "nfts": {
+      "selling": "Продажа",
+      "sort": {
+        "ABC": "АБВ",
+        "abc": "АБВ",
+        "MOST_RECENT": "Последние",
+        "most_recent": "Самые последние",
+        "FLOOR_PRICE": "Начальная цена",
+        "floor_price": "Начальная цена",
+        "order": {
+          "asc": "По возрастанию",
+          "desc": "По убыванию"
+        }
+      },
+      "empty": "Коллекционные предметы",
+      "collect_now": "Соберите сейчас",
+      "will_appear_here": "Ваши коллекции появятся здесь"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 Предложение",
+          "plural": "%{numOffers} Предложений"
+        },
+        "button": "Посмотреть все предложения",
+        "expired": "Истекло"
+      },
+      "sheet": {
+        "title": "Предложения",
+        "total": "Всего",
+        "above_floor": "выше средней цены",
+        "below_floor": "ниже средней цены",
+        "no_offers_found": "Предложений не найдено"
+      },
+      "sort_menu": {
+        "highest": "Наибольшая",
+        "from_floor": "Со средней цены",
+        "recent": "Последние"
+      },
+      "single_offer_sheet": {
+        "title": "Предложение",
+        "expires_in": "Истекает через %{timeLeft}",
+        "floor_price": "Начальная цена",
+        "marketplace": "Маркетплейс",
+        "marketplace_fees": "%{marketplace} Комиссии",
+        "creator_royalties": "Отчисления создателям",
+        "receive": "Получить",
+        "proceeds": "Доходы",
+        "view_offer": "Посмотреть предложение",
+        "offer_expired": "Предложение истекло",
+        "expired": "Истекло",
+        "hold_to_sell": "Удерживайте для продажи",
+        "selling": "Продажа",
+        "error": {
+          "title": "Ошибка при продаже NFT",
+          "message": "Пожалуйста, обратитесь в службу поддержки Rainbow за помощью."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "Не удалось получить транзакции учетной записи",
+        "failed_get_gas_prices": "Не удалось получить цены на газ на Ethereum",
+        "failed_get_tx_fee": "Не удалось оценить комиссию за транзакцию",
+        "failed_scanning_qr_code": "Не удалось отсканировать QR-код, пожалуйста, попробуйте еще раз",
+        "generic_error": "Что-то пошло не так, пожалуйста, попробуйте еще раз",
+        "insufficient_balance": "Недостаточный баланс на этом счете",
+        "insufficient_for_fees": "Недостаточный баланс для оплаты комиссий",
+        "invalid_address": "Адрес недействителен, пожалуйста, проверьте еще раз",
+        "invalid_address_scanned": "Отсканирован недействительный адрес, пожалуйста, попробуйте еще раз",
+        "invalid_private_key_scanned": "Отсканирован недействительный приватный ключ, пожалуйста, попробуйте еще раз",
+        "no_accounts_found": "Не найдены Ethereum-аккаунты"
+      },
+      "info": {
+        "address_copied_to_clipboard": "Адрес скопирован в буфер обмена"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "Активность",
+        "trades_count": "%{count} СДЕЛОК",
+        "no_previous_trades": "Ранее сделки отсутствуют"
+      },
+      "common": {
+        "not_available": "Н/Д",
+        "current_price": "Текущая цена",
+        "title": "Perps",
+        "error_submitting_order": "Ошибка при подаче ордера",
+        "submitting": "Отправка...",
+        "more": "Больше",
+        "error": "Ошибка",
+        "cancel": "Отменить",
+        "close": "Закрыть",
+        "add": "Добавить",
+        "liq_price": "Цена ликв.",
+        "liq": "ликв."
+      },
+      "add_to_position": {
+        "title": "Добавить к позиции",
+        "new_total": "Новая сумма"
+      },
+      "feature_card": {
+        "title": "Perps",
+        "subtitle": "Торговля с высоким риском и высокой наградой"
+      },
+      "actions": {
+        "fund_wallet": "Пополнить мой кошелек",
+        "new_position": "Новая позиция",
+        "close_position": "Закрыть позицию",
+        "open_position": "Открыть позицию"
+      },
+      "account": {
+        "available_balance": "Доступный баланс"
+      },
+      "markets": {
+        "title": "Рынки",
+        "view_all": "Посмотреть все",
+        "up_to": "ДО",
+        "already_open": "Уже открыто"
+      },
+      "deposit": {
+        "title": "Депозит",
+        "no_balance": "Нет Баланса",
+        "receive": "Получить",
+        "slider_label": "Пополнение",
+        "zero_amount_error": "Введите сумму для депозита",
+        "confirm_button_text": "Удерживайте для внесения депозита",
+        "confirm_button_loading_text": "Пополнение...",
+        "confirm_button_zero_text": "Введите сумму",
+        "confirm_button_over_balance_text": "Недостаточно средств",
+        "confirm_button_error_text": "Ошибка котировки",
+        "quote_error": "􀇿 Нет доступной цитаты",
+        "insufficient_balance": "􀫲 Недостаточно средств",
+        "insufficient_gas": "Недостаточно газа",
+        "gas_sponsored": "Бесплатно",
+        "invalid_route_recipient_error": "Маршрут моста не нацелен на ваш аккаунт. Пожалуйста, попробуйте снова.",
+        "missing_recipient_error": "Отсутствует адрес получателя",
+        "no_wallet_connected": "Кошелёк не подключён",
+        "unknown_execution_error": "Неизвестная ошибка при обработке депозита"
+      },
+      "withdraw": {
+        "title": "Вывести",
+        "slider_label": "Снятие",
+        "confirm_button_text": "Удерживайте для снятия",
+        "confirm_button_loading_text": "Снятие...",
+        "available_balance_suffix": " Доступны",
+        "confirm_button_zero_text": "Введите сумму",
+        "confirm_button_over_balance_text": "Недостаточно средств",
+        "info_card_title_prefix": "Снятие в ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "Новые сети будут скоро добавлены. Текущие снятия включают комиссию в размере $1,00 за Hyperliquid."
+      },
+      "position_side": {
+        "long": "Длинная",
+        "short": "Короткая"
+      },
+      "positions": {
+        "entry": "ВХОД",
+        "mark_price": "МАРКЕТИНГОВАЯ ЦЕНА",
+        "mark_price_full": "Маркетинговая цена",
+        "open_positions": "Открытые позиции",
+        "no_open_positions": "Нет открытых позиций",
+        "position_value": "Стоимость позиции",
+        "entry_price": "Цена входа",
+        "funding": "Финансирование",
+        "liquidation_price": "Цена ликвидации",
+        "total": "Всего",
+        "learn_more_about_perps": "Узнайте больше о Perps",
+        "open": "Открыть",
+        "close": "Закрыть"
+      },
+      "new_position": {
+        "hold_to_long": "Удерживать, чтобы открыть длинную",
+        "hold_to_short": "Удерживать, чтобы открыть короткую",
+        "liquidated_at": "Ликвидировано по",
+        "from_current_price": "от текущей цены",
+        "details": "Подробности",
+        "funding_rate": "Ставка финансирования",
+        "max_slippage": "Максимальный скольжение",
+        "no_liquidation_risk": "Нет риска ликвидации",
+        "trading_without_leverage": "Торговля без рычагов"
+      },
+      "inputs": {
+        "amount": "Сумма",
+        "available": "Доступны",
+        "max": "Макс.",
+        "maximum_amount_is": "Максимальная сумма составляет",
+        "minimum": "Минимум",
+        "minimum_amount_is": "Минимальная сумма составляет",
+        "no_balance": "Нет Баланса"
+      },
+      "about": {
+        "title": "О компании",
+        "read_more": "Читать далее",
+        "volume_24h": "Торговый объем за 24 часа",
+        "open_interest": "Открытый интерес",
+        "funding": "Финансирование"
+      },
+      "history": {
+        "title": "История",
+        "no_trades": "Нет сделок",
+        "trade_execution": {
+          "take_profit_executed": "Получение прибыли выполнено",
+          "stop_loss_executed": "Стоп-лосс выполнен",
+          "long_opened": "Открыта длинная",
+          "short_opened": "Открыта короткая",
+          "long_closed": "Закрыта длинная",
+          "short_closed": "Закрыта короткая",
+          "long_liquidated": "Ликвидирована длинная",
+          "short_liquidated": "Ликвидирована короткая"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "Рынок",
+        "entry_price": "Начальная цена",
+        "close_price": "Цена закрытия",
+        "date": "Дата",
+        "profit": "Прибыль",
+        "loss": "Убыток",
+        "outcome": {
+          "liquidated": "Ликвидация",
+          "opened": "Открыто",
+          "lost": "Проигранный",
+          "earned": "Заработанный"
+        }
+      },
+      "trigger_orders": {
+        "title": "Триггерные ордеры",
+        "take_profit": "Взять прибыль",
+        "stop_loss": "Стоп-лосс",
+        "sell": "Продать",
+        "cancel_failed": "Не удалось отменить ордер",
+        "add_stop_loss": "Добавить стоп-лосс",
+        "add_take_profit": "Добавить получение прибыли",
+        "price": "Цена",
+        "projected_profit": "Ожидаемая прибыль",
+        "projected_loss": "Ожидаемая потеря",
+        "add": "Добавить",
+        "adding": "Добавление...",
+        "above": "выше",
+        "below": "ниже",
+        "must_be": "Должен быть",
+        "failed_to_create": "Не удалось создать триггерный ордер",
+        "gain": "Прибыль",
+        "loss": "Убыток"
+      },
+      "search": {
+        "search_markets": "Поиск рынков",
+        "markets_count": "%{count} РЫНКОВ",
+        "choose_a_market": "ВЫБЕРИТЕ РЫНОК",
+        "no_markets_found": "Рынки не найдены"
+      },
+      "close_position": {
+        "estimated_loss": "Ожидаемая потеря",
+        "estimated_profit": "Ожидаемая прибыль",
+        "minimum_amount_is": "Минимальная сумма составляет",
+        "closing": "Закрытие...",
+        "hold_to_close": "Удерживайте, чтобы закрыть"
+      },
+      "explain_sheet": {
+        "next": "Далее",
+        "got_it": "Понятно",
+        "title": "Perps",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "Бессрочные фьючерсы"
+            ],
+            "subtitle_parts": [
+              "Ставка на ценовые движения. Открывайте и закрывайте позиции, когда вам угодно, без сроков истечения. Питается от Hyperliquid."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "Вперед",
+              "Длинная",
+              "или",
+              "Короткая"
+            ],
+            "subtitle_parts": [
+              "Длинная позиция, когда считаете, что цена возрастет. Короткая, когда считаете, что она упадет. Получите прибыль, если вы угадали направление."
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "Торговля с кредитным плечом"
+            ],
+            "subtitle_parts": [
+              "Увеличение плеча увеличивает ваш риск. Больше прибыыл, если вы правы. Быстрее убытки и ликвидация, если вы ошибаетесь."
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "По объему",
+        "by_change": "По изменению",
+        "by_price": "По цене"
+      },
+      "leverage": "Рычаг",
+      "up_to": "До"
+    },
+    "points": {
+      "points": {
+        "try_again": "Попробуйте снова"
+      }
+    },
+    "pools": {
+      "deposit": "Депозит",
+      "pools_title": "Пулы",
+      "withdraw": "Вывести"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "Редактировать профиль",
+        "unwatch_ens": "Перестать следить %{ensName}",
+        "unwatch_ens_title": "Вы уверены, что хотите перестать следить за %{ensName}?",
+        "watch": "Следить",
+        "watching": "Наблюдение"
+      },
+      "banner": {
+        "register_name": "Создать ваш профиль ENS",
+        "and_create_ens_profile": "Поиск доступных имен .eth"
+      },
+      "select_ens_name": "Мои имена ENS",
+      "confirm": {
+        "confirm_registration": "Подтверждение регистрации",
+        "confirm_updates": "Подтверждение обновлений",
+        "duration_plural": "%{content} лет",
+        "duration_singular": "1 год",
+        "estimated_fees": "Предполагаемые сетевые сборы",
+        "estimated_total": "Предполагаемая общая сумма",
+        "estimated_total_eth": "Предполагаемая общая сумма в ETH",
+        "extend_by": "Продлить на",
+        "extend_registration": "Продление регистрации",
+        "hold_to_begin": "Удерживайте для начала",
+        "hold_to_confirm": "Удерживайте для подтверждения",
+        "hold_to_extend": "Удерживайте для продления",
+        "hold_to_register": "Удерживайте для регистрации",
+        "insufficient_bnb": "Недостаточно BNB",
+        "insufficient_eth": "Недостаточно ETH",
+        "last_step": "Последний шаг",
+        "last_step_description": "Подтвердите ниже регистрацию вашего имени и настройте ваш профиль",
+        "new_expiration_date": "Новая дата истечения",
+        "registration_cost": "Стоимость регистрации",
+        "registration_details": "Детали регистрации",
+        "registration_duration": "Зарегистрировать имя на",
+        "requesting_register": "Запрос на регистрацию",
+        "reserving_name": "Резервирование вашего имени",
+        "set_ens_name": "Установить как мое основное имя ENS",
+        "set_name_registration": "Установить как основное имя",
+        "speed_up": "Ускорить",
+        "suggestion": "Купите больше лет сейчас, чтобы сэкономить на комиссиях",
+        "transaction_pending": "Транзакция находится в ожидании",
+        "transaction_pending_description": "Вы будете автоматически перенаправлены на следующий шаг, когда эта транзакция подтвердится в блокчейне",
+        "wait_one_minute": "Подождите одну минуту",
+        "wait_one_minute_description": "Этот период ожидания гарантирует, что другой человек не сможет зарегистрировать это имя раньше вас"
+      },
+      "create": {
+        "add_cover": "Добавить обложку",
+        "back": "􀆉 Назад",
+        "bio": "Био",
+        "bio_placeholder": "Добавьте био к своему профилю",
+        "btc": "Биткоин",
+        "cancel": "Отменить",
+        "choose_nft": "Выберите NFT",
+        "content": "Содержание",
+        "content_placeholder": "Добавьте хэш содержимого",
+        "discord": "Discord",
+        "doge": "Догекоин",
+        "email": "Электронная почта",
+        "invalid_email": "Недействительный адрес электронной почты",
+        "email_placeholder": "Добавьте вашу электронную почту",
+        "invalid_username": "Недействительное %{app} имя пользователя",
+        "eth": "Эфириум",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "Недопустимый %{coin} адрес",
+        "invalid_content_hash": "Недопустимый хэш содержимого",
+        "keywords": "Ключевые слова",
+        "keywords_placeholder": "Добавьте ключевые слова",
+        "label": "Создайте свой профиль",
+        "ltc": "Litecoin",
+        "name": "Имя",
+        "name_placeholder": "Добавьте отображаемое имя",
+        "notice": "Уведомление",
+        "notice_placeholder": "Добавьте уведомление",
+        "pronouns": "Произношение",
+        "pronouns_placeholder": "Добавьте произношение",
+        "reddit": "Reddit",
+        "remove": "Удалить",
+        "review": "Просмотр",
+        "skip": "Пропустить",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X (Twitter)",
+        "upload_photo": "Загрузить фотографию",
+        "uploading": "Загружается",
+        "username_placeholder": "имя пользователя",
+        "wallet_placeholder": "Добавьте адрес %{coin}",
+        "website": "Веб-сайт",
+        "invalid_website": "Недействительный URL",
+        "website_placeholder": "Добавьте ваш веб-сайт"
+      },
+      "details": {
+        "add_to_contacts": "Добавить в контакты",
+        "copy_address": "Скопировать адрес",
+        "open_wallet": "Открыть кошелек",
+        "remove_from_contacts": "Удалить из контактов",
+        "share": "Поделиться",
+        "view_on_etherscan": "Посмотреть на Etherscan"
+      },
+      "edit": {
+        "label": "Отредактируйте ваш профиль"
+      },
+      "intro": {
+        "choose_another_name": "Выберите другое имя ENS",
+        "create_your": "Создайте ваш",
+        "ens_profile": "Профиль ENS",
+        "find_your_name": "Найдите ваше имя",
+        "my_ens_names": "Мои имена ENS",
+        "portable_identity_info": {
+          "description": "Возьмите свое имя и профиль ENS с собой на другие веб-сайты. Больше не нужно регистрироваться.",
+          "title": "Переносимая цифровая идентичность"
+        },
+        "search_new_ens": "Найти новое имя",
+        "search_new_name": "Поиск нового имени ENS",
+        "stored_on_blockchain_info": {
+          "description": "Ваш профиль хранится прямо на Ethereum и принадлежит вам.",
+          "title": "Хранится на Ethereum"
+        },
+        "edit_name": "Изменить %{name}",
+        "use_existing_name": "Использовать существующее имя ENS",
+        "use_name": "Использовать %{name}",
+        "wallet_address_info": {
+          "description": "Отправляйте на имена ENS вместо трудно запоминаемых адресов кошельков.",
+          "title": "Лучший адрес кошелька"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "Отменить",
+        "alert_confirm": "Продолжить",
+        "alert_message": "`Вы собираетесь остановить процесс регистрации.\n  Вам придется начать его снова, что означает, что вам нужно будет отправить дополнительную транзакцию.`",
+        "alert_title": "Вы уверены?",
+        "finish": "Завершить",
+        "in_progress": "В процессе"
+      },
+      "profile_avatar": {
+        "choose_from_library": "Выбрать из библиотеки",
+        "create_profile": "Создать профиль",
+        "edit_profile": "Изменить профиль",
+        "pick_emoji": "Выбрать эмодзи",
+        "shuffle_emoji": "Случайные эмодзи",
+        "remove_photo": "Удалить фото",
+        "view_profile": "Просмотреть профиль"
+      },
+      "search": {
+        "header": "Найдите ваше имя",
+        "description": "Поиск доступных имен ENS",
+        "available": "🥳 Доступно",
+        "taken": "😭 Взято",
+        "registered_on": "Это имя было последний раз зарегистрировано %{content}",
+        "price": "%{content} / Год",
+        "expiration": "До %{content}",
+        "3_char_min": "Минимум 3 символа",
+        "already_registering_name": "Вы уже регистрируете это имя",
+        "estimated_total_cost_1": "Предполагаемая общая стоимость",
+        "estimated_total_cost_2": "с текущими сетевыми комиссиями",
+        "loading_fees": "Загрузка комиссий сети…",
+        "clear": "􀅉 Очистить",
+        "continue": "Продолжить 􀆊",
+        "finish": "Завершить 􀆊",
+        "and_create_ens_profile": "Поиск доступных имен .eth",
+        "register_name": "Создать ваш профиль ENS"
+      },
+      "search_validation": {
+        "invalid_domain": "Это недействительный домен",
+        "tld_not_supported": "Этот домен верхнего уровня не поддерживается",
+        "subdomains_not_supported": "Поддомены не поддерживаются",
+        "invalid_length": "Ваше имя должно состоять как минимум из 3 символов",
+        "invalid_special_characters": "Ваше имя не может содержать специальные символы"
+      },
+      "records": {
+        "since": "С"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "Настроить",
+          "permissions_not_enabled": "Включить"
+        },
+        "secondary_button": "Не сейчас",
+        "info_row_1": {
+          "title": "Для всей активности вашего кошелька",
+          "description": "Получайте уведомления о действиях в ваших кошельках или кошельках, которые вы наблюдаете."
+        },
+        "info_row_2": {
+          "title": "Молниеносно быстрый",
+          "description": "Знаете момент, когда транзакция подтверждается в блокчейне."
+        },
+        "info_row_3": {
+          "title": "Настройка",
+          "description": "Отправляет, получает, продает, выпускает, меняет и другое. Выберите то, что вам нужно."
+        },
+        "header": "Оповещения",
+        "subheader": "ПРЕДСТАВЛЯЕМ"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "Вам нравится Радуга? 🥰",
+        "leave_a_review": "Оставьте отзыв в App Store!",
+        "no": "Нет",
+        "yes": "Да"
+      }
+    },
+    "poaps": {
+      "title": "Вы нашли POAP!",
+      "view_on_poap": "Просмотреть на POAP 􀮶",
+      "mint_poap": "􀑒 Запустить POAP",
+      "minting": "Запуск...",
+      "minted": "POAP запущен!",
+      "error": "Ошибка при запуске",
+      "error_messages": {
+        "limit_exceeded": "Этот POAP полностью запущен!",
+        "event_expired": "Срок действия этого выпуска POAP истек!",
+        "unknown": "Неизвестная ошибка"
+      }
+    },
+    "rewards": {
+      "total_earnings": "Общий доход",
+      "you_earned": "Вы заработали ",
+      "pending_earnings": "Ожидающий доход",
+      "next_airdrop": "Следующий сброс",
+      "last_airdrop": "Последнее раздача токенов",
+      "my_stats": "Моя статистика",
+      "swapped": "Обменянные",
+      "bridged": "Переведенные",
+      "position": "Позиция",
+      "leaderboard": "Таблица лидеров",
+      "leaderboard_data_refresh_notice": "Обновляется периодически в течение дня. Если ваша последняя активность не отражается, проверьте позже.",
+      "program_paused": "􀊗 Приостановлено",
+      "program_paused_description": "Конкурс в настоящее время приостановлен и скоро будет возобновлен. Проверьте позже для обновлений.",
+      "program_finished": "􀜪 Закончен",
+      "program_finished_description": "Первый конкурс завершен. Финальная таблица лидеров и бонусные награды показаны ниже.",
+      "days_left": "Осталось %{days} дней",
+      "data_powered_by": "Данные предоставлены",
+      "current_value": "Текущая стоимость",
+      "rewards_claimed": "Награды, полученные за неделю",
+      "refreshes_next_week": "Обновление на следующей неделе",
+      "all_rewards_claimed": "Все награды за эту неделю были получены",
+      "rainbow_users_claimed": "Пользователи Rainbow получили %{amount}",
+      "refreshes_in_with_days": "Обновление через %{days} дней %{hours} часов",
+      "refreshes_in_without_days": "Обновление через %{hours} часов",
+      "percent": "%{percent}% награды",
+      "error_title": "Что-то пошло не так",
+      "error_text": "Пожалуйста, проверьте ваше интернет-соединение и вернитесь позже.",
+      "ended_title": "Программа завершена",
+      "ended_text": "Оставайтесь на связи, чтобы узнать, что мы для вас приготовили в следующий раз!",
+      "info": {
+        "title": "Заработайте OP за обмен и перемостку",
+        "description": "Получайте обратно наличные, обмениваясь на Optimism или делая bridge. Награды выдаются ежемесячно."
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "Раздача токенов каждую неделю",
+          "text": "Обменивайтесь на Optimism или перемещайтесь на Optimism, чтобы заработать награды OP. В конце каждой недели награды, которые вы заработали, будут автоматически отправлены на ваш кошелек."
+        },
+        "amount_distributed": {
+          "title": "67,850 OP каждую неделю",
+          "text": "Каждую неделю будут распределены до 67,850 OP награды. Если недельные награды заканчиваются, награды временно приостановятся и возобновятся на следующей неделе."
+        },
+        "bridge": {
+          "title": "Заработайте 0.125% с помощью моста",
+          "text": "Во время активности награды, перемещение проверенных токенов на Optimism позволит вам заработать примерно 0.125% в виде OP.\n\nСтатистика обновляется периодически в течение дня. Если вы не видите отражения вашего недавнего моста, проверьте снова через некоторое время."
+        },
+        "swap": {
+          "title": "Заработайте 0.425% с помощью обмена",
+          "text": "Пока награды активны, обмен верифицированных токенов на Optimism позволит вам получить примерно 0,425% возвращения в OP.\n\nСтатистика обновляется периодически в течение дня. Если вы не видите отражения своих недавних обменов здесь, проверьте снова позже."
+        },
+        "position": {
+          "title": "Позиция в рейтинге",
+          "text": "Чем больше OP вы заработаете обменом и мостом, тем выше вы подниметесь в рейтинге лидеров. Если вы окажетесь в топ-100 к концу конкурса, вы получите дополнительные вознаграждения до 8000 OP."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "Полный диапазон",
+        "out_of_range": "Вне диапазона",
+        "in_range": "В диапазоне"
+      },
+      "lp_allocation": {
+        "other": "Другие"
+      },
+      "open_dapp": "Открыть",
+      "deposits": "Депозиты",
+      "borrows": "Займы",
+      "stakes": "Ставка сделана",
+      "rewards": "Награды",
+      "pools": "Пулы"
+    },
+    "profile": {
+      "title": "Активность"
+    },
+    "savings": {
+      "deposit": "Депозит",
+      "deposit_from_wallet": "Пополнить из кошелька",
+      "earned_lifetime_interest": "Заработано %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100-летний",
+        "10_year": "10-летний",
+        "20_year": "20-летний",
+        "50_year": "50-летний",
+        "5_year": "5-летний",
+        "est": "Прибл.",
+        "label": "Доход",
+        "monthly": "Ежемесячно",
+        "yearly": "Ежегодно"
+      },
+      "get_prefix": "Получить",
+      "label": "Сбережения",
+      "on_your_dollars_suffix": "на ваши доллары",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "С помощью цифровых долларов, таких как Dai, сбережения",
+      "with_digital_dollars_line_2": "приносят больше дохода, чем когда-либо прежде",
+      "withdraw": "Вывести",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "Скопировать адрес электронной почты",
+      "email_error": {
+        "description": "Вы хотите скопировать наш адрес электронной почты в буфер обмена вручную?",
+        "title": "Ошибка при запуске почтового клиента"
+      },
+      "no_thanks": "Нет, спасибо"
+    },
+    "settings": {
+      "backup": "Кошельки и резервное копирование",
+      "delete_backups": "Удалить все резервные копии %{cloudPlatform}",
+      "confirm_delete_backups": "Подтвердить и удалить резервные копии",
+      "manage_backups": "Управлять резервными копиями %{cloudPlatformOrEmail}",
+      "confirm_delete_backups_description": "Вы уверены, что хотите удалить резервные копии вашего кошелька %{cloudPlatform}?",
+      "google_account_used": "Используется учетная запись Google для резервного копирования",
+      "backup_switch_google_account": "Переключить учетную запись Google",
+      "backup_sign_out": "Выйти",
+      "backup_sign_in": "Войти",
+      "backup_loading": "Загрузка...",
+      "backup_google_account": "Учетная запись Google",
+      "currency": {
+        "title": "Валюта",
+        "ETH": {
+          "label": "Эфириум",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "Доллар США",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "Евро",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "Фунт стерлингов",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "Австралийский доллар",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "Китайский юань",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "Южнокорейская вона",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "Японская иена",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "Российский рубль",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "Индийская рупия",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "Турецкая лира",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "Канадский доллар",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "Новозеландский доллар",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "Южноафриканский рэнд",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "Иконка приложения",
+      "developer": "Настройки разработчика",
+      "done": "Готово",
+      "feedback_and_reports": "Отзывы и сообщения об ошибках",
+      "follow_us_on_twitter": "Подпишитесь на нас в X",
+      "hey_friend_message": "👋️ Привет, друг! Тебе следует скачать Rainbow, это мой любимый кошелек Ethereum 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "Настройки",
+      "language": "Язык",
+      "learn": "Узнать об Ethereum",
+      "network": "Сеть",
+      "notifications": "Оповещения",
+      "notifications_section": {
+        "my_wallets": "Мои кошельки",
+        "points": "Очки",
+        "watched_wallets": "Просматриваемые кошельки",
+        "allow_notifications": "Разрешить уведомления",
+        "sent": "Отправлено",
+        "received": "Получено",
+        "purchased": "Купленные",
+        "sold": "Проданные",
+        "minted": "Монетизированные",
+        "swapped": "Обменянные",
+        "approvals": "Подтвержденные",
+        "other": "Контракты и другое",
+        "all": "Все",
+        "off": "Выкл.",
+        "plus_n_more": "+ %{n} еще",
+        "no_permissions": "Похоже, ваши разрешения на уведомления отключены. Пожалуйста, включите их в Настройках, чтобы получать уведомления от Rainbow.",
+        "no_watched_wallets": "Вы не следите за ни одним кошельком.",
+        "no_owned_wallets": "У вас нет кошельков в Rainbow. Создайте кошелек или импортируйте один с помощью секретной фразы.",
+        "open_system_settings": "Открыть настройки",
+        "unsupported_network": "Уведомления доступны только для транзакций Ethereum Mainnet на данный момент.",
+        "change_network": "Изменить сеть",
+        "no_first_time_permissions": "Пожалуйста, разрешите Rainbow отправлять вам уведомления.",
+        "first_time_allow_notifications": "Разрешить уведомления",
+        "error_alert_title": "Подписка не удалась",
+        "error_alert_content": "Пожалуйста, попробуйте еще раз позже.",
+        "offline_alert_content": "Похоже, у вас отсутствует интернет-соединение.\n\nПожалуйста, попробуйте еще раз позже.",
+        "no_settings_for_address_title": "Нет настроек для этого кошелька",
+        "no_settings_for_address_content": "Для этого кошелька нет настроек.\nПожалуйста, попробуйте перезапустить приложение или повторите попытку позже."
+      },
+      "privacy": "Конфиденциальность",
+      "privacy_section": {
+        "public_showcase": "Публичный витринный зал",
+        "when_public": "Когда он публичный, ваша витрина NFT будет видна на вашем профиле Rainbow!",
+        "when_public_prefix": "Когда он публичный, ваша витрина NFT будет видна на вашем веб-профиле Rainbow! Вы можете просмотреть свой профиль по адресу",
+        "view_profile": "Просмотреть ваш профиль",
+        "analytics_toggle": "Аналитика",
+        "analytics_toggle_description": "Помогите Rainbow улучшить свои продукты и услуги, разрешив аналитику данных об использовании. Собранные данные не связаны с вами или вашей учетной записью."
+      },
+      "restore": "Восстановить до исходного развертывания",
+      "review": "Обзор Rainbow",
+      "share_rainbow": "Поделиться Rainbow",
+      "theme": "Тема",
+      "theme_section": {
+        "system": "Системная",
+        "dark": "Темная",
+        "light": "Светлая"
+      },
+      "icon_change": {
+        "title": "Подтвердить изменение иконки",
+        "warning": "Изменение иконки может привести к перезапуску Rainbow.",
+        "confirm": "Подтвердить",
+        "cancel": "Отменить"
+      },
+      "support": {
+        "title": "Поддержка и обратная связь",
+        "entry": {
+          "contact_support": "Обратитесь в службу поддержки",
+          "contact_support_description": "Персональная поддержка по email по вопросам, вопросам и срочным обращениям",
+          "get_started": "Начать",
+          "category_picker_description": "С чем вам нужна помощь?",
+          "share_feedback": "Отправить отзыв",
+          "share_feedback_description": "Напишите нам идеи по email или просто скажите привет",
+          "faqs_and_guides": "FAQ и руководства"
+        },
+        "category": {
+          "getting_started": {
+            "name": "Начало работы",
+            "description": "Настройка, основы, сети"
+          },
+          "backup_recovery": {
+            "name": "Резервное копирование и восстановление",
+            "description": "Восстановление, создание резервных копий"
+          },
+          "tokens_transactions": {
+            "name": "Токены и транзакции",
+            "description": "Отсутствующие токены, балансы"
+          },
+          "bridge_swap": {
+            "name": "Мост и обмен",
+            "description": "Кроссчейн, проблемы с обменом"
+          },
+          "rewards": {
+            "name": "Награды",
+            "description": "Награды, аирдропы, запуски"
+          },
+          "security": {
+            "name": "Проблемы безопасности",
+            "description": "Скомпрометированный кошелёк, утерянная фраза"
+          },
+          "partnership": {
+            "name": "Запрос о партнёрстве",
+            "description": "Бизнес, интеграции"
+          },
+          "other": {
+            "name": "Другое",
+            "description": "Другие вопросы"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "Извините, вы уже подписались с этим адресом электронной почты",
+      "generic_error": "Упс, что-то пошло не так",
+      "sending": "Отправка...",
+      "successful": "Проверьте свою почту",
+      "too_many_signup_request": "Слишком много запросов на регистрацию, пожалуйста, попробуйте позже"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "Удерживайте для обмена",
+        "hold_to_bridge": "Удерживайте для моста",
+        "earning_rewards": "Получение наград",
+        "save": "Сохранить",
+        "enter_amount": "Введите сумму",
+        "review": "Просмотр",
+        "fetching_prices": "Получение данных",
+        "swapping": "Смена",
+        "select_token": "Выберите токен",
+        "insufficient_funds": "Недостаточно средств",
+        "insufficient": "Недостаточно",
+        "quote_error": "Ошибка котировки"
+      },
+      "aggregators": {
+        "rainbow": "Rainbow"
+      },
+      "bridging": "Перевод",
+      "swapping": "Смена",
+      "max": "Макс.",
+      "select": "Выбрать",
+      "token_to_get": "Токен для получения",
+      "token_to_swap": "Токен для обмена",
+      "no_balance": "Нет Баланса",
+      "find_a_token_to_buy": "Найдите токен для покупки",
+      "search_your_tokens": "Поиск ваших токенов",
+      "error_executing_swap": "Ошибка при выполнении обмена",
+      "sponsorship_unavailable": "Бесплатные свопы временно недоступны в этой сети. Пожалуйста, попробуйте еще раз с сетевыми комиссиями.",
+      "tokens_input": {
+        "tokens": "Токены",
+        "sort": "Сортировать",
+        "available": "доступны",
+        "token_balance": "Баланс токенов",
+        "networks": "Сети",
+        "filter_by_network": "Фильтр по сети",
+        "switch_networks": "Сменить сеть",
+        "nothing_found_description": "У некоторых токенов недостаточно ликвидности для успешного %{action}.",
+        "nothing_found_description_l2": "У некоторых токенов недостаточно ликвидности на уровне 2 для успешного %{action}.",
+        "output_quotes_disabled": "Отключена выдача котировок"
+      },
+      "choose_token": "Выбрать токен",
+      "gas": {
+        "custom": "Пользовательский",
+        "edit_price": "Изменить цену газа",
+        "enter_price": "Введите цену газа",
+        "estimated_fee": "Примерная комиссия",
+        "fast": "Быстро",
+        "network_fee": "Сетевая комиссия",
+        "normal": "Обычный",
+        "slow": "Медленно",
+        "gas_sponsored": "Бесплатно"
+      },
+      "loading": "Загрузка...",
+      "modal_types": {
+        "bridge": "Мост",
+        "confirm": "Подтвердить",
+        "deposit": "Депозит",
+        "receive": "Получить",
+        "swap": "Обменять",
+        "get_symbol_with": "Получите %{symbol} с",
+        "withdraw": "Вывести",
+        "withdraw_symbol": "Вывести %{symbol}"
+      },
+      "unknown": "Неизвестно",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "Вы уверены?",
+          "this_transaction_will_cost_you_more": "Эта транзакция будет стоить вам больше, чем значение, которое вы меняете, вы уверены, что хотите продолжить?"
+        },
+        "edit_price": "Изменить цену газа",
+        "invalid_price": {
+          "message": "Вам необходимо ввести действительную сумму",
+          "title": "Недопустимая цена газа"
+        },
+        "too_high": {
+          "message": "Дважды проверьте, что вы ввели правильную сумму - вы, скорее всего, платите больше, чем нужно!",
+          "title": "Высокая цена газа!"
+        },
+        "too_low": {
+          "message": "Рекомендуется установить более высокую цену газа, чтобы избежать проблем.",
+          "title": "Низкая цена газа – транзакция может зависнуть!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "Ничего не найдено",
+      "section_header": {
+        "recent": "Последние",
+        "popular": "Популярное в Rainbow",
+        "favorites": "Избранное",
+        "bridge": "Мост",
+        "verified": "Проверенные",
+        "unverified": "Непроверенные",
+        "on_other_networks": "На других сетях"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "Добавить в контакты",
+        "cancel": "☠️ Отмена",
+        "close": "Закрыть",
+        "speedUp": "🚀 Ускорить",
+        "trySwapAgain": "Попробовать обмен снова",
+        "viewContact": "Посмотреть контакт"
+      },
+      "pending_title": "В ожидании",
+      "dropped_title": "Сброшен",
+      "type": {
+        "savings": "Сбережения",
+        "cancelled": "Транзакция отменена",
+        "burn": {
+          "pending": "Сжигание",
+          "confirmed": "Сожжено",
+          "failed": "Не удалось сжечь"
+        },
+        "cancel": {
+          "pending": "Отмена",
+          "confirmed": "Отменено",
+          "failed": "Не удалось отменить"
+        },
+        "speed_up": {
+          "pending": "Ускорить",
+          "confirmed": "Ускорено",
+          "failed": "Ускорение не удалось"
+        },
+        "send": {
+          "pending": "Отправка",
+          "confirmed": "Отправлено",
+          "failed": "Не удалось отправить"
+        },
+        "receive": {
+          "pending": "Получение",
+          "confirmed": "Получено",
+          "failed": "Получение не удалось"
+        },
+        "withdraw": {
+          "pending": "Снятие",
+          "confirmed": "Снято",
+          "failed": "Снятие не удалось"
+        },
+        "deposit": {
+          "pending": "Пополнение",
+          "confirmed": "Пополнено",
+          "failed": "Пополнение не удалось"
+        },
+        "mint": {
+          "pending": "Создание",
+          "confirmed": "Монетизированные",
+          "failed": "Создание не удалось"
+        },
+        "approve": {
+          "pending": "Утверждение",
+          "confirmed": "Подтвержденные",
+          "failed": "Утверждение не удалось"
+        },
+        "contract_interaction": {
+          "pending": "Взаимодействие в ожидании",
+          "confirmed": "Взаимодействие состоялось",
+          "failed": "Взаимодействие не удалось"
+        },
+        "launch": {
+          "pending": "Запуск",
+          "confirmed": "Запущено",
+          "failed": "Запуск не удался"
+        },
+        "swap": {
+          "pending": "Смена",
+          "confirmed": "Обменянные",
+          "failed": "Замена не удалась"
+        },
+        "borrow": {
+          "pending": "Заимствование",
+          "confirmed": "Заимствовано",
+          "failed": "Заимствование не удалось"
+        },
+        "claim": {
+          "pending": "Получение",
+          "confirmed": "Получено",
+          "failed": "Получение не удалось"
+        },
+        "deployment": {
+          "pending": "Внедрение",
+          "confirmed": "Внедрено",
+          "failed": "Внедрение не удалось"
+        },
+        "repay": {
+          "pending": "Возврат",
+          "confirmed": "Возвращено",
+          "failed": "Возврат не удался"
+        },
+        "stake": {
+          "pending": "Ставка",
+          "confirmed": "Ставка сделана",
+          "failed": "Ставка не удалась"
+        },
+        "unstake": {
+          "pending": "Отмена ставки",
+          "confirmed": "Ставка отменена",
+          "failed": "Отмена ставки не удалась"
+        },
+        "purchase": {
+          "pending": "Покупка",
+          "confirmed": "Купленные",
+          "failed": "Покупка не удалась"
+        },
+        "revoke": {
+          "pending": "Отзыв",
+          "confirmed": "Отозвано",
+          "failed": "Отзыв не удался"
+        },
+        "delegate": {
+          "pending": "Делегирование",
+          "confirmed": "Подтвержденные",
+          "failed": "Делегирование не удалось"
+        },
+        "revoke_delegation": {
+          "pending": "Отзыв",
+          "confirmed": "Отозвано",
+          "failed": "Отзыв не удался"
+        },
+        "sale": {
+          "pending": "Продажа",
+          "confirmed": "Проданные",
+          "failed": "Продажа не удалась"
+        },
+        "bridge": {
+          "pending": "Перевод",
+          "confirmed": "Переведенные",
+          "failed": "Перевод не удался"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "Аирдроп",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "Обёртывание",
+          "confirmed": "Обёрнуто",
+          "failed": "Не удалось обернуть"
+        },
+        "unwrap": {
+          "pending": "Распаковка",
+          "confirmed": "Развернуто",
+          "failed": "Распаковка не удалась"
+        },
+        "bid": {
+          "pending": "Ставка",
+          "confirmed": "Ставка",
+          "failed": "Ставка не удалась"
+        }
+      },
+      "approvals": {
+        "no_allowance": "Без Разрешения",
+        "unlimited": "Неограниченно"
+      },
+      "no_value": "Нет значения",
+      "savings": "Сбережения",
+      "signed": "Подписано",
+      "contract_interaction": "Взаимодействие с контрактом",
+      "delegate_description": "Делегирование кошелька",
+      "revoke_delegation_description": "Делегирование кошелька",
+      "deposited_with_token": "Внесено %{name}",
+      "withdrew_with_token": "Снято %{name}"
+    },
+    "transaction_details": {
+      "from": "Отправитель",
+      "to": "Кому",
+      "value": "Цена",
+      "hash": "Хэш транзакции",
+      "you": "Вы",
+      "network_fee": "Сетевая комиссия",
+      "hash_copied": "􀁣 Скопирован хэш транзакции",
+      "address_copied": "􀁣 Скопирован адрес",
+      "smart_account": "Smart Account",
+      "try_again": "􀅉 Попробуйте снова",
+      "context_menu": {
+        "copy_address": "Скопировать адрес",
+        "send": "Отправить",
+        "add_contact": "Добавить в контакты",
+        "edit_contact": "Изменить контакт"
+      },
+      "actions_menu": {
+        "speed_up": "Ускорить",
+        "cancel": "Отменить",
+        "remove": "Удалить"
+      }
+    },
+    "time": {
+      "today_caps": "Сегодня",
+      "today": "сегодня",
+      "yesterday_caps": "Вчера",
+      "yesterday": "вчера",
+      "this_month_caps": "Этот Месяц",
+      "days": {
+        "long": {
+          "plural": "дни",
+          "singular": "день"
+        },
+        "micro": "д",
+        "short": {
+          "plural": "дни",
+          "singular": "день"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "часы",
+          "singular": "час"
+        },
+        "micro": "ч",
+        "short": {
+          "plural": "часов",
+          "singular": "час"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "миллисекунды",
+          "singular": "миллисекунда"
+        },
+        "micro": "мс",
+        "short": {
+          "plural": "мс",
+          "singular": "мс"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "минуты",
+          "singular": "минута"
+        },
+        "micro": "м",
+        "short": {
+          "plural": "мин",
+          "singular": "мин"
+        }
+      },
+      "now": "Сейчас",
+      "seconds": {
+        "long": {
+          "plural": "секунды",
+          "singular": "секунда"
+        },
+        "micro": "с",
+        "short": {
+          "plural": "сек",
+          "singular": "сек"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "Скопировано \"%{copiedText}\"",
+      "invalid_paste": "Вы не можете вставить это здесь"
+    },
+    "tokens_tab": {
+      "unknown_token": "Неизвестный токен"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "Подключите ваш Nano X",
+      "connect_your_ledger": "Подключите ваш Ledger Nano X к Rainbow через Bluetooth. Если это ваш первый раз, Rainbow попросит доступ к Bluetooth.",
+      "learn_more_about_ledger": "Узнайте больше о Ledger",
+      "pair_a_new_ledger": "Сопрягните новый Ledger",
+      "looking_for_devices": "Поиск устройств",
+      "confirm_on_device": "Подтвердите на устройстве",
+      "transaction_rejected": "Транзакция отклонена",
+      "please_try_again": "Попробуйте еще раз, если хотите продолжить",
+      "connected_and_ready": "Ваш накопитель подключен, пожалуйста, просмотрите и подтвердите транзакцию на своем устройстве.",
+      "make_sure_bluetooth_enabled": "Убедитесь, что Bluetooth включен и ваш Ledger Nano X разблокирован.",
+      "device_connected": "Устройство подключено",
+      "almost_done": "Почти готово. Прежде чем закончите, вам необходимо включить слепую подпись на своем устройстве Ledger.",
+      "enable_blind_signing": "Включить слепую подпись",
+      "blind_signing_enabled": "Включена слепая подпись",
+      "blind_signing_description": "Слепая подпись позволяет вашему устройству утверждать транзакции смарт-контракта.",
+      "learn_more": "Учиться больше",
+      "finish_importing": "Завершить импорт",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "На Ledger откройте приложение ETH",
+          "description": "Подключите и разблокируйте свое устройство и откройте приложение Ethereum (ETH)."
+        },
+        "step_2": {
+          "title": "Перейдите в настройки",
+          "description": "Нажмите правую кнопку, чтобы перейти в «Настройки». Затем нажмите обе кнопки, чтобы подтвердить, что ваше устройство Ledger отображает слепую подпись."
+        },
+        "step_3": {
+          "title": "Включить слепую подпись",
+          "description": "Нажмите обе кнопки, чтобы включить слепую подпись для транзакций. Если на устройстве отображается «Включено», вы готовы продолжить."
+        }
+      },
+      "unlock_ledger": "Разблокировать Ledger",
+      "open_eth_app": "Откройте приложение ETH",
+      "open_eth_app_description": "Для продолжения операции с транзакцией приложение Ethereum должно быть открыто на вашем устройстве Ledger.",
+      "enter_passcode": "Введите свой пароль для разблокировки вашего устройства Ledger. После разблокировки откройте приложение Ethereum, нажав обе кнопки одновременно.",
+      "errors": {
+        "off_or_locked": "Убедитесь, что ваше устройство разблокировано",
+        "no_eth_app": "Откройте приложение Eth на вашем устройстве",
+        "unknown": "Неизвестная ошибка, закройте и снова откройте этот лист"
+      },
+      "pairing_error_alert": {
+        "title": "Ошибка подключения",
+        "body": "Пожалуйста, попробуйте снова, если проблемы persist закрыть приложение и попробуйте снова"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "Добавить еще один кошелек",
+        "cancel": "Отменить",
+        "copy_contract_address": "Скопировать адрес контракта",
+        "delete": "Удалить кошелек",
+        "delete_confirm": "Вы уверены, что хотите удалить этот кошелек?",
+        "edit": "Редактировать кошелек",
+        "hide": "Скрыть",
+        "create_wallet_group": "Создать кошелек",
+        "create_wallet_group_placeholder": "Группа кошельков %{numWalletGroups}",
+        "import_wallet": "Добавить кошелек",
+        "input": "Ввод транзакции",
+        "notifications": {
+          "action_title": "Настройки уведомлений",
+          "alert_title": "Нет настроек для этого кошелька",
+          "alert_message": "Для этого кошелька нет настроек.\nПожалуйста, попробуйте перезапустить приложение или повторите попытку позже."
+        },
+        "pair_hardware_wallet": "Сопрячиние с Ledger Nano X",
+        "paste": "Вставить",
+        "pin": "ПИН-код",
+        "reject": "Отказать",
+        "remove": "Удалить кошелек",
+        "remove_confirm": "Вы уверены, что хотите удалить этот кошелек?",
+        "send": "Отправить",
+        "to": "Кому",
+        "unhide": "Показать",
+        "unpin": "Открепить",
+        "value": "Цена",
+        "view_on": "Посмотреть на %{blockExplorerName}"
+      },
+      "add_cash": {
+        "card_notice": "Работает с большинством дебетовых карт",
+        "interstitial": {
+          "other_amount": "Другая сумма"
+        },
+        "need_help_button_email_subject": "поддержки",
+        "need_help_button_label": "Получить помощь",
+        "on_the_way_line_1": "Ваш %{currencySymbol} в пути",
+        "on_the_way_line_2": "и скоро прибудет",
+        "purchase_failed_order_id": "Идентификатор заказа: %{orderId}",
+        "purchase_failed_subtitle": "Вы не были обложены платой.",
+        "purchase_failed_support_subject": "Покупка не удалась",
+        "purchase_failed_support_subject_with_order_id": "Ошибка покупки - Заказ %{orderId}",
+        "purchase_failed_title": "Извините, ваша покупка не удалась.",
+        "purchasing_dai_requires_eth_message": "Прежде чем вы сможете купить DAI, у вас должно быть немного ETH в кошельке!",
+        "purchasing_dai_requires_eth_title": "У вас нет ETH!",
+        "running_checks": "Выполняются проверки...",
+        "success_message": "Он здесь 🥳",
+        "watching_mode_confirm_message": "Открытый у вас кошелек доступен только для чтения, поэтому вы не можете управлять содержимым. Вы уверены, что хотите добавить деньги на кошелек %{truncatedAddress}?",
+        "watching_mode_confirm_title": "Вы находитесь в режиме просмотра"
+      },
+      "add_cash_v2": {
+        "sheet_title": "Выберите способ оплаты для покупки криптовалюты",
+        "fees_title": "Сборы",
+        "instant_title": "Мгновенно",
+        "method_title": "Метод",
+        "methods_title": "Метод",
+        "network_title": "Сеть",
+        "networks_title": "Сети",
+        "generic_error": {
+          "title": "Что-то пошло не так",
+          "message": "Нашей команде уже сообщено, и они немедленно рассмотрят это.",
+          "button": "ОК"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "Извините, вы не прошли аутентификацию",
+          "message": "Для вашей безопасности вам необходимо пройти аутентификацию перед покупкой криптовалюты через Ratio."
+        },
+        "support_emails": {
+          "help": "Мне нужна помощь в покупке криптовалюты на %{provider}",
+          "account_recovery": "Восстановление аккаунта для покупки криптовалюты"
+        },
+        "sheet_empty_state": {
+          "title": "Не можете найти предпочтительного провайдера?",
+          "description": "Загляните сюда снова скоро для большего выбора"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "Покупка успешна!",
+            "text": "Пока мы еще полностью не поддерживаем этот актив, но мы работаем над этим! Вы скоро увидите его появление в своем кошельке."
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "Завершить импорт",
+        "looks_like_imported_public_address": "\nПохоже, что вы импортировали этот кошелек, используя только его публичный адрес. Чтобы контролировать содержимое, вам нужно импортировать сначала приватный ключ или секретную фразу.",
+        "nevermind": "Неважно",
+        "this_wallet_in_watching_mode": "Этот кошелек в настоящее время находится в режиме \"Наблюдение\"!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "Похоже, что у вас нет этого актива в вашем кошельке...",
+        "invalid_ethereum_url": "Недопустимый ethereum url",
+        "ooops": "Упс!",
+        "this_action_not_supported": "Это действие в настоящее время не поддерживается :("
+      },
+      "assets": {
+        "no_price": "Маленький баланс"
+      },
+      "authenticate": {
+        "please": "Пожалуйста, аутентифицируйтесь"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} кошелек",
+        "wallet_count_gt_one": "%{numAccounts} кошельков",
+        "and_more_wallets": "И еще %{moreWalletCount} кошельков",
+        "create_new_wallet": "Создать новый кошелек",
+        "create_new_wallet_description": "Создайте новый кошелек, используя эту секретную фразу",
+        "backed_up": "Резервная копия создана",
+        "backed_up_manually": "Резервная копия создана вручную",
+        "imported": "Импортировано",
+        "cloud_backup_title": "Облачная резервная копия",
+        "not_backed_up": "Не сделано резервное копирование",
+        "not_backed_up_to_cloud_message": "Этот %{backupType} не включен в ваш последний бэкап. Создайте резервную копию на %{cloudPlatform} сейчас, чтобы вы могли его восстановить, если потеряете устройство или получите новое.",
+        "not_backed_up_message": "Этот %{backupType} не зарезервирован. Сделайте резервное копирование сейчас, чтобы вы могли его восстановить, если потеряете устройство или получите новое.",
+        "backed_up_message": "Вы выбрали сохранить этот %{backupType} самостоятельно. Убедитесь, что оно сохранено в безопасном месте.",
+        "backed_up_to_cloud_message": "Все ваши кошельки зарезервированы на %{cloudPlatform}. Если вы потеряете устройство или получите новое, вы сможете восстановить отображенные ниже кошельки.",
+        "cloud_backup_out_of_date_description": "Некоторые из ваших кошельков не включены в ваш последний бэкап. Создайте резервную копию на %{cloudPlatform} сейчас, чтобы вы могли их восстановить, если потеряете устройство или получите новое.",
+        "cloud_backup_description": "Сделайте надежное резервное копирование ваших кошельков на %{cloudPlatform}, чтобы вы могли их восстановить, если потеряете устройство или получите новое.",
+        "cloud_backup_link": "Узнать больше…",
+        "view_secret_phrase": "Просмотреть Секретную фразу",
+        "view_private_key": "Просмотреть Приватный Ключ",
+        "copy_wallet_address": "Скопировать адрес",
+        "edit_smart_wallet": "Редактировать Smart Wallet"
+      },
+      "delegations": {
+        "active": "Активен",
+        "not_active": "Не активен",
+        "smart_wallet": "Smart Wallet",
+        "smart_wallet_description": "Smart Wallet обеспечивают более быстрый, более дешевый и более надежный опыт использования кошелька.",
+        "activated_networks": "Активированные сети",
+        "other_smart_accounts": "Другие Smart Account",
+        "delegated_to": "Делегировано для %{name}",
+        "delegated_to_another_wallet": "Делегировано другому кошельку",
+        "enable_smart_wallet": "Включить Smart Wallet",
+        "disable_smart_wallet": "Отключить Smart Wallet",
+        "enabled_description": "Вы лишитесь более быстрых транзакций и более низких сетевых расходов",
+        "disabled_description": "Обновления вступят в силу при следующем свапе",
+        "will_delegate_callout": "Включает активацию Smart Wallet",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "Отключить Smart Wallet",
+          "disable_smart_wallet_subtitle": "Это отзовет все активные делегирования и отключит функции Smart Wallet.",
+          "disable_smart_wallet_button": "Удерживайте, чтобы отключить",
+          "disable_single_network_title": "Отключить в сети %{network}",
+          "disable_single_network_subtitle": "Это удалит делегирование Smart Wallet для этой сети.",
+          "disable_single_network_button": "Удерживайте, чтобы отключить",
+          "disable_third_party_title": "Отключить учетную запись",
+          "disable_third_party_subtitle": "Ваш кошелек делегирован другому Smart Wallet. Отключите, чтобы использовать Rainbow.",
+          "disable_third_party_button": "Удерживайте, чтобы отключить",
+          "alert_vulnerability_title": "Безопасность Smart Wallet",
+          "alert_vulnerability_subtitle": "В контракте вашего Smart Wallet обнаружена уязвимость. Отзовите его в качестве меры предосторожности, чтобы защитить свои активы.",
+          "alert_vulnerability_button": "Удерживайте, чтобы отозвать",
+          "alert_bug_title": "Проблема Smart Wallet",
+          "alert_bug_subtitle": "В контракте вашего Smart Wallet обнаружена проблема. Отзовите его, чтобы улучшить использование кошелька.",
+          "alert_bug_button": "Удерживайте, чтобы отозвать",
+          "alert_unrecognized_title": "Рискованное делегирование",
+          "alert_unrecognized_subtitle": "Обнаружен нераспознанный и рискованный контракт делегирования. Отзовите его, чтобы обезопасить свой кошелек.",
+          "alert_unrecognized_button": "Удерживайте, чтобы отозвать",
+          "alert_unspecified_title": "Проблема делегирования",
+          "alert_unspecified_subtitle": "Сейчас ваш кошелек делегирован рискованному смарт-контракту. Отзовите его, чтобы обезопасить свой кошелек.",
+          "alert_unspecified_button": "Удерживайте, чтобы отозвать",
+          "revoking": "Отзыв...",
+          "done": "Готово",
+          "next": "Далее",
+          "try_again": "Попробуйте снова",
+          "gas_fee": "для отзыва в сети %{chainName}"
+        }
+      },
+      "balance_title": "Баланс",
+      "buy": "Купить",
+      "change_wallet": {
+        "loading_balance": "Загрузка баланса...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "Наблюдение",
+        "ledger": "Ledger",
+        "delegated": "Делегировано",
+        "alt_delegation": "Альтернативное делегирование",
+        "not_delegated": "Не делегировано",
+        "disabled": "Отключено",
+        "wallets": "Кошельки",
+        "all_wallets": "Все кошельки",
+        "total_balance": "Общий баланс",
+        "edit_hint_tooltip": {
+          "title": "Настройте свои кошельки",
+          "subtitle": {
+            "prefix": "Нажмите",
+            "action": "Редактировать",
+            "suffix": "кнопка выше для настройки"
+          }
+        },
+        "address_menu": {
+          "edit": "Редактировать кошелек",
+          "copy": "Скопировать адрес",
+          "settings": "Настройки кошелька",
+          "notifications": "Настройки уведомлений",
+          "remove": "Удалить кошелек"
+        }
+      },
+      "connected_apps": "Подключенные приложения",
+      "copy": "Копировать",
+      "copy_address": "Скопировать адрес",
+      "diagnostics": {
+        "authenticate_with_pin": "Аутентификация с помощью PIN-кода",
+        "restore": {
+          "address": "Адрес",
+          "created_at": "Создан\n                        в",
+          "heads_up_title": "Внимание!",
+          "key": "Ключ",
+          "label": "Ярлык",
+          "restore": "Восстановить",
+          "secret": "Секрет",
+          "this_action_will_completely_replace": "Это действие полностью заменит данный кошелек. Вы уверены?",
+          "type": "Тип",
+          "yes_i_understand": "Да, я понимаю"
+        },
+        "secret": {
+          "copy_secret": "Скопировать секрет",
+          "okay_i_understand": "Ок, я понимаю",
+          "reminder_title": "Напоминание",
+          "these_words_are_for_your_eyes_only": "Эти слова только для вас. Ваша секретная фраза дает доступ ко всему вашему кошельку. \n\n       Будьте очень осторожны с ней."
+        },
+        "uuid": "Ваш UUID",
+        "uuid_copied": "󠀧UUID скопирован",
+        "uuid_description": "Этот идентификатор позволяет нам находить отчеты об ошибках и сбоях в вашем приложении.",
+        "loading": "Загрузка...",
+        "app_state_diagnostics_title": "Состояние приложения",
+        "app_state_diagnostics_description": "Позволяет сделать снимок состояния приложения, чтобы вы могли поделиться им с нашей службой поддержки.",
+        "wallet_diagnostics_title": "Кошелек",
+        "sheet_title": "Диагностика",
+        "pin_auth_title": "PIN-аутентификация",
+        "you_need_to_authenticate_with_your_pin": "Для доступа к секретам вашего кошелька вам необходимо аутентифицироваться с помощью PIN-кода.",
+        "share_application_state": "Поделиться дампом состояния приложения",
+        "wallet_details_title": "Детали кошелька",
+        "wallet_details_description": "Ниже приведены подробности всех кошельков, добавленных в Rainbow."
+      },
+      "error_displaying_address": "Ошибка отображения адреса",
+      "feedback": {
+        "cancel": "Нет, спасибо",
+        "choice": "Вы хотите скопировать наш адрес электронной почты в буфер обмена вручную?",
+        "copy_email_address": "Скопировать адрес электронной почты",
+        "email_subject": "📱 Обратная связь о бета-версии Rainbow",
+        "error": "Ошибка при запуске почтового клиента",
+        "send": "Отправить обратную связь"
+      },
+      "import_failed_invalid_private_key": "Импорт не удался из-за недопустимого приватного ключа. Пожалуйста, попробуйте еще раз.",
+      "intro": {
+        "create_wallet": "Создать кошелек",
+        "instructions": "Пожалуйста, не храните в своем кошельке больше, чем готовы потерять.",
+        "warning": "Это альфа-версия программного обеспечения.",
+        "welcome": "Добро пожаловать в Rainbow"
+      },
+      "invalid_address_title": "Неверный адрес",
+      "invalid_address_message": "Проверьте регистр символов и попробуйте снова.",
+      "invalid_ens_name": "Это недопустимое имя ENS",
+      "invalid_unstoppable_name": "Это недопустимое имя Unstoppable",
+      "label": "Кошельки",
+      "loading": {
+        "error": "Произошла ошибка при загрузке кошелька. Пожалуйста, закройте приложение и повторите попытку.",
+        "message": "Загрузка"
+      },
+      "message_signing": {
+        "failed_signing": "Не удалось подписать сообщение",
+        "message": "Сообщение",
+        "request": "Запрос на подпись сообщения",
+        "sign": "Подписать сообщение"
+      },
+      "my_account_address": "Адрес моего аккаунта:",
+      "network_title": "Сеть",
+      "new": {
+        "choose_wallet_group": {
+          "title": "Выберите группу кошельков",
+          "description": "Выберите группу кошельков, внутри которой вы хотите создать новый кошелек, или создайте новую."
+        },
+        "new_wallet_group": {
+          "title": "Новая группа кошельков",
+          "description": "Создать новую группу кошельков"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "Если вы ранее делали резервное копирование на %{cloudPlatform}, нажмите здесь, чтобы восстановить его.",
+              "description_with_latest_backup_date": "Последняя резервная копия %{fromNow} в %{time}",
+              "title": "Восстановить из %{platform}",
+              "no_backups": "Резервные копии не найдены",
+              "no_google_backups": "Мы не смогли найти резервную копию в Google Drive. Убедитесь, что вы вошли в правильный аккаунт."
+            },
+            "create_new": {
+              "description": "Создать новый кошелек на одной из ваших фраз для восстановления",
+              "title": "Создать новый кошелек"
+            },
+            "hardware_wallet": {
+              "description": "Добавить аккаунты из вашего Bluetooth-портативного аппаратного кошелька",
+              "title": "Подключите ваш аппаратный кошелек"
+            },
+            "seed": {
+              "description": "Используйте вашу Секретную фразу из Rainbow, MetaMask или другого кошелька",
+              "title": "Импортировать Секретную фразу или Приватный ключ"
+            },
+            "watch": {
+              "description": "Следить за именем ENS или публичным адресом",
+              "title": "Следить за кошельком"
+            }
+          },
+          "first_wallet": {
+            "description": "Импортируйте ваш собственный кошелек или наблюдайте за чужим",
+            "title": "Добавьте ваш первый кошелек"
+          },
+          "additional_wallet": {
+            "description": "Создайте новый кошелек или добавьте существующий",
+            "title": "Добавить еще один кошелек"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "Вставить",
+          "continue": "Продолжить",
+          "import": {
+            "title": "Восстановите кошелек",
+            "description": "Восстановите с помощью фразы восстановления или закрытого ключа из Rainbow или другого крипто-кошелька",
+            "placeholder": "Введите фразу восстановления или закрытый ключ",
+            "button": "Импорт"
+          },
+          "watch": {
+            "title": "Наблюдайте за адресом",
+            "placeholder": "Введите адрес Ethereum или имя ENS",
+            "button": "Следить"
+          },
+          "watch_or_import": {
+            "title": "Добавьте кошелек",
+            "placeholder": "Введите секретную фразу, закрытый ключ, адрес Ethereum или имя ENS"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "Похоже, что вы уже импортировали этот кошелек!",
+          "oops": "Упс!"
+        },
+        "already_have_wallet": "У меня уже есть один",
+        "create_wallet": "Создать кошелек",
+        "enter_seeds_placeholder": "Секретная фраза, приватный ключ, адрес Ethereum или имя ENS",
+        "get_new_wallet": "Получить новый кошелек",
+        "import_wallet": "Импортировать кошелек",
+        "name_wallet": "Наименовать ваш кошелек",
+        "terms": "Продолжая, вы соглашаетесь с ",
+        "terms_link": "условиями использования"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "Выберите свой PIN-код",
+        "confirm_your_pin": "Подтвердите свой PIN-код",
+        "still_blocked": "Пока блокировка активна",
+        "too_many_tries": "Слишком много попыток!",
+        "type_your_pin": "Введите свой PIN-код",
+        "you_need_to_wait_minutes_plural": "Вам нужно подождать %{minutesCount} минут, прежде чем попытаться снова",
+        "you_still_need_to_wait": "Вам все еще нужно подождать ~ %{timeAmount} %{unitName} прежде чем попытаться снова"
+      },
+      "push_notifications": {
+        "please_enable_body": "Похоже, вы используете WalletConnect. Пожалуйста, разрешите уведомления push, чтобы получать уведомления о запросах на транзакции от WalletConnect.",
+        "please_enable_title": "Rainbow хотел бы отправлять вам уведомления push"
+      },
+      "qr": {
+        "camera_access_needed": "Требуется доступ к камере для сканирования!",
+        "enable_camera_access": "Разрешить доступ к камере",
+        "error_mounting_camera": "Ошибка монтирования камеры",
+        "find_a_code": "Найти код для сканирования",
+        "qr_1_app_connected": "1 подключенное приложение",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} Подключенных приложений",
+        "scan_to_connect": "Сканировать для подключения",
+        "scan_to_pay_or_connect": "Сканировать для оплаты или подключения",
+        "simulator_mode": "Режим симулятора",
+        "sorry_could_not_be_recognized": "Извините, этот QR-код не может быть распознан.",
+        "unrecognized_qr_code_title": "Нераспознаваемый QR-код"
+      },
+      "settings": {
+        "copy_address": "Копировать адрес",
+        "copy_address_capitalized": "Скопировать адрес",
+        "copy_seed_phrase": "Копировать секретную фразу",
+        "hide_seed_phrase": "Скрыть секретную фразу",
+        "show_seed_phrase": "Показать секретную фразу"
+      },
+      "something_went_wrong_importing": "Что-то пошло не так при импорте. Пожалуйста, попробуйте еще раз!",
+      "sorry_cannot_add_ens": "Извините, мы не можем добавить это имя ENS в настоящее время. Пожалуйста, попробуйте позже!",
+      "sorry_cannot_add_unstoppable": "Извините, мы не можем добавить это имя Unstoppable в настоящее время. Пожалуйста, попробуйте позже!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "Возникла проблема при получении данных о транзакции. Пожалуйста, попробуйте еще раз...",
+        "unable_to_speed_up": "Не удалось ускорить транзакцию"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "Ошибка аутентификации",
+          "cancelled_transaction": "Не удалось отправить отмененную транзакцию в WalletConnect",
+          "connection_expired": "Подключение истекло",
+          "failed_sign_message": "Не удалось подписать сообщение",
+          "failed_transaction": "Не удалось отправить транзакцию",
+          "failed_transaction_status": "Не удалось отправить статус неудачной транзакции",
+          "invalid_transaction": "Недействительная транзакция",
+          "please_go_back_and_reconnect": "Пожалуйста, вернитесь в приложение и подключите ваш кошелек",
+          "transaction_status": "Не удалось отправить статус транзакции"
+        },
+        "speed_up": {
+          "speed_up_title": "Ускорить транзакцию",
+          "cancel_tx_title": "Отменить транзакцию",
+          "speed_up_text": "Это попытка отменить ваше ожидающую транзакцию. Это требует проведения другой транзакции!",
+          "cancel_tx_text": "Это ускорит вашу отложенную транзакцию за счет ее замены. Однако существует шанс, что ваша начальная транзакция будет подтверждена первой!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "Очистить информацию профиля",
+          "point_name_to_recipient": "Указать получателю эту возможность",
+          "transfer_control": "Передать управление получателю",
+          "has_a_wallet_that_supports": "Адрес, на который я отправляю, поддерживает %{networkName}",
+          "im_not_sending_to_an_exchange": "Я не отправляю на биржу"
+        },
+        "errors": {
+          "unpredictable_gas": "О нет! Нам не удалось оценить лимит газа. Пожалуйста, попробуйте еще раз.",
+          "insufficient_funds": "О нет! Цена газа изменилась и у вас больше нет достаточных средств для этой транзакции. Пожалуйста, попробуйте сначала с меньшим количеством.",
+          "generic": "О нет! Возникла проблема при отправке транзакции. Пожалуйста, попробуйте снова."
+        },
+        "complete_check": "Завершить проверку",
+        "ens_configuration_options": "Параметры настройки ENS",
+        "confirm": "Подтвердить транзакцию",
+        "max": "Макс.",
+        "placeholder_title": "Заполнитель",
+        "request": "Запрос транзакции",
+        "send": "Отправить транзакцию",
+        "sending_title": "Отправка",
+        "you_own_this_wallet": "Вы владеете этим кошельком",
+        "first_time_send": "Первая отправка",
+        "previous_send": "%{number} предыдущая отправка",
+        "previous_sends": "%{number} предыдущих отправок"
+      },
+      "wallet_connect": {
+        "error": "Ошибка инициализации с помощью WalletConnect",
+        "failed_to_disconnect": "Не удалось отключить все сеансы WalletConnect",
+        "failed_to_send_request_status": "Не удалось отправить статус запроса на WalletConnect.",
+        "missing_fcm": "Не удалось инициализировать WalletConnect: отсутствует токен уведомления о рассылке. Пожалуйста, повторите попытку.",
+        "walletconnect_session_has_expired_while_trying_to_send": "Cеанс WalletConnect истек при попытке отправить статус запроса. Пожалуйста, переподключитесь."
+      },
+      "wallet_title": "Кошелек"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "Скопировать адрес электронной почты",
+        "no_thanks": "Нет, спасибо",
+        "message": "Хотите вручную скопировать наш адрес электронной почты в буфер обмена?",
+        "title": "Ошибка при запуске почтового клиента",
+        "subject": "Поддержка Rainbow"
+      },
+      "wallet_alert": {
+        "message_support": "Поддержка сообщений",
+        "close": "Закрыть",
+        "learn_more": "Учиться больше",
+        "message": "Если вам нужна помощь, пожалуйста, обратитесь в службу поддержки! \nМы скоро с вами свяжемся!",
+        "title": "Произошла ошибка"
+      }
+    },
+    "walletconnect": {
+      "connecting": "Подключение",
+      "loading": "Загрузка",
+      "wants_to_connect": "хочет получить доступ к вашему кошельку",
+      "wants_to_connect_to_network": "хочет подключиться к сети %{network}",
+      "available_networks": "Доступные сети",
+      "change_network": "Изменить сеть",
+      "connected_apps": "Подключенные приложения",
+      "no_connected_apps": "У вас пока нет подключенных приложений 😢",
+      "disconnect": "Отключить",
+      "go_back_to_your_browser": "Вернуться в браузер",
+      "paste_uri": {
+        "button": "Вставить URI сессии",
+        "message": "Вставьте WalletConnect URI ниже",
+        "title": "Новая сессия WalletConnect"
+      },
+      "none": "Нет",
+      "switch_network": "Переключить сеть",
+      "switch_wallet": "Переключить кошелек",
+      "titles": {
+        "connect": "Вы подключены!",
+        "reject": "Подключение отменено",
+        "sign": "Сообщение подписано!",
+        "sign_canceled": "Транзакция отменена!",
+        "transaction_canceled": "Транзакция отменена!",
+        "transaction_sent": "Транзакция отправлена!"
+      },
+      "unknown_application": "Неизвестное приложение",
+      "connection_failed": "Ошибка подключения",
+      "failed_to_connect_to": "Не удалось подключиться к %{appName}",
+      "go_back": "назад",
+      "requesting_network": "Запрашивается сеть %{num}",
+      "requesting_networks": "Запрашиваются сети %{num}",
+      "unknown_dapp": "Неизвестный Dapp",
+      "unknown_url": "Неизвестный URL",
+      "approval_sheet_network": "Сеть",
+      "approval_sheet_networks": "Сети %{length}",
+      "auth": {
+        "signin_title": "Войти",
+        "signin_prompt": "Хотите ли вы войти в %{name} с использованием вашего кошелька?",
+        "signin_with": "Войти с",
+        "signin_button": "Продолжить",
+        "signin_notice": "Продолжая, вы подпишете бесплатное сообщение, подтверждающее, что вы владеете этим кошельком",
+        "error_alert_title": "Ошибка аутентификации",
+        "error_alert_description": "Что-то пошло не так. Пожалуйста, попробуйте снова или обратитесь в нашу службу поддержки."
+      },
+      "menu_options": {
+        "disconnect": "Отключить",
+        "connect": "Подключиться",
+        "switch_wallet": "Переключить кошелек",
+        "switch_network": "Переключить сеть",
+        "available_networks": "Доступные сети"
+      },
+      "errors": {
+        "go_back": "назад",
+        "generic_title": "Ошибка подключения",
+        "generic_error": "Что-то пошло не так. Пожалуйста, попробуйте снова или обратитесь в нашу службу поддержки.",
+        "pairing_timeout": "Сессия закончилась до установления соединения. Обычно это происходит из-за ошибки сети. Пожалуйста, попробуйте еще раз.",
+        "pairing_unsupported_methods": "Dapp запросил не поддерживаемые Rainbow методы RPC для кошелька.",
+        "pairing_unsupported_networks": "Программа-приложение запросила сеть(и), которые не поддерживаются Rainbow.",
+        "read_only_wallet_on_signing_method": "Похоже, что вы используете только для чтения кошелек, который не может использоваться для этого запроса.",
+        "namespaces_invalid": "Произошла ошибка с запрошенными пространствами имен dapp. Попробуйте еще раз или обратитесь в службы поддержки Rainbow и/или dapp.",
+        "request_invalid": "В запросе содержатся некорректные параметры. Пожалуйста, попробуйте снова или свяжитесь с командами поддержки Rainbow и/или dapp.",
+        "eth_sign": "Rainbow не поддерживает устаревший eth_sign из-за проблем безопасности.  \n Пожалуйста, свяжитесь с командами поддержки Rainbow и/или dapp, если у вас есть вопросы.",
+        "request_unsupported_network": "Сеть, указанная в этом запросе, не поддерживается Rainbow.",
+        "request_unsupported_methods": "Метод(ы) RPC, указанные в этом запросе, не поддерживаются Rainbow.",
+        "no_accounts_found": "Не найдено аккаунтов в одобренных пространствах имен."
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "Это приложение, скорее всего, вредоносное",
+          "description": "Подписание сообщений или транзакций с этого приложения может привести к потере ваших активов"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "Запрос сообщения",
+          "transaction_request": "Запрос транзакции"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "Недостаточно %{symbol}",
+            "likely_to_fail": "С большой вероятностью не выполнится",
+            "simulation_unavailable": "Симуляция недоступна",
+            "simulation_result": "Симулированный результат",
+            "simulating": "Идет симуляция",
+            "proceed_carefully": "Проходите осторожно",
+            "suspicious_transaction": "Подозрительная транзакция"
+          },
+          "messages": {
+            "no_changes": "Изменений не обнаружено",
+            "need_more_native": "Вам потребуется больше %{symbol} на %{network} чтобы оплатить эту транзакцию. Получите некоторые %{symbol} ниже, чтобы продолжить этот запрос.",
+            "unavailable_personal_sign": "Симуляция персонального подписи пока не поддерживается",
+            "unavailable_zora_network": "Симуляция в сети Zora пока не поддерживается",
+            "failed_to_simulate": "Симуляция не удалась, что говорит о том, что ваша транзакция скорее всего не выполнится. Возможно, проблема с использованным вами приложением.",
+            "tx_api_error": "Мы не можем определить, будет ли ваша транзакция успешной или неудачной. Пожалуйста, продолжайте с осторожностью.",
+            "warning": "Вредоносное поведение не обнаружено, однако эта транзакция имеет характеристики, которые могут представлять риск для вашего кошелька.",
+            "malicious": "Подписание этой транзакции может привести к потере доступа ко всему содержимому вашего кошелька."
+          },
+          "event_row": {
+            "unlimited": "Неограниченно",
+            "types": {
+              "send": "Отправить",
+              "receive": "Получить",
+              "approve": "Подтвердить",
+              "revoke": "Отзыв"
+            }
+          }
+        },
+        "details_card": {
+          "title": "Подробности",
+          "types": {
+            "chain": "Сеть",
+            "contract": "Контракт",
+            "contract_created": "Создан контракт",
+            "to": "Кому",
+            "function": "Функция",
+            "source_code": "Исходный код",
+            "nonce": "Nonce"
+          },
+          "unknown": "Неизвестно"
+        },
+        "message_card": {
+          "title": "Сообщение",
+          "copy": "Копировать"
+        },
+        "profile_section": {
+          "signing_with": "Подпись с использованием",
+          "free_to_sign": "Свободная подпись",
+          "no_native_balance": "Нет %{symbol}",
+          "on_network": "на %{network}"
+        },
+        "buttons": {
+          "cancel": "Отменить",
+          "confirm": "􀎽 Подтвердить",
+          "confirming": "Подтверждение",
+          "get_native_token": "Получить %{symbol}",
+          "buy_native_token": "Купить %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "минута назад",
+          "minutes_ago": "минут назад",
+          "hour_ago": "час назад",
+          "hours_ago": "часов назад",
+          "today": "Сегодня",
+          "day_ago": "день назад",
+          "days_ago": "дней назад",
+          "week_ago": "неделю назад",
+          "weeks_ago": "недели назад",
+          "month_ago": "месяц назад",
+          "months_ago": "месяцев назад"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "Соединение отключено. Пожалуйста, проверьте подключение к Интернету",
+      "user_is_online": "Подключено! Вы снова в сети"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "Поиск или введите адрес сайта"
+      },
+      "control_panel": {
+        "connected": "Подключено",
+        "not_connected": "Не подключено",
+        "switch_wallet": "Переключить кошелек",
+        "switch_network": "Переключить сеть",
+        "disconnect": "Отключить",
+        "favorite": "Избранное",
+        "undo_favorite": "Отменить",
+        "connect": "Подключиться",
+        "swap": "Обменять",
+        "bridge": "Мост",
+        "more": "Больше"
+      },
+      "error": {
+        "title": "Что-то пошло не так",
+        "default_msg": "Произошла ошибка при загрузке страницы. Пожалуйста, попробуйте еще раз."
+      },
+      "no_wc_needed": {
+        "title": "Упс!",
+        "description": "Похоже, вы пытаетесь подключиться к этому децентрализованному приложению через WalletConnect. Это больше не нужно в браузере Rainbow. Вернитесь назад и выберите \"MetaMask\", и все должно работать нормально.",
+        "cta": "Понятно"
+      },
+      "provider_error": {
+        "unsupported_chain": "Неподдерживаемая сеть",
+        "no_active_session": "Вам нужно подключиться к децентрализованному приложению, прежде чем пытаться переключить сети"
+      },
+      "homepage": {
+        "trending": "Популярное",
+        "recents": "Недавние",
+        "favorites": "Избранное"
+      },
+      "search": {
+        "find_apps_and_more": "Искать приложения и многое другое",
+        "more_results": "Больше результатов",
+        "search": "Поиск"
+      },
+      "menus": {
+        "favorite": "Избранное",
+        "home": "Главная",
+        "undo_favorite": "Отменить избранное",
+        "remove": "Удалить",
+        "forward": "Вперед",
+        "back": "Назад",
+        "share": "Поделиться",
+        "close_all_tabs": "Закрыть все %{numberOfClosableTabs} вкладки",
+        "close_both_tabs": "Закрыть обе вкладки",
+        "close_this_tab": "Закрыть эту вкладку",
+        "close_tab": "Закрыть вкладку",
+        "new_tab": "Новая вкладка"
+      }
+    },
+    "trending_tokens": {
+      "all": "Все",
+      "no_results": {
+        "title": "Нет результатов",
+        "body": "Попробуйте изменить временной промежуток или выбрать другую сеть или категорию."
+      },
+      "and": "и",
+      "and_others": {
+        "one": "и ещё %{count}",
+        "other": "и ещё %{count} других"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "Популярное",
+          "RAINBOW": "Rainbow",
+          "NEW": "Новый",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "Сортировать",
+            "menuOption": "По умолчанию"
+          },
+          "VOLUME": "Объем",
+          "MARKET_CAP": "Рыночная капитализация",
+          "TOP_GAINERS": "Топ лидеры роста",
+          "TOP_LOSERS": "Топ лидеры падения"
+        },
+        "time": {
+          "H12": "12 Часов",
+          "H12_ABBREVIATED": "12ч",
+          "H24": "24 Часа",
+          "H24_ABBREVIATED": "24ч",
+          "D7": "1 Неделя",
+          "D3": "3 Дня"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "Настроить сети",
+        "tap_the": "Нажмите",
+        "button_to_set_up": "кнопка ниже для настройки"
+      },
+      "drop_here_to_unpin": "Перетащите сюда, чтобы открепить",
+      "edit": "Редактировать",
+      "network": "Сеть",
+      "networks": "Сети",
+      "drag_to_rearrange": "Перетащите для переупорядочивания",
+      "show_less": "Показать меньше",
+      "more": "Больше",
+      "show_more": "Больше сетей",
+      "all_networks": "Все сети",
+      "search": "Поиск"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "Адрес или ENS",
+        "suggested_users": "ПРЕДЛАГАЕМЫЕ ПОЛЬЗОВАТЕЛИ",
+        "airdrop_lists": "СПИСКИ AIRDROP",
+        "max_recipients_reached": "Достигнуто максимум %{maxRecipientCount} получателей"
+      },
+      "image_upload_error": {
+        "title": "Извините, произошла ошибка при загрузке вашего изображения.",
+        "subtitle": "Попробуйте снова."
+      },
+      "network_field": {
+        "balance": "Баланс: %{balance}",
+        "not_enough_funds": "Недостаточно средств для запуска токена"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "Доступный баланс: %{balance}",
+        "title": "Предпокупка токенов"
+      },
+      "review": {
+        "token_allocation": "Распределение токенов",
+        "your_share": "Ваша доля",
+        "airdropping": "Аирдроп",
+        "about": "О компании",
+        "total_cost": "Общая стоимость",
+        "initial_price": "Начальная цена",
+        "market_cap": "Рыночная капитализация",
+        "total_supply": "Общее предложение",
+        "network": "Сеть"
+      },
+      "creating": {
+        "deploying": "Развертывание %{symbol}..."
+      },
+      "success": {
+        "title": "%{symbol} в эфире!",
+        "congrats": "Поздравляю, вы только что запустили %{name} в мир! Поделитесь этим, чтобы распространить настроение."
+      },
+      "input_errors": {
+        "too_long": "Слишком длинно, друг.",
+        "invalid_input": "Недопустимый ввод",
+        "symbol_required": "Тикер обязателен",
+        "name_required": "Имя обязательно",
+        "too_big": "Слишком большое.",
+        "must_be_greater_than_0": "Должно быть больше 0",
+        "amount_is_greater_than_balance": "Сумма превышает баланс",
+        "amount_is_greater_than_max_prebuy_amount": "Превышает максимальную сумму предварительной покупки в %{maxPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_is_less_than_min_prebuy_amount": "Должно быть больше минимума предварительной покупки в %{minPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_too_small": "Слишком малая сумма! Попробуйте немного больше!"
+      },
+      "titles": {
+        "total_supply": "Общее предложение",
+        "ticker": "Тикер",
+        "name": "Имя",
+        "network": "Сеть",
+        "description": "Описание",
+        "airdrop": "Аирдроп друзьям",
+        "required_info": "ТРЕБУЕМАЯ ИНФОРМАЦИЯ",
+        "about": "О ПРОЕКТЕ",
+        "token_allocation": "РАСПРЕДЕЛЕНИЕ ТОКЕНОВ",
+        "token_allocation_breakdown": "Разбивка распределения токенов",
+        "mcap": "MCAP"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "Введите название монеты",
+        "describe_your_coin": "Опишите свою монету"
+      },
+      "buttons": {
+        "hold_to_create": "Удерживайте для создания",
+        "creating": "Создание...",
+        "share_link": "Поделиться ссылкой",
+        "token_allocation_info": "Больше информации",
+        "got_it": "Понятно",
+        "cancel": "Отменить"
+      },
+      "header": {
+        "new_coin": "Новая монета",
+        "review": "Просмотр",
+        "creating": "Создание"
+      },
+      "links": {
+        "x": {
+          "name": "X (Twitter)",
+          "placeholder": "Имя пользователя"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "Канал"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "Имя пользователя"
+        },
+        "website": {
+          "name": "Веб-сайт",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "Другие",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "Добавить еще"
+      },
+      "discard_and_exit": "Отменить и выйти",
+      "airdrops_sheet": {
+        "claim_button_text": "Получить",
+        "empty_state_title": "Аирдропов пока нет",
+        "title": "Получить Rainbow Coins"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "ЗАГРУЗКА",
+          "subtitle_has_airdrops": "ДОСТУПНО ДЛЯ ПОЛУЧЕНИЯ",
+          "subtitle_no_airdrops": "АИРДРОПОВ ПОКА НЕТ",
+          "title": "Аирдропы",
+          "title_singular": "Аирдроп"
+        },
+        "launch": {
+          "line_one": "Запустить\n",
+          "line_two": "вашу монету"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "от",
+        "claiming": "Получение",
+        "created_by": "Создано %{name}",
+        "gifted_to": "Подарено",
+        "hold_to_claim": "Удерживайте, чтобы получить",
+        "hold_to_retry": "Удерживайте, чтобы повторить",
+        "successfully_claimed": "Успешно получено",
+        "title": "Получить $%{symbol}",
+        "to_claim_on": "чтобы получить на %{network}",
+        "view_coin": "Посмотреть монету",
+        "you": "Вы"
+      },
+      "errors": {
+        "header": "Ошибка при запуске токена",
+        "contract_interaction_failed": "Ошибка взаимодействия с контрактом",
+        "gas_estimation_failed": "Ошибка оценки газа",
+        "insufficient_funds": "Недостаточно средств",
+        "unknown_error": "Неизвестная ошибка",
+        "transaction_failed": "Ошибка транзакции",
+        "wallet_connection_error": "Ошибка подключения кошелька",
+        "invalid_params": "Неверные параметры",
+        "missing_required_param": "Отсутствуют обязательные параметры",
+        "unsupported_network": "Запуск токенов не поддерживается в этой сети"
+      }
+    },
+    "done": "Готово",
+    "copy": "Копировать",
+    "paste": "Вставить",
+    "new": "Новый",
+    "market_data": {
+      "vol": "ОБЪЕМ",
+      "price": "ЦЕНА",
+      "mcap": "MCAP"
+    },
+    "king_of_hill": {
+      "title": "Платформа запуска",
+      "launch": "Запустить",
+      "current_king": "ТЕКУЩИЙ КОРОЛЬ",
+      "last_winner": "Последний победитель",
+      "no_previous_winner": "Нет предыдущего победителя",
+      "round_ends_in": "Раунд заканчивается через",
+      "how_it_works": "Как это работает",
+      "starting_next_round": "Начало следующего раунда",
+      "left": "ОСТАЛОСЬ",
+      "king_of_the_hill": "Царь горы",
+      "name": "Имя",
+      "explain_sheet": {
+        "next": "Далее",
+        "got_it": "Понятно",
+        "steps": {
+          "step_1": {
+            "title": "Гонка в прямом эфире",
+            "subtitle_parts": [
+              "Текущий король - это токен, созданный за последние 30 дней с наибольшим количеством",
+              " объёмом покупок ",
+              "сегодня."
+            ]
+          },
+          "step_2": {
+            "title": "Одна корона в день",
+            "subtitle_parts": [
+              "В",
+              " полночь (00:00 UTC), ",
+              "лидирующий токен становится ежедневным победителем."
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "Прогнозы",
+        "subtitle": "Ставьте на события в реальном мире"
+      },
+      "explain_sheet": {
+        "next": "Далее",
+        "get_started": "Начать",
+        "title": "Прогнозы",
+        "steps": {
+          "step_1": {
+            "title": "Прогнозы",
+            "subtitle_parts": [
+              "Попробуйте новый способ следить за рыночными событиями. Работает на Polymarket"
+            ]
+          },
+          "step_2": {
+            "title": "Делайте ставки на почти что угодно",
+            "subtitle_parts": [
+              "Выберите рынок, который нравится, разместите свою позицию и следите за изменениями."
+            ]
+          },
+          "step_3": {
+            "title": "Выберите результат",
+            "subtitle_parts": [
+              "Каждый рынок имеет четкие варианты. Выберите тот, в который вы верите, и следите за его результатами."
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "Прогнозы"
+      },
+      "new_position": {
+        "title": "Сделать ставку",
+        "amount": "Сумма",
+        "chance_of_outcome": "Вероятность исхода",
+        "to_win": "Чтобы выиграть",
+        "spread": "Спред",
+        "hold_to_place_bet": "Удерживайте, чтобы сделать ставку",
+        "placing_bet": "Размещение ставки...",
+        "approving_trading": "Одобрение торговли...",
+        "converting_collateral": "Конвертация обеспечения...",
+        "confirming_order": "Подтверждение заказа...",
+        "deposit_funds": "Пополнить средства",
+        "average_price": "Средняя цена",
+        "no_liquidity_title": "Нет ликвидности",
+        "no_liquidity_description": "По этому исходу нет продавцов.",
+        "insufficient_liquidity_title": "Недостаточно ликвидности",
+        "insufficient_liquidity_description": "Попробуйте указать меньшую сумму для этого ордера.",
+        "errors": {
+          "not_enough_liquidity": "Недостаточно ликвидности для размещения полного заказа.",
+          "please_lower_amount": "Пожалуйста, уменьшите сумму и попробуйте снова.",
+          "no_liquidity_at_price": "Нет ликвидности по этой цене.",
+          "trading_approval_failed_title": "Не удалось одобрить торговлю",
+          "trading_approval_failed_message": "Попробуйте снова.",
+          "collateral_conversion_failed_title": "Не удалось конвертировать обеспечение",
+          "collateral_conversion_failed_message": "Попробуйте снова."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "Удерживайте, чтобы получить",
+        "hold_to_clear": "Удерживайте для очистки",
+        "hold_to_cash_out": "Удерживайте, чтобы вывести",
+        "claiming": "Получение...",
+        "clearing": "Очистка...",
+        "cashing_out": "Вывод средств...",
+        "confirming_order": "Подтверждение заказа...",
+        "position_value": "Стоимость позиции"
+      },
+      "cash_out": {
+        "title": "Вывести ставку",
+        "current_price": "Текущая цена",
+        "average_price": "Средняя цена",
+        "profit_loss": "Прибыль / Убыток",
+        "receive": "Получить",
+        "spread": "Спред",
+        "cash_out": "Вывод средств",
+        "no_liquidity_title": "Нет ликвидности",
+        "no_liquidity_description": "По этому исходу нет покупателей.",
+        "insufficient_liquidity_title": "Недостаточно ликвидности",
+        "insufficient_liquidity_description": "Попробуйте вывести меньшую сумму."
+      },
+      "search": {
+        "placeholder": "Искать рынки предсказаний",
+        "input_placeholder": "Поиск рынков",
+        "no_results": "Результаты не найдены"
+      },
+      "event": {
+        "outcomes": "Итоги",
+        "about": "О компании",
+        "show_rules": "Показать правила",
+        "rules": "Правила",
+        "end_date": "Дата окончания",
+        "resolution_source": "Источник резолюции",
+        "category": "Категория",
+        "hide_resolved": "Скрыть решенные",
+        "show_resolved": "Показать решенные",
+        "open_positions": "Открытые позиции",
+        "market_resolved": "РЫНОК РЕШЕН",
+        "volume_suffix": "ОБЪЕМ",
+        "show_less": "Показать меньше",
+        "show_more": "Показать больше",
+        "resolved": "Решено"
+      },
+      "position": {
+        "outcome": "Исход",
+        "odds": "Коэффициенты",
+        "bet": "Ставка",
+        "won": "Выиграл",
+        "to_win": "Чтобы выиграть",
+        "claim": "Получить",
+        "clear": "Очистить",
+        "cash_out": "Вывод средств",
+        "no_open_positions": "Нет открытых позиций",
+        "won_badge": "ВЫИГРАЛ",
+        "lost_badge": "ПРОИГРАЛ",
+        "learn_more": "Узнайте больше о предсказаниях"
+      },
+      "tabs": {
+        "browse": "Обзор",
+        "portfolio": "Портфель"
+      },
+      "market": {
+        "buy_outcome": "Купить %{outcome}"
+      },
+      "bet_types": {
+        "winner": "Победитель",
+        "spreads": "Спреды",
+        "totals": "Всего",
+        "other": "Другие"
+      },
+      "sports": {
+        "vs": "против",
+        "live": "В прямом эфире",
+        "game_best_of": "Игра %{currentPeriod} - Лучший из %{bestOf}",
+        "final": "Финал",
+        "no_games": "Нет игр сегодня и завтра"
+      },
+      "outcomes": {
+        "yes": "Да",
+        "yes_badge": "ДА",
+        "no_badge": "НЕТ"
+      },
+      "errors": {
+        "title": "Ошибка",
+        "failed_to_place_bet": "Не удалось сделать ставку. Пожалуйста, попробуйте еще раз.",
+        "failed_to_cash_out": "Не удалось вывести позицию. Пожалуйста, попробуйте еще раз.",
+        "failed_to_claim": "Не удалось получить позицию. Пожалуйста, попробуйте еще раз."
+      },
+      "account": {
+        "hide_lost_bets": "Скрыть проигранные ставки",
+        "show_lost_bets": "Показать проигранные ставки",
+        "lost_bets_dont_clear": "Проигранные ставки не удаляются автоматически. Вы можете очистить их ниже."
+      },
+      "in_review": "На проверке"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "Представляем",
+        "rainbow_token": "Токен Rainbow",
+        "description_prefix": "Познакомьтесь с ",
+        "description_suffix": " Проверьте, подходите ли вы для аирдропа, прямо сейчас.",
+        "check_eligibility": "Проверить право на участие"
+      },
+      "feature_card": {
+        "subtitle": "Познакомьтесь с $RNBW — проверьте своё право на участие прямо сейчас."
+      },
+      "claim": {
+        "claim_title": "Получить $RNBW",
+        "available_to_claim": "Доступно для получения",
+        "your_airdrop": "Ваш аирдроп",
+        "your_airdrop_description": "Спасибо, что пользуетесь Rainbow. Ваш аирдроп рассчитывается на основе вашей предыдущей активности.",
+        "claim_failed_title": "Ошибка при получении наград",
+        "claim_failed_message": "Попробуйте снова.",
+        "claim_later": "Получить позже",
+        "almost_there": "Почти готово..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "Аирдроп получен",
+        "you_claimed": "Вы получили"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "Награды получены",
+        "you_claimed": "Вы получили"
+      },
+      "airdrop": {
+        "no_airdrop": "Нет аирдропа",
+        "no_airdrop_description": "Этот кошелёк не получил аирдроп.",
+        "already_claimed": "Уже получено",
+        "already_claimed_description": "Вы уже получили свой аирдроп."
+      },
+      "airdrop_card": {
+        "your_airdrop": "Ваш аирдроп"
+      },
+      "how_to_earn": {
+        "earn_rewards": "Зарабатывать награды",
+        "description": "Зарабатывайте $RNBW, обменивая токены. Скоро появятся другие способы заработать."
+      },
+      "loading_labels": {
+        "checking_historical_activity": "Проверяем историческую активность...",
+        "checking_eligibility": "Проверяем право на участие...",
+        "claiming_rewards": "Получение наград...",
+        "submitting_transaction": "Отправка транзакции...",
+        "claiming_airdrop": "Получение аирдропа...",
+        "counting_your_points": "Считаем ваши баллы...",
+        "oh_i_see": "Ага, понятно..."
+      },
+      "longer_than_usual": "Получение занимает больше времени, чем обычно. Это может занять до одной минуты."
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "Аирдроп",
+        "rewards": "Награды"
+      },
+      "shared": {
+        "tier_label": "Уровень %{tierName}",
+        "loyalty_progress": "Прогресс лояльности",
+        "fee_cashback": "Кэшбэк комиссий"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "Стейкать до следующего уровня"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "Стейкать, чтобы разблокировать"
+      },
+      "staking_card": {
+        "stake": "Стейкать",
+        "enable_staking": "Включить стейкинг",
+        "buy_rnbw": "Купить RNBW",
+        "unstake": "Отменить стейкинг",
+        "available_to_stake": "доступно для стейкинга",
+        "available_to_add": "доступно для добавления",
+        "minimum_stake_amount_required": "Чтобы застейкать, нужно как минимум %{minStakeAmount} RNBW"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "Заработок за всё время",
+        "exit_fee_rewards": "Награды из комиссии за выход"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "Точка безубыточности достигнута!",
+        "earned_prefix": "Вы заработали ",
+        "earned_middle": " из пула. Осталось всего ",
+        "earned_suffix": " до чистой прибыли."
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "Удерживайте для стейкинга",
+        "confirm_button_error": "Не удалось застейкать",
+        "confirm_button_loading": "Стейкинг...",
+        "confirm_button_over_balance": "Недостаточно RNBW",
+        "confirm_button_zero_amount": "Введите сумму",
+        "execution_error_title": "Ошибка стейкинга",
+        "insufficient_gas": "Недостаточно газа",
+        "quote_error": "Не удалось подготовить стейкинг",
+        "receive": "Награды будут получаться автоматически",
+        "title": "Стейкать $RNBW",
+        "minimum_amount": "Минимум 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "ПРЕДСТАВЛЯЕМ",
+        "title": "Ставка",
+        "description": "Застейкайте RNBW, чтобы разблокировать уровни статуса и эксклюзивные преимущества участников.",
+        "fee_cashback": "Кэшбэк комиссий",
+        "fee_cashback_subtitle": "Получайте до 100% комиссий в виде застейканных RNBW.",
+        "exit_fee_title": "Комиссия за выход %{exitFeePercentage}%",
+        "exit_fee_subtitle": "Вы можете анстейкать в любое время. Просто оплатите комиссию за выход %{exitFeePercentage}%, которая распределяется между другими стейкерами.",
+        "stay_in_to_earn_more": "Оставайтесь, чтобы зарабатывать больше",
+        "stay_in_to_earn_more_subtitle": "Когда кто-то анстейкает свои RNBW, комиссии за выход возвращаются тем, кто всё ещё в пуле.",
+        "enable_staking": "Включить стейкинг"
+      },
+      "unstake_sheet": {
+        "exit_fee": "Комиссия за выход",
+        "warning_description": "При анстейкинге с вашего текущего застейканного баланса будет удержана комиссия %{exitFeePercentage}%.",
+        "unstake_failed_title": "Отмена ставки не удалась",
+        "unstake_failed_message": "Произошла ошибка при выводе ваших RNBW из стейкинга. Пожалуйста, попробуйте снова.",
+        "unstake_title": "Отменить стейкинг $%{symbol}",
+        "receive": "Получить",
+        "total_return": "Итоговый доход",
+        "hold_to_unstake": "Удерживайте, чтобы вывести из стейкинга",
+        "unstaking": "Вывод из стейкинга..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "Восстановите ваш кошелек",
+      "restore": "Восстановить",
+      "dismiss": "Отклонить",
+      "cause_passcode_disabled": "Похоже, вы отключили код-пароль.",
+      "cause_switched_devices": "Похоже, вы сменили устройство.",
+      "resolution_enable_passcode": "Чтобы использовать ваш кошелек, включите его в настройках устройства.",
+      "resolution_restore_backup": "Чтобы использовать ваш кошелек, восстановите его из резервной копии или импортируйте вашу секретную фразу восстановления."
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "Получение наград",
+      "this_transaction_will_earn": "Эта транзакция принесёт примерно "
+    }
+  }
+}

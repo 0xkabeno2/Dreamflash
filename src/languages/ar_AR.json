@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "إخفاء",
+      "label_24h": "24 ساعة",
+      "label_asset": "أصل",
+      "label_price": "السعر",
+      "label_quantity": "الكمية",
+      "label_status": "الحالة",
+      "label_total": "المجموع",
+      "low_market_value": "مع قيمة السوق القليلة",
+      "no_market_value": "بدون قيمة السوق",
+      "show": "أظهر",
+      "show_all": "اظهر الكل",
+      "show_less": "أظهر أقل",
+      "tab_tokens": "رموز",
+      "tab_balances_empty_state": "رصيد",
+      "tab_balances_tooltip": "أرصدة Ethereum والرموز",
+      "tab_claimables": "المراد المطالبة بها",
+      "tab_collectibles": "القطع التذكارية",
+      "tab_interactions": "التفاعلات",
+      "tab_interactions_tooltip": "تفاعلات العقود الذكية",
+      "tab_investments": "المجمعات",
+      "tab_savings": "التوفير",
+      "tab_showcase": "عرض",
+      "tab_perps": "الرافعات المالية",
+      "tab_polymarket": "التنبؤات",
+      "tab_positions": "المواقف",
+      "tab_rewards": "المكافآت",
+      "tab_transactions": "المعاملات",
+      "tab_transactions_tooltip": "المعاملات وتحويلات الرموز",
+      "tab_uniquetokens": "الرموز المميزة",
+      "tab_uniquetokens_tooltip": "الرموز المميزة",
+      "token": "رمز",
+      "tokens": "رموز",
+      "tx_failed": "فشل",
+      "tx_fee": "الرسوم",
+      "tx_from": "من",
+      "tx_from_lowercase": "من",
+      "tx_hash": "تجزئة المعاملة",
+      "tx_pending": "معلق",
+      "tx_received": "تم الاستلام",
+      "tx_self": "نفسه",
+      "tx_sent": "تم الإرسال",
+      "tx_timestamp": "الطابع الزمني",
+      "tx_to": "إلى",
+      "tx_to_lowercase": "إلى",
+      "unknown_token": "رمز غير معروف"
+    },
+    "activity_list": {
+      "title": "النشاط",
+      "empty_state": {
+        "default_label": "لا توجد معاملات بعد",
+        "recycler_label": "لا توجد معاملات بعد",
+        "testnet_label": "تاريخ المعاملات الخاص بك في شبكة الاختبار يبدأ الآن!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "أو أرسل ETH إلى محفظتك",
+        "send_from_another_source": "أرسل من Coinbase أو من صرافة أخرى - أو اطلب من صديق!"
+      },
+      "limit_left_this_week": "$%{remainingLimit} تبقى هذا الأسبوع",
+      "limit_left_this_year": "$%{remainingLimit} تبقى هذا العام",
+      "test_eth": {
+        "add_from_faucet": "أضف من صنبور",
+        "or_send_test_eth": "أو أرسل ETH الختبار إلى محفظتك",
+        "request_test_eth": "طلب اختبار ETH من خلال صنبور %{testnetName}",
+        "send_test_eth_from_another_source": "إرسال ETH الاختبار من محفظة %{testnetName} أخرى - أو اطلب من صديق!"
+      },
+      "to_get_started_android": "للبدء، اشتر بعض ETH",
+      "to_get_started_ios": "للبدء، شراء بعض ETH باستخدام Apple Pay",
+      "weekly_limit_reached": "تم الوصول إلى الحد الأسبوعي",
+      "yearly_limit_reached": "تم الوصول إلى الحد السنوي"
+    },
+    "assets": {
+      "unkown_token": "رمز غير معروف"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "أنشطة",
+        "animals": "الحيوانات والطبيعة",
+        "flags": "أعلام",
+        "food": "الطعام والشراب",
+        "objects": "الأشياء",
+        "smileys": "الابتسامات والناس",
+        "symbols": "الرموز",
+        "travel": "السفر والأماكن"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "تحتاج إلى التصديق للمتابعة في عملية النسخ الاحتياطي",
+        "decrypting_data": "كلمة مرور غير صحيحة! الرجاء المحاولة مرة أخرى.",
+        "no_backups_found": "لم نتمكن من العثور على نسختك الاحتياطية السابقة!",
+        "cant_get_encrypted_data": "لم نتمكن من الوصول إلى النسخة الاحتياطية الخاصة بك في هذا الوقت. يرجى المحاولة مرة أخرى لاحقاً.",
+        "missing_pin": "حدث خطأ أثناء معالجة رمز PIN الخاص بك. يرجى المحاولة مرة أخرى في وقت لاحق.",
+        "generic": "خطأ أثناء محاولة النسخ الاحتياطي. رمز الخطأ: %{errorCodes}",
+        "no_keys_found": "لم يتم العثور على مفاتيح. يرجى المحاولة مرة أخرى.",
+        "backup_not_found": "لم يتم العثور على النسخ الاحتياطي. يرجى المحاولة مرة أخرى.",
+        "no_account_found": "غير قادر على استرجاع ملفات النسخ الاحتياطي. تأكد من تسجيل الدخول.",
+        "damaged_wallet": "غير قادر على عمل نسخة احتياطية للمحفظة. بيانات المخزن مفقودة."
+      },
+      "wrong_pin": "رمز PIN الذي أدخلته غير صحيح ولا يمكننا إجراء نسخ احتياطي. الرجاء المحاولة مرة أخرى بكود صحيح.",
+      "already_backed_up": {
+        "backed_up": "تم النسخ الاحتياطي",
+        "backed_up_manually": "تم النسخ الاحتياطي يدويا",
+        "backed_up_message": "محفظتك معمول لها نسخ احتياطي",
+        "imported": "تم الاستيراد",
+        "imported_message": "تم استيراد محفظتك"
+      },
+      "wallet_group_title_plural": "مجموعة المحفظة %{walletGroupNumber}",
+      "wallet_group_title_singular": "مجموعة المحفظة",
+      "private_key_plural": "المفتاح الخاص %{privateKeyNumber}",
+      "private_key_singluar": "المفتاح الخاص",
+      "backup_deleted_successfully": "تم حذف النسخ الاحتياطية بنجاح",
+      "cloud": {
+        "no_backups": "لم يتم العثور على نسخ احتياطية",
+        "failed_to_fetch_backups": "فشل استرداد النسخ الاحتياطية",
+        "retry": "إعادة المحاولة",
+        "refresh": "تحديث",
+        "syncing_cloud_store": "مزامنة مع %{cloudPlatformName}",
+        "fetching_backups": "استرجاع النسخ الاحتياطية من %{cloudPlatformName}",
+        "back_up_to_platform": "النسخ الاحتياطي إلى %{cloudPlatformName}",
+        "restore_from_platform": "استعد من %{cloudPlatformName}",
+        "restoration_in_progress": "عملية الاستعادة جارية",
+        "how_would_you_like_to_backup": "كيف تود أن تقوم بعمل نسخة احتياطية لمحفظتك؟",
+        "manage_platform_backups": "عرض نسخ %{cloudPlatformName} الاحتياطية",
+        "cloud_platform_backup_settings": "إعدادات النسخ الاحتياطي لـ %{cloudPlatformName}",
+        "cloud_backup": "النسخ الاحتياطي السحابي",
+        "backing_up": "جارٍ النسخ الاحتياطي...",
+        "backup_success": "تم النسخ الاحتياطي بنجاح",
+        "backup_failed": "فشل النسخ الاحتياطي",
+        "manual_backup": "النسخ الاحتياطي اليدوي",
+        "back_to_cloud_platform_now": "النسخ الاحتياطي إلى %{cloudPlatform} الآن",
+        "add_wallet_to_cloud_backups": "إضافة هذه المحفظة إلى النسخ الاحتياطية السحابية؟",
+        "enable_cloud_backups": "تمكين النسخ الاحتياطي السحابي",
+        "mayber_later": "ربما لاحقا",
+        "recommended_for_beginners": "موصى به للمبتدئين.",
+        "choose_backup": "اختر النسخة الاحتياطية التي ترغب في استعادتها",
+        "backup_to_cloud_now": "النسخ الاحتياطي إلى %{cloudPlatformName} الآن",
+        "choose_backup_cloud_description": "قم بنسخ محفظتك احتياطيًا إلى %{cloudPlatform} بأمان حتى تتمكن من استعادتها إذا فقدت جهازك أو حصلت على جهاز جديد.",
+        "choose_backup_manual_description": "انشئ نسخة احتياطية لمحفظتك يدويًا بحفظ العبارة السرية في مكان آمن.",
+        "enable_cloud_backups_description": "إذا كنت تفضل إنشاء نسخة احتياطية لمحفظتك يدويًا، يمكنك القيام بذلك أدناه.",
+        "latest_backup": "آخر نسخ احتياطي: %{date}",
+        "back_up_all_wallets_to_cloud": "قم بنسخ جميع المحافظ احتياطيا إلى %{cloudPlatformName}",
+        "most_recent_backup": "أحدث نسخة احتياطية",
+        "out_of_date": "غير محدث",
+        "up_to_date": "محدث",
+        "older_backups": "النسخ الاحتياطية الأقدم",
+        "no_older_backups": "لا يوجد نسخ احتياطية أقدم",
+        "older_backups_title": "%{date} في %{time}",
+        "statuses": {
+          "not_enabled": "غير مفعل",
+          "syncing": "المزامنة",
+          "out_of_date": "غير محدث",
+          "up_to_date": "محدث"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "كلمة المرور هذه",
+          "not": "غير",
+          "a_password_youll_remember_part_two": "قابلة للاسترجاع. تأكد من اختيار كلمة مرور ستتذكرها.",
+          "backup_password": "كلمة السر",
+          "choose_a_password": "أنشئ كلمة مرور لتأمين نسختك الاحتياطية",
+          "confirm_backup": "تأكيد النسخ الاحتياطي",
+          "enter_backup_password": "أدخل كلمة المرور الخاصة بنسختك الاحتياطية",
+          "to_restore_from_backup": "للاستعادة من هذه النسخة الاحتياطية، أدخل كلمة المرور التي أنشأتها عند النسخ الاحتياطي",
+          "confirm_password": "تأكيد كلمة المرور",
+          "confirm_placeholder": "إعادة إدخال كلمة المرور",
+          "it_cant_be_recovered": "لا يمكن استعادتها!",
+          "minimum_characters": "الحد الأدنى %{minimumLength} أحرف",
+          "passwords_dont_match": "كلمات السر غير متطابقة",
+          "strength": {
+            "level1": "كلمة سر ضعيفة",
+            "level2": "كلمة سر جيدة",
+            "level3": "كلمة سر رائعة",
+            "level4": "كلمة سر قوية"
+          },
+          "use_a_longer_password": "استخدم كلمة سر أطول"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "أضف إلى %{cloudPlatformName} النسخ الاحتياطي",
+        "backup_password_placeholder": "كلمة مرور النسخ الاحتياطي",
+        "confirm_backup": "تأكيد النسخ الاحتياطي",
+        "enter_backup_description": "لإضافة هذه المحفظة إلى نسختك الاحتياطية %{cloudPlatformName} ، أدخل كلمة مرور النسخ الاحتياطي الحالية",
+        "enter_backup_password": "أدخل كلمة المرور الاحتياطية"
+      },
+      "explainers": {
+        "backup": "لا تنس هذه الكلمة السرية! إنها مختلفة عن كلمة السر %{cloudPlatformName} الخاصة بك، ويجب أن تحفظها في مكان آمن.\n\nستحتاج إليها من أجل استعادة محفظتك من النسخة الاحتياطية في المستقبل.",
+        "add_to_backups": "لديك أكثر من محفظة تحتاج إلى دعم النسخ الاحتياطي. لأسباب أمنية، يمكننا الآن فقط نسخ محفظة واحدة في كل مرة.",
+        "if_lose_cloud": "إذا فقدت هذا الجهاز، يمكنك استعادة نسخة محفظتك المشفرة من %{cloudPlatformName}.",
+        "if_lose_imported": "إذا فقدت هذا الجهاز، يمكنك استعادة محفظتك باستخدام المفتاح الذي قمت بإدخاله أصلا.",
+        "if_lose_manual": "إذا فقدت هذا الجهاز، يمكنك استعادة محفظتك بالعبارة السرية التي حفظتها."
+      },
+      "manual": {
+        "backup_manually": "إنشاء النسخ الاحتياطي يدويًا",
+        "label": "حفظ %{typeName} الخاصة بك",
+        "with_your_label": "%{typeName} الخاصة بك",
+        "backup_manually_now": "هل تود إنشاء نسخة احتياطية لهذه المحفظة؟",
+        "back_up_now": "النسخ الاحتياطي الآن",
+        "already_backed_up": "تم النسخ الاحتياطي بالفعل",
+        "pkey": {
+          "confirm_save": "􀆅 لقد حفظت مفتاحي",
+          "save_them": "انسخه واحفظه في مدير كلمات السر الخاص بك، أو في مكان آمن آخر.",
+          "these_keys": "هذا هو مفتاح محفظتك!",
+          "description": "أي شخص يمتلك هذا المفتاح يمكنه الوصول إلى محفظتك بالكامل! يجب أن لا تشاركه أبدًا."
+        },
+        "seed": {
+          "confirm_save": "􀆅 لقد حفظت هذه الكلمات",
+          "save_them": "اكتبها أو احفظها في مدير كلمات المرور الخاص بك.",
+          "these_keys": "هذه الكلمات هي مفاتيح محفظتك!",
+          "description": "هذه الكلمات هي مفاتيح محفظتك. تأكد من حفظها في مكان آمن."
+        },
+        "create_new_secret_phrase": "إنشاء عبارة استعادة جديدة"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "احتفظ بنسخة احتياطية من محفظتك",
+        "dont_risk": "لا تخاطر بأموالك! احتفظ بنسخة احتياطية من محفظتك حتى تتمكن من استردادها إذا فقدت هذا الجهاز.",
+        "not_backed_up": "لم يتم النسخ الاحتياطي"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "كلمة مرور النسخ الاحتياطي",
+        "confirm_backup": "تأكيد النسخ الاحتياطي",
+        "enter_backup_password": "أدخل كلمة مرور النسخ الاحتياطي",
+        "enter_backup_password_description": "لإستعادة محفظتك، أدخل كلمة المرور الاحتياطية التي أنشأتها",
+        "error_while_restoring": "خطأ أثناء استعادة النسخ الاحتياطية",
+        "incorrect_pin_code": "رمز PIN غير صحيح",
+        "incorrect_password": "كلمة المرور غير صحيحة",
+        "restore_from_cloud_platform": "استعد من %{cloudPlatformName}"
+      },
+      "secret": {
+        "anyone_who_has_these": "أي شخص يملك هذه الكلمات يمكنه الوصول إلى محفظتك بالكامل!",
+        "biometrically_secured": "تم تأمين حسابك بالبيانات الحيوية، مثل بصمة الإصبع أو التعرف على الوجه. لرؤية عبارة الاستعادة، قم بتشغيل البيومتريات في إعدادات هاتفك.",
+        "no_seed_phrase": "لم نتمكن من استرجاع عبارة البذرة الخاصة بك. يرجى التأكد من أنك قمت بالتوثيق بشكل صحيح باستخدام البيانات الحيوية، مثل بصمة الإصبع أو التعرف على الوجه، أو أدخلت رمز PIN بشكل صحيح.",
+        "copy_to_clipboard": "نسخ إلى الحافظة",
+        "for_your_eyes_only": "لعيونك فقط",
+        "private_key_title": "المفتاح الخاص",
+        "secret_phrase_title": "العبارة السرية",
+        "show_recovery": "أظهر الاستعادة %{typeName}",
+        "view_private_key": "عرض المفتاح الخاص",
+        "view_secret_phrase": "عرض العبارة السرية",
+        "you_need_to_authenticate": "تحتاج إلى التوثيق من أجل الوصول إلى استعادة %{typeName}"
+      },
+      "warning": {
+        "before_you_proceed": "قبل أن تتابع",
+        "title": "عرض %{typeName} الخاص بك",
+        "never_share": "لا تشارك أبدًا %{typeName} الخاص بك ولا تدخله في أي تطبيقات أو مواقع.",
+        "access": "أي شخص يملك %{typeName} الخاص بك يمكنه الوصول إلى محفظتك بأكملها.",
+        "hide": "تأكد من أنه لا يمكن لأحد مشاهدة شاشتك عند مشاهدة %{typeName} الخاص بك.",
+        "support": "دعم Rainbow لن يطلب منك أبدًا %{typeName} الخاص بك.",
+        "button": "􀎽 عرض %{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "البلوتوث متوقف",
+        "message": "يرجى تشغيل البلوتوث لاستخدام هذه الميزة",
+        "open_settings": "افتح الإعدادات",
+        "cancel": "إلغاء"
+      },
+      "permissions_alert": {
+        "title": "أذونات البلوتوث",
+        "message": "الرجاء تمكين أذونات البلوتوث في إعداداتك لاستخدام هذه الميزة",
+        "open_settings": "افتح الإعدادات",
+        "cancel": "إلغاء"
+      }
+    },
+    "button": {
+      "add": "أضف",
+      "add_cash": "أضف نقود",
+      "add_to_list": "أضف إلى القائمة",
+      "all": "الكل",
+      "attempt_cancellation": "محاولة الإلغاء",
+      "buy_eth": "شراء إيثيريوم",
+      "cancel": "إلغاء",
+      "close": "إغلاق",
+      "confirm": "تأكيد",
+      "confirm_exchange": {
+        "deposit": "اضغط للإيداع",
+        "enter_amount": "أدخل مبلغا",
+        "fetching_quote": "جاري جلب الاقتباس",
+        "insufficient_eth": "ETH غير كافي",
+        "insufficient_bnb": "BNB غير كافي",
+        "insufficient_funds": "أموال غير كافية",
+        "insufficient_liquidity": "􀅵 السيولة غير كافية",
+        "fee_on_transfer": "􀅵 رسوم على نقل الرمز",
+        "no_route_found": "􀅵 لم يتم العثور على طريق",
+        "insufficient_matic": "MATIC غير كافي",
+        "insufficient_token": "%{tokenName}غير كافي",
+        "invalid_fee": "رسوم غير صالحة",
+        "invalid_fee_lowercase": "رسوم غير صالحة",
+        "loading": "جار التحميل...",
+        "no_quote_available": "􀅵 لا توجد عرض متاح",
+        "review": "مراجعة",
+        "submitting": "جار الإرسال",
+        "swap": "اضغط مع الاستمرار للتبديل",
+        "bridge": "اضغط مع الاستمرار للربط",
+        "swap_anyway": "تبديل على أي حال",
+        "symbol_balance_too_low": "%{symbol} الرصيد منخفض جدا",
+        "view_details": "عرض التفاصيل",
+        "withdraw": "اضغط مع الاستمرار للسحب"
+      },
+      "connect": "اتصل",
+      "connect_walletconnect": "استخدام WalletConnect",
+      "continue": "استمر",
+      "delete": "حذف",
+      "dismiss": "رفض",
+      "disconnect_account": "تسجيل الخروج",
+      "donate": "تبرع ETH",
+      "done": "تم",
+      "edit": "تعديل",
+      "exchange": "تبديل",
+      "exchange_again": "تبديل مرة أخرى",
+      "exchange_search_placeholder": "ابحث عن الرموز",
+      "exchange_search_placeholder_network": "البحث عن الرموز على %{network}",
+      "favorites": "المفضلة",
+      "go_back": "العودة",
+      "go_back_lowercase": "العودة",
+      "got_it": "فهمت",
+      "hide": "إخفاء",
+      "hold_to_authorize": {
+        "authorizing": "جارٍ التفويض",
+        "confirming_on_ledger": "جارٍ التأكيد على Ledger",
+        "hold_keyword": "استمر",
+        "tap_keyword": "اضغط",
+        "hold_to_claim": "اضغط للمطالبة",
+        "claiming": "جارٍ المطالبة..."
+      },
+      "hold_to_send": "استمر للإرسال",
+      "import": "استيراد",
+      "learn_more": "تعلم المزيد",
+      "less": "أقل",
+      "loading": "جار التحميل",
+      "more": "أكثر",
+      "my_qr_code": "رمز الاستجابة السريعة الخاص بي",
+      "next": "التالي",
+      "no_thanks": "لا شكرا",
+      "notify_me": "احصل على إشعار",
+      "offline": "غير متصل",
+      "ok": "حسنا",
+      "okay": "حسنا",
+      "paste": "لصق",
+      "paste_address": "لصق",
+      "paste_seed_phrase": "لصق",
+      "pin": "دبوس",
+      "proceed": "تقدم",
+      "proceed_anyway": "المتابعة على أي حال",
+      "receive": "استلم",
+      "remove": "إزالة",
+      "save": "حفظ",
+      "skip": "تخطي",
+      "send": "ارسال",
+      "send_another": "ارسل اخرى",
+      "share": "شارك",
+      "swap": "تبديل",
+      "try_again": "حاول مرة اخرى",
+      "unhide": "الغاء الاخفاء",
+      "unpin": "إلغاء التثبيت",
+      "view": "عرض",
+      "hidden": "مخفي",
+      "claim": "المطالبة"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "أنشئ ملفك الشخصي ENS",
+        "body": "استبدل عنوان محفظتك بملف شخصي يمتلكه فقط أنت."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "تسجيل اسم .eth"
+      },
+      "eth": {
+        "today": "اليوم"
+      },
+      "gas": {
+        "average": "متوسط",
+        "gwei": "Gwei",
+        "high": "عالي",
+        "loading": "جار التحميل…",
+        "low": "منخفض",
+        "network_fees": "رسوم الشبكة",
+        "surging": "متصاعد",
+        "very_low": "منخفض جدا"
+      },
+      "learn": {
+        "learn": "تعلم",
+        "cards": {
+          "get_started": {
+            "title": "ابدأ مع رينبو",
+            "description": "مرحبا بك في رينبو! نحن سعداء جدا لوجودك هنا. لقد أنشأنا هذا الدليل لمساعدتك في أساسيات رينبو وبدء رحلتك الجديدة في Web3 و Ethereum."
+          },
+          "backups": {
+            "title": "أهمية النسخ الاحتياطي",
+            "description": "الحفاظ على سلامة محفظتك ، وتأمينها ، والنسخ الاحتياطي مهم لمالكي المحفظة. هنا سنتحدث عن أهمية النسخ الاحتياطي لمحفظتك والطرق المختلفة التي يمكنك النسخ الاحتياطي بها."
+          },
+          "crypto_and_wallets": {
+            "title": "العملات المشفرة والمحافظ",
+            "description": "على مستوى بسيط حقًا ، المحفظة ليست سوى مفتاح تشفير فريد من نوعه (كما هو موضح أدناه). تطبيقات المحفظة مثل Rainbow هي واجهات مستخدم تسمح لك بإنشاء وتخزين وإدارة المفاتيح الرمزية دون الحاجة إلى مهارات أو معرفة فنية."
+          },
+          "protect_wallet": {
+            "title": "حماية محفظتك",
+            "description": "واحدة من أفضل الأجزاء في امتلاك محفظة عملات Ethereum مثل Rainbow هي أنك تتحكم بشكل كامل في أموالك. على عكس حساب مصرفي من Wells Fargo أو منصة تبادل للعملات الرقمية مثل Coinbase، نحن لا نقوم بحفظ أصولك نيابة عنك."
+          },
+          "connect_to_dapp": {
+            "title": "الاتصال بموقع ويب أو تطبيق",
+            "description": "الآن بما أن لديك محفظة عملات Ethereum، يمكنك تسجيل الدخول إلى بعض المواقع الإلكترونية باستخدامها. بدلاً من إنشاء حسابات وكلمات مرور جديدة لكل موقع تتفاعل معه، ستقوم ببساطة بتوصيل محفظتك بدلاً من ذلك."
+          },
+          "avoid_scams": {
+            "title": "تجنب الاحتيال المتعلق بالعملات المشفرة",
+            "description": "هنا في Rainbow، يتعدى هدفنا الواحد القيام بجعل استكشاف العالم الجديد لـ Ethereum ممتعًا وودودًا وآمنًا. كما تعلم، الاحتيال ليس بهذه الصفات. إنهم ليسوا لطفاء، ولا أحد يحبهم. نود أن نساعدك في تجنبهم، لذا كتبنا هذا الدليل الرجل لمساعدتك في القيام بذلك بالضبط!"
+          },
+          "understanding_web3": {
+            "title": "فهم Web3",
+            "description": "لقد تطور الإنترنت منذ خلقه، وقد مر بالعديد من الحقب. بدأت Web1 خلال التسعينيات، وكانت الفترة مميزة بالناس يقومون بالاتصال بالإنترنت وقراءة ما هناك، ولكن لم يقوموا بنشر أو المشاركة بأنفسهم."
+          },
+          "manage_connections": {
+            "title": "إدارة الاتصالات والشبكات",
+            "description": "تتطلب العديد من المواقع أو التطبيقات التي تقوم بتوصيل محفظتك بها أن تكون تستخدم شبكة محددة. حاليا، يستخدم معظم المواقع الشبكة الرئيسية لإيثيريوم وعادة ما تكون الاتصالات الجديدة بمحفظتك هي الافتراضية لهذه الشبكة."
+          },
+          "supported_networks": {
+            "title": "الشبكات المدعومة",
+            "description": "حتى وقت قريب، كانت Rainbow والعديد من المشاريع الأخرى المتصلة بالبلوكتشين متوافقة فقط مع إيثيريوم - سجل اللامركزي العالمي . على الرغم من أمان إيثيريوم وموثوقيته العالية، إلا أنه ليس دائمًا ملائمًا للسرعة والكفاءة."
+          },
+          "collect_nfts": {
+            "title": "جمع NFTs على OpenSea",
+            "description": "الـ NFTs هي تحصيلات رقمية يمكن امتلاكها وتداولها. الاختصار \"NFT\" يعني الرمز غير القابل للتبديل، ويمكن أن تأتي في صورة أي شيء من بطاقات التداول الرقمية إلى الفن الرقمي. هناك حتى NFTs تعمل مثل شهادات الأصالة للعناصر الفعلية."
+          }
+        },
+        "categories": {
+          "essentials": "الأساسيات",
+          "staying_safe": "البقاء آمنا",
+          "beginners_guides": "أدلة المبتدئين",
+          "blockchains_and_fees": "البلوكشين والرسوم",
+          "what_is_web3": "ما هو الويب 3؟",
+          "apps_and_connections": "التطبيقات والاتصالات",
+          "navigating_your_wallet": "التنقل في محفظتك"
+        }
+      },
+      "ledger": {
+        "title": "قم بربط محفظة الأجهزة",
+        "body": "قم بتوصيل Ledger Nano X الخاص بك بـ Rainbow عبر البلوتوث."
+      },
+      "receive": {
+        "receive_assets": "تلقي الأصول",
+        "copy_address": "نسخ العنوان",
+        "description": "يمكنك أيضًا الضغط بطول على عنوان\nالموجود أعلاه لنسخه."
+      }
+    },
+    "check_identifier": {
+      "title": "المصادقة مطلوبة",
+      "description": "يبدو أنك قد قمت بتبديل الأجهزة أو إعادة تثبيت Rainbow. يرجى المصادقة حتى نتمكن من التحقق من أن بيانات محفظتك لا تزال بحالة جيدة.",
+      "action": "مصادقة",
+      "dismiss": "رفض",
+      "error_alert": {
+        "title": "خطأ في التحقق من المحفظة",
+        "message": "واجهنا خطأ أثناء التحقق من بيانات محفظتك. يرجى المحاولة مرة أخرى. إذا استمرت المشكلة، يرجى الاتصال بالدعم.",
+        "contact_support": "اتصل بالدعم",
+        "cancel": "إلغاء"
+      },
+      "failure_alert": {
+        "title": "بيانات المحفظة غير صالحة",
+        "message": "تعذر علينا التحقق من سلامة بيانات محفظتك. يرجى استعادة محفظتك والمحاولة مرة أخرى. إذا استمرت المشكلة، يرجى الاتصال بالدعم.",
+        "action": "استمر"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "تقدير رسوم الغاز...",
+        "gas_error": "خطأ في الغاز",
+        "quote_error": "خطأ في عرض السعر",
+        "no_route_found": "لم يتم العثور على مسار",
+        "fetching_quote": "جارٍ جلب العرض...",
+        "merkl_claimable": "خزنة %{dappName}",
+        "merkl_claimable_description": "استراتيجية %{assetSymbols}",
+        "select_a_network": "حدد شبكة",
+        "select_a_token": "حدد رمزًا",
+        "amount_to_claim_on_network": "%{amount} للمطالبة على %{network}",
+        "claim": "المطالبة",
+        "claiming": "يتم المطالبة",
+        "claim_in_progress": "المطالبة قيد التقدم...",
+        "claimed": "تم المطالبة!",
+        "claiming_failed": "فشل المطالبة",
+        "insufficient_funds": "أموال غير كافية",
+        "hold_to_claim": "اضغط للمطالبة",
+        "creator_lp_fees": "رسوم LP الخاصة بالمنشئ",
+        "rainbow_token_launcher": "إطلاق رمز Rainbow",
+        "claim_amount": "مطالبة %{amount}",
+        "done": "تم",
+        "try_again": "حاول مرة أخرى",
+        "tokens_on_the_way": "الرموز في الطريق!",
+        "a_token": "رمز",
+        "a_network": "شبكة",
+        "swap_failed": "فشلت العملية",
+        "receive": "استلم",
+        "on": "تشغيل",
+        "reset": "إعادة تعيين"
+      }
+    },
+    "cloud": {
+      "backup_success": "تم نسخ محفظتك بنجاح!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "جهات الاتصال",
+      "input_placeholder": "الاسم",
+      "my_wallets": "محافظي",
+      "options": {
+        "add": "إضافة جهة اتصال",
+        "cancel": "إلغاء",
+        "delete": "حذف جهة اتصال",
+        "edit": "تعديل جهة اتصال",
+        "view": "مشاهدة الملف الشخصي"
+      },
+      "send_header": "ارسال",
+      "suggestions": "الاقتراحات",
+      "to_header": "إلى",
+      "watching": "مشاهدة"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "أوه أوه! لم نتمكن من التعرف على هذا الرابط!",
+      "tried_to_use_android": "حاولت استخدام حزمة Android",
+      "tried_to_use_ios": "حاولت استخدام حزمة iOS"
+    },
+    "developer_settings": {
+      "alert": "تنبيه",
+      "analyze_env_variables": "تحليل متغيرات البيئة",
+      "analyze_react_query": "تحليل استعلام React",
+      "analyze_user_assets_query": "تحليل استعلام أصول المستخدم",
+      "applied": "تم التطبيق",
+      "backups_deleted_successfully": "تم حذف النسخ الاحتياطية بنجاح",
+      "clear_async_storage": "مسح التخزين غير المتزامن",
+      "clear_pending_txs": "مسح المعاملات المعلقة",
+      "clear_image_cache": "مسح ذاكرة التخزين المؤقت للصور",
+      "clear_image_metadata_cache": "مسح ذاكرة التخزين المؤقت لبيانات الصور",
+      "clear_local_storage": "مسح التخزين المحلي",
+      "clear_mmkv_storage": "مسح تخزين MMKV",
+      "clear_react_query_cache": "مسح ذاكرة استعلام React",
+      "connect_to_anvil": "الاتصال ب Anvil",
+      "copy_fcm_token": "نسخ رمز FCM",
+      "copy_log_lines": "نسخ أسطر السجل",
+      "copy_signing_wallet_address": "نسخ عنوان توقيع المحفظة",
+      "disconnect_to_anvil": "انفصال عن Anvil",
+      "crash_app_render_error": "تعطل التطبيق (خطأ في العرض)",
+      "enable_testnets": "تمكين شبكات الاختبار",
+      "installing_update": "جارٍ تثبيت التحديث",
+      "navigation_entry_point": "نقطة دخول التنقل",
+      "no_update": "لا يوجد تحديث",
+      "not_applied": "لم يتم التطبيق",
+      "notifications_debug": "تصحيح الأخطاء في الإشعارات",
+      "remove_all_backups": "إزالة كافة النسخ الاحتياطية",
+      "keychain": {
+        "menu_title": "إعادة تعيين سلسلة المفاتيح",
+        "delete_wallets": "حذف كل المحافظ",
+        "alert_title": "كن حذرا!",
+        "alert_body": "🚨🚨🚨 \nهذا سيؤدي إلى حذف كل مفاتيح وبيانات محافظك الخاصة نهائيا، يرجى التأكد من أنك قمت بالنسخ الاحتياطي لكل شيء قبل المتابعة!! \n🚨🚨🚨"
+      },
+      "restart_app": "إعادة تشغيل التطبيق",
+      "reset_experimental_config": "إعادة تعيين التكوين التجريبي",
+      "status": "الحالة",
+      "sync_codepush": "مز synchrony CodePush",
+      "simulate_device_transfer": "محاكاة نقل الجهاز",
+      "headers": {
+        "normie_settings": "إعدادات المستخدم العادي",
+        "rainbow_developer_settings": "إعدادات مطوّر Rainbow",
+        "feature_flags": "أعلام الميزات",
+        "delegation_settings": "إعدادات التفويض"
+      },
+      "delegation_settings": {
+        "clear_store": "مسح مخزن التفويض",
+        "simulate_disable_smart_wallet": "محاكاة تعطيل المحفظة الذكية",
+        "simulate_disable_single_network": "محاكاة تعطيل شبكة واحدة",
+        "simulate_disable_third_party": "محاكاة تعطيل الطرف الثالث",
+        "simulate_alert_vulnerability": "محاكاة تنبيه الثغرة الأمنية",
+        "simulate_alert_bug": "محاكاة تنبيه خطأ",
+        "simulate_alert_unrecognized": "محاكاة تنبيه غير معرّف",
+        "simulate_alert_unspecified": "محاكاة تنبيه غير محدد"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "جميع الرموز الأعلى لـ DeFi في واحد",
+        "today_suffix": "اليوم",
+        "trading_at_prefix": "جار التداول في"
+      },
+      "search": {
+        "search_ethereum": "بحث في كل Ethereum",
+        "search_ethereum_short": "بحث Ethereum",
+        "search": "بحث",
+        "discover": "اكتشف"
+      },
+      "strategies": {
+        "strategies_title": "الاستراتيجيات",
+        "yearn_finance_description": "استراتيجيات العائد الذكية من yearn.finance"
+      },
+      "title_discover": "اكتشف",
+      "title_search": "بحث",
+      "top_movers": {
+        "disabled_testnets": "تم تعطيل أعلى المتحركين على Testnets",
+        "top_movers_title": "أعلى المتحركين"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "الرسوم السنوية",
+          "pool_size": "حجم المسبح",
+          "profit_30_days": "الربح في 30 يوم",
+          "volume_24_hours": "الحجم في 24 ساعة"
+        },
+        "disabled_testnets": "المسابح معطلة على Testnets",
+        "error_loading_uniswap": "حدث خطأ أثناء تحميل بيانات مسبح Uniswap",
+        "show_more": "أظهر المزيد",
+        "title_pools": "مسابح Uniswap"
+      },
+      "op_rewards": {
+        "card_subtitle": "اكسب رموز OP في كل مرة تربط فيها أو تقوم بالتبديل على Optimism.",
+        "card_title": "$OP مكافآت",
+        "button_title": "􀐚 عرض أرباحي"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "عفوا!",
+      "restart_rainbow": "أعد تشغيل Rainbow",
+      "something_went_wrong": "حدث خطأ ما.",
+      "wallets_are_safe": "لا تقلق ، محافظك آمنة! فقط أعد تشغيل التطبيق للعودة إلى العمل."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "تنتهي في %{minutes}دقيقة",
+        "from_divider": "من",
+        "to_divider": "إلى",
+        "token": "رمز",
+        "view_on": "اعرض على %{blockExplorerName}",
+        "view_on_etherscan": "عرض على Etherscan",
+        "copy_contract_address": "نسخ عنوان العقد"
+      },
+      "all_networks": "جميع الشبكات",
+      "filter_by_network": "الفلترة حسب الشبكة",
+      "my_tokens": "الرموز الخاصة بي",
+      "flip": "اقلب",
+      "max": "الحد الأقصى",
+      "movers": {
+        "loser": "خاسر",
+        "mover": "محرك"
+      },
+      "long_wait": {
+        "prefix": "انتظار طويل",
+        "time": "حتى %{estimatedWaitTime} للتبديل"
+      },
+      "no_results": {
+        "description": "بعض الرموز ليست لديها سيولة كافية لإجراء تبديل ناجح.",
+        "description_l2": "بعض الرموز ليس لديها سيولة الطبقة 2 الكافية لإجراء تبديل ناجح.",
+        "description_no_assets": "ليس لديك أي رموز ل %{action}.",
+        "nothing_found": "لم يتم العثور على شيء",
+        "nothing_here": "لا شيء هنا!",
+        "nothing_to_send": "لا شيء للإرسال"
+      },
+      "quote_errors": {
+        "501": "لا يوجد اقتباس متاح",
+        "no_quote_available": "لا يوجد اقتباس متاح",
+        "502": "سيولة غير كافية",
+        "insufficient_liquidity": "سيولة غير كافية",
+        "503": "رسوم على النقل",
+        "fee_on_transfer": "رسوم على النقل",
+        "504": "لم يتم العثور على مسار",
+        "no_route_found": "لم يتم العثور على مسار"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "انتظار طويل",
+          "description": "تقريبًا %{time}",
+          "description_prefix": "تقريباً."
+        },
+        "unknown_price": {
+          "title": "القيمة السوقية غير معروفة",
+          "description": "إذا قررت المتابعة، فتأكد من أنك راضٍ عن المبالغ المعروضة."
+        },
+        "losing_prefix": "خاسر",
+        "small_market": "سوق صغير",
+        "small_market_try_smaller_amount": "سوق صغير - حاول مبلغ أصغر",
+        "you_are_losing": "أنت تخسر %{priceImpact}",
+        "you_are_losing_prefix": "أنت تخسر",
+        "label": "خسارة محتملة"
+      },
+      "source": {
+        "rainbow": "أوتو",
+        "0x": "0x",
+        "1inch": "1 بوصة"
+      },
+      "settings": "الإعدادات",
+      "use_defaults": "استخدم الإعدادات الافتراضية",
+      "done": "تم",
+      "losing": "خاسر",
+      "high": "عالي",
+      "slippage_tolerance": "الانزلاق الأقصى",
+      "source_picker": "توجيه التبديلات عبر",
+      "swapping_for_prefix": "التبديل لأجل",
+      "view_details": "عرض التفاصيل",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 الجسر",
+        "crosschainMatchSection": "􀤆 على شبكات أخرى",
+        "favoriteTokenSection": "􀋃 المفضلات",
+        "lowLiquidityTokenSection": "􀇿 سيولة منخفضة",
+        "unverifiedTokenSection": "􀇿 غير متأكد",
+        "verifiedTokenSection": "􀇻 تم التحقق",
+        "unswappableTokenSection": "􀘰 لا توجد طرق تجارة"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "حوالي %{assetName}",
+        "balance": "رصيد",
+        "get_asset": "احصل على %{assetSymbol}",
+        "market_cap": "قيمة السوق",
+        "l2_disclaimer": "هذا %{symbol} هو على الشبكة %{network}",
+        "l2_disclaimer_send": "الإرسال على الشبكة %{network}",
+        "l2_disclaimer_dapp": "هذا التطبيق على الشبكة %{network}",
+        "social": {
+          "facebook": "فيسبوك",
+          "homepage": "الصفحة الرئيسية",
+          "website": "الموقع الإلكتروني",
+          "reddit": "رديت",
+          "telegram": "تيليجرام",
+          "twitter": "X/تويتر)",
+          "farcaster": "فاركاستر",
+          "other": "آخر",
+          "search_on_twitter": "بحث على X"
+        },
+        "uniswap_liquidity": "سيولة يونيسواب",
+        "value": "القيمة",
+        "volume_24_hours": "الحجم في 24 ساعة",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "القيمة أقل من",
+          "due_to_low_liquidity": "بسبب السيولة المنخفضة"
+        },
+        "menu": {
+          "view_on": "اعرض على %{blockExplorerName}",
+          "share": "شارك",
+          "copy_contract_address": "نسخ عنوان العقد",
+          "pin": "دبوس",
+          "unpin": "إلغاء التثبيت",
+          "hide": "إخفاء",
+          "unhide": "الغاء الاخفاء"
+        },
+        "no_data_available": "لا توجد بيانات متاحة"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "إحصائيات السوق",
+          "circulating_supply": "الإمداد الجاري",
+          "max_supply": "الحد الأقصى للتوريد",
+          "fully_diluted_valuation": "تقييم التشبع الكامل",
+          "created_by": "تم الإنشاء بواسطة",
+          "market_cap": "القيمة السوقية",
+          "created": "تم الإنشاء",
+          "volume_24_hours": "الحجم في 24 ساعة",
+          "rank": "الرتبة"
+        },
+        "buy": {
+          "title": "شراء",
+          "pay_with": "اشترِ باستخدام",
+          "available_balance": "الرصيد المتاح",
+          "open_swaps": "المبادلات المفتوحة",
+          "low_balance": "رصيد منخفض"
+        },
+        "claim": {
+          "claim_button": "مطالبة الإسقاط الجوي",
+          "created_by": "صنع بواسطة %{creator}",
+          "title": "المطالبة"
+        },
+        "about": {
+          "title": "حول",
+          "created_by": "المنشئ",
+          "protocol": "البروتوكول",
+          "created_via": "تم الإنشاء عبر",
+          "what_is": "ما هو %{assetName}؟"
+        },
+        "details": {
+          "title": "تفاصيل",
+          "what_is": "ما هو %{assetName}؟"
+        },
+        "history": {
+          "title": "التاريخ",
+          "tabs": {
+            "all": "الكل",
+            "buys": "عمليات الشراء",
+            "sells": "عمليات البيع"
+          },
+          "more": "أكثر",
+          "less": "أقل",
+          "bought": "تم الشراء",
+          "sold": "تم البيع",
+          "received": "تم الاستلام",
+          "sent": "تم الإرسال",
+          "unknown": "غير معروف"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "أغلق",
+            "h": "مرتفع",
+            "l": "منخفض",
+            "o": "افتح",
+            "t": "",
+            "v": "حجم"
+          },
+          "no_volume_label": "لا شيء"
+        },
+        "all_time": "كل الأوقات",
+        "date": {
+          "months": {
+            "month_00": "يناير",
+            "month_01": "فبراير",
+            "month_02": "مارس",
+            "month_03": "أبريل",
+            "month_04": "مايو",
+            "month_05": "يونيو",
+            "month_06": "يوليو",
+            "month_07": "أغسطس",
+            "month_08": "سبتمبر",
+            "month_09": "أكتوبر",
+            "month_10": "نوفمبر",
+            "month_11": "ديسمبر"
+          }
+        },
+        "no_chart_data": "لا توجد بيانات للرسم البياني",
+        "no_price_data": "لا توجد بيانات أسعار",
+        "past_timespan": "الماضي %{formattedTimespan}",
+        "today": "اليوم الماضي",
+        "token_pool": "%{tokenName} بركة"
+      },
+      "contact_profile": {
+        "name": "الاسم"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "الرسوم السنوية",
+        "fees_earned": "الرسوم المكتسبة",
+        "half": "نصف",
+        "pool_makeup": "مكونات البركة",
+        "pool_shares": "حصص البركة",
+        "pool_size": "حجم المسبح",
+        "pool_volume_24h": "حجم البركة في غضون 24 ساعة",
+        "total_value": "القيمة الإجمالية",
+        "underlying_tokens": "الرموز الأساسية"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "للبيع",
+        "last_sale": "سعر البيع الأخير"
+      },
+      "swap": {
+        "swap": "تبديل",
+        "bridge": "جسر",
+        "losing": "خاسر",
+        "on": "على",
+        "off": "إيقاف",
+        "price_impact": "تأثير السعر",
+        "price_row_per_token": "لكل",
+        "slippage_message": "هذا سوق صغير، لذا أنت تحصل على سعر سيء. حاول التداول بكمية أقل!",
+        "swapping_via": "التبديل عبر",
+        "unicorn_one": "ذلك الواحد الوحيد",
+        "uniswap_v2": "يونيسواب v2",
+        "view_on": "عرض على %{blockExplorerName}",
+        "network_switcher": "التبديل على شبكة %{network}",
+        "settling_time": "الوقت المقدر للتسوية",
+        "swap_max_alert": {
+          "title": "هل أنت متأكد؟",
+          "message": "أنت على وشك التبديل بكل %{inputCurrencyAddress} متاح في محفظتك. إذا كنت ترغب في التبديل مرة أخرى إلى %{inputCurrencyAddress}، قد لا تتمكن من تحمل الرسوم.\n\nهل ترغب في تعديل الرصيد تلقائياً لترك بعض %{inputCurrencyAddress}؟",
+          "no_thanks": "لا شكرا",
+          "auto_adjust": "ضبط تلقائي"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "غير كاف %{symbol}",
+          "message": "ليس لديك ما يكفي %{symbol} لتغطية الرسوم لتبادل الكمية القصوى."
+        }
+      },
+      "swap_details": {
+        "reward": "مكافأة",
+        "exchange_rate": "سعر الصرف",
+        "rainbow_fee": "رسم Rainbow المدرج",
+        "refuel": "رموز الشبكة الإضافية",
+        "review": "تقييم",
+        "show_details": "المزيد من التفاصيل",
+        "hide_details": "إخفاء التفاصيل",
+        "price_impact": "الفرق في القيمة",
+        "minimum_received": "الحد الأدنى المستلم",
+        "maximum_sold": "الحد الأقصى المباع",
+        "token_contract": "%{token} العقد",
+        "number_of_exchanges": "%{number} الصرف",
+        "number_of_steps": "%{number} خطوات",
+        "input_exchange_rate": "1 %{inputSymbol} لـ %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} لـ %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "أوتو",
+        "degen_mode": "وضع Degen",
+        "degen_mode_description": "تخطي خطوة المراجعة للتبديل بشكل أسرع",
+        "maximum_sold": "الحد الأقصى المباع",
+        "minimum_received": "الحد الأدنى المستلم",
+        "preferred_network": "الشبكة المفضلة",
+        "rainbow_fee": "تضمين رسوم الرينبو",
+        "smart_wallet_activation_fee": "الرسوم التقديرية للمحفظة الذكية",
+        "settings": "الإعدادات"
+      },
+      "token_index": {
+        "get_token": "احصل على %{assetSymbol}",
+        "makeup_of_token": "مكونات 1 %{assetSymbol}",
+        "underlying_tokens": "الرموز الأساسية"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "تم رفض الوصول إلى مكتبة الصور",
+          "failed_to_save_image": "فشل في حفظ الصورة",
+          "image_download_permission": "إذن تحميل الصورة",
+          "nft_image": "صورة NFT",
+          "your_permission_is_required": "مطلوب إذنك لحفظ الصور على جهازك"
+        }
+      },
+      "unique_expanded": {
+        "about": "حول %{assetFamilyName}",
+        "attributes": "السمات",
+        "collection_website": "موقع المجموعة",
+        "configuration": "التكوين",
+        "copy": "نسخ",
+        "copy_token_id": "نسخ رقم الرمز",
+        "description": "الوصف",
+        "discord": "ديسكورد",
+        "edit": "تحرير",
+        "expires_in": "ينتهي في",
+        "expires_on": "ينتهي على",
+        "floor_price": "سعر الطابق",
+        "for_sale": "للبيع",
+        "in_showcase": "في العرض",
+        "last_sale_price": "سعر البيع الأخير",
+        "manager": "المدير",
+        "open_in_web_browser": "افتح في المتصفح الويب",
+        "owner": "المالك",
+        "profile_info": "معلومات الصفحة الشخصية",
+        "properties": "الخصائص",
+        "registrant": "المسجل",
+        "resolver": "المحلل",
+        "save_to_photos": "حفظ في الصور",
+        "sell_for_x": "بيع مقابل %{price}",
+        "set_primary_name": "تعيين كاسم ENS الخاص بي",
+        "share_token_info": "مشاركة %{uniqueTokenName} معلومات",
+        "showcase": "عرض",
+        "toast_added_to_showcase": "تمت الإضافة إلى العرض",
+        "toast_removed_from_showcase": "تم الإزالة من العرض",
+        "refreshing": "تحديث البيانات الوصفية...",
+        "reported": "تم الإبلاغ عنه كرسالة غير مرغوب فيها",
+        "twitter": "X/تويتر)",
+        "view_all_with_property": "عرض الكل بالخاصية",
+        "view_collection": "عرض المجموعة",
+        "view_on_marketplace": "عرض على السوق...",
+        "view_on_block_explorer": "عرض على %{blockExplorerName}",
+        "view_on_marketplace_name": "عرض على %{marketplaceName}",
+        "view_on_platform": "عرض على %{platform}",
+        "view_on_web": "عرض على الويب",
+        "refresh": "تحديث البيانات الوصفية",
+        "report": "الإبلاغ كرسالة غير مرغوب فيها",
+        "hide": "إخفاء",
+        "unhide": "الغاء الاخفاء"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "لقد اكتشفت الكنز! لأنك تمتلك NFT Smolverse، قمت بفتح أيقونة مخصصة!",
+      "smol_title": "لقد قمت بفتح\nRainbow 􀆄 SMOL",
+      "optimism_description": "للاحتفال بـ NFTs على Optimism، تعاونت Rainbow و Optimism لإطلاق أيقونة تطبيق بإصدار محدود للمستكشفين المتفائلين مثلك!",
+      "optimism_title": "لقد قمت بفتح\nRainbow 􀆄 Optimism",
+      "zora_description": "أيقونة Rainbow Zorb إصدار خاص تم صنعها للتأمل السحري.",
+      "zora_title": "لقد قمت بفتح\nRainbow 􀆄 Zora",
+      "finiliar_description": "أيقونة Rainbow Fini إصدار خاص التي تبقيك على اطلاع على سعر الغاز، في المطر أو الشمس.",
+      "finiliar_title": "لقد قمت بفتح\nRainbow Fini",
+      "golddoge_description": "أيقونة تطبيق Rainbow الذهبية المحدودة الإصدار احتفالًا بعيد الميلاد السابع عشر لـ Kabosu.",
+      "golddoge_title": "لقد قمت بفتح\nRainbow 􀆄 DOGE",
+      "raindoge_description": "أيقونة تطبيق Rainbow المحدودة الإصدار احتفالًا بعيد الميلاد السابع عشر لـ Kabosu.",
+      "raindoge_title": "لقد قمت بفتح\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "أيقونة Rainbow Pooly إصدار خاص لداعمي الحرية.",
+      "pooly_title": "لقد قمت بفتح\nRainbow Pooly",
+      "zorb_description": "أيقونة Rainbow Zorb إصدار خاص: 100% مما تحب، أسرع وأكثر كفاءة.",
+      "zorb_title": "لقد قمت بفتح\nRainbow Zorb Energy!",
+      "poolboy_description": "أيقونة Rainbow x Poolsuite إصدار خاص لصيف العمالة.",
+      "poolboy_title": "لقد قمت بفتح\nRainbow Poolboy!",
+      "adworld_description": "باعتبارك أحد مواطني Rainbow World، يمكنك الآن فتح أيقونة تطبيق AdWorld x Rainbow إصدار خاص.",
+      "adworld_title": "مرحبًا بك في Rainbow World!",
+      "farcaster_description": "أيقونة تطبيقنا الأكثر مللاً على الإطلاق، مستوحاة من البساطة الباهتة لـ Farcaster.",
+      "farcaster_title": "لقد قمت بفتح\nRainbowcast",
+      "redacted_description": "أيقونة قوس قزح حصرية لـ stupi لمحبي Gdupi الحقيقيين.",
+      "redacted_title": "لقد فتحت\nقوس قزح المكمم",
+      "baggy_description": "من الشوارع إلى السلسلة، هذه الحقيبة الصغيرة تحمل جرعة قوس قزح المحمولة الخاصة بك. تذوق الألوان، واشعر بالفرق.",
+      "baggy_title": "لقد قمت بفتح\nRainbow Baggy",
+      "chonks_description": "تخيل الرياح في شعرك الـRainbow، وأنت تقود على طول الطريق 101، مستشعرًا الـChonky.",
+      "chonks_title": "لقد قمت بإلغاء القفل\n أيقونة الChonkiest",
+      "mog_description": "السيطرة الكونية بكل سهولة، التفوق بالألوان.",
+      "mog_title": "لقد قمت بفتح\nRainbow Mogs",
+      "rnbw_description": "تطورٌ لامع لأيقونة Rainbow، صيغ من 420 أونصة من الإيمان الخالص.",
+      "rnbw_title": "لقد قمت بإلغاء قفل\n$RNBW الذهبي",
+      "button": "Snag the icon"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "لل %{fromNetwork}, لا يمكن لل Rainbow تحضير الصفقات استنادًا إلى مقدار %{outputToken} الذي ترغب في تلقيه. \n\n حاول بدلاً من ذلك إدخال مقدار %{inputToken} الذي تود تبديله.",
+        "title": "أدخل %{inputToken} بدلاً من ذلك",
+        "title_crosschain": "أدخل %{fromNetwork} %{inputToken} بدلاً من ذلك",
+        "text_crosschain": "لا يمكن لـ Rainbow تجهيز العمليات بناءً على الكمية التي تود %{outputToken} تلقيها. \n\n حاول إدخال الكمية من %{inputToken} التي ترغب في تبادلها بدلاً من ذلك.",
+        "text_bridge": "لا يمكن لـ Rainbow تجهيز جسر بناءً على الكمية الـ %{outputToken} التي تود تلقيها في الوجهة %{toNetwork} . \n\n حاول إدخال الكمية من %{fromNetwork} %{inputToken} التي تود تحويلها بدلاً من ذلك.",
+        "title_empty": "اختر رمزًا"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} متاح على %{networks}. لنقل %{tokenSymbol} بين الشبكات، استخدم جسر مثل Hop.",
+        "title_plural": "متاح على %{length} شبكات",
+        "title_singular": "متاح على الشبكة %{network}"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} هي شبكة من الطبقة <b>٢</b> تعمل فوق Ethereum، مما يمكن من إجراء معاملات أرخص وأسرع بينما لا تزال تستفيد من الأمن الأساسي لإثيريوم.",
+        "title": "ما هو %{chainName}؟"
+      },
+      "arbitrum": {
+        "text": "Arbitrum هو شبكة الطبقة 2 التي تعمل فوق Ethereum ، حيث تتيح المعاملات أرخص وأسرع بينما ما زالت تستفيد من الأمان الأساسي لـ Ethereum.\n\nيقوم بتجميع الكثير من المعاملات معًا في \"roll up\" قبل إرسالها للعيش بشكل دائم على Ethereum.",
+        "title": "ما هو Arbitrum؟"
+      },
+      "add_to_backups": {
+        "title": "النسخ الاحتياطي لـ %{walletName}"
+      },
+      "backup": {
+        "title": "مهم"
+      },
+      "base_fee": {
+        "text_falling": "\n\nالرسوم تتراجع الآن!",
+        "text_prefix": "يتم تعيين الرسوم الأساسية بواسطة شبكة Ethereum وتتغير حسب مدى ازدحام الشبكة.",
+        "text_rising": "\n\nالرسوم ترتفع الآن! من الأفضل استخدام رسوم أساسية عظمى أعلى لتجنب عملية التحويل المعلقة.",
+        "text_stable": "\n\nحركة الشبكة مستقرة الآن. استمتع!",
+        "text_surging": "\n\nالرسوم مرتفعة بشكل غير عادي الآن! إلا إذا كانت عملية التحويل مستعجلة، فمن الأفضل انتظار انخفاض الرسوم.",
+        "title": "الرسوم الأساسية الحالية"
+      },
+      "failed_walletconnect": {
+        "text": "أوه، حدث خطأ ما! قد يكون الموقع يعاني من انقطاع في الاتصال. الرجاء المحاولة مرة أخرى في وقت لاحق أو الاتصال بفريق الموقع لمزيد من التفاصيل.",
+        "title": "فشل الاتصال"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "طلبت الداب وسائل توقيع المحفظة (RPC) التي لا يدعمها رينبو.",
+        "title": "فشل الاتصال"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "طلبت الداب شبكات غير مدعومة من قبل رينبو.",
+        "title": "فشل الاتصال"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "الشبكة المحددة في هذا الطلب غير مدعومة بواسطة رينبو.",
+        "title": "فشل في التعامل"
+      },
+      "floor_price": {
+        "text": "سعر الأرضية للمجموعة هو أدنى سعر طلب عبر جميع العناصر المعروضة للبيع حاليًا في المجموعة.",
+        "title": "سعر أرضية المجموعة"
+      },
+      "gas": {
+        "text": "هذه هي \"رسوم الغاز\" التي يستخدمها بلوكشين %{networkName} للتحقق من صحة معاملتك بشكل آمن.\n\nتختلف هذه الرسوم حسب تعقيد معاملتك وحسب كثافة الشبكة!",
+        "title": "رسوم شبكة %{networkName}"
+      },
+      "smart_wallet_activation": {
+        "text": "تتضمن هذه المعاملة تفعيلًا لمرة واحدة للمحفظة الذكية على %{networkName}. يؤدي ذلك إلى ترقية محفظتك لدعم المعاملات المجمّعة وميزات أخرى للحسابات الذكية.\n\nيتم تضمين رسوم التفعيل ضمن رسوم الشبكة لعملية المبادلة هذه.",
+        "title": "تفعيل المحفظة الذكية"
+      },
+      "max_base_fee": {
+        "text": "هذا هو الحد الأقصى لرسوم الأساس التي أنت مستعد لدفعها لهذه المعاملة.\n\nيمنع تحديد الحد الأقصى المرتفع للرسوم الأساسية عالق معاملتك في حالة ارتفاع الرسوم.",
+        "title": "الرسوم الأساسية القصوى"
+      },
+      "miner_tip": {
+        "text": "تذهب بلدية العامل مباشرة إلى العامل الذي يؤكد معاملتك على الشبكة.\n\nتجعل النصيحة الأعلى معاملتك أكثر احتمالية للتأكيد بسرعة.",
+        "title": "تلميح المعدن"
+      },
+      "apechain": {
+        "text": "ApeChain هي شبكة طبقة <b>٣</b> تعمل فوق Arbitrum Orbit وEthereum.\n\nتعزز بشكل كبير فائدة ApeCoin، مما يتيح اقتصادًا قويًا وديناميكيًا مدفوعًا بـ $APE.",
+        "title": "ما هو ApeChain؟"
+      },
+      "avalanche": {
+        "text": "Avalanche هو سلسلة جانبية، شبكة متميزة تعمل بجانب إثيريوم ومتوافقة معها.\n\nيسمح بعمليات تحويل أرخص وأسرع، ولكن على عكس شبكات الطبقة الثانية، فإن Avalanche لديه آليات الأمان والاتفاقية الخاصة به والتي تختلف عن إثيريوم.",
+        "title": "ما هو Avalanche؟"
+      },
+      "base": {
+        "text": "القاعدة هي شبكة من الطبقة 2 تعمل فوق Ethereum ، مما يتيح المعاملات الأرخص والأسرع مع الاستفادة من الأمان الكامن في Ethereum.\n\nإنه يربط العديد من المعاملات معًا في \"التجميع\" قبل إرسالها للعيش بشكل دائم على Ethereum.",
+        "title": "ما هو الأساس؟"
+      },
+      "blast": {
+        "text": " Blast هو شبكة من الطبقة الثانية يعمل على قمة Ethereum، مما يتيح معاملات أرخص وأسرع بينما لا يزال يستفيد من الأمان الأساسي لـ Ethereum.\n\nيجمع العديد من المعاملات معًا في \"طَيّ\" قبل إرسالها للعيش بشكل دائم على Ethereum.",
+        "title": "ما هو Blast؟"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) هو البلوكشين لمنصة التداول Binance. \n\nBSC يسمح بمعاملات أرخص وأسرع، ولكن على عكس شبكة الطبقة 2، لديها آليات الأمان والإجماع الخاصة التي تختلف عن Ethereum.",
+        "title": "ما هو Binance Smart Chain؟"
+      },
+      "degen": {
+        "text": "Degen Chain هي شبكة الطبقة <b>٣</b> التي تعمل فوق Arbitrum وEthereum.",
+        "title": "ما هو Degen Chain؟"
+      },
+      "gravity": {
+        "text": "الجاذبية هي سلسلة بلوكشين عالية الأداء من الطبقة 1 تم بناؤها بواسطة Galxe، تحقق أكثر من واحد جيجاغاز في الثانية ووقت إنهاء أقل من الثانية.\n\nتستخدم محرك توافق AptosBFT المخطط وأنظمة تشغيل EVM موازية، وتحتفظ بأمان إثبات الحصة من خلال تقنية إعادة التخزين.",
+        "title": "ما هي الجاذبية؟"
+      },
+      "gnosis": {
+        "text": "سلسلة Gnosis هي سلسلة جانبية لإيثريوم مملوكة للمجتمع ويتم تشغيلها بواسطة مجموعة متنوعة من المدققين حول العالم.\n\nتركز على المرونة والحيادية الموثوقة، وتوفر معاملات أرخص وأسرع مع الحفاظ على آليات الأمن والتوافق الخاصة بها.",
+        "title": "ما هو Gnosis؟"
+      },
+      "ink": {
+        "text": "Ink هي شبكة من الطبقة 2 مبنية على OP Stack، تم تصميمها لتوسيع نطاق إيثريوم من خلال توفير أوقات بلوك فرعية للثانية ورسوم معاملات منخفضة.\n\nأطلقها Kraken، وجزء من Superchain، تهدف Ink إلى تحسين الأداء وإمكانية الوصول لتطبيقات المالية اللامركزية (DeFi).",
+        "title": "ما هو Ink؟"
+      },
+      "linea": {
+        "text": "Linea هي سلسلة بلوكشين من الطبقة 2 آمنة ومنخفضة التكلفة ومعادلة لإيثريوم، تم تطويرها بواسطة ConsenSys.\n\nتتيح معاملات أسرع وأرخص بدون التضحية بالأمان واللامركزية، وتهدف إلى جلب مليار مستخدم جديد إلى ويب3.",
+        "title": "ما هي Linea؟"
+      },
+      "opmainnet": {
+        "text": "التفاؤل هو شبكة من الطبقة الثانية تعمل فوق الإيثريوم، وتُتيح معاملات أرخص وأسرع مع الاستفادة من الأمان الأساسي للإيثريوم.\n\nتجمع الكثير من المعاملات معًا في \"التجميع\" قبل إرسالها للعيش بشكل دائم على الإيثريوم.",
+        "title": "ما هو التفاؤل؟"
+      },
+      "polygon": {
+        "text": "Polygon هو سلسلة جانبية، شبكة مميزة تعمل بجانب Ethereum ومتوافقة معها.\n\nيسمح بمعاملات أرخص وأسرع، ولكن على عكس شبكات الطبقة 2، لدى Polygon آليات الأمان والإجماع الخاصة بعيدة عن Ethereum.",
+        "title": "ما هو Polygon؟"
+      },
+      "scroll": {
+        "text": "Scroll هي حل من الطبقة 2 مبني على إيثريوم، ويهدف إلى تحسين قابلية التوسع وكفاءة المعاملات.\n\nيستخدم تقنية التجميع لتجميع المعاملات، والتي يتم إرسالها بعد ذلك إلى إيثريوم، مستفيدًا من بنيتها التحتية الأمنية.",
+        "title": "ما هو Scroll؟"
+      },
+      "sanko": {
+        "text": "Sanko هي شبكة من الطبقة 3 تعمل على Arbitrum وEthereum، وتركز على NFTs والألعاب.\n\nتستخدم توفر بيانات AnyTrust وإثباتات الاحتيال للتحقق من الحالة، مما يسمح بمعاملات أسرع وأرخص مع الاستفادة من أمان Ethereum. تتميز Sanko برمز مأصل يسمى DMT وتستخدم مدققين ذو قائمة بيضاء لاقتراح وتحدي جذور الحالة.",
+        "title": "ما هو Sanko؟"
+      },
+      "zksync": {
+        "text": "ZKsync هو بروتوكول من الطبقة 2 مصمم لتوسيع إيثريوم باستخدام أدلة التشفير بدون معرفة المتقدمة.\n\nيزيد من إنتاجية إيثريوم مع الحفاظ على اللامركزية والأمان، مما يتيح معاملات أسرع وأرخص.",
+        "title": "ما هو Zksync؟"
+      },
+      "zora": {
+        "text": "زورا هو شبكة من الطبقة 2 تعمل فوق Ethereum ، مما يتيح المعاملات الأرخص والأسرع مع الاستفادة من الأمان الكامن في Ethereum.\n\nإنه يربط العديد من المعاملات معًا في \"التجميع\" قبل إرسالها للعيش بشكل دائم على Ethereum.",
+        "title": "ما هو زورا؟"
+      },
+      "read_more": "اقرأ المزيد",
+      "learn_more": "تعلم المزيد",
+      "sending_to_contract": {
+        "text": "العنوان الذي أدخلته يخص العقد الذكي.\n\nباستثناء بعض الحالات النادرة، يجب أن لا تقوم بذلك. قد تفقد أصولك أو يمكن أن تذهب إلى مكان خاطئ.\n\nتأكد مرة ثانية من العنوان، قم بالتحقق منه مع المستلم، أو تواصل مع الدعم الفني أولاً.",
+        "title": "انتظر لحظة!"
+      },
+      "verified": {
+        "text": "الرموز التي تحمل الشارة الصحية تعني أنها ظهرت في 3 قوائم رموز خارجية على الأقل.\n\nدائما قم بإجراء بحثك الخاص للتأكد من التفاعل مع رمز تثق فيه.",
+        "title": "الرموز المتحققة"
+      },
+      "unverified": {
+        "fragment1": "تظهر Rainbow العديد من الرموز قدر الإمكان ، ولكن أي شخص يمكنه إنشاء رمز ، أو المطالبة بتمثيل مشروع بعقد مزيف. \n\n الرجاء مراجعة ",
+        "fragment2": "عقد الرمز",
+        "fragment3": " و دائمًا قم بالبحث للتأكد من أنك تتفاعل مع الرموز التي تثق فيها.",
+        "title": "%{symbol} غير متحقق منه",
+        "go_back": "العودة"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "ستحتاج إلى الحصول على رموز أخرى على %{networkName} للتبديل مقابل %{networkName} %{tokenName}. \n\n يسهل جسر الرموز إلى %{networkName} باستخدام جسر مثل Hop. هل ما زلت متحمس؟ ",
+        "fragment2": "اقرأ المزيد",
+        "fragment3": " حول الجسور.",
+        "title": "لا توجد رموز في %{networkName}"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "البورصات ليست لديها ما يكفي من الرموز التي طلبتها لإكمال هذه المعاملة. \n\n هل ما زلت متحمس؟ ",
+        "fragment2": "اقرأ المزيد",
+        "fragment3": " حول AMMs وسيولة الرمز.",
+        "title": "سيولة غير كافية"
+      },
+      "fee_on_transfer": {
+        "fragment1": "سيفشل هذا التبديل في Rainbow لأن عقد %{tokenName} يضيف رسومًا إضافية.  \n\n اقرأ ",
+        "fragment2": "دليلنا",
+        "fragment3": " للحصول على مساعدة في تبديل هذا الرمز!",
+        "title": "رسوم على النقل"
+      },
+      "no_route_found": {
+        "fragment1": "لم نتمكن من العثور على طريق لهذا السواب. ",
+        "fragment2": "قد لا يكون هناك طريق موجود لهذا السواب، أو تكون الكمية صغيرة جداً.",
+        "title": "لم يتم العثور على طرق"
+      },
+      "no_quote": {
+        "title": "لا يوجد اقتباس متاح",
+        "text": "لم نتمكن من العثور على اقتباسات لهذا السواب. يمكن أن يكون هذا بسبب عدم كفاية السيولة للسواب أو مشاكل في كيفية تطبيق الرمز."
+      },
+      "cross_chain_swap": {
+        "title": "توقع تأخر الجسر",
+        "text": "قد يستغرق هذا السواب وقتًا أطول من المتوقع لإكماله. \n\n تتطلب السوابات المتقاطعة نقل الأموال إلى الشبكة الوجهة، وأحيانًا يمكن أن تستغرق الجسور وقتًا أطول من المتوقع لنقل الأموال. ستظل أموالك في أمان خلال هذا الوقت."
+      },
+      "go_to_hop_with_icon": {
+        "text": "اذهب إلى جسر القفز 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "لا تأخذ Rainbow رسومًا %{feePercentage} من الاستبدالات. هذا جزء من ما يمكننا من تقديم أفضل تجربة ممكنة لإيثيريوم لك."
+      },
+      "swap_routing": {
+        "text": "بشكل افتراضي، تختار Rainbow الطريق الأرخص ممكن لاستبدالك. إذا كنت تفضل استخدام 0x أو 1inch بشكل خاص، يمكنك القيام بذلك أيضًا.",
+        "title": "توجيه الاستبدال",
+        "still_curious": {
+          "fragment1": "لا تزال فضوليا؟ ",
+          "fragment2": "اقرأ المزيد",
+          "fragment3": " حول مقاربتنا لتوجيه الاستبدالات."
+        }
+      },
+      "slippage": {
+        "text": "تحدث الانزلاق عندما يتغير سعر السواب خلال الوقت بين تقديمك للمعاملة وتأكيدها. \n\nتعيين زيادة تحمل الانزلاق يزيد من احتمالية نجاح سوابك، ولكن قد ينتج عن ذلك الحصول على سعر أسوأ.",
+        "title": "الانزلاق",
+        "still_curious": {
+          "fragment1": "لا تزال فضوليا؟ ",
+          "fragment2": "اقرأ المزيد",
+          "fragment3": " حول الانزلاق وكيف يؤثر على السوابات."
+        }
+      },
+      "swap_refuel": {
+        "title": "لا %{networkName} %{gasToken} تم التحقق منه",
+        "text": "لن تتمكن من استخدام %{networkName} بدون %{networkName} %{gasToken}. يمكننا أن نجمعها بسلاسة مع هذا الجسر باستخدام حوالي 3 دولارات من ETH من محفظتك.",
+        "button": "أضف 3 دولارات من %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "لا %{networkName} %{gasToken} تم التحقق منه",
+        "text": "لن تتمكن من استخدام %{networkName} بدون %{networkName} %{gasToken}. يمكننا تجميعه بسلاسة مع هذا الجسر باستخدام حوالي 3 دولارات من ETH مخصومة من هذا السواب.",
+        "button": "تعديل وإضافة 3 دولارات من %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "لا %{networkName} %{gasToken} تم التحقق منه",
+        "text": "لن تتمكن من استخدام %{networkName} بدون %{networkName} %{gasToken}. إذا تابعت هذه العملية، لن تتمكن من السواب، الجسر أو نقل الرموز %{networkName} الخاصة بك بدون إضافة %{networkName} %{gasToken} إلى محفظتك.",
+        "button": "المتابعة على أي حال"
+      },
+      "ens_primary_name": {
+        "title": "ماذا يعني ضبط اسم الENS خاصتي؟",
+        "text": "سيتمكن الناس من كتابة اسم .eth الخاص بك في التطبيقات اللامركزية بدلاً من عنوان Ethereum الكامل عندما يريدون إرسال شيء لك، وستتمكن التطبيقات اللامركزية من استخدام اسم .eth والملف الشخصي الخاص بك لعرض المعلومات عنك. يُعرف هذا أيضًا بتعيين اسم ENS الخاص بك كـ\"أساسي\"."
+      },
+      "ens_on_chain_data_warning": {
+        "title": "انتبه!",
+        "text": "سيتم تخزين البيانات التي تقدمها هنا على بلوكتشين Ethereum – مما يعني أنه سيكون مرئيًا للجميع ويمكن الوصول إليه من قبل أي شخص. لا تشارك أية بيانات لست مرتاحًا لإعلانها."
+      },
+      "ens_manager": {
+        "title": "ما هو مدير .eth؟",
+        "text": "يستطيع مدير اسم .eth ضبط وتحديث سجلاته وإنشاء النطاقات الفرعية لهذا الاسم أو إدارة تكوينه. يتم تعيين المدير من قبل مالك اسم .eth ويُعرف أيضًا بمصطلح مشرف اسم ENS."
+      },
+      "ens_owner": {
+        "title": "من هو مالك اسم .eth؟",
+        "text": "مالك الاسم .eth لديه سيطرة كاملة ونهائية على ذلك الاسم. يمكنهم نقل ملكية الاسم والسماح لشخص آخر بإدارة الاسم بدلاً عنهم إذا اختاروا ذلك (ضبط السجلات وما إلى ذلك). يُعرف المالك أيضًا باسم مسجل اسم ENS."
+      },
+      "ens_resolver": {
+        "title": "ما هو محول .eth؟",
+        "text": "المحول هو عقد يرسم من الاسم إلى المورد (مثل عناوين العملات المشفرة، تجزئة المحتوى، وما إلى ذلك). يتم توجيه المحولات بواسطة حقل المحول في السجل."
+      },
+      "ens_configuration": {
+        "title": "ماذا تعني هذه الخيارات؟",
+        "text": "عند إرسال اسم ENS إلى شخص آخر وتعيينه كمالك اسم ENS الجديد، قد ترغب في تكوينه لهم مسبقًا وتجنيبهم معاملة في المستقبل. يتيح لك Rainbow مسح أي معلومات ملف تعريف محددة حاليًا للاسم، وتكوين اسم ENS للإشارة إلى عنوان المستلم وجعل عنوان المستلم هو مدير الاسم."
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "لا يمكن التحقق من الحزمة! قد يكون هذا احتيال. تم حظر التثبيت.",
+      "error": "خطأ",
+      "fedora": "فيدورا",
+      "this_will_override_bundle": "سوف يتجاوز هذا حزمتك. كن حذرا. هل أنت موظف في رينبو؟",
+      "wait": "انتظر"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "الاسم، ENS، أو العنوان",
+        "short_placeholder": "ENS أو العنوان"
+      }
+    },
+    "gas": {
+      "gas_settings": "إعدادات الغاز",
+      "card": {
+        "falling": "تناقص",
+        "rising": "صعود",
+        "stable": "ثابت",
+        "surging": "متصاعد"
+      },
+      "speeds": {
+        "slow": "بطيء",
+        "normal": "عادي",
+        "fast": "سريع",
+        "urgent": "عاجل",
+        "custom": "مخصص"
+      },
+      "unable_to_determine_selected_gas": "غير قادر على تحديد سعر الغاز المحدد",
+      "network_fee": "رسوم الشبكة المقدرة",
+      "current_base_fee": "الرسوم الأساسية الحالية",
+      "max_base_fee": "أقصى رسوم أساسية",
+      "miner_tip": "تلميح المعدن",
+      "gas_price": "سعر الغاز",
+      "max_transaction_fee": "الحد الأقصى لرسوم المعاملة",
+      "warning_separator": "·",
+      "lower_than_suggested": "منخفض · قد يتعثر",
+      "higher_than_suggested": "مرتفع · دفع زائد",
+      "likely_to_fail": "منخفض · من المحتمل أن يفشل",
+      "max_base_fee_too_low_error": "منخفض · من المحتمل أن يفشل",
+      "tip_too_low_error": "منخفض · من المحتمل أن يفشل",
+      "alert_message_higher_miner_tip_needed": "يُنصَح بتعيين بدل أعلى للمعدن لتجنب المشكلات.",
+      "alert_message_higher_max_base_fee_needed": "يوصى بتعيين رسوم أساسية قصوى أعلى لتجنب المشاكل.",
+      "alert_message_lower": "تأكد مرتين من أنك أدخلت المبلغ الصحيح - من المحتمل أنك تدفع أكثر مما تحتاج إليه!",
+      "alert_title_higher_max_base_fee_needed": "الرسوم الأساسية القصوى المنخفضة - قد تتعلق العملية!",
+      "alert_title_higher_miner_tip_needed": "التلميح المنخفض للمعدن - قد تتعلق العملية!",
+      "alert_title_lower_max_base_fee_needed": "الرسوم الأساسية القصوى مرتفعة!",
+      "alert_title_lower_miner_tip_needed": "التلميح المعدني مرتفع!",
+      "proceed_anyway": "المتابعة على أي حال",
+      "edit_max_bass_fee": "تعديل الرسوم الأساسية القصوى",
+      "edit_miner_tip": "تعديل تلميح المعدن"
+    },
+    "homepage": {
+      "back": "العودة إلى rainbow.me",
+      "coming_soon": "قريبا.",
+      "connect_ledger": {
+        "button": "الاتصال بـ Ledger",
+        "description": "الاتصال والتوقيع بواسطة ",
+        "link_text": "محفظة الأجهزة الصلبة Ledger",
+        "link_title": "اشتري محفظة Ledger الأجهزة"
+      },
+      "connect_metamask": {
+        "button": "الاتصال بـ MetaMask",
+        "description": "الاتصال بـ ",
+        "link_text": "محفظة متصفح MetaMask",
+        "link_title": "محفظة متصفح MetaMask"
+      },
+      "connect_trezor": {
+        "button": "اتصل بـ Trezor",
+        "description": "الاتصال والتوقيع بواسطة ",
+        "link_text": "محفظة الأجهزة Trezor",
+        "link_title": "اشتر محفظة الأجهزة Trezor"
+      },
+      "connect_trustwallet": {
+        "button": "الاتصال بـ Trust Wallet",
+        "description_part_one": "استخدم ",
+        "description_part_three": " التطبيق للاتصال",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "متصفح الـdapp",
+        "link_text_wallet": "محفظة الثقة",
+        "link_title_browser": "اكتشف متصفح DApp الخاص بـ Trust",
+        "link_title_wallet": "اكتشف محفظة Trust"
+      },
+      "connect_walletconnect": {
+        "button": "استخدام WalletConnect",
+        "button_mobile": "التواصل مع WalletConnect",
+        "description": "مسح رمز QR لربط محفظتك المحمولة ",
+        "description_mobile": "الاتصال بأي محفظة تدعم ",
+        "link_text": "باستخدام WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "استخدام WalletConnect",
+        "link_title_mobile": "التواصل مع WalletConnect"
+      },
+      "reassurance": {
+        "access_link": "لا إمكانية الوصول إلى أموالك",
+        "assessment": "نتائج تقييمنا للأمان",
+        "security": "نعمل بجد للتأكد من أن أموالك آمنة. هذه الأداة لا تلمس مفاتيحك الخاصة ، مما يقلل بشكل كبير من مجال الهجوم. إذا كنت ملما بالبرمجة ، يمكنك الاطلاع على الكود الخاص بنا على GitHub.",
+        "security_title": "مدى أمان Manager؟",
+        "source": "عرض الكود المصدري الخاص بنا",
+        "text_mobile": "أنت بحاجة لاستخدام محفظة Ethereum للوصول إلى Balance Manager لمشاهدة وإرسال وتبادل Ether الخاص بك والرموز المستندة إلى Ethereum.",
+        "tracking_link": "نحن لا نتتبعك",
+        "work": "هذه أداة مبنية على الويب لمساعدتك في إدارة الأموال في محفظتك. يتم ذلك عن طريق الاتصال بمحفظتك من خلال واجهة البرمجة التطبيقية (API). هنا بعض النقاط المهمة حول كيفية تصميمنا لمدير الرصيد:",
+        "work_title": "كيف يعمل الإدارة؟"
+      },
+      "discover_web3": "اكتشف الويب3"
+    },
+    "image_picker": {
+      "cancel": "إلغاء",
+      "confirm": "تمكين الوصول للمكتبة",
+      "message": "هذا يسمح لـ Rainbow باستخدام صورك من مكتبتك",
+      "title": "Rainbow تود الوصول إلى صورك"
+    },
+    "input": {
+      "asset_amount": "الكمية",
+      "donation_address": "عنوان مدير الرصيد",
+      "email": "البريد الإلكتروني",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "اكتب هنا",
+      "input_text": "الإدخال",
+      "password": "كلمة السر",
+      "password_placeholder": "••••••••••",
+      "private_key": "المفتاح الخاص",
+      "recipient_address": "عنوان المستلم"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "تحقق من قابليات الجمع لدي على 🌈 Rainbow في %{showcaseUrl}",
+        "check_out_this_wallet": "تحقق من قابليات الجمع في هذه المحفظة على 🌈 Rainbow في %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "جارٍ النسخ الاحتياطي...",
+      "creating_wallet": "إنشاء محفظة...",
+      "importing_wallet": "جارِ الاستيراد...",
+      "restoring": "استعادة..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "انقر للنسخ إلى الحافظة",
+      "coming_soon": "قريباً...",
+      "exchange_not_available": "لم نعد ندعم Shapeshift بسبب متطلبات التحقق من الهوية الجديدة. نحن نعمل على دعم مزودي الصرف المختلفين.",
+      "failed_ledger_connection": "فشل في الاتصال بـ Ledger ، الرجاء التحقق من جهازك",
+      "failed_request": "طلب فشل، رجاء اعادة التحميل",
+      "failed_trezor_connection": "فشل في الاتصال بتريزور، الرجاء التحقق من جهازك",
+      "failed_trezor_popup_blocked": "الرجاء السماح بالنوافذ المنبثقة على Balance لاستخدام تريزور الخاص بك",
+      "learn_more": "تعلم المزيد",
+      "no_interactions": "لم يتم العثور على تفاعلات لهذا الحساب",
+      "no_transactions": "لم يتم العثور على معاملات لهذا الحساب",
+      "no_unique_tokens": "لم يتم العثور على رموز فريدة لهذا الحساب",
+      "opensea_footer": " هو سوق للرموز الفريدة (أو 'غير القابلة للتبادل'). الناس يتداولون في السوق وهذا يمنحهم قيمة. يمكنك رهن رموزك للحصول على المال. كل هذا يعمل على الإيثريوم. ",
+      "opensea_header": "كيف يعمل هذا تحت الغطاء؟",
+      "page_not_found": "404 الصفحة غير موجودة",
+      "please_connect_ledger": "يرجى الاتصال وفتح Ledger ثم اختيار Ethereum",
+      "please_connect_trezor": "يرجى توصيل Trezor الخاص بك واتباع التعليمات",
+      "power_by": "مدعوم من",
+      "walletconnect_not_unlocked": "يرجى الاتصال باستخدام WalletConnect",
+      "web3_not_available": "يرجى تثبيت امتداد MetaMask Chrome",
+      "web3_not_unlocked": "يرجى فتح قفل محفظتك MetaMask",
+      "web3_unknown_network": "شبكة غير معروفة ، يرجى التبديل إلى أخرى"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "النعناع",
+        "no_data_found": "لم يتم العثور على بيانات.",
+        "card": {
+          "x_ago": "منذ %{timeElapsed}",
+          "one_mint_past_hour": "1 نعناع في الساعة الماضية",
+          "x_mints_past_hour": "%{numMints} نعناع في الساعة الماضية",
+          "x_mints": "%{numMints} نعناع",
+          "mint": "نعناع",
+          "free": "مجانا"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "عرض جميع الطبعات",
+        "mints": "النعناع",
+        "collection_cell": {
+          "free": "مجانا"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "الطبعة المميزة",
+        "one_mint": "1 نعناع",
+        "x_mints": "%{numMints} نعناع",
+        "x_past_hour": "%{numMints} في الساعة الماضية"
+      },
+      "filter": {
+        "all": "الكل",
+        "free": "مجانا",
+        "paid": "مدفوع"
+      }
+    },
+    "modal": {
+      "approve_tx": "الموافقة على الصفقة على %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "يبدو أن iCloud غير مفعل على جهازك.\n\n هل تريد أن ترى كيفية تمكينه؟",
+            "label": "iCloud غير مفعل",
+            "no_thanks": "لا شكرا",
+            "show_me": "نعم، أرني"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "احتفظ بنسخة احتياطية من محفظتك",
+            "cloud_platform": "النسخ الاحتياطي إلى %{cloudPlatformName}",
+            "manual": "النسخ الاحتياطي يدويا"
+          },
+          "description": "لا تفقد محفظتك! احفظ نسخة مشفرة في %{cloudPlatformName}",
+          "title": "كيف تود أن تقوم بعمل نسخة احتياطية لمحفظتك؟"
+        },
+        "existing": {
+          "button": {
+            "later": "ربما لاحقا",
+            "now": "احتياطي الآن"
+          },
+          "description": "لديك محافظ لم يتم نسخها احتياطيا بعد. احفظها في حالة فقدان هذا الجهاز.",
+          "title": "هل تود أن تقوم بعمل نسخة احتياطية؟"
+        },
+        "imported": {
+          "button": {
+            "back_up": "النسخ الاحتياطي إلى %{cloudPlatformName}",
+            "no_thanks": "لا شكرا"
+          },
+          "description": "لا تفقد محفظتك! احفظ نسخة مشفرة في %{cloudPlatformName}.",
+          "title": "هل تود أن تقوم بعمل نسخة احتياطية؟"
+        }
+      },
+      "confirm_tx": "تأكيد العملية من %{walletName}",
+      "default_wallet": " المحفظة",
+      "deposit_dropdown_label": "صرف الخاص بي",
+      "deposit_input_label": "دفع",
+      "donate_title": "إرسال من %{walletName} إلى مدير الرصيد",
+      "exchange_fee": "رسوم الصرف",
+      "exchange_max": "أقصى تبادل",
+      "exchange_title": "تبادل من %{walletName}",
+      "external_link_warning": {
+        "go_back": "العودة",
+        "visit_external_link": "زيارة الرابط الخارجي؟",
+        "you_are_attempting_to_visit": "أنت تحاول زيارة رابط غير مرتبط بـ Rainbow."
+      },
+      "gas_average": "متوسط",
+      "gas_fast": "سريع",
+      "gas_fee": "الرسوم",
+      "gas_slow": "بطيء",
+      "helper_max": "الحد الأقصى",
+      "helper_min": "أدنى",
+      "helper_price": "السعر",
+      "helper_rate": "معدل",
+      "helper_value": "القيمة",
+      "invalid_address": "عنوان غير صالح",
+      "new": "جديد",
+      "previous_short": "السابق.",
+      "receive_title": "تلقي إلى %{walletName}",
+      "send_max": "أقصى مبلغ للإرسال",
+      "send_title": "إرسال من %{walletName}",
+      "tx_confirm_amount": "الكمية",
+      "tx_confirm_fee": "رسوم المعاملة",
+      "tx_confirm_recipient": "المتلقي",
+      "tx_confirm_sender": "المرسل",
+      "tx_fee": "رسوم المعاملة",
+      "tx_hash": "تجزئة المعاملة",
+      "tx_verify": "تحقق من معاملتك هنا",
+      "withdrawal_dropdown_label": "لِ",
+      "withdrawal_input_label": "احصل"
+    },
+    "minting": {
+      "hold_to_mint": "احتجاز للصك",
+      "minting": "ضرب...",
+      "minted": "تم الإصدار",
+      "mint_unavailable": "عملة غير متاحة",
+      "mint_on_mintdotfun": "􀮶 صك في mint.fun",
+      "error_minting": "خطأ في الضرب",
+      "mint_price": "سعر الصك",
+      "free": "مجانا",
+      "by": "بواسطة",
+      "unknown": "غير معروف",
+      "max": "الحد الأقصى",
+      "nft_count": "%{number} NFTs",
+      "description": "الوصف",
+      "total_minted": "المجموع الصادر",
+      "first_event": "أول حدث",
+      "last_event": "آخر حدث",
+      "max_supply": "الحد الأقصى للتوريد",
+      "contract": "عقد",
+      "network": "الشبكة",
+      "could_not_find_collection": "لم يتم العثور على المجموعة",
+      "unable_to_find_check_again": "نحن غير قادرون على العثور على هذه المجموعة ، قم بالتحقق من العنوان والشبكة أو حاول مرة أخرى لاحقًا",
+      "mintdotfun_unsupported_network": "Mint.fun لا يدعم هذه الشبكة"
+    },
+    "nfts": {
+      "selling": "بيع",
+      "sort": {
+        "ABC": "أبج",
+        "abc": "أبج",
+        "MOST_RECENT": "الأخير",
+        "most_recent": "الأحدث",
+        "FLOOR_PRICE": "سعر الأرضية",
+        "floor_price": "سعر الأرضية",
+        "order": {
+          "asc": "ترتيب تصاعدي",
+          "desc": "ترتيب تنازلي"
+        }
+      },
+      "empty": "القطع التذكارية",
+      "collect_now": "اجمع الآن",
+      "will_appear_here": "سوف تظهر مقتنياتك هنا"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 عرض",
+          "plural": "%{numOffers} عروض"
+        },
+        "button": "عرض جميع العروض",
+        "expired": "منتهي"
+      },
+      "sheet": {
+        "title": "عروض",
+        "total": "المجموع",
+        "above_floor": "أعلى من الأرض",
+        "below_floor": "أقل من الأرض",
+        "no_offers_found": "لم يتم العثور على عروض"
+      },
+      "sort_menu": {
+        "highest": "الأعلى",
+        "from_floor": "من الأرض",
+        "recent": "الأخير"
+      },
+      "single_offer_sheet": {
+        "title": "عرض",
+        "expires_in": "تنتهي في %{timeLeft}",
+        "floor_price": "سعر الأرضية",
+        "marketplace": "السوق",
+        "marketplace_fees": "%{marketplace} الرسوم",
+        "creator_royalties": "الرويالتي للمُنشئ",
+        "receive": "استلم",
+        "proceeds": "الإيرادات",
+        "view_offer": "عرض العرض",
+        "offer_expired": "انتهت صلاحية العرض",
+        "expired": "منتهي",
+        "hold_to_sell": "احتفظ للبيع",
+        "selling": "بيع",
+        "error": {
+          "title": "خطأ في بيع NFT",
+          "message": "يرجى الاتصال بدعم Rainbow للحصول على المساعدة."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "فشل في الحصول على معاملات الحساب",
+        "failed_get_gas_prices": "فشل في الحصول على أسعار الغاز الإيثيريوم",
+        "failed_get_tx_fee": "فشل في تقدير رسوم المعاملة",
+        "failed_scanning_qr_code": "فشل في مسح الرمز الشريطي، الرجاء المحاولة مرة أخرى",
+        "generic_error": "حدث خطأ ما، الرجاء المحاولة مرة أخرى",
+        "insufficient_balance": "الرصيد غير كاف في هذا الحساب",
+        "insufficient_for_fees": "الرصيد غير كاف لتغطية رسوم المعاملة",
+        "invalid_address": "العنوان غير صالح، يرجى التحقق مرة أخرى",
+        "invalid_address_scanned": "العنوان الذي تم مسحه غير صالح، الرجاء المحاولة مرة أخرى",
+        "invalid_private_key_scanned": "المفتاح الخاص الذي تم مسحه غير صالح، الرجاء المحاولة مرة أخرى",
+        "no_accounts_found": "لم يتم العثور على حسابات الإيثيريوم"
+      },
+      "info": {
+        "address_copied_to_clipboard": "تم نسخ العنوان إلى الحافظة"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "النشاط",
+        "trades_count": "%{count} تداولات",
+        "no_previous_trades": "لا توجد تداولات سابقة"
+      },
+      "common": {
+        "not_available": "غير متاح",
+        "current_price": "السعر الحالي",
+        "title": "الرافعات المالية",
+        "error_submitting_order": "خطأ في إرسال الطلب",
+        "submitting": "جار الإرسال...",
+        "more": "أكثر",
+        "error": "خطأ",
+        "cancel": "إلغاء",
+        "close": "إغلاق",
+        "add": "أضف",
+        "liq_price": "سعر التصفية",
+        "liq": "تصفية"
+      },
+      "add_to_position": {
+        "title": "أضف إلى المركز",
+        "new_total": "المجموع الجديد"
+      },
+      "feature_card": {
+        "title": "الرافعات المالية",
+        "subtitle": "تداول عالي المخاطرة وعالي المكافأة"
+      },
+      "actions": {
+        "fund_wallet": "تمويل المحفظة",
+        "new_position": "موقع جديد",
+        "close_position": "إغلاق الموقع",
+        "open_position": "فتح موقع"
+      },
+      "account": {
+        "available_balance": "الرصيد المتاح"
+      },
+      "markets": {
+        "title": "الأسواق",
+        "view_all": "عرض الكل",
+        "up_to": "حتى",
+        "already_open": "مفتوح مسبقًا"
+      },
+      "deposit": {
+        "title": "إيداع",
+        "no_balance": "لا يوجد رصيد",
+        "receive": "استلم",
+        "slider_label": "إيداع",
+        "zero_amount_error": "أدخل كمية للإيداع",
+        "confirm_button_text": "اضغط للإيداع",
+        "confirm_button_loading_text": "إيداع...",
+        "confirm_button_zero_text": "أدخل كمية",
+        "confirm_button_over_balance_text": "أموال غير كافية",
+        "confirm_button_error_text": "خطأ في عرض السعر",
+        "quote_error": "􀇿 لا يوجد اقتباس متاح",
+        "insufficient_balance": "􀫲 أموال غير كافية",
+        "insufficient_gas": "غاز غير كافٍ",
+        "gas_sponsored": "مجانا",
+        "invalid_route_recipient_error": "مسار الجسر لا يستهدف حسابك. يُرجى إعادة المحاولة.",
+        "missing_recipient_error": "عنوان المستلم مفقود",
+        "no_wallet_connected": "لا توجد محفظة متصلة",
+        "unknown_execution_error": "حدث خطأ غير معروف أثناء معالجة الإيداع"
+      },
+      "withdraw": {
+        "title": "سحب",
+        "slider_label": "سحب",
+        "confirm_button_text": "اضغط مع الاستمرار للسحب",
+        "confirm_button_loading_text": "سحب...",
+        "available_balance_suffix": " متاح",
+        "confirm_button_zero_text": "أدخل كمية",
+        "confirm_button_over_balance_text": "أموال غير كافية",
+        "info_card_title_prefix": "سحب إلى ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "شبكات إضافية ستتوفر قريبًا. حاليًا تشمل السحوبات رسوم Hyperliquid بقيمة 1.00 دولار."
+      },
+      "position_side": {
+        "long": "طويلة",
+        "short": "قصيرة"
+      },
+      "positions": {
+        "entry": "دخول",
+        "mark_price": "سعر العلامة",
+        "mark_price_full": "سعر العلامة",
+        "open_positions": "المواقع المفتوحة",
+        "no_open_positions": "لا توجد مواقع مفتوحة",
+        "position_value": "قيمة الموقع",
+        "entry_price": "سعر الدخول",
+        "funding": "التمويل",
+        "liquidation_price": "سعر التصفية",
+        "total": "المجموع",
+        "learn_more_about_perps": "تعرف أكثر على بيربز",
+        "open": "افتح",
+        "close": "إغلاق"
+      },
+      "new_position": {
+        "hold_to_long": "استمر للطول",
+        "hold_to_short": "استمر للقصر",
+        "liquidated_at": "تم التصفية عند",
+        "from_current_price": "من السعر الحالي",
+        "details": "تفاصيل",
+        "funding_rate": "معدل التمويل",
+        "max_slippage": "الانزلاق الأقصى",
+        "no_liquidation_risk": "لا يوجد خطر تصفية",
+        "trading_without_leverage": "التداول بدون رافعة مالية"
+      },
+      "inputs": {
+        "amount": "الكمية",
+        "available": "متاح",
+        "max": "الحد الأقصى",
+        "maximum_amount_is": "الحد الأقصى هو",
+        "minimum": "الأقل",
+        "minimum_amount_is": "الحد الأدنى هو",
+        "no_balance": "لا يوجد رصيد"
+      },
+      "about": {
+        "title": "حول",
+        "read_more": "اقرأ المزيد",
+        "volume_24h": "الحجم في 24 ساعة",
+        "open_interest": "الفائدة المفتوحة",
+        "funding": "التمويل"
+      },
+      "history": {
+        "title": "التاريخ",
+        "no_trades": "لا توجد تداولات",
+        "trade_execution": {
+          "take_profit_executed": "تنفيذ جني الأرباح",
+          "stop_loss_executed": "تنفيذ وقف الخسارة",
+          "long_opened": "فتح طويل",
+          "short_opened": "فتح قصير",
+          "long_closed": "إغلاق طويل",
+          "short_closed": "إغلاق قصير",
+          "long_liquidated": "تصفية طويلة",
+          "short_liquidated": "تصفية قصيرة"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "السوق",
+        "entry_price": "سعر الدخول",
+        "close_price": "سعر الإغلاق",
+        "date": "التاريخ",
+        "profit": "الربح",
+        "loss": "الخسارة",
+        "outcome": {
+          "liquidated": "تم التصفية",
+          "opened": "تم الفتح",
+          "lost": "خسر",
+          "earned": "كسب"
+        }
+      },
+      "trigger_orders": {
+        "title": "أوامر الزناد",
+        "take_profit": "جني الأرباح",
+        "stop_loss": "وقف الخسارة",
+        "sell": "بيع",
+        "cancel_failed": "فشل في إلغاء الطلب",
+        "add_stop_loss": "إضافة وقف الخسارة",
+        "add_take_profit": "إضافة جني الأرباح",
+        "price": "السعر",
+        "projected_profit": "الربح المتوقع",
+        "projected_loss": "الخسارة المتوقعة",
+        "add": "أضف",
+        "adding": "جاري الإضافة...",
+        "above": "أعلى",
+        "below": "أدناه",
+        "must_be": "يجب أن تكون",
+        "failed_to_create": "فشل في إنشاء أمر الزناد",
+        "gain": "ربح",
+        "loss": "الخسارة"
+      },
+      "search": {
+        "search_markets": "البحث في الأسواق",
+        "markets_count": "٪{count} أسواق ",
+        "choose_a_market": "اختيار سوق",
+        "no_markets_found": "لم يتم العثور على أسواق"
+      },
+      "close_position": {
+        "estimated_loss": "الخسارة المقدرة",
+        "estimated_profit": "الربح المقدر",
+        "minimum_amount_is": "الحد الأدنى هو",
+        "closing": "جاري الإغلاق...",
+        "hold_to_close": "استمر للإغلاق"
+      },
+      "explain_sheet": {
+        "next": "التالي",
+        "got_it": "فهمت",
+        "title": "الرافعات المالية",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "العقود الآجلة الدائمة"
+            ],
+            "subtitle_parts": [
+              "راهن على تحركات الأسعار. افتح وأغلق المواقع حينما تشاء، دون انتهاء صلاحيتها. مدعوم من Hyperliquid."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "اذهب",
+              "طويلة",
+              "أو",
+              "قصيرة"
+            ],
+            "subtitle_parts": [
+              "طويلًا عندما تعتقد أن السعر سيرتفع. قصيرًا عندما تعتقد أنه سينخفض. اربح عندما تتوقع الاتجاه بشكل صحيح."
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "التداول بالرافعة المالية"
+            ],
+            "subtitle_parts": [
+              "تضخم الرافعة المالية من مخاطرك. مكاسب أكبر عندما تكون على حق. خسائر أسرع، وتصفية، عندما تكون مخطئًا."
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "بحسب الحجم",
+        "by_change": "بحسب التغير",
+        "by_price": "بحسب السعر"
+      },
+      "leverage": "الرافعة المالية",
+      "up_to": "حتى"
+    },
+    "points": {
+      "points": {
+        "try_again": "حاول مرة أخرى"
+      }
+    },
+    "pools": {
+      "deposit": "إيداع",
+      "pools_title": "المجمعات",
+      "withdraw": "سحب"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "تعديل الملف الشخصي",
+        "unwatch_ens": "توقف عن المتابعة %{ensName}",
+        "unwatch_ens_title": "هل أنت متأكد أنك تريد التوقف عن متابعة %{ensName}?",
+        "watch": "مشاهدة",
+        "watching": "مشاهدة"
+      },
+      "banner": {
+        "register_name": "أنشئ ملفك الشخصي ENS",
+        "and_create_ens_profile": "ابحث عن الأسماء المتاحة .eth"
+      },
+      "select_ens_name": "أسماء ENS الخاصة بي",
+      "confirm": {
+        "confirm_registration": "تأكيد التسجيل",
+        "confirm_updates": "تأكيد التحديثات",
+        "duration_plural": "%{content} سنوات",
+        "duration_singular": "1 سنة",
+        "estimated_fees": "الرسوم الشبكية المقدرة",
+        "estimated_total": "المجموع المقدر",
+        "estimated_total_eth": "المجموع المقدر بـ ETH",
+        "extend_by": "امتد بواسطة",
+        "extend_registration": "تمديد التسجيل",
+        "hold_to_begin": "اضغط للبدء",
+        "hold_to_confirm": "اضغط للتأكيد",
+        "hold_to_extend": "اضغط للتمديد",
+        "hold_to_register": "اضغط للتسجيل",
+        "insufficient_bnb": "BNB غير كافي",
+        "insufficient_eth": "ETH غير كافي",
+        "last_step": "الخطوة الأخيرة",
+        "last_step_description": "أكد أدناه لتسجيل اسمك وتكوين ملف التعريف الخاص بك",
+        "new_expiration_date": "تاريخ الانتهاء الجديد",
+        "registration_cost": "تكلفة التسجيل",
+        "registration_details": "تفاصيل التسجيل",
+        "registration_duration": "تسجيل الاسم لـ",
+        "requesting_register": "طلب التسجيل",
+        "reserving_name": "حجز اسمك",
+        "set_ens_name": "اضبطه كاسم ENS الأساسي الخاص بي",
+        "set_name_registration": "اضبطه كالاسم الأساسي",
+        "speed_up": "تسريع",
+        "suggestion": "قم بشراء المزيد من السنوات الآن لتوفير الرسوم",
+        "transaction_pending": "المعاملة قيد الانتظار",
+        "transaction_pending_description": "سوف يتم نقلك تلقائياً إلى الخطوة التالية عندما يتم تأكيد هذه المعاملة على البلوكشين",
+        "wait_one_minute": "انتظر لمدة دقيقة واحدة",
+        "wait_one_minute_description": "تضمن فترة الانتظار هذه أن شخصًا آخر لا يمكنه تسجيل هذا الاسم قبل أن تفعل"
+      },
+      "create": {
+        "add_cover": "إضافة غطاء",
+        "back": "􀆉 العودة",
+        "bio": "السيرة الذاتية",
+        "bio_placeholder": "أضف سيرة ذاتية إلى ملفك الشخصي",
+        "btc": "بيتكوين",
+        "cancel": "إلغاء",
+        "choose_nft": "اختر NFT",
+        "content": "المحتوى",
+        "content_placeholder": "أضف تجزئة المحتوى",
+        "discord": "ديسكورد",
+        "doge": "دوجكوين",
+        "email": "البريد الإلكتروني",
+        "invalid_email": "البريد الإلكتروني غير صالح",
+        "email_placeholder": "أضف بريدك الإلكتروني",
+        "invalid_username": "اسم المستخدم %{app} غير صالح",
+        "eth": "إيثيريوم",
+        "github": "جيتهب",
+        "instagram": "إنستغرام",
+        "invalid_asset": "عنوان %{coin} غير صالح",
+        "invalid_content_hash": "تجزئة المحتوى غير صالحة",
+        "keywords": "الكلمات الرئيسية",
+        "keywords_placeholder": "أضف الكلمات الرئيسية",
+        "label": "أنشئ ملفك الشخصي",
+        "ltc": "ليتكوين",
+        "name": "الاسم",
+        "name_placeholder": "أضف اسمًا للعرض",
+        "notice": "تنويه",
+        "notice_placeholder": "أضف تنويه",
+        "pronouns": "الضمائر",
+        "pronouns_placeholder": "أضف الضمائر",
+        "reddit": "رديت",
+        "remove": "إزالة",
+        "review": "مراجعة",
+        "skip": "تخطي",
+        "snapchat": "سناب شات",
+        "telegram": "تيليجرام",
+        "twitter": "X/تويتر)",
+        "upload_photo": "تحميل صورة",
+        "uploading": "جارٍ الرفع",
+        "username_placeholder": "اسم المستخدم",
+        "wallet_placeholder": "أضف عنوان %{coin}",
+        "website": "الموقع الإلكتروني",
+        "invalid_website": "عنوان URL غير صالح",
+        "website_placeholder": "أضف موقعك الإلكتروني"
+      },
+      "details": {
+        "add_to_contacts": "أضف إلى الجهات",
+        "copy_address": "نسخ العنوان",
+        "open_wallet": "افتح المحفظة",
+        "remove_from_contacts": "إزالة من الجهات",
+        "share": "شارك",
+        "view_on_etherscan": "عرض على Etherscan"
+      },
+      "edit": {
+        "label": "تحرير ملفك الشخصي"
+      },
+      "intro": {
+        "choose_another_name": "اختر اسم ENS آخر",
+        "create_your": "أنشئ الخاص",
+        "ens_profile": "ملف تعريف ENS",
+        "find_your_name": "اعثر على اسمك",
+        "my_ens_names": "أسماء ENS الخاصة بي",
+        "portable_identity_info": {
+          "description": "حمل اسم ENS والملف الشخصي الخاص بك بين المواقع. لا مزيد من التسجيلات.",
+          "title": "هوية رقمية محمولة"
+        },
+        "search_new_ens": "ابحث عن اسم جديد",
+        "search_new_name": "البحث عن اسم ENS جديد",
+        "stored_on_blockchain_info": {
+          "description": "يتم تخزين ملفك الشخصي مباشرة على Ethereum وملك لك.",
+          "title": "مخزن على Ethereum"
+        },
+        "edit_name": "تحرير %{name}",
+        "use_existing_name": "استخدم اسم ENS موجود",
+        "use_name": "استخدم %{name}",
+        "wallet_address_info": {
+          "description": "أرسل إلى أسماء ENS بدلاً مِن عناوين المحافظ الصعب تذكرها.",
+          "title": "عنوان محفظة أفضل"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "إلغاء",
+        "alert_confirm": "المتابعة على أي حال",
+        "alert_message": "`أنت على وشك إيقاف عملية التسجيل.\n  ستحتاج إلى بدء العملية مرة أخرى وهذا يعني أنك ستحتاج إلى إرسال معاملة إضافية.`",
+        "alert_title": "هل أنت متأكد؟",
+        "finish": "إنهاء",
+        "in_progress": "قيد التنفيذ"
+      },
+      "profile_avatar": {
+        "choose_from_library": "اختر من المكتبة",
+        "create_profile": "إنشاء الملف الشخصي",
+        "edit_profile": "تعديل الملف الشخصي",
+        "pick_emoji": "اختيار ايموجي",
+        "shuffle_emoji": "تبديل الإيموجي",
+        "remove_photo": "إزالة الصورة",
+        "view_profile": "مشاهدة الملف الشخصي"
+      },
+      "search": {
+        "header": "اعثر على اسمك",
+        "description": "بحث عن أسماء ENS المتاحة",
+        "available": "🥳 متاح",
+        "taken": "😭 مأخوذ",
+        "registered_on": "تم تسجيل هذا الاسم لآخر مرة على %{content}",
+        "price": "%{content} / السنة",
+        "expiration": "حتى %{content}",
+        "3_char_min": "الحد الأدنى 3 أحرف",
+        "already_registering_name": "أنت بالفعل تقوم بتسجيل هذا الاسم",
+        "estimated_total_cost_1": "التكلفة الإجمالية المتوقعة لـ",
+        "estimated_total_cost_2": "مع رسوم الشبكة الحالية",
+        "loading_fees": "جارٍ تحميل رسوم الشبكة…",
+        "clear": "􀅉 مسح",
+        "continue": "استمر 􀆊",
+        "finish": "إنهاء 􀆊",
+        "and_create_ens_profile": "ابحث عن الأسماء المتاحة .eth",
+        "register_name": "أنشئ ملفك الشخصي ENS"
+      },
+      "search_validation": {
+        "invalid_domain": "هذا نطاق غير صالح",
+        "tld_not_supported": "هذا النطاق الأعلى TLD غير مدعوم",
+        "subdomains_not_supported": "النطاقات الفرعية غير مدعومة",
+        "invalid_length": "يجب أن يكون اسمك مكونًا من 3 أحرف على الأقل",
+        "invalid_special_characters": "لا يمكن أن يتضمن اسمك أحرفًا خاصة"
+      },
+      "records": {
+        "since": "منذ"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "تهيئة",
+          "permissions_not_enabled": "تمكين"
+        },
+        "secondary_button": "ليس الآن",
+        "info_row_1": {
+          "title": "لكل نشاطات محفظتك",
+          "description": "تلقى إشعارات حول النشاط في محافظك أو المحافظ التي تتابعها."
+        },
+        "info_row_2": {
+          "title": "سرعة البرق",
+          "description": "اعرف اللحظة التي يتم فيها تأكيد المعاملة على البلوك تشين."
+        },
+        "info_row_3": {
+          "title": "قابل للتخصيص",
+          "description": "الإرسال، الاستقبال، المبيعات، الطبع، التبديل، وأكثر. اختر ما تريد."
+        },
+        "header": "الإشعارات",
+        "subheader": "مقدمة"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "هل تستمتع بـ Rainbow? 🥰",
+        "leave_a_review": "اترك مراجعة في متجر التطبيقات!",
+        "no": "لا",
+        "yes": "نعم"
+      }
+    },
+    "poaps": {
+      "title": "لقد وجدت POAP!",
+      "view_on_poap": "عرض على POAP 􀮶",
+      "mint_poap": "􀑒 ضرب POAP",
+      "minting": "ضرب...",
+      "minted": "تم ضرب POAP!",
+      "error": "خطأ في الضرب",
+      "error_messages": {
+        "limit_exceeded": "هذا POAP قد تم ضربه بالكامل!",
+        "event_expired": "لقد انتهت صلاحية ضرب هذا الPOAP!",
+        "unknown": "خطأ غير معروف"
+      }
+    },
+    "rewards": {
+      "total_earnings": "الأرباح الكلية",
+      "you_earned": "لقد ربحت ",
+      "pending_earnings": "الأرباح المعلقة",
+      "next_airdrop": "الإسقاط الجوي القادم",
+      "last_airdrop": "الإسقاط الجوي الأخير",
+      "my_stats": "إحصائياتي",
+      "swapped": "تم التبديل",
+      "bridged": "تم الربط",
+      "position": "الموقع",
+      "leaderboard": "لوحة القيادة",
+      "leaderboard_data_refresh_notice": "يتم التحديث بشكل دوري طوال اليوم. تحقق مرة أخرى قريبًا إذا لم يتم ت反عكس نشاطك الأخير.",
+      "program_paused": "􀊗 متوقف مؤقتا",
+      "program_paused_description": "المسابقة متوقفة حاليًا وستستأنف قريبًا. تحقق لاحقًا للحصول على التحديثات.",
+      "program_finished": "􀜪 انتهى",
+      "program_finished_description": "لقد انتهت المسابقة الأولى. يتم عرض لوحة القيادة النهائية والمكافآت الإضافية أدناه.",
+      "days_left": "%{days} أيام متبقية",
+      "data_powered_by": "البيانات مدعومة من",
+      "current_value": "القيمة الحالية",
+      "rewards_claimed": "تم الاستلام المكافآت الأسبوعية",
+      "refreshes_next_week": "يتم التحديث الأسبوع القادم",
+      "all_rewards_claimed": "تم الاستيلاء على جميع المكافآت هذا الأسبوع",
+      "rainbow_users_claimed": "استلم المستخدمون المطر الملون %{amount}",
+      "refreshes_in_with_days": "يتجدد في %{days} أيام %{hours} ساعات",
+      "refreshes_in_without_days": "يتجدد في %{hours} ساعات",
+      "percent": "%{percent}% مكافأة",
+      "error_title": "حدث خطأ ما",
+      "error_text": "يرجى التحقق من اتصالك بالإنترنت والعودة لاحقًا.",
+      "ended_title": "انتهى البرنامج",
+      "ended_text": "ابق على اطلاع على ما لدينا في المستقبل!",
+      "info": {
+        "title": "اكسب OP عند التبديل والتوصيل",
+        "description": "احصل على نقود معاودة عن طريق التبديل إلى الأمل أو الربط به. يتم توزيع المكافآت شهريًا."
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "الإسقاطات الجوية كل أسبوع",
+          "text": "اتخذ خطة على الأمل أو انتقل إلى الأمل لكسب مكافآت OP. في نهاية الأسبوع ، سيتم إسقاط الجوي للمكافآت التي كسبتها في محفظتك."
+        },
+        "amount_distributed": {
+          "title": "67,850 OP كل أسبوع",
+          "text": "سيتم توزيع مكافآت تصل إلى 67,850 OP كل أسبوع. إذا نفدت المكافآت الأسبوعية، ستتوقف المكافآت مؤقتا وتستأنف في الأسبوع التالي."
+        },
+        "bridge": {
+          "title": "اكسب 0.125٪ عند الجسر",
+          "text": "بينما الجوائز نشطة ، ستكسب جسر الرموز المحققة إلى Optimism تقريبًا 0.125٪ مرتجعًا في OP.\n\nتتحدث الإحصائيات بشكل دوري طوال اليوم. تحقق مرة أخرى قريبًا إذا لم تر زيادة الجسر الأخيرة هنا."
+        },
+        "swap": {
+          "title": "اكسب 0.425٪ على الصرف",
+          "text": "بينما الجوائز نشطة، ستكسب تبديل الرموز المحققة على Optimism تقريبًا 0.425٪ مرتجعًا في OP.\n\nتتحدث الإحصائيات بشكل دوري طوال اليوم. عاود الفحص قريبًا إذا لم تر صفقات الصرف الأخيرة المعروضة هنا."
+        },
+        "position": {
+          "title": "موقع الصدارة",
+          "text": "كلما كسبت OP أكثر بواسطة الصرف والجسر، كلما تصعد أعلى في لوحة الصدارة. إذا كنت في أعلى 100 في نهاية المسابقة، فستحصل على مكافآت إضافية تصل إلى 8,000 OP."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "النطاق الكامل",
+        "out_of_range": "خارج النطاق",
+        "in_range": "ضمن النطاق"
+      },
+      "lp_allocation": {
+        "other": "آخر"
+      },
+      "open_dapp": "فتح 􀮶",
+      "deposits": "الإيداعات",
+      "borrows": "القروض",
+      "stakes": "تم الرهن",
+      "rewards": "المكافآت",
+      "pools": "المجمعات"
+    },
+    "profile": {
+      "title": "النشاط"
+    },
+    "savings": {
+      "deposit": "إيداع",
+      "deposit_from_wallet": "الإيداع من المحفظة",
+      "earned_lifetime_interest": "حصلت على %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100-سنة",
+        "10_year": "10-سنة",
+        "20_year": "20-سنة",
+        "50_year": "50-سنة",
+        "5_year": "5-سنة",
+        "est": "تقدير.",
+        "label": "الأرباح",
+        "monthly": "شهري",
+        "yearly": "سنوي"
+      },
+      "get_prefix": "احصل",
+      "label": "التوفير",
+      "on_your_dollars_suffix": "على دولاراتك",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "مع الدولارات الرقمية مثل داي، التوفير",
+      "with_digital_dollars_line_2": "يجني لك أكثر من أي وقت مضى",
+      "withdraw": "سحب",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "نسخ عنوان البريد الإلكتروني",
+      "email_error": {
+        "description": "هل ترغب في نسخ عنوان بريدنا الإلكتروني يدويًا إلى الحافظة الخاصة بك؟",
+        "title": "خطأ في تشغيل عميل البريد الإلكتروني"
+      },
+      "no_thanks": "لا شكرا"
+    },
+    "settings": {
+      "backup": "المحافظ والنسخ الاحتياطي",
+      "delete_backups": "حذف جميع نسخ %{cloudPlatform} الاحتياطية",
+      "confirm_delete_backups": "تأكيد وحذف النسخ الاحتياطية",
+      "manage_backups": "إدارة نسخ %{cloudPlatformOrEmail} الاحتياطية ",
+      "confirm_delete_backups_description": "هل أنت متأكد أنك تريد حذف نسخ محفظة %{cloudPlatform} الاحتياطية؟",
+      "google_account_used": "الحساب الجوجل المستخدم للنسخ الاحتياطي",
+      "backup_switch_google_account": "تغيير حساب جوجل",
+      "backup_sign_out": "تسجيل الخروج",
+      "backup_sign_in": "تسجيل الدخول",
+      "backup_loading": "جار التحميل...",
+      "backup_google_account": "حساب جوجل",
+      "currency": {
+        "title": "العملة",
+        "ETH": {
+          "label": "إيثيريوم",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "دولار الولايات المتحدة",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "اليورو",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "الجنيه البريطاني",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "الدولار الأسترالي",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "اليوان الصيني",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "الوون الكوري الجنوبي",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "الين الياباني",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "الروبل الروسي",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "الروبية الهندية",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "الليرة التركية",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "الدولار الكندي",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "الدولار النيوزيلندي",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "الراند الجنوب أفريقي",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "أيقونة التطبيق",
+      "developer": "إعدادات المطور",
+      "done": "تم",
+      "feedback_and_reports": "الملاحظات وتقارير الأخطاء",
+      "follow_us_on_twitter": "تابعنا على X",
+      "hey_friend_message": "👋️ مرحبا صديقي! يجب أن تقوم بتنزيل Rainbow، فهو المحفظة المفضلة لدي في Ethereum 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "الإعدادات",
+      "language": "اللغة",
+      "learn": "تعلم عن Ethereum",
+      "network": "الشبكة",
+      "notifications": "الإشعارات",
+      "notifications_section": {
+        "my_wallets": "محافظي",
+        "points": "النقاط",
+        "watched_wallets": "المحافظ المراقبة",
+        "allow_notifications": "السماح بالتنبيهات",
+        "sent": "تم الإرسال",
+        "received": "تم الاستلام",
+        "purchased": "تم الشراء",
+        "sold": "تم البيع",
+        "minted": "تم الإصدار",
+        "swapped": "تم التبديل",
+        "approvals": "تم الموافقة",
+        "other": "العقود والمزيد",
+        "all": "الكل",
+        "off": "إيقاف",
+        "plus_n_more": "+ %{n} إضافي",
+        "no_permissions": "يبدو أن أذونات الإعلامات الخاصة بك معطلة. يرجى تمكينها في الإعدادات لتلقي الإشعارات من Rainbow.",
+        "no_watched_wallets": "أنت لا تتابع أي محافظ.",
+        "no_owned_wallets": "ليس لديك أي محافظ في Rainbow. أنشئ محفظة أو قم باستيراد واحدة بواسطة عبارتك السرية.",
+        "open_system_settings": "افتح الإعدادات",
+        "unsupported_network": "الإشعارات متاحة فقط لمعاملات Ethereum Mainnet في الوقت الحالي.",
+        "change_network": "غير شبكتك",
+        "no_first_time_permissions": "الرجاء السماح لـ Rainbow بإرسال إشعارات لك.",
+        "first_time_allow_notifications": "السماح بالتنبيهات",
+        "error_alert_title": "فشل الاشتراك",
+        "error_alert_content": "حاول مرة أخرى في وقت لاحق.",
+        "offline_alert_content": "يبدو أن ليس لديك اتصال بالإنترنت.\n\nحاول مرة أخرى في وقت لاحق.",
+        "no_settings_for_address_title": "لا توجد إعدادات لهذه المحفظة",
+        "no_settings_for_address_content": "لا توجد إعدادات لهذه المحفظة.\nالرجاء محاولة إعادة تشغيل التطبيق أو المحاولة مرة أخرى في وقت لاحق."
+      },
+      "privacy": "الخصوصية",
+      "privacy_section": {
+        "public_showcase": "عرض عام",
+        "when_public": "عندما يكون عامًا، سيكون عرض NFT الخاص بك مرئيًا على ملفك الشخصي Rainbow!",
+        "when_public_prefix": "عندما يكون عامًا، سيكون عرض NFT الخاص بك مرئيًا على ملفك الشخصي ثلجة على الويب! يمكنك عرض ملفك الشخصي على",
+        "view_profile": "عرض ملفك الشخصي",
+        "analytics_toggle": "التحليلات",
+        "analytics_toggle_description": "ساعد Rainbow في تحسين منتجاتها وخدماتها من خلال السماح بتحليلات بيانات الاستخدام. البيانات التي تم جمعها ليست مرتبطة بك أو بحسابك."
+      },
+      "restore": "الاستعادة إلى التوزيع الأصلي",
+      "review": "راجع Rainbow",
+      "share_rainbow": "شارك Rainbow",
+      "theme": "الموضوع",
+      "theme_section": {
+        "system": "النظام",
+        "dark": "داكن",
+        "light": "فاتح"
+      },
+      "icon_change": {
+        "title": "تأكيد تغيير الرمز",
+        "warning": "قد يتسبب تغيير الأيقونة في إعادة تشغيل Rainbow.",
+        "confirm": "تأكيد",
+        "cancel": "إلغاء"
+      },
+      "support": {
+        "title": "الدعم والملاحظات",
+        "entry": {
+          "contact_support": "اتصل بالدعم",
+          "contact_support_description": "دعم عبر البريد الإلكتروني مُخصّص للمشكلات أو الأسئلة أو الحالات العاجلة",
+          "get_started": "ابدأ الآن",
+          "category_picker_description": "بماذا تحتاج المساعدة؟",
+          "share_feedback": "شارك الرأي",
+          "share_feedback_description": "أرسل لنا أفكارك عبر البريد الإلكتروني أو فقط قل مرحبًا",
+          "faqs_and_guides": "الأسئلة الشائعة والأدلة"
+        },
+        "category": {
+          "getting_started": {
+            "name": "بدء الاستخدام",
+            "description": "الإعداد، الأساسيات، الشبكات"
+          },
+          "backup_recovery": {
+            "name": "النسخ الاحتياطي والاستعادة",
+            "description": "الاستعادة، إنشاء نسخ احتياطية"
+          },
+          "tokens_transactions": {
+            "name": "العملات والمعاملات",
+            "description": "عملات مفقودة، أرصدة"
+          },
+          "bridge_swap": {
+            "name": "الجسر والمبادلة",
+            "description": "عبر السلاسل، مشكلات المبادلة"
+          },
+          "rewards": {
+            "name": "المكافآت",
+            "description": "المكافآت، الإسقاطات الجوية، الإطلاقات"
+          },
+          "security": {
+            "name": "مخاوف أمنية",
+            "description": "محفظة مخترقة، عبارة مفقودة"
+          },
+          "partnership": {
+            "name": "استفسار شراكة",
+            "description": "الأعمال، عمليات التكامل"
+          },
+          "other": {
+            "name": "شيء آخر",
+            "description": "أسئلة أخرى"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "عذراً، لقد قمت بالتسجيل بالفعل بهذا البريد الإلكتروني",
+      "generic_error": "عفواً، حدث خطأ ما",
+      "sending": "الإرسال...",
+      "successful": "تحقق من بريدك الإلكتروني",
+      "too_many_signup_request": "طلبات التسجيل كثيرة جدا، يرجى المحاولة مرة أخرى لاحقا"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "اضغط مع الاستمرار للتبديل",
+        "hold_to_bridge": "اضغط مع الاستمرار للربط",
+        "earning_rewards": "كسب المكافآت",
+        "save": "حفظ",
+        "enter_amount": "أدخل كمية",
+        "review": "مراجعة",
+        "fetching_prices": "جلب البيانات",
+        "swapping": "تبديل",
+        "select_token": "اختر رمزًا",
+        "insufficient_funds": "أموال غير كافية",
+        "insufficient": "غير كافٍ",
+        "quote_error": "خطأ في عرض السعر"
+      },
+      "aggregators": {
+        "rainbow": "رينبو"
+      },
+      "bridging": "جسر",
+      "swapping": "تبديل",
+      "max": "الحد الأقصى",
+      "select": "اختر",
+      "token_to_get": "رمز للحصول عليه",
+      "token_to_swap": "رمز للتبديل",
+      "no_balance": "لا يوجد رصيد",
+      "find_a_token_to_buy": "البحث عن رمز للشراء",
+      "search_your_tokens": "ابحث عن رموزك",
+      "error_executing_swap": "خطأ في تنفيذ التبديل",
+      "sponsorship_unavailable": "عمليات المبادلة المجانية غير متاحة مؤقتًا على هذه الشبكة. يُرجى المحاولة مرة أخرى مع رسوم الشبكة.",
+      "tokens_input": {
+        "tokens": "رموز",
+        "sort": "الترتيب",
+        "available": "متاح",
+        "token_balance": "رصيد الرمز",
+        "networks": "الشبكات",
+        "filter_by_network": "الفلترة حسب الشبكة",
+        "switch_networks": "تبديل الشبكات",
+        "nothing_found_description": "بعض الرموز لا تمتلك سيولة كافية لإجراء %{action}ناجح.",
+        "nothing_found_description_l2": "بعض الرموز لا تمتلك سيولة للطبقة 2 كافية لإجراء %{action}ناجح.",
+        "output_quotes_disabled": "تعطيل اقتباسات الإخراج"
+      },
+      "choose_token": "اختر الرمز",
+      "gas": {
+        "custom": "مخصص",
+        "edit_price": "تعديل سعر الغاز",
+        "enter_price": "أدخل سعر الغاز",
+        "estimated_fee": "الرسوم المقدرة",
+        "fast": "سريع",
+        "network_fee": "رسوم الشبكة",
+        "normal": "عادي",
+        "slow": "بطيء",
+        "gas_sponsored": "مجانا"
+      },
+      "loading": "جار التحميل...",
+      "modal_types": {
+        "bridge": "جسر",
+        "confirm": "تأكيد",
+        "deposit": "إيداع",
+        "receive": "استلم",
+        "swap": "تبديل",
+        "get_symbol_with": "احصل على %{symbol} مع",
+        "withdraw": "سحب",
+        "withdraw_symbol": "سحب %{symbol}"
+      },
+      "unknown": "غير معروف",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "هل أنت متأكد؟",
+          "this_transaction_will_cost_you_more": "هذه المعاملة ستكلفك أكثر من القيمة التي تقوم بتبديلها، هل أنت متأكد أنك تريد المتابعة؟"
+        },
+        "edit_price": "تعديل سعر الغاز",
+        "invalid_price": {
+          "message": "تحتاج إلى إدخال مبلغ صالح",
+          "title": "سعر غاز غير صالح"
+        },
+        "too_high": {
+          "message": "تأكد مرتين من أنك أدخلت المبلغ الصحيح - من المحتمل أنك تدفع أكثر مما تحتاج إليه!",
+          "title": "سعر الغاز عالٍ!"
+        },
+        "too_low": {
+          "message": "يُوصى بتعيين سعر غاز أعلى لتجنب المشكلات.",
+          "title": "سعر الغاز منخفض - قد يتعطل الحوالة!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "لم يتم العثور على شيء",
+      "section_header": {
+        "recent": "الأخير",
+        "popular": "شائع في Rainbow",
+        "favorites": "المفضلة",
+        "bridge": "جسر",
+        "verified": "تم التحقق منه",
+        "unverified": "غير متحقق منه",
+        "on_other_networks": "على شبكات أخرى"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "أضف إلى الجهات",
+        "cancel": "☠️ إلغاء",
+        "close": "إغلاق",
+        "speedUp": "🚀 تسريع",
+        "trySwapAgain": "جرب التبديل مرة أخرى",
+        "viewContact": "عرض الاتصال"
+      },
+      "pending_title": "معلق",
+      "dropped_title": "تم الإسقاط",
+      "type": {
+        "savings": "التوفير",
+        "cancelled": "تم إلغاء المعاملة",
+        "burn": {
+          "pending": "حرق",
+          "confirmed": "أحرق",
+          "failed": "فشل الحرق"
+        },
+        "cancel": {
+          "pending": "إلغاء",
+          "confirmed": "تم الإلغاء",
+          "failed": "فشل الإلغاء"
+        },
+        "speed_up": {
+          "pending": "تسريع العملية",
+          "confirmed": "تم تسريع العملية",
+          "failed": "فشل تسريع العملية"
+        },
+        "send": {
+          "pending": "إرسال",
+          "confirmed": "تم الإرسال",
+          "failed": "فشل الإرسال"
+        },
+        "receive": {
+          "pending": "استلام",
+          "confirmed": "تم الاستلام",
+          "failed": "فشل الاستلام"
+        },
+        "withdraw": {
+          "pending": "سحب",
+          "confirmed": "تم السحب",
+          "failed": "فشل السحب"
+        },
+        "deposit": {
+          "pending": "إيداع",
+          "confirmed": "تم الإيداع",
+          "failed": "فشل الإيداع"
+        },
+        "mint": {
+          "pending": "صك",
+          "confirmed": "تم الإصدار",
+          "failed": "فشل الصك"
+        },
+        "approve": {
+          "pending": "موافقة",
+          "confirmed": "تم الموافقة",
+          "failed": "فشلت الموافقة"
+        },
+        "contract_interaction": {
+          "pending": "التفاعل قيد الانتظار",
+          "confirmed": "تم التفاعل",
+          "failed": "فشل التفاعل"
+        },
+        "launch": {
+          "pending": "إطلاق",
+          "confirmed": "تم الإطلاق",
+          "failed": "الإطلاق فشل"
+        },
+        "swap": {
+          "pending": "تبديل",
+          "confirmed": "تم التبديل",
+          "failed": "فشلت العملية"
+        },
+        "borrow": {
+          "pending": "الاقتراض",
+          "confirmed": "تم الاقتراض",
+          "failed": "فشل الاقتراض"
+        },
+        "claim": {
+          "pending": "يتم المطالبة",
+          "confirmed": "تم المطالبة",
+          "failed": "فشل المطالبة"
+        },
+        "deployment": {
+          "pending": "جاري النشر",
+          "confirmed": "تم النشر",
+          "failed": "فشل النشر"
+        },
+        "repay": {
+          "pending": "يتم السداد",
+          "confirmed": "تم السداد",
+          "failed": "فشل السداد"
+        },
+        "stake": {
+          "pending": "جاري الرهن",
+          "confirmed": "تم الرهن",
+          "failed": "فشل الرهن"
+        },
+        "unstake": {
+          "pending": "جاري الاسترداد",
+          "confirmed": "تم الاسترداد",
+          "failed": "فشل الاسترداد"
+        },
+        "purchase": {
+          "pending": "جاري الشراء",
+          "confirmed": "تم الشراء",
+          "failed": "فشل الشراء"
+        },
+        "revoke": {
+          "pending": "إلغاء",
+          "confirmed": "تم الإلغاء",
+          "failed": "فشل الإلغاء"
+        },
+        "delegate": {
+          "pending": "جارٍ التفويض",
+          "confirmed": "تم الموافقة",
+          "failed": "فشل التفويض"
+        },
+        "revoke_delegation": {
+          "pending": "إلغاء",
+          "confirmed": "تم الإلغاء",
+          "failed": "فشل الإلغاء"
+        },
+        "sale": {
+          "pending": "بيع",
+          "confirmed": "تم البيع",
+          "failed": "فشل البيع"
+        },
+        "bridge": {
+          "pending": "جسر",
+          "confirmed": "تم الربط",
+          "failed": "فشل الجسر"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "تم الإسقاط",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "تغليف",
+          "confirmed": "مغلف",
+          "failed": "فشل التغليف"
+        },
+        "unwrap": {
+          "pending": "فك التغليف",
+          "confirmed": "تم فك التغليف",
+          "failed": "فشل فك التغليف"
+        },
+        "bid": {
+          "pending": "المزايدة",
+          "confirmed": "المزايدة",
+          "failed": "فشلت المزايدة"
+        }
+      },
+      "approvals": {
+        "no_allowance": "لا يوجد بدل",
+        "unlimited": "غير محدود"
+      },
+      "no_value": "لا يوجد قيمة",
+      "savings": "التوفير",
+      "signed": "موقع",
+      "contract_interaction": "تفاعل العقد",
+      "delegate_description": "تفويض المحفظة",
+      "revoke_delegation_description": "تفويض المحفظة",
+      "deposited_with_token": "تم الإيداع %{name}",
+      "withdrew_with_token": "تم السحب %{name}"
+    },
+    "transaction_details": {
+      "from": "من",
+      "to": "إلى",
+      "value": "القيمة",
+      "hash": "تكس هاش",
+      "you": "أنت",
+      "network_fee": "رسوم الشبكة",
+      "hash_copied": "􀁣 تم نسخ هاش الحوالة",
+      "address_copied": "􀁣 تم نسخ العنوان",
+      "smart_account": "حساب ذكي",
+      "try_again": "􀅉 حاول مرة أخرى",
+      "context_menu": {
+        "copy_address": "نسخ العنوان",
+        "send": "ارسال",
+        "add_contact": "أضف إلى الجهات",
+        "edit_contact": "تعديل جهة اتصال"
+      },
+      "actions_menu": {
+        "speed_up": "تسريع",
+        "cancel": "إلغاء",
+        "remove": "إزالة"
+      }
+    },
+    "time": {
+      "today_caps": "اليوم",
+      "today": "اليوم",
+      "yesterday_caps": "أمس",
+      "yesterday": "أمس",
+      "this_month_caps": "هذا الشهر",
+      "days": {
+        "long": {
+          "plural": "أيام",
+          "singular": "يوم"
+        },
+        "micro": "ي",
+        "short": {
+          "plural": "أيام",
+          "singular": "يوم"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "ساعات",
+          "singular": "ساعة"
+        },
+        "micro": "س",
+        "short": {
+          "plural": "ساعات",
+          "singular": "ساعة"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "مللي ثانية",
+          "singular": "ميلي ثانية"
+        },
+        "micro": "مللي ثانية",
+        "short": {
+          "plural": "مللي ثانية",
+          "singular": "مللي ثانية"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "دقائق",
+          "singular": "دقيقة"
+        },
+        "micro": "د",
+        "short": {
+          "plural": "دقائق",
+          "singular": "دقيقة"
+        }
+      },
+      "now": "الآن",
+      "seconds": {
+        "long": {
+          "plural": "ثواني",
+          "singular": "ثانية"
+        },
+        "micro": "ث",
+        "short": {
+          "plural": "ثواني",
+          "singular": "ثانية"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "تم النسخ \"%{copiedText}\"",
+      "invalid_paste": "لا يمكنك لصق ذلك هنا"
+    },
+    "tokens_tab": {
+      "unknown_token": "رمز غير معروف"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "ربط جهاز Nano X الخاص بك",
+      "connect_your_ledger": "قم بتوصيل Ledger Nano X الخاص بك بـ Rainbow عبر البلوتوث. إذا كانت هذه أول مرة، سوف يطلب Rainbow الوصول إلى البلوتوث.",
+      "learn_more_about_ledger": "تعرف أكثر على Ledger",
+      "pair_a_new_ledger": "ربط Ledger جديد",
+      "looking_for_devices": "البحث عن أجهزة",
+      "confirm_on_device": "تأكيد على الجهاز",
+      "transaction_rejected": "تم رفض المعاملة",
+      "please_try_again": "يرجى المحاولة مرة أخرى إذا كنت ترغب في المتابعة",
+      "connected_and_ready": "تم توصيل دفتر الأستاذ الخاص بك، يرجى مراجعة وتأكيد المعاملة على جهازك.",
+      "make_sure_bluetooth_enabled": "تأكد من تفعيل Bluetooth وأن جهاز Ledger Nano X الخاص بك غير مقفل.",
+      "device_connected": "الجهاز متصل",
+      "almost_done": "أنت على وشك الانتهاء. قبل الانتهاء، تحتاج إلى تفعيل التوقيع الأعمى على جهاز Ledger الخاص بك.",
+      "enable_blind_signing": "تفعيل التوقيع الأعمى",
+      "blind_signing_enabled": "تم تفعيل التوقيع الأعمى",
+      "blind_signing_description": "يتيح لك التوقيع الأعمى أن يوافق جهازك على توقيع معاملات العقد الذكي.",
+      "learn_more": "تعلم المزيد",
+      "finish_importing": "إنهاء الاستيراد",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "على ال Ledger, قم بفتح تطبيق ETH",
+          "description": "قم بتوصيل جهازك وفتحه وافتح تطبيق Ethereum (ETH)."
+        },
+        "step_2": {
+          "title": "انتقل إلى الإعدادات",
+          "description": "اضغط على الزر الأيمن للانتقال إلى الإعدادات. ثم اضغط على كلا الزرين للتحقق من أن جهاز Ledger الخاص بك يعرض Blind Signing."
+        },
+        "step_3": {
+          "title": "تفعيل التوقيع الأعمى",
+          "description": "اضغط على كلا الزرين لتمكين blind signing للمعاملات. إذا عرض الجهاز Enabled، فأنت جاهز للانطلاقة."
+        }
+      },
+      "unlock_ledger": "فتح Ledger",
+      "open_eth_app": "افتح تطبيق ETH",
+      "open_eth_app_description": "يجب أن يكون التطبيق Ethereum مفتوحًا على جهاز Ledger الخاص بك لمتابعة المعاملة.",
+      "enter_passcode": "أدخل رمز المرور الخاص بك لفتح Ledger الخاص بك. بمجرد فتحه، افتح التطبيق Ethereum بالضغط على كلا الزرين في وقت واحد.",
+      "errors": {
+        "off_or_locked": "تأكد من أن الجهاز غير مقفل",
+        "no_eth_app": "افتح تطبيق Eth على جهازك",
+        "unknown": "خطأ غير معروف، قم بإغلاق وإعادة فتح هذه الورقة"
+      },
+      "pairing_error_alert": {
+        "title": "خطأ في الاتصال",
+        "body": "الرجاء المحاولة مرة أخرى، إذا استمرت المشاكل، أغلق التطبيق ثم حاول مرة أخرى"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "أضف محفظة أخرى",
+        "cancel": "إلغاء",
+        "copy_contract_address": "نسخ عنوان العقد",
+        "delete": "حذف المحفظة",
+        "delete_confirm": "هل أنت متأكد أنك تريد حذف هذه المحفظة؟",
+        "edit": "تعديل المحفظة",
+        "hide": "إخفاء",
+        "create_wallet_group": "إنشاء مجموعة محفظة",
+        "create_wallet_group_placeholder": "مجموعة المحفظة %{numWalletGroups}",
+        "import_wallet": "أضف محفظة",
+        "input": "إدخال العملية",
+        "notifications": {
+          "action_title": "إعدادات الإشعار",
+          "alert_title": "لا توجد إعدادات لهذا المحفظة",
+          "alert_message": "لا توجد أي إعدادات لهذه المحفظة.\nيرجى إعادة تشغيل التطبيق أو المحاولة مرة أخرى فيما بعد."
+        },
+        "pair_hardware_wallet": "ربط ليدجر نانو X",
+        "paste": "لصق",
+        "pin": "دبوس",
+        "reject": "رفض",
+        "remove": "إزالة المحفظة",
+        "remove_confirm": "هل أنت متأكد أنك تريد إزالة هذه المحفظة؟",
+        "send": "ارسال",
+        "to": "إلى",
+        "unhide": "الغاء الاخفاء",
+        "unpin": "إلغاء التثبيت",
+        "value": "القيمة",
+        "view_on": "عرض على %{blockExplorerName}"
+      },
+      "add_cash": {
+        "card_notice": "يعمل مع معظم بطاقات الخصم",
+        "interstitial": {
+          "other_amount": "مبلغ آخر"
+        },
+        "need_help_button_email_subject": "الدعم",
+        "need_help_button_label": "احصل على الدعم",
+        "on_the_way_line_1": "%{currencySymbol} الخاص بك في الطريق",
+        "on_the_way_line_2": "وسوف يصل قريبا",
+        "purchase_failed_order_id": "رقم الطلب: %{orderId}",
+        "purchase_failed_subtitle": "لم يتم تحصيل أي رسوم منك.",
+        "purchase_failed_support_subject": "فشل الشراء",
+        "purchase_failed_support_subject_with_order_id": "فشل الشراء - الطلب %{orderId}",
+        "purchase_failed_title": "عذراً ، فشل عملية الشراء الخاصة بك.",
+        "purchasing_dai_requires_eth_message": "قبل أن تتمكن من شراء DAI ، يجب أن يكون لديك بعض ETH في محفظتك!",
+        "purchasing_dai_requires_eth_title": "ليس لديك أي ETH!",
+        "running_checks": "جارٍ الفحص...",
+        "success_message": "إنه هنا 🥳",
+        "watching_mode_confirm_message": "المحفظة التي قمت بفتحها هي للقراءة فقط، لذا لا يمكنك التحكم في محتواها. هل أنت متأكد أنك تريد إضافة نقود إلى %{truncatedAddress}؟",
+        "watching_mode_confirm_title": "أنت في وضع المشاهدة"
+      },
+      "add_cash_v2": {
+        "sheet_title": "اختر خيار الدفع لشراء العملة المشفرة",
+        "fees_title": "الرسوم",
+        "instant_title": "فوري",
+        "method_title": "طريقة",
+        "methods_title": "طريقة",
+        "network_title": "الشبكة",
+        "networks_title": "الشبكات",
+        "generic_error": {
+          "title": "حدث خطأ ما",
+          "message": "تم إبلاغ فريقنا وسيتابع الموضوع في أقرب وقت ممكن.",
+          "button": "حسنا"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "نحن آسفون، لقد فشلت في المصادقة",
+          "message": "من أجل سلامتك، يجب أن تتم المصادقة قبل أن تتمكن من شراء العملات الرقمية باستخدام Ratio."
+        },
+        "support_emails": {
+          "help": "أحتاج مساعدة في شراء العملات الرقمية مع %{provider}",
+          "account_recovery": "استعادة الحساب لشراء العملات الرقمية"
+        },
+        "sheet_empty_state": {
+          "title": "لا يمكنك العثور على مزودك المفضل؟",
+          "description": "تحقق لاحقًا للحصول على المزيد من الخيارات"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "نجاح الشراء!",
+            "text": "لم نقدم الدعم الكامل لهذا الأصول بعد، لكننا نعمل على ذلك! يجب أن تراه يظهر في محفظتك قريبا."
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "إنهاء الاستيراد",
+        "looks_like_imported_public_address": "\nيبدو أنك قمت بتوريد هذه المحفظة باستخدام عنوانها العام فقط. من أجل التحكم في ما بداخلها ، ستحتاج إلى توريد المفتاح الخاص أو العبارة السرية أولاً.",
+        "nevermind": "لا يهم",
+        "this_wallet_in_watching_mode": "هذه المحفظة حاليا في وضع \"المشاهدة\"!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "يبدو أنك لا تمتلك هذا الأصل في محفظتك...",
+        "invalid_ethereum_url": "url للإثيريوم غير صالح",
+        "ooops": "أووبس!",
+        "this_action_not_supported": "هذا الإجراء غير مدعوم حاليا :("
+      },
+      "assets": {
+        "no_price": "الأرصدة الصغيرة"
+      },
+      "authenticate": {
+        "please": "يرجى المصادقة"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} محفظة",
+        "wallet_count_gt_one": "%{numAccounts} محافظ",
+        "and_more_wallets": "و %{moreWalletCount} محافظ أخرى",
+        "create_new_wallet": "إنشاء محفظة جديدة",
+        "create_new_wallet_description": "أنشئ محفظة جديدة باستخدام هذه العبارة السرية",
+        "backed_up": "تم النسخ الاحتياطي",
+        "backed_up_manually": "تم النسخ الاحتياطي يدويا",
+        "imported": "تم الاستيراد",
+        "cloud_backup_title": "النسخ الاحتياطي السحابي",
+        "not_backed_up": "لم يتم النسخ الاحتياطي",
+        "not_backed_up_to_cloud_message": "هذا %{backupType} ليس في آخر عملية نسخ احتياطي. قم بالنسخ الاحتياطي الآن إلى %{cloudPlatform} حتى تتمكن من استعادته إذا فقدت جهازك أو حصلت على جهاز جديد.",
+        "not_backed_up_message": "هذا %{backupType} لم يتم نسخه احتياطياً. قم بالنسخ الاحتياطي الآن حتى تتمكن من استعادته إذا فقدت جهازك أو حصلت على جهاز جديد.",
+        "backed_up_message": "لقد اخترت حفظ هذا %{backupType} بنفسك. تأكد من أنك قمت بتخزينه في مكان آمن.",
+        "backed_up_to_cloud_message": "جميع محافظك مدعومة إلى %{cloudPlatform}. إذا فقدت جهازك أو حصلت على جهاز جديد، ستكون قادراً على استعادة المحافظ المعروضة أدناه.",
+        "cloud_backup_out_of_date_description": "بعض محافظك ليست في آخر عملية نسخ احتياطي. قم بالنسخ الاحتياطي الآن إلى %{cloudPlatform} حتى تتمكن من استعادتها إذا فقدت جهازك أو حصلت على جهاز جديد.",
+        "cloud_backup_description": "قم بالنسخ الاحتياطي لمحافظك بأمان إلى %{cloudPlatform} حتى تتمكن من استعادتها إذا فقدت جهازك أو حصلت على جهاز جديد.",
+        "cloud_backup_link": "تعلم المزيد...",
+        "view_secret_phrase": "عرض العبارة السرية",
+        "view_private_key": "عرض المفتاح الخاص",
+        "copy_wallet_address": "نسخ العنوان",
+        "edit_smart_wallet": "تعديل المحفظة الذكية"
+      },
+      "delegations": {
+        "active": "نشط",
+        "not_active": "غير نشط",
+        "smart_wallet": "محفظة ذكية",
+        "smart_wallet_description": "توفّر المحافظ الذكية تجربة محفظة أسرع وأرخص وأكثر موثوقية.",
+        "activated_networks": "الشبكات المُفعّلة",
+        "other_smart_accounts": "حسابات ذكية أخرى",
+        "delegated_to": "مفوَّضة إلى %{name}",
+        "delegated_to_another_wallet": "مفوَّضة إلى محفظة أخرى",
+        "enable_smart_wallet": "تمكين المحفظة الذكية",
+        "disable_smart_wallet": "تعطيل المحفظة الذكية",
+        "enabled_description": "ستفوتك المعاملات الأسرع وتكاليف الشبكة الأقل",
+        "disabled_description": "ستسري التحديثات في عملية المبادلة التالية",
+        "will_delegate_callout": "يتضمن تفعيل المحفظة الذكية",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "تعطيل المحفظة الذكية",
+          "disable_smart_wallet_subtitle": "سيؤدي هذا إلى إلغاء جميع التفويضات النشطة وتعطيل ميزات المحفظة الذكية.",
+          "disable_smart_wallet_button": "اضغط مطولًا للتعطيل",
+          "disable_single_network_title": "تعطيل على %{network}",
+          "disable_single_network_subtitle": "سيؤدي هذا إلى إزالة تفويض المحفظة الذكية لهذه الشبكة.",
+          "disable_single_network_button": "اضغط مطولًا للتعطيل",
+          "disable_third_party_title": "تعطيل الحساب",
+          "disable_third_party_subtitle": "محفظتك مُفوَّضة إلى محفظة ذكية مختلفة. عطّلها لاستخدام Rainbow.",
+          "disable_third_party_button": "اضغط مطولًا للتعطيل",
+          "alert_vulnerability_title": "أمان المحفظة الذكية",
+          "alert_vulnerability_subtitle": "تم اكتشاف ثغرة أمنية في عقد المحفظة الذكية لديك. قم بإلغائه كإجراء احترازي لحماية أصولك.",
+          "alert_vulnerability_button": "اضغط مطولًا للإلغاء",
+          "alert_bug_title": "مشكلة في المحفظة الذكية",
+          "alert_bug_subtitle": "تم اكتشاف مشكلة في عقد المحفظة الذكية لديك. قم بإلغائه لتحسين تجربة محفظتك.",
+          "alert_bug_button": "اضغط مطولًا للإلغاء",
+          "alert_unrecognized_title": "تفويض محفوف بالمخاطر",
+          "alert_unrecognized_subtitle": "تم اكتشاف عقد تفويض غير معرّف ومحفوف بالمخاطر. قم بإلغائه لتأمين محفظتك.",
+          "alert_unrecognized_button": "اضغط مطولًا للإلغاء",
+          "alert_unspecified_title": "مشكلة في التفويض",
+          "alert_unspecified_subtitle": "محفظتك مفوَّضة حاليًا إلى عقد ذكي محفوف بالمخاطر. قم بإلغائه لتأمين محفظتك.",
+          "alert_unspecified_button": "اضغط مطولًا للإلغاء",
+          "revoking": "جارٍ الإلغاء...",
+          "done": "تم",
+          "next": "التالي",
+          "try_again": "حاول مرة أخرى",
+          "gas_fee": "للإلغاء على %{chainName}"
+        }
+      },
+      "balance_title": "رصيد",
+      "buy": "شراء",
+      "change_wallet": {
+        "loading_balance": "جاري تحميل الرصيد...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "مشاهدة",
+        "ledger": "ليدجر",
+        "delegated": "مفوَّضة",
+        "alt_delegation": "تفويض بديل",
+        "not_delegated": "غير مفوَّضة",
+        "disabled": "معطل",
+        "wallets": "المحافظ",
+        "all_wallets": "كل المحافظ",
+        "total_balance": "الرصيد الإجمالي",
+        "edit_hint_tooltip": {
+          "title": "تخصيص محافظك",
+          "subtitle": {
+            "prefix": "اضغط على",
+            "action": "تعديل",
+            "suffix": "الزر أعلاه لإعدادها"
+          }
+        },
+        "address_menu": {
+          "edit": "تعديل المحفظة",
+          "copy": "نسخ العنوان",
+          "settings": "إعدادات المحفظة",
+          "notifications": "إعدادات الإشعار",
+          "remove": "إزالة المحفظة"
+        }
+      },
+      "connected_apps": "التطبيقات المتصلة",
+      "copy": "نسخ",
+      "copy_address": "نسخ العنوان",
+      "diagnostics": {
+        "authenticate_with_pin": "التحقق بواسطة الرقم السري",
+        "restore": {
+          "address": "العنوان",
+          "created_at": "تم الإنشاء في",
+          "heads_up_title": "انتبه!",
+          "key": "مفتاح",
+          "label": "تسمية",
+          "restore": "استعادة",
+          "secret": "سري",
+          "this_action_will_completely_replace": "سيقوم هذا الإجراء بتبديل هذه المحفظة بالكامل. هل أنت متأكد؟",
+          "type": "النوع",
+          "yes_i_understand": "نعم، أنا أفهم"
+        },
+        "secret": {
+          "copy_secret": "انسخ السر",
+          "okay_i_understand": "حسناً، أنا أفهم",
+          "reminder_title": "تذكير",
+          "these_words_are_for_your_eyes_only": "هذه الكلمات لأعينك فقط.جملتك السرية تعطيك الوصول لمحفظتك بأكملها. \n\n       كن حذراً جداً معها."
+        },
+        "uuid": "رقمك المتسلسل UUID",
+        "uuid_copied": "􀁣 تم نسخ UUID",
+        "uuid_description": "يسمح لنا هذا المعرف بالعثور على تقارير أخطاء التطبيق والتقارير المتعلقة بالتعطل.",
+        "loading": "جار التحميل...",
+        "app_state_diagnostics_title": "حالة التطبيق",
+        "app_state_diagnostics_description": "يتيح لك التقاط لقطة من حالة التطبيق حتى يمكنك مشاركتها مع فريق الدعم.",
+        "wallet_diagnostics_title": "المحفظة",
+        "sheet_title": "تشخيص",
+        "pin_auth_title": "التحقق بالرقم السري",
+        "you_need_to_authenticate_with_your_pin": "تحتاج إلى التحقق بالرقم السري للوصول إلى أسرار محفظتك",
+        "share_application_state": "مشاركة حالة التطبيق",
+        "wallet_details_title": "تفاصيل المحفظة",
+        "wallet_details_description": "أدناه تفاصيل جميع المحافظ المضافة إلى رينبو."
+      },
+      "error_displaying_address": "خطأ في عرض العنوان",
+      "feedback": {
+        "cancel": "لا شكرا",
+        "choice": "هل ترغب في نسخ عنوان بريدنا الإلكتروني يدويًا إلى الحافظة الخاصة بك؟",
+        "copy_email_address": "نسخ عنوان البريد الإلكتروني",
+        "email_subject": "📱 ملاحظات التجربة التي تم الحصول عليها من Rainbow",
+        "error": "خطأ في تشغيل عميل البريد الإلكتروني",
+        "send": "إرسال الملاحظات"
+      },
+      "import_failed_invalid_private_key": "فشل الاستيراد بسبب مفتاح خاص غير صالح. الرجاء المحاولة مرة أخرى.",
+      "intro": {
+        "create_wallet": "إنشاء محفظة",
+        "instructions": "يرجى عدم تخزين المزيد في محفظتك مما تود خسارته.",
+        "warning": "هذا هو برنامج ألفا.",
+        "welcome": "مرحبًا بك في Rainbow"
+      },
+      "invalid_address_title": "عنوان غير صالح",
+      "invalid_address_message": "تحقق مرة أخرى من حالة الأحرف ثم أعد المحاولة.",
+      "invalid_ens_name": "هذا ليس اسم ENS صالحًا",
+      "invalid_unstoppable_name": "هذا ليس اسم Unstoppable صالحًا",
+      "label": "المحافظ",
+      "loading": {
+        "error": "حدث خطأ أثناء تحميل المحفظة. يرجى إغلاق التطبيق وإعادة المحاولة.",
+        "message": "جار التحميل"
+      },
+      "message_signing": {
+        "failed_signing": "فشل في توقيع الرسالة",
+        "message": "الرسالة",
+        "request": "طلب توقيع الرسالة",
+        "sign": "توقيع رسالة"
+      },
+      "my_account_address": "عنوان حسابي:",
+      "network_title": "الشبكة",
+      "new": {
+        "choose_wallet_group": {
+          "title": "اختيار مجموعة محفظة",
+          "description": "اختر مجموعة المحفظة التي ترغب في إنشاء محفظة جديدة ضمنها، أو أنشئ واحدة جديدة."
+        },
+        "new_wallet_group": {
+          "title": "مجموعة المحفظة الجديدة",
+          "description": "إنشاء مجموعة محفظة جديدة"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "إذا قمت بعمل نسخة احتياطية سابقاً إلى %{cloudPlatform}، انقر هنا لاستعادتها.",
+              "description_with_latest_backup_date": "آخر نسخة احتياطية %{fromNow} عند %{time}",
+              "title": "استعادة من %{platform}",
+              "no_backups": "لم يتم العثور على نسخ احتياطية",
+              "no_google_backups": "لم يتم العثور على أي نسخة احتياطية على Google Drive. تأكد من أنك مسجل الدخول بالحساب الصحيح."
+            },
+            "create_new": {
+              "description": "إنشاء محفظة جديدة على واحدة من عبارات البذور الخاصة بك",
+              "title": "إنشاء محفظة جديدة"
+            },
+            "hardware_wallet": {
+              "description": "أضف حسابات من محفظتك القائمة على Bluetooth",
+              "title": "قم بتوصيل محفظتك الخارجية"
+            },
+            "seed": {
+              "description": "استخدم العبارة السرية من Rainbow، MetaMask، أو محفظة أخرى",
+              "title": "استيراد عبارة سرية أو مفتاح خاص"
+            },
+            "watch": {
+              "description": "مشاهدة اسم ENS أو عنوان عام",
+              "title": "مشاهدة محفظة"
+            }
+          },
+          "first_wallet": {
+            "description": "استورد محفظتك الخاصة أو راقب محفظة الغير",
+            "title": "أضف محفظتك الأولى"
+          },
+          "additional_wallet": {
+            "description": "أنشئ محفظة جديدة أو أضف واحدة موجودة",
+            "title": "أضف محفظة أخرى"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "لصق",
+          "continue": "استمر",
+          "import": {
+            "title": "استعادة محفظة",
+            "description": "استعادة باستخدام عبارة الاسترداد أو المفتاح الخاص من Rainbow أو محفظة التشفير الأخرى",
+            "placeholder": "أدخل عبارة الاسترداد أو المفتاح الخاص",
+            "button": "استيراد"
+          },
+          "watch": {
+            "title": "مشاهدة عنوان",
+            "placeholder": "أدخل عنوان Ethereum أو اسم ENS",
+            "button": "مشاهدة"
+          },
+          "watch_or_import": {
+            "title": "أضف محفظة",
+            "placeholder": "أدخل عبارة سرية ،مفتاح خاص ،عنوان Ethereum ، أو اسم ENS"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "يبدو أنك قد استوردت هذه المحفظة بالفعل!",
+          "oops": "عفوا!"
+        },
+        "already_have_wallet": "لدي بالفعل واحدة",
+        "create_wallet": "إنشاء محفظة",
+        "enter_seeds_placeholder": "عبارة سرية ،مفتاح خاص ،عنوان Ethereum ، أو اسم ENS",
+        "get_new_wallet": "احصل على محفظة جديدة",
+        "import_wallet": "استيراد المحفظة",
+        "name_wallet": "اسم محفظتك",
+        "terms": "من خلال المتابعة، أنت توافق على ",
+        "terms_link": "شروط الاستخدام"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "اختر رقمك السري",
+        "confirm_your_pin": "أكد رقمك السري",
+        "still_blocked": "ما زال محظورا",
+        "too_many_tries": "محاولات كثيرة جدا!",
+        "type_your_pin": "اكتب رقمك السري",
+        "you_need_to_wait_minutes_plural": "تحتاج إلى الانتظار %{minutesCount} دقائق قبل المحاولة مرة أخرى",
+        "you_still_need_to_wait": "ما زلت بحاجة إلى الانتظار ~ %{timeAmount} %{unitName} قبل المحاولة مرة أخرى"
+      },
+      "push_notifications": {
+        "please_enable_body": "يبدو أنك تستخدم WalletConnect. يرجى تمكين الإشعارات الفورية لتلقي طلبات المعاملات من WalletConnect.",
+        "please_enable_title": "تود Rainbow إرسال الإشعارات الفورية لك"
+      },
+      "qr": {
+        "camera_access_needed": "يجب الوصول إلى الكاميرا للتحقق!",
+        "enable_camera_access": "تفعيل الوصول إلى الكاميرا",
+        "error_mounting_camera": "خطأ في تثبيت الكاميرا",
+        "find_a_code": "العثور على رمز للمسح",
+        "qr_1_app_connected": "تطبيق 1 متصل",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} تطبيقات متصلة",
+        "scan_to_connect": "مسح للاتصال",
+        "scan_to_pay_or_connect": "المسح للدفع أو الاتصال",
+        "simulator_mode": "وضع المحاكاة",
+        "sorry_could_not_be_recognized": "عذراً، لم يتم التعرف على هذا الرمز الشريطي QR.",
+        "unrecognized_qr_code_title": "رمز QR غير متعرف عليه"
+      },
+      "settings": {
+        "copy_address": "نسخ العنوان",
+        "copy_address_capitalized": "نسخ العنوان",
+        "copy_seed_phrase": "نسخ العبارة السرية",
+        "hide_seed_phrase": "إخفاء العبارة السرية",
+        "show_seed_phrase": "إظهار العبارة السرية"
+      },
+      "something_went_wrong_importing": "حدث خطأ ما أثناء الاستيراد. حاول مرة أخرى!",
+      "sorry_cannot_add_ens": "عذرا، لا يمكننا إضافة هذا الاسم ENS في هذا الوقت. حاول مرة أخرى لاحقا!",
+      "sorry_cannot_add_unstoppable": "عذرا، لا يمكننا إضافة هذا الاسم Unstoppable في هذا الوقت. حاول مرة أخرى لاحقا!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "كانت هناك مشكلة أثناء جلب بيانات المعاملة. حاول مرة أخرى...",
+        "unable_to_speed_up": "غير قادر على تسريع المعاملة"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "فشل في التصديق",
+          "cancelled_transaction": "فشلت في إرسال المعاملة الملغاة إلى WalletConnect",
+          "connection_expired": "انتهت صلاحية الاتصال",
+          "failed_sign_message": "فشل في توقيع الرسالة",
+          "failed_transaction": "فشل في إرسال المعاملة",
+          "failed_transaction_status": "فشل في إرسال حالة المعاملة الفاشلة",
+          "invalid_transaction": "معاملة غير صالحة",
+          "please_go_back_and_reconnect": "الرجاء العودة إلى التطبيق اللامركزي وإعادة توصيله بمحفظتك",
+          "transaction_status": "فشل في إرسال حالة المعاملة"
+        },
+        "speed_up": {
+          "speed_up_title": "تسريع العملية",
+          "cancel_tx_title": "إلغاء العملية",
+          "speed_up_text": "سيحاول هذا إلغاء عملية التحويل القائمة. يتطلب بث عملية أخرى!",
+          "cancel_tx_text": "ستسرع هذا المعاملة المعلقة الخاصة بك عن طريق استبدالها. لا يزال هناك فرصة أن يتم تأكيد المعاملة الأصلية الخاصة بك أولاً!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "مسح معلومات الملف الشخصي",
+          "point_name_to_recipient": "ورده هذا الاسم إلى عنوان محفظة المستلم",
+          "transfer_control": "نقل التحكم إلى المستلم",
+          "has_a_wallet_that_supports": "العنوان الذي أرسل إليه يدعم %{networkName}",
+          "im_not_sending_to_an_exchange": "أنا لا أقوم بالإرسال إلى بورصة"
+        },
+        "errors": {
+          "unpredictable_gas": "يا للأسف! لم نتمكن من تقدير حد الغاز. الرجاء المحاولة مرة أخرى.",
+          "insufficient_funds": "يا للأسف! تغير سعر الغاز ولم يعد لديك أموال كافية لهذه المعاملة. الرجاء المحاولة مرة أخرى بكمية أقل.",
+          "generic": "يا للأسف! حدثت مشكلة أثناء تقديم العملية. الرجاء المحاولة مرة أخرى."
+        },
+        "complete_check": "أكمل الفحص",
+        "ens_configuration_options": "خيارات تكوين ENS",
+        "confirm": "تأكيد العملية",
+        "max": "أقصى",
+        "placeholder_title": "عنصر نائب",
+        "request": "طلب العملية",
+        "send": "إرسال العملية",
+        "sending_title": "إرسال",
+        "you_own_this_wallet": "أنت تمتلك هذه المحفظة",
+        "first_time_send": "أول مرة ترسل",
+        "previous_send": "%{number} إرسال سابق",
+        "previous_sends": "%{number} إرسال سابق"
+      },
+      "wallet_connect": {
+        "error": "خطأ في التهيئة مع WalletConnect",
+        "failed_to_disconnect": "فشل في قطع الاتصال بجميع جلسات WalletConnect",
+        "failed_to_send_request_status": "فشل في إرسال حالة الطلب إلى WalletConnect.",
+        "missing_fcm": "غير قادر على تهيئة WalletConnect: مفتاح الإشعارات المفقود. الرجاء المحاولة مرة أخرى.",
+        "walletconnect_session_has_expired_while_trying_to_send": "انتهت صلاحية جلسة WalletConnect أثناء محاولة إرسال حالة الطلب. يرجى إعادة الاتصال."
+      },
+      "wallet_title": "المحفظة"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "نسخ عنوان البريد الإلكتروني",
+        "no_thanks": "لا شكرا",
+        "message": "هل ترغب في نسخ عنوان بريدنا الإلكتروني للدعم يدويًا إلى الحافظة؟",
+        "title": "خطأ في تشغيل عميل البريد الإلكتروني",
+        "subject": "دعم رينبو"
+      },
+      "wallet_alert": {
+        "message_support": "رسالة الدعم",
+        "close": "إغلاق",
+        "learn_more": "تعلم المزيد",
+        "message": "للمساعدة، الرجاء الاتصال بالدعم! \nسنعود إليك قريبا!",
+        "title": "حدث خطأ"
+      }
+    },
+    "walletconnect": {
+      "connecting": "جارٍ الاتصال",
+      "loading": "جار التحميل",
+      "wants_to_connect": "يرغب في الاتصال بمحفظتك",
+      "wants_to_connect_to_network": "يرغب في الاتصال بالشبكة %{network}",
+      "available_networks": "الشبكات المتاحة",
+      "change_network": "تغيير الشبكة",
+      "connected_apps": "التطبيقات المتصلة",
+      "no_connected_apps": "لا توجد تطبيقات متصلة حتى الآن 😢",
+      "disconnect": "قطع الاتصال",
+      "go_back_to_your_browser": "الرجوع إلى المتصفح الخاص بك",
+      "paste_uri": {
+        "button": "لصق URI الجلسة",
+        "message": "ألصق URI WalletConnect أدناه",
+        "title": "جلسة WalletConnect جديدة"
+      },
+      "none": "لا شيء",
+      "switch_network": "تبديل الشبكة",
+      "switch_wallet": "تبديل المحفظة",
+      "titles": {
+        "connect": "أنت متصل!",
+        "reject": "تم إلغاء الاتصال",
+        "sign": "تم توقيع الرسالة!",
+        "sign_canceled": "تم إلغاء المعاملة!",
+        "transaction_canceled": "تم إلغاء المعاملة!",
+        "transaction_sent": "تم إرسال المعاملة!"
+      },
+      "unknown_application": "تطبيق غير معروف",
+      "connection_failed": "فشل الاتصال",
+      "failed_to_connect_to": "فشل في الاتصال بـ %{appName}",
+      "go_back": "العودة",
+      "requesting_network": "الطلب %{num} شبكة",
+      "requesting_networks": "الطلب %{num} شبكات",
+      "unknown_dapp": "Dapp غير معروف",
+      "unknown_url": "URL غير معروف",
+      "approval_sheet_network": "الشبكة",
+      "approval_sheet_networks": "%{length} شبكات",
+      "auth": {
+        "signin_title": "تسجيل الدخول",
+        "signin_prompt": "هل ترغب في الدخول إلى %{name} بواسطة محفظتك؟",
+        "signin_with": "تسجيل الدخول بواسطة",
+        "signin_button": "استمر",
+        "signin_notice": "من خلال الاستمرار، ستوقع رسالة مجانية تثبت أنك تملك هذه المحفظة",
+        "error_alert_title": "فشل في التحقق من الهوية",
+        "error_alert_description": "حدث خطأ ما. يرجى المحاولة مرة أخرى، أو الاتصال بفريق الدعم الخاص بنا."
+      },
+      "menu_options": {
+        "disconnect": "قطع الاتصال",
+        "connect": "اتصل",
+        "switch_wallet": "تبديل المحفظة",
+        "switch_network": "تبديل الشبكة",
+        "available_networks": "الشبكات المتاحة"
+      },
+      "errors": {
+        "go_back": "العودة",
+        "generic_title": "فشل الاتصال",
+        "generic_error": "حدث خطأ ما. يرجى المحاولة مرة أخرى، أو الاتصال بفريق الدعم الخاص بنا.",
+        "pairing_timeout": "هذه الجلسة انتهت الوقت قبل أن يتم إقامة اتصال. عادة ما يكون هذا بسبب خطأ في الشبكة. يرجى المحاولة مرة أخرى.",
+        "pairing_unsupported_methods": "طلبت الداب طرق RPC المحفظة التي لا يدعمها Rainbow.",
+        "pairing_unsupported_networks": "طلبت الداب شبكات غير مدعومة من قبل رينبو.",
+        "read_only_wallet_on_signing_method": "يبدو أنك تستخدم محفظة للقراءة فقط ، والتي لا يُسمح باستخدامها لهذا الطلب.",
+        "namespaces_invalid": "كان هناك مشكلة في الأسماء السمات التي طلبها التطبيق المتعدد المسترجعة . الرجاء المحاولة مرة أخرى أو الاتصال بأفرقة القوس الطيفي و / أو فرق الدعم المستخدمة.",
+        "request_invalid": "احتوت الطلب على معايير غير صالحة. يرجى المحاولة مرة أخرى أو الاتصال بفرق الدعم في Rainbow و/أو dapp.",
+        "eth_sign": "لا يدعم Rainbow الإصدار القديم من eth_sign بسبب القلق من الأمان.  \n يرجى الاتصال بفرق الدعم في Rainbow و/أو دعم التطبيقات اللامركزية إذا كان لديك أي أسئلة.",
+        "request_unsupported_network": "الشبكة المحددة في هذا الطلب غير مدعومة بواسطة رينبو.",
+        "request_unsupported_methods": "الطرق RPC المحددة في هذا الطلب غير مدعومة بواسطة Rainbow.",
+        "no_accounts_found": "لم يتم العثور على حسابات في الأسماء المعتمدة."
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "هذا التطبيق مشبوه بشكل غالب",
+          "description": "توقيع الرسائل أو المعاملات من خلال هذا التطبيق قد يؤدي إلى فقدان أصولك"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "طلب الرسالة",
+          "transaction_request": "طلب العملية"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "غير كافي %{symbol}",
+            "likely_to_fail": "محتمل فشله",
+            "simulation_unavailable": "المحاكاة غير متاحة",
+            "simulation_result": "نتيجة المحاكاة",
+            "simulating": "يتم المحاكاة",
+            "proceed_carefully": "تابع بحذر",
+            "suspicious_transaction": "عملية مشبوهة"
+          },
+          "messages": {
+            "no_changes": "لم يتم اكتشاف أي تغييرات",
+            "need_more_native": "ستحتاج إلى المزيد %{symbol} على %{network} لدفع هذه المعاملة. احصل على بعض %{symbol} أدناه للمتابعة مع هذا الطلب.",
+            "unavailable_personal_sign": "محاكاة للاشارات الشخصية غير مدعومة بعد",
+            "unavailable_zora_network": "محاكاة على زورة غير مدعومة بعد",
+            "failed_to_simulate": "فشل التحاكي , وهذا يشير إلى أن المعاملة الخاصة بك على الارجح سوف تفشل. قد يكون هذا مشكلة في التطبيق الذي تستخدمه.",
+            "tx_api_error": "لا يمكننا تحديد ما إذا كانت معاملتك ستنجح أم ستفشل. يرجى المتابعة بحذر.",
+            "warning": "لم يتم كشف أي سلوك ضار معروف، ولكن هذه العملية تحتوي على خصائص قد تشكل خطرًا على محفظتك.",
+            "malicious": "التوقيع على هذه العملية قد يؤدي إلى فقدان الوصول إلى كل شيء في محفظتك."
+          },
+          "event_row": {
+            "unlimited": "غير محدود",
+            "types": {
+              "send": "ارسال",
+              "receive": "استلم",
+              "approve": "الموافقة على",
+              "revoke": "إلغاء السماح"
+            }
+          }
+        },
+        "details_card": {
+          "title": "تفاصيل",
+          "types": {
+            "chain": "الشبكة",
+            "contract": "عقد",
+            "contract_created": "إنشاء عقد",
+            "to": "إلى",
+            "function": "وظيفة",
+            "source_code": "الشيفرة المصدرية",
+            "nonce": "العدّاد"
+          },
+          "unknown": "غير معروف"
+        },
+        "message_card": {
+          "title": "الرسالة",
+          "copy": "نسخ"
+        },
+        "profile_section": {
+          "signing_with": "التوقيع مع",
+          "free_to_sign": "حرية التوقيع",
+          "no_native_balance": "لا %{symbol}",
+          "on_network": "على %{network}"
+        },
+        "buttons": {
+          "cancel": "إلغاء",
+          "confirm": "􀎽 أرسل المعاملة",
+          "confirming": "تأكيد",
+          "get_native_token": "احصل على %{symbol}",
+          "buy_native_token": "اشتري %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "دقيقة مضت",
+          "minutes_ago": "دقائق مضت",
+          "hour_ago": "ساعة مضت",
+          "hours_ago": "ساعات مضت",
+          "today": "اليوم",
+          "day_ago": "منذ يوم واحد",
+          "days_ago": "منذ أيام",
+          "week_ago": "منذ أسبوع",
+          "weeks_ago": "منذ أسابيع",
+          "month_ago": "منذ شهر",
+          "months_ago": "منذ أشهر"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "الاتصال غير متوفر، يرجى التحقق من اتصالك بالإنترنت",
+      "user_is_online": "متصل! أنت عادت إلى الاتصال بالشبكة"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "ابحث أو أدخل الموقع"
+      },
+      "control_panel": {
+        "connected": "متصل",
+        "not_connected": "غير متصل",
+        "switch_wallet": "تبديل المحفظة",
+        "switch_network": "تبديل الشبكة",
+        "disconnect": "قطع الاتصال",
+        "favorite": "المفضلة",
+        "undo_favorite": "تراجع",
+        "connect": "اتصل",
+        "swap": "تبديل",
+        "bridge": "جسر",
+        "more": "أكثر"
+      },
+      "error": {
+        "title": "حدث خطأ ما",
+        "default_msg": "حدث خطأ في تحميل الصفحة. يرجى المحاولة مرة أخرى."
+      },
+      "no_wc_needed": {
+        "title": "أووبس!",
+        "description": "يبدو أنك تحاول الاتصال بهذا الداب عبر WalletConnect. لم يعد هذا الأمر ضرورياً مع متصفح Rainbow المدمج. عد للخلف واختر \"MetaMask\" وسيعمل كل شيء بشكل جيد.",
+        "cta": "فهمت"
+      },
+      "provider_error": {
+        "unsupported_chain": "سلسلة غير مدعومة",
+        "no_active_session": "تحتاج إلى الاتصال بالداب قبل محاولة تبديل السلاسل"
+      },
+      "homepage": {
+        "trending": "الشائع",
+        "recents": "الأحدث",
+        "favorites": "المفضلة"
+      },
+      "search": {
+        "find_apps_and_more": "ابحث عن التطبيقات والمزيد",
+        "more_results": "نتائج أكثر",
+        "search": "بحث"
+      },
+      "menus": {
+        "favorite": "المفضلة",
+        "home": "الصفحة الرئيسية",
+        "undo_favorite": "تراجع عن المفضلة",
+        "remove": "إزالة",
+        "forward": "إلى الأمام",
+        "back": "رجوع",
+        "share": "شارك",
+        "close_all_tabs": "إغلاق %{numberOfClosableTabs} تبويبات",
+        "close_both_tabs": "إغلاق كلا التبويبين",
+        "close_this_tab": "إغلاق هذا التبويب",
+        "close_tab": "إغلاق التبويب",
+        "new_tab": "تبويب جديد"
+      }
+    },
+    "trending_tokens": {
+      "all": "الكل",
+      "no_results": {
+        "title": "لا توجد نتائج",
+        "body": "حاول التصفح في إطار زمني أوسع أو شبكة أو فئة مختلفة."
+      },
+      "and": "و",
+      "and_others": {
+        "one": "و %{count} آخر",
+        "other": "و %{count} آخرين"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "الشائع",
+          "RAINBOW": "رينبو",
+          "NEW": "جديد",
+          "FARCASTER": "فاركاستر"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "الترتيب",
+            "menuOption": "افتراضي"
+          },
+          "VOLUME": "الحجم",
+          "MARKET_CAP": "القيمة السوقية",
+          "TOP_GAINERS": "أعلى الرابحين",
+          "TOP_LOSERS": "أعلى الخاسرين"
+        },
+        "time": {
+          "H12": "12 ساعة",
+          "H12_ABBREVIATED": "12 ساعة",
+          "H24": "24 ساعة",
+          "H24_ABBREVIATED": "24 ساعة",
+          "D7": "أسبوع واحد",
+          "D3": "3 أيام"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "تخصيص الشبكات",
+        "tap_the": "اضغط على",
+        "button_to_set_up": "الزر أدناه لإعدادها"
+      },
+      "drop_here_to_unpin": "إفلات هنا لإلغاء التثبيت",
+      "edit": "تعديل",
+      "network": "الشبكة",
+      "networks": "الشبكات",
+      "drag_to_rearrange": "سحب لإعادة الترتيب",
+      "show_less": "اعرض أقل",
+      "more": "أكثر",
+      "show_more": "المزيد من الشبكات",
+      "all_networks": "جميع الشبكات",
+      "search": "بحث"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "العنوان أو ENS",
+        "suggested_users": "المستخدمون المقترحون",
+        "airdrop_lists": "قوائم الإسقاط",
+        "max_recipients_reached": "تم الوصول إلى حد أقصى %{maxRecipientCount} للمستلمين"
+      },
+      "image_upload_error": {
+        "title": "عذرًا، حدث خطأ أثناء تحميل صورتك.",
+        "subtitle": "يرجى المحاولة مرة أخرى."
+      },
+      "network_field": {
+        "balance": "الرصيد: %{balance}",
+        "not_enough_funds": "لا توجد أموال كافية لإطلاق رمز"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "رصيد متاح: %{balance}",
+        "title": "شراء الرموز مسبقاً"
+      },
+      "review": {
+        "token_allocation": "تخصيص الرمز",
+        "your_share": "نصيبك",
+        "airdropping": "إسقاط",
+        "about": "حول",
+        "total_cost": "التكلفة الإجمالية",
+        "initial_price": "السعر الأولي",
+        "market_cap": "قيمة السوق",
+        "total_supply": "الإمداد الكلي",
+        "network": "الشبكة"
+      },
+      "creating": {
+        "deploying": "جاري نشر %{symbol}..."
+      },
+      "success": {
+        "title": "%{symbol} على قيد الحياة!",
+        "congrats": "تهانينا، لقد أطلقت %{name} للتو في العالم! شاركها لنشر الإيجابية."
+      },
+      "input_errors": {
+        "too_long": "طويل جدًا، صديقي.",
+        "invalid_input": "إدخال غير صالح",
+        "symbol_required": "التسمية مطلوبة",
+        "name_required": "الاسم مطلوب",
+        "too_big": "كبير جدًا.",
+        "must_be_greater_than_0": "يجب أن يكون أكبر من 0",
+        "amount_is_greater_than_balance": "المبلغ أكبر من الرصيد",
+        "amount_is_greater_than_max_prebuy_amount": "يتجاوز الحد الأقصى للشراء المسبق %{maxPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_is_less_than_min_prebuy_amount": "يجب أن يتجاوز الحد الأدنى للشراء المسبق %{minPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_too_small": "المبلغ صغير جدًا! حاول استخدام المزيد!"
+      },
+      "titles": {
+        "total_supply": "الإمداد الكلي",
+        "ticker": "التسمية",
+        "name": "الاسم",
+        "network": "الشبكة",
+        "description": "الوصف",
+        "airdrop": "الإسقاط على الأصدقاء",
+        "required_info": "المعلومات المطلوبة",
+        "about": "حول",
+        "token_allocation": "تخصيص الرمز",
+        "token_allocation_breakdown": "تفصيل تخصيص الرمز",
+        "mcap": "رأس المال السوقي"
+      },
+      "placeholders": {
+        "ticker": "$اسم",
+        "enter_coin_name": "أدخل اسم العملة",
+        "describe_your_coin": "صف عملتك"
+      },
+      "buttons": {
+        "hold_to_create": "اضغط للمشاركة",
+        "creating": "جاري الإنشاء...",
+        "share_link": "شارك الرابط",
+        "token_allocation_info": "مزيد من المعلومات",
+        "got_it": "فهمت",
+        "cancel": "إلغاء"
+      },
+      "header": {
+        "new_coin": "عملة جديدة",
+        "review": "مراجعة",
+        "creating": "إنشاء"
+      },
+      "links": {
+        "x": {
+          "name": "X/تويتر)",
+          "placeholder": "اسم المستخدم"
+        },
+        "telegram": {
+          "name": "تيليجرام",
+          "placeholder": "القناة"
+        },
+        "farcaster": {
+          "name": "فاركاستر",
+          "placeholder": "اسم المستخدم"
+        },
+        "website": {
+          "name": "الموقع الإلكتروني",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "آخر",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "إضافة المزيد"
+      },
+      "discard_and_exit": "تجاهل واخرج",
+      "airdrops_sheet": {
+        "claim_button_text": "المطالبة",
+        "empty_state_title": "لا توجد إسقاطات بعد",
+        "title": "ادعاء عملات قوس قزح"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "جار التحميل",
+          "subtitle_has_airdrops": "متاح للمطالبة",
+          "subtitle_no_airdrops": "لا توجد إسقاطات بعد",
+          "title": "الإسقاطات",
+          "title_singular": "إسقاط جوي"
+        },
+        "launch": {
+          "line_one": "إطلاق\n",
+          "line_two": "عملتك"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "بواسطة",
+        "claiming": "يتم المطالبة",
+        "created_by": "مصنوع بواسطة %{name}",
+        "gifted_to": "مهدى إلى",
+        "hold_to_claim": "اضغط للمطالبة",
+        "hold_to_retry": "اضغط لإعادة المحاولة",
+        "successfully_claimed": "تمت المطالبة بنجاح",
+        "title": "طالب ب $%{symbol}",
+        "to_claim_on": "للمطالبة على %{network}",
+        "view_coin": "عرض العملة",
+        "you": "أنت"
+      },
+      "errors": {
+        "header": "خطأ في إطلاق الرمز",
+        "contract_interaction_failed": "فشل التفاعل مع العقد",
+        "gas_estimation_failed": "فشل تقدير الغاز",
+        "insufficient_funds": "أموال غير كافية",
+        "unknown_error": "خطأ غير معروف",
+        "transaction_failed": "فشلت المعاملة",
+        "wallet_connection_error": "خطأ في اتصال المحفظة",
+        "invalid_params": "معلمات غير صالحة",
+        "missing_required_param": "المعلمات المطلوبة مفقودة",
+        "unsupported_network": "إطلاق التوكن غير مدعوم على هذه الشبكة"
+      }
+    },
+    "done": "تم",
+    "copy": "نسخ",
+    "paste": "لصق",
+    "new": "جديد",
+    "market_data": {
+      "vol": "الحجم",
+      "price": "السعر",
+      "mcap": "رأس المال السوقي"
+    },
+    "king_of_hill": {
+      "title": "منصة الإطلاق",
+      "launch": "إطلاق",
+      "current_king": "الملك الحالي",
+      "last_winner": "آخر فائز",
+      "no_previous_winner": "لا يوجد فائز سابق",
+      "round_ends_in": "تنتهي الجولة خلال",
+      "how_it_works": "كيف يعمل",
+      "starting_next_round": "بدء الجولة التالية",
+      "left": "المتبقي",
+      "king_of_the_hill": "ملك التل",
+      "name": "الاسم",
+      "explain_sheet": {
+        "next": "التالي",
+        "got_it": "فهمت",
+        "steps": {
+          "step_1": {
+            "title": "السباق مباشر",
+            "subtitle_parts": [
+              "الملك الحالي هو الرمز الذي تم إنشاؤه في آخر 30 يوماً والذي حقق أكثر شهرة",
+              " حجم الشراء ",
+              "اليوم."
+            ]
+          },
+          "step_2": {
+            "title": "تاج واحد يوميًا",
+            "subtitle_parts": [
+              "عند",
+              " منتصف الليل (12:00 صباحًا UTC)، ",
+              "يُتوَّج الرمز المتصدر فائز اليوم."
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "التنبؤات",
+        "subtitle": "المراهنة على الأحداث الواقعية"
+      },
+      "explain_sheet": {
+        "next": "التالي",
+        "get_started": "ابدأ الآن",
+        "title": "التنبؤات",
+        "steps": {
+          "step_1": {
+            "title": "التنبؤات",
+            "subtitle_parts": [
+              "جرب طريقة جديدة لمتابعة ما يحدث في الأسواق. مدعوم من Polymarket"
+            ]
+          },
+          "step_2": {
+            "title": "المراهنة على كل شيء تقريبًا",
+            "subtitle_parts": [
+              "اختر السوق الذي تفضله، ضع رهانك، وشاهد إلى أين يتجه."
+            ]
+          },
+          "step_3": {
+            "title": "اختر نتيجتك",
+            "subtitle_parts": [
+              "كل سوق لديه خيارات واضحة. اختر الذي تؤمن به وتتبع أدائه."
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "التنبؤات"
+      },
+      "new_position": {
+        "title": "ضع الرهان",
+        "amount": "الكمية",
+        "chance_of_outcome": "فرصة النتيجة",
+        "to_win": "للفوز",
+        "spread": "الانتشار",
+        "hold_to_place_bet": "اضغط للاستمرار في الرهان",
+        "placing_bet": "جارٍ وضع الرهان...",
+        "approving_trading": "جارٍ الموافقة على التداول...",
+        "converting_collateral": "جارٍ تحويل الضمان...",
+        "confirming_order": "جارٍ تأكيد الطلب...",
+        "deposit_funds": "إيداع الأموال",
+        "average_price": "السعر المتوسط",
+        "no_liquidity_title": "لا توجد سيولة",
+        "no_liquidity_description": "لا يوجد بائعون لهذه النتيجة.",
+        "insufficient_liquidity_title": "السيولة غير كافية",
+        "insufficient_liquidity_description": "جرّب مبلغًا أصغر لهذا الطلب.",
+        "errors": {
+          "not_enough_liquidity": "لا يوجد سيولة كافية لتنفيذ الطلب بالكامل.",
+          "please_lower_amount": "يرجى تقليل الكمية والمحاولة مرة أخرى.",
+          "no_liquidity_at_price": "لا توجد سيولة عند هذا السعر.",
+          "trading_approval_failed_title": "يتعذّر الموافقة على التداول",
+          "trading_approval_failed_message": "يرجى المحاولة مرة أخرى.",
+          "collateral_conversion_failed_title": "يتعذّر تحويل الضمان",
+          "collateral_conversion_failed_message": "يرجى المحاولة مرة أخرى."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "اضغط للمطالبة",
+        "hold_to_clear": "اضغط للتنظيف",
+        "hold_to_cash_out": "اضغط لسحب الأموال",
+        "claiming": "جارٍ المطالبة...",
+        "clearing": "جاري المسح...",
+        "cashing_out": "سحب الأموال...",
+        "confirming_order": "جارٍ تأكيد الطلب...",
+        "position_value": "قيمة الموقع"
+      },
+      "cash_out": {
+        "title": "سحب الرهان",
+        "current_price": "السعر الحالي",
+        "average_price": "السعر المتوسط",
+        "profit_loss": "الربح / الخسارة",
+        "receive": "استلم",
+        "spread": "الانتشار",
+        "cash_out": "سحب النقد",
+        "no_liquidity_title": "لا توجد سيولة",
+        "no_liquidity_description": "لا يوجد مشترون لهذه النتيجة.",
+        "insufficient_liquidity_title": "السيولة غير كافية",
+        "insufficient_liquidity_description": "جرّب مبلغًا أصغر للسحب النقدي."
+      },
+      "search": {
+        "placeholder": "ابحث عن أسواق التنبؤ",
+        "input_placeholder": "البحث في الأسواق",
+        "no_results": "لم يتم العثور على نتائج"
+      },
+      "event": {
+        "outcomes": "النتائج",
+        "about": "حول",
+        "show_rules": "عرض القواعد",
+        "rules": "القواعد",
+        "end_date": "تاريخ الانتهاء",
+        "resolution_source": "مصدر الحل",
+        "category": "الفئة",
+        "hide_resolved": "إخفاء المحلولين",
+        "show_resolved": "عرض المحلولين",
+        "open_positions": "المواقع المفتوحة",
+        "market_resolved": "السوق محلول",
+        "volume_suffix": "الحجم",
+        "show_less": "اعرض أقل",
+        "show_more": "أظهر المزيد",
+        "resolved": "محلول"
+      },
+      "position": {
+        "outcome": "النتيجة",
+        "odds": "الاحتمالات",
+        "bet": "الرهان",
+        "won": "فاز",
+        "to_win": "للفوز",
+        "claim": "المطالبة",
+        "clear": "مسح",
+        "cash_out": "سحب النقد",
+        "no_open_positions": "لا توجد مواقف مفتوحة",
+        "won_badge": "فاز",
+        "lost_badge": "خسر",
+        "learn_more": "تعرف على المزيد عن التنبؤات"
+      },
+      "tabs": {
+        "browse": "تصفح",
+        "portfolio": "المحفظة"
+      },
+      "market": {
+        "buy_outcome": "اشتري %{outcome}"
+      },
+      "bet_types": {
+        "winner": "الفائز",
+        "spreads": "الانتشارات",
+        "totals": "الإجماليات",
+        "other": "آخر"
+      },
+      "sports": {
+        "vs": "مقابل",
+        "live": "مباشر",
+        "game_best_of": "اللعبة %{currentPeriod} - الأفضل من %{bestOf}",
+        "final": "نهائي",
+        "no_games": "لا توجد مباريات اليوم أو غدًا"
+      },
+      "outcomes": {
+        "yes": "نعم",
+        "yes_badge": "نعم",
+        "no_badge": "لا"
+      },
+      "errors": {
+        "title": "خطأ",
+        "failed_to_place_bet": "فشل في وضع الرهان. يرجى المحاولة مرة أخرى.",
+        "failed_to_cash_out": "فشل في سحب الموقف. يرجى المحاولة مرة أخرى.",
+        "failed_to_claim": "فشل في المطالبة بالموقف. يرجى المحاولة مرة أخرى."
+      },
+      "account": {
+        "hide_lost_bets": "إخفاء الرهانات الخاسرة",
+        "show_lost_bets": "عرض الرهانات الخاسرة",
+        "lost_bets_dont_clear": "لا تتم إزالة الرهانات الخاسرة تلقائيًا. يمكنك مسحها أدناه."
+      },
+      "in_review": "قيد المراجعة"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "تقديم",
+        "rainbow_token": "رمز Rainbow",
+        "description_prefix": "قل مرحبًا لـ ",
+        "description_suffix": " تحقّق مما إذا كنت مؤهلًا للإسقاط الجوي الآن.",
+        "check_eligibility": "تحقق من الأهلية"
+      },
+      "feature_card": {
+        "subtitle": "قل مرحبًا لـ $RNBW، تحقّق من أهليتك الآن."
+      },
+      "claim": {
+        "claim_title": "مطالبة $RNBW",
+        "available_to_claim": "متاح للمطالبة",
+        "your_airdrop": "الإسقاط الجوي الخاص بك",
+        "your_airdrop_description": "شكرًا لاستخدامك Rainbow. يتم احتساب الإسقاط الجوي الخاص بك بناءً على نشاطك السابق.",
+        "claim_failed_title": "خطأ أثناء المطالبة بالمكافآت",
+        "claim_failed_message": "يرجى المحاولة مرة أخرى.",
+        "claim_later": "المطالبة لاحقًا",
+        "almost_there": "أوشكت على الانتهاء..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "تمت المطالبة بالإسقاط الجوي",
+        "you_claimed": "لقد طالبت بـ"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "تمت المطالبة بالمكافآت",
+        "you_claimed": "لقد طالبت بـ"
+      },
+      "airdrop": {
+        "no_airdrop": "لا يوجد إسقاط جوي",
+        "no_airdrop_description": "لم تتلقَّ هذه المحفظة إسقاطًا جويًا.",
+        "already_claimed": "تمت المطالبة بالفعل",
+        "already_claimed_description": "لقد قمت بالفعل بالمطالبة بالإسقاط الجوي الخاص بك."
+      },
+      "airdrop_card": {
+        "your_airdrop": "الإسقاط الجوي الخاص بك"
+      },
+      "how_to_earn": {
+        "earn_rewards": "اكسب مكافآت",
+        "description": "اكسب $RNBW من خلال مبادلة العملات. ستتوفر قريبًا المزيد من طرق الكسب."
+      },
+      "loading_labels": {
+        "checking_historical_activity": "جارٍ التحقق من النشاط السابق...",
+        "checking_eligibility": "جارٍ التحقق من الأهلية...",
+        "claiming_rewards": "جارٍ المطالبة بالمكافآت...",
+        "submitting_transaction": "جارٍ إرسال المعاملة...",
+        "claiming_airdrop": "جارٍ المطالبة بالإسقاط الجوي...",
+        "counting_your_points": "جارٍ احتساب نقاطك...",
+        "oh_i_see": "أوه، فهمت..."
+      },
+      "longer_than_usual": "تستغرق المطالبة وقتًا أطول من المعتاد. قد يستغرق ذلك ما يصل إلى دقيقة واحدة."
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "إسقاط جوي",
+        "rewards": "المكافآت"
+      },
+      "shared": {
+        "tier_label": "فئة %{tierName}",
+        "loyalty_progress": "تقدّم الولاء",
+        "fee_cashback": "استرداد رسوم نقدًا"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "قم بالرهن للوصول إلى الفئة التالية"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "قم بالرهن لفتح القفل"
+      },
+      "staking_card": {
+        "stake": "رهن",
+        "enable_staking": "تفعيل الرهن",
+        "buy_rnbw": "شراء RNBW",
+        "unstake": "إلغاء الرهن",
+        "available_to_stake": "متاح للرهن",
+        "available_to_add": "متاح للإضافة",
+        "minimum_stake_amount_required": "تحتاج إلى ما لا يقل عن %{minStakeAmount} RNBW للتخزين"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "الأرباح مدى الحياة",
+        "exit_fee_rewards": "مكافآت رسوم الخروج"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "تم الوصول إلى نقطة التعادل!",
+        "earned_prefix": "لقد ربحت ",
+        "earned_middle": " من المُجمَّع. فقط ",
+        "earned_suffix": " أخرى للوصول إلى ربحٍ صافٍ."
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "اضغط مع الاستمرار للرهن",
+        "confirm_button_error": "تعذّر الرهن",
+        "confirm_button_loading": "جاري الرهن...",
+        "confirm_button_over_balance": "رصيد RNBW غير كافٍ",
+        "confirm_button_zero_amount": "أدخل المبلغ",
+        "execution_error_title": "خطأ في الرهن",
+        "insufficient_gas": "الغاز غير كافٍ",
+        "quote_error": "تعذّر تحضير الرهن",
+        "receive": "ستتم المطالبة بالمكافآت تلقائيًا",
+        "title": "ارهن $RNBW",
+        "minimum_amount": "الحد الأدنى 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "مقدمة",
+        "title": "جاري الرهن",
+        "description": "قم بتخزين RNBW لفتح مستويات الحالة ومزايا الأعضاء الحصرية.",
+        "fee_cashback": "استرداد رسوم نقدًا",
+        "fee_cashback_subtitle": "احصل على ما يصل إلى 100% من الرسوم على شكل RNBW مُخزَّن.",
+        "exit_fee_title": "رسوم خروج %{exitFeePercentage}%",
+        "exit_fee_subtitle": "يمكنك إلغاء التخزين في أي وقت. ما عليك سوى دفع رسوم خروج بنسبة %{exitFeePercentage}% تُوزَّع على المخزِّنين الآخرين.",
+        "stay_in_to_earn_more": "ابقَ لتكسب أكثر",
+        "stay_in_to_earn_more_subtitle": "عندما يُلغي شخص ما تخزين RNBW الخاص به، تعود رسوم الخروج إلى الذين ما زالوا في المجمّع.",
+        "enable_staking": "تفعيل الرهن"
+      },
+      "unstake_sheet": {
+        "exit_fee": "رسوم الخروج",
+        "warning_description": "سيتم فرض رسوم بنسبة %{exitFeePercentage}% على رصيدك المُخزَّن حاليًا عند إلغاء التخزين.",
+        "unstake_failed_title": "فشل الاسترداد",
+        "unstake_failed_message": "حدث خطأ أثناء إلغاء رهن RNBW الخاص بك. يُرجى المحاولة مرة أخرى.",
+        "unstake_title": "إلغاء رهن $%{symbol}",
+        "receive": "استلم",
+        "total_return": "إجمالي العائد",
+        "hold_to_unstake": "اضغط مع الاستمرار لإلغاء الرهن",
+        "unstaking": "جارٍ إلغاء الرهن..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "استعادة محفظتك",
+      "restore": "استعادة",
+      "dismiss": "رفض",
+      "cause_passcode_disabled": "يبدو أنك قد قمت بتعطيل رمز المرور الخاص بك.",
+      "cause_switched_devices": "يبدو أنك قد قمت بتبديل الأجهزة.",
+      "resolution_enable_passcode": "لإستخدام محفظتك، أعد تفعيلها في إعدادات جهازك.",
+      "resolution_restore_backup": "لإستخدام محفظتك، قم بالاستعادة من نسخة احتياطية أو أعد استيراد عبارة الاسترداد السرية الخاصة بك."
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "كسب المكافآت",
+      "this_transaction_will_earn": "ستكسب هذه المعاملة تقريبًا "
+    }
+  }
+}

@@ -1,0 +1,114 @@
+import React, { useCallback, useMemo } from 'react';
+
+import { triggerHaptics } from 'react-native-turbo-haptics';
+
+import { ButtonPressAnimation } from '@/components/animations/ButtonPressAnimation';
+import { ImgixImage } from '@/components/images';
+import { Box, Stack, Text } from '@/design-system';
+import { MarqueeList } from '@/framework/ui/components/MarqueeList';
+import { type EnsMarqueeAccount } from '@/graphql/__generated__/metadata';
+import { useNavigation } from '@/navigation/Navigation';
+import Routes from '@/navigation/routesNames';
+
+import { useEnsRecordsStore } from '../../data/stores/recordsStore';
+import { useEnsMarquee } from '../../resources/marqueeQuery';
+
+type MarqueeItemType = {
+  account: EnsMarqueeAccount;
+  name: string;
+  onPress: () => void;
+  testID?: string;
+};
+
+const lineHeight = 30;
+const estimateDescriptionProfilePreviewHeight = (description?: string) => {
+  return description ? Math.ceil(description.length / 50) * lineHeight : 0;
+};
+
+export function IntroMarquee({ isSmallPhone }: { isSmallPhone: boolean }) {
+  const { navigate } = useNavigation();
+
+  const { data: accounts } = useEnsMarquee();
+
+  const handlePressENS = useCallback(
+    (ensName: string) => {
+      const data = useEnsRecordsStore.getState().get({ name: ensName });
+      const description = data?.records?.description || '';
+      navigate(Routes.PROFILE_PREVIEW_SHEET, {
+        address: ensName,
+        descriptionProfilePreviewHeight: estimateDescriptionProfilePreviewHeight(description),
+        fromRoute: Routes.DISCOVER_SCREEN,
+      });
+    },
+    [navigate]
+  );
+
+  const renderItem = useCallback(
+    ({ item, onPressStart, testID }: { item: MarqueeItemType; onPressStart: () => void; testID?: string }) => (
+      <ENSAvatarPlaceholder account={item.account} onPress={item.onPress} onPressStart={onPressStart} testID={testID} />
+    ),
+    []
+  );
+
+  const items = useMemo(
+    () =>
+      accounts.map((account, index) => ({
+        account,
+        onPress: () => handlePressENS(account.name),
+        testID: `ens-names-marquee-item-${index}`,
+      })),
+    [accounts, handlePressENS]
+  );
+
+  return (
+    <Box height={{ custom: isSmallPhone ? 90 : 100 }}>
+      <MarqueeList height={isSmallPhone ? 90 : 100} items={items} renderItem={renderItem} speed={-15} testID="ens-names-marquee" />
+    </Box>
+  );
+}
+
+function ENSAvatarPlaceholder({
+  account,
+  onPress,
+  onPressStart,
+  testID,
+}: {
+  account: EnsMarqueeAccount;
+  onPress: () => void;
+  onPressStart: () => void;
+  testID?: string;
+}) {
+  return (
+    <ButtonPressAnimation
+      onCancel={({ nativeEvent: { state, close } }) => {
+        // Ensure the press has been triggered
+        if (state === 5 && close) {
+          triggerHaptics('selection');
+          onPress();
+        }
+      }}
+      onPress={onPress}
+      onPressStart={onPressStart}
+      scaleTo={0.8}
+      testID={testID}
+    >
+      <Box paddingHorizontal="12px">
+        <Stack alignHorizontal="center" space={{ custom: 13 }}>
+          <Box
+            as={ImgixImage}
+            background="body (Deprecated)"
+            borderRadius={80}
+            height={{ custom: 80 }}
+            shadow="15px light (Deprecated)"
+            source={{ uri: account.avatar }}
+            width={{ custom: 80 }}
+            size={100}
+          />
+          <Text align="center" color="secondary50 (Deprecated)" size="12px / 14px (Deprecated)" weight="semibold">
+            {account.name}
+          </Text>
+        </Stack>
+      </Box>
+    </ButtonPressAnimation>
+  );
+}

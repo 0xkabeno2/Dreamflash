@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "Ocultar",
+      "label_24h": "24h",
+      "label_asset": "Ativo",
+      "label_price": "Preço",
+      "label_quantity": "Quantidade",
+      "label_status": "Status",
+      "label_total": "Total",
+      "low_market_value": "com baixo valor de mercado",
+      "no_market_value": "sem valor de mercado",
+      "show": "Mostrar",
+      "show_all": "Mostrar tudo",
+      "show_less": "Mostrar menos",
+      "tab_tokens": "Tokens",
+      "tab_balances_empty_state": "Saldo",
+      "tab_balances_tooltip": "Saldos de Ethereum e Token",
+      "tab_claimables": "Reivindicáveis",
+      "tab_collectibles": "Colecionáveis",
+      "tab_interactions": "Interações",
+      "tab_interactions_tooltip": "Interações de Contrato Inteligente",
+      "tab_investments": "Pools",
+      "tab_savings": "Poupanças",
+      "tab_showcase": "Vitrine",
+      "tab_perps": "Perps",
+      "tab_polymarket": "Previsões",
+      "tab_positions": "Posições",
+      "tab_rewards": "Recompensas",
+      "tab_transactions": "Transações",
+      "tab_transactions_tooltip": "Transações e Transferências de Token",
+      "tab_uniquetokens": "Tokens Únicos",
+      "tab_uniquetokens_tooltip": "Tokens Únicos",
+      "token": "token",
+      "tokens": "tokens",
+      "tx_failed": "Falha",
+      "tx_fee": "Taxa",
+      "tx_from": "De",
+      "tx_from_lowercase": "de",
+      "tx_hash": "Hash da Transação",
+      "tx_pending": "Pendente",
+      "tx_received": "Recebido",
+      "tx_self": "Próprio",
+      "tx_sent": "Enviado",
+      "tx_timestamp": "Carimbo de data/hora",
+      "tx_to": "Para",
+      "tx_to_lowercase": "para",
+      "unknown_token": "Token desconhecido"
+    },
+    "activity_list": {
+      "title": "Atividade",
+      "empty_state": {
+        "default_label": "Nenhuma transação ainda",
+        "recycler_label": "Nenhuma transação ainda",
+        "testnet_label": "Seu histórico de transações de testnet começa agora!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "ou envie ETH para sua carteira",
+        "send_from_another_source": "Envie do Coinbase ou de outra exchange ou peça a um amigo!"
+      },
+      "limit_left_this_week": "$%{remainingLimit} restantes nesta semana",
+      "limit_left_this_year": "$%{remainingLimit} restantes este ano",
+      "test_eth": {
+        "add_from_faucet": "Adicionar do faucet",
+        "or_send_test_eth": "ou envie test ETH para sua carteira",
+        "request_test_eth": "Solicitar test ETH através do faucet %{testnetName}",
+        "send_test_eth_from_another_source": "Envie test ETH de outra carteira %{testnetName} ou peça a um amigo!"
+      },
+      "to_get_started_android": "Para começar, compre algum ETH",
+      "to_get_started_ios": "Para começar, compre algum ETH com o Apple Pay",
+      "weekly_limit_reached": "Limite semanal atingido",
+      "yearly_limit_reached": "Limite anual atingido"
+    },
+    "assets": {
+      "unkown_token": "Token desconhecido"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "Atividades",
+        "animals": "Animais e Natureza",
+        "flags": "Bandeiras",
+        "food": "Comida e Bebida",
+        "objects": "Objetos",
+        "smileys": "Sorrisos e Pessoas",
+        "symbols": "Símbolos",
+        "travel": "Viagens e Lugares"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "Você precisa autenticar para prosseguir com o processo de Backup",
+        "decrypting_data": "Senha incorreta! Por favor, tente novamente.",
+        "no_backups_found": "Não conseguimos encontrar seu backup anterior!",
+        "cant_get_encrypted_data": "Não conseguimos acessar seu backup neste momento. Por favor, tente novamente mais tarde.",
+        "missing_pin": "Algo deu errado ao processar seu código PIN. Por favor, tente novamente mais tarde.",
+        "generic": "Erro ao tentar fazer backup. Código de erro: %{errorCodes}",
+        "no_keys_found": "Nenhuma chave encontrada. Por favor, tente novamente.",
+        "backup_not_found": "Backup não encontrado. Por favor, tente novamente.",
+        "no_account_found": "Não foi possível recuperar os arquivos de backup. Certifique-se de que você está logado.",
+        "damaged_wallet": "Incapaz de fazer backup da carteira. Dados do keychain ausentes."
+      },
+      "wrong_pin": "O código PIN que você digitou está incorreto e não podemos fazer backup. Por favor, tente novamente com o código correto.",
+      "already_backed_up": {
+        "backed_up": "Foi feito backup",
+        "backed_up_manually": "Backup manual feito",
+        "backed_up_message": "Sua carteira está protegida",
+        "imported": "Importado",
+        "imported_message": "Sua carteira foi importada"
+      },
+      "wallet_group_title_plural": "Grupo da Carteira %{walletGroupNumber}",
+      "wallet_group_title_singular": "Grupo de Carteiras",
+      "private_key_plural": "Chave Privada %{privateKeyNumber}",
+      "private_key_singluar": "Chave Privada",
+      "backup_deleted_successfully": "Backups excluídos com sucesso",
+      "cloud": {
+        "no_backups": "Nenhum backup encontrado",
+        "failed_to_fetch_backups": "Falha ao buscar backups",
+        "retry": "Tentar novamente",
+        "refresh": "Atualizar",
+        "syncing_cloud_store": "Sincronizando com %{cloudPlatformName}",
+        "fetching_backups": "Recuperando backups de %{cloudPlatformName}",
+        "back_up_to_platform": "Faça backup para %{cloudPlatformName}",
+        "restore_from_platform": "Restaurar de %{cloudPlatformName}",
+        "restoration_in_progress": "Restauração em andamento",
+        "how_would_you_like_to_backup": "Como você gostaria de fazer o backup da sua carteira?",
+        "manage_platform_backups": "Ver Backups de %{cloudPlatformName}",
+        "cloud_platform_backup_settings": "Configurações de Backup de %{cloudPlatformName}",
+        "cloud_backup": "Backup em Nuvem",
+        "backing_up": "Fazendo backup...",
+        "backup_success": "Backup Realizado com Sucesso",
+        "backup_failed": "Falha no Backup",
+        "manual_backup": "Backup manual",
+        "back_to_cloud_platform_now": "Fazer Backup para %{cloudPlatform} Agora",
+        "add_wallet_to_cloud_backups": "Adicionar esta carteira ao seu backup na nuvem?",
+        "enable_cloud_backups": "Ativar Backups na Nuvem",
+        "mayber_later": "Talvez Mais Tarde",
+        "recommended_for_beginners": "Recomendado para iniciantes.",
+        "choose_backup": "Escolha o backup que você gostaria de restaurar",
+        "backup_to_cloud_now": "Fazer Backup para %{cloudPlatformName} Agora",
+        "choose_backup_cloud_description": "Faça backup da sua carteira de forma segura para %{cloudPlatform}, para que você possa restaurá-la se perder seu dispositivo ou adquirir um novo.",
+        "choose_backup_manual_description": "Faça o backup da sua carteira manualmente, salvando sua frase secreta em um local seguro.",
+        "enable_cloud_backups_description": "Se você preferir fazer o backup das suas carteiras manualmente, pode fazê-lo abaixo.",
+        "latest_backup": "Último backup: %{date}",
+        "back_up_all_wallets_to_cloud": "Fazer Backup de Todas as Carteiras para %{cloudPlatformName}",
+        "most_recent_backup": "Backup Mais Recente",
+        "out_of_date": "Desatualizado",
+        "up_to_date": "Atualizado",
+        "older_backups": "Backups Antigos",
+        "no_older_backups": "Sem Backups Antigos",
+        "older_backups_title": "%{date} às %{time}",
+        "statuses": {
+          "not_enabled": "Não Habilitado",
+          "syncing": "Sincronizando",
+          "out_of_date": "Desatualizado",
+          "up_to_date": "Atualizado"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "Esta senha é",
+          "not": "não",
+          "a_password_youll_remember_part_two": "recuperável. Certifique-se de escolher uma senha que você se lembrará.",
+          "backup_password": "Senha",
+          "choose_a_password": "Crie uma senha para proteger seu backup",
+          "confirm_backup": "Confirmar Backup",
+          "enter_backup_password": "Digite sua senha de backup",
+          "to_restore_from_backup": "Para restaurar a partir deste backup, digite a senha que você criou quando fez o backup",
+          "confirm_password": "Confirmar senha",
+          "confirm_placeholder": "Repetir Senha",
+          "it_cant_be_recovered": "Não pode ser recuperado!",
+          "minimum_characters": "Mínimo de %{minimumLength} caracteres",
+          "passwords_dont_match": "Senhas não coincidem",
+          "strength": {
+            "level1": "Senha fraca",
+            "level2": "Senha boa",
+            "level3": "Senha ótima",
+            "level4": "Senha forte"
+          },
+          "use_a_longer_password": "Use uma senha mais longa"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "Adicionar ao %{cloudPlatformName} Backup",
+        "backup_password_placeholder": "Senha de backup",
+        "confirm_backup": "Confirmar Backup",
+        "enter_backup_description": "Para adicionar esta carteira ao seu backup %{cloudPlatformName} , digite sua senha de backup existente",
+        "enter_backup_password": "Digite a senha de backup"
+      },
+      "explainers": {
+        "backup": "Não se esqueça dessa senha! Ela é separada da sua senha %{cloudPlatformName} , e você deve salvá-la em um local seguro.\n\nVocê precisará dela para restaurar sua carteira a partir do backup no futuro.",
+        "add_to_backups": "Você tem mais de uma carteira que precisa ser feita backup. Por razões de segurança, atualmente só conseguimos fazer o backup de uma carteira por vez.",
+        "if_lose_cloud": "Se você perder este dispositivo, poderá recuperar o backup criptografado da sua carteira a partir de %{cloudPlatformName}.",
+        "if_lose_imported": "Se você perder este dispositivo, poderá restaurar sua carteira com a chave que você importou originalmente.",
+        "if_lose_manual": "Se você perder este dispositivo, poderá restaurar sua carteira com a frase secreta que você salvou."
+      },
+      "manual": {
+        "backup_manually": "Backup Manual",
+        "label": "Salve seu %{typeName}",
+        "with_your_label": "Seu %{typeName}",
+        "backup_manually_now": "Você gostaria de fazer o backup desta carteira?",
+        "back_up_now": "Fazer Backup Agora",
+        "already_backed_up": "Já foi feito backup",
+        "pkey": {
+          "confirm_save": "􀆅 Eu salvei minha chave",
+          "save_them": "Copie e salve-a em seu gerenciador de senhas ou em outro local seguro.",
+          "these_keys": "Esta é a chave da sua carteira!",
+          "description": "Qualquer pessoa que possuir essa chave pode acessar sua carteira! Você nunca deveria compartilhá-la."
+        },
+        "seed": {
+          "confirm_save": "􀆅 Eu salvei essas palavras",
+          "save_them": "Escreva-as ou salve-as em seu gerenciador de senhas.",
+          "these_keys": "Essas palavras são as chaves da sua carteira!",
+          "description": "Essas palavras são as chaves para sua carteira. Certifique-se de salvá-las em um local seguro."
+        },
+        "create_new_secret_phrase": "Crie uma Nova Frase Secreta"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "Faça backup da sua carteira",
+        "dont_risk": "Não arrisque seu dinheiro! Faça backup da sua carteira para poder recuperá-la se perder este dispositivo.",
+        "not_backed_up": "Não foi feito backup"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "Senha de backup",
+        "confirm_backup": "Confirmar Backup",
+        "enter_backup_password": "Digite a senha de backup",
+        "enter_backup_password_description": "Para restaurar sua carteira, insira a senha de backup que você criou",
+        "error_while_restoring": "Erro ao restaurar o backup",
+        "incorrect_pin_code": "Código PIN incorreto",
+        "incorrect_password": "Senha incorreta",
+        "restore_from_cloud_platform": "Restaurar de %{cloudPlatformName}"
+      },
+      "secret": {
+        "anyone_who_has_these": "Qualquer pessoa que tiver essas palavras poderá acessar toda a sua carteira!",
+        "biometrically_secured": "Sua conta foi protegida com dados biométricos, como impressão digital ou identificação facial. Para ver sua frase de recuperação, ative a biometria nas configurações do seu telefone.",
+        "no_seed_phrase": "Não foi possível recuperar sua frase de recuperação. Certifique-se de ter autenticado corretamente usando dados biométricos, como a impressão digital ou identificação facial, ou informado corretamente seu código PIN.",
+        "copy_to_clipboard": "Copiar para a área de transferência",
+        "for_your_eyes_only": "Somente para seus olhos",
+        "private_key_title": "Chave Privada",
+        "secret_phrase_title": "Frase Secreta",
+        "show_recovery": "Mostrar Recuperação %{typeName}",
+        "view_private_key": "Ver chave privada",
+        "view_secret_phrase": "Ver frase secreta",
+        "you_need_to_authenticate": "Você precisa se autenticar para acessar sua recuperação %{typeName}"
+      },
+      "warning": {
+        "before_you_proceed": "Antes de prosseguir",
+        "title": "Ver seu %{typeName}",
+        "never_share": "Nunca compartilhe seu %{typeName} ou insira em aplicativos ou sites.",
+        "access": "Qualquer pessoa que tenha seu %{typeName} pode acessar toda a sua carteira.",
+        "hide": "Certifique-se de que ninguém possa ver sua tela ao visualizar seu %{typeName}.",
+        "support": "A equipe de suporte do Rainbow nunca irá solicitar sua %{typeName}.",
+        "button": "􀎽 Mostrar %{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "O Bluetooth está desligado",
+        "message": "Por favor, ative o Bluetooth para usar esse recurso",
+        "open_settings": "Abrir Configurações",
+        "cancel": "Cancelar"
+      },
+      "permissions_alert": {
+        "title": "Permissões do Bluetooth",
+        "message": "Por favor, habilite as permissões do Bluetooth nas configurações para usar esse recurso",
+        "open_settings": "Abrir Configurações",
+        "cancel": "Cancelar"
+      }
+    },
+    "button": {
+      "add": "Adicionar",
+      "add_cash": "Adicionar Dinheiro",
+      "add_to_list": "Adicionar à Lista",
+      "all": "Todos",
+      "attempt_cancellation": "Tentar Cancelamento",
+      "buy_eth": "Comprar Ethereum",
+      "cancel": "Cancelar",
+      "close": "Fechar",
+      "confirm": "Confirmar",
+      "confirm_exchange": {
+        "deposit": "Segurar para Depositar",
+        "enter_amount": "Digite um valor",
+        "fetching_quote": "Obtendo cotação",
+        "insufficient_eth": "ETH insuficiente",
+        "insufficient_bnb": "BNB insuficiente",
+        "insufficient_funds": "Fundos insuficientes",
+        "insufficient_liquidity": "Liquidez insuficiente",
+        "fee_on_transfer": "Taxa na Transferência de Token",
+        "no_route_found": "Nenhuma rota encontrada",
+        "insufficient_matic": "MATIC insuficiente",
+        "insufficient_token": "%{tokenName}insuficiente",
+        "invalid_fee": "Taxa inválida",
+        "invalid_fee_lowercase": "taxa inválida",
+        "loading": "Carregando...",
+        "no_quote_available": "Nenhuma cotação disponível",
+        "review": "Revisão",
+        "submitting": "Enviando",
+        "swap": "Segure para Trocar",
+        "bridge": "Segure para Transferir",
+        "swap_anyway": "Trocar mesmo assim",
+        "symbol_balance_too_low": "Saldo %{symbol} muito baixo",
+        "view_details": "Ver detalhes",
+        "withdraw": "Segure para Sacar"
+      },
+      "connect": "Conectar",
+      "connect_walletconnect": "Usar WalletConnect",
+      "continue": "Continuar",
+      "delete": "Excluir",
+      "dismiss": "Dispensar",
+      "disconnect_account": "Sair",
+      "donate": "Doar ETH",
+      "done": "Concluído",
+      "edit": "Editar",
+      "exchange": "Trocar",
+      "exchange_again": "Trocar Novamente",
+      "exchange_search_placeholder": "Buscar tokens",
+      "exchange_search_placeholder_network": "Buscar tokens na %{network}",
+      "favorites": "Favoritos",
+      "go_back": "Voltar",
+      "go_back_lowercase": "voltar",
+      "got_it": "Entendi",
+      "hide": "Ocultar",
+      "hold_to_authorize": {
+        "authorizing": "Autorizando",
+        "confirming_on_ledger": "Confirmar no Ledger",
+        "hold_keyword": "Segurar",
+        "tap_keyword": "Toque",
+        "hold_to_claim": "Pressione para Solicitar",
+        "claiming": "Reivindicando..."
+      },
+      "hold_to_send": "Segurar para Enviar",
+      "import": "Importar",
+      "learn_more": "Saiba mais",
+      "less": "Menos",
+      "loading": "Carregando",
+      "more": "Mais",
+      "my_qr_code": "Meu QR Code",
+      "next": "Avançar",
+      "no_thanks": "Não, obrigado",
+      "notify_me": "Receber notificações",
+      "offline": "Desconectado",
+      "ok": "OK",
+      "okay": "Ok",
+      "paste": "Colar",
+      "paste_address": "Colar",
+      "paste_seed_phrase": "Colar",
+      "pin": "Pin",
+      "proceed": "Continuar",
+      "proceed_anyway": "Continuar mesmo assim",
+      "receive": "Receber",
+      "remove": "Remover",
+      "save": "Salvar",
+      "skip": "Pular",
+      "send": "Enviar",
+      "send_another": "Enviar outro",
+      "share": "Compartilhar",
+      "swap": "Trocar",
+      "try_again": "Tentar novamente",
+      "unhide": "Mostrar",
+      "unpin": "Desafixar",
+      "view": "Visualizar",
+      "hidden": "Oculto",
+      "claim": "Reivindicar"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "Crie seu perfil ENS",
+        "body": "Substitua seu endereço da carteira por um perfil de sua propriedade."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "Registre um nome .eth"
+      },
+      "eth": {
+        "today": "hoje"
+      },
+      "gas": {
+        "average": "Média",
+        "gwei": "Gwei",
+        "high": "Alto",
+        "loading": "Carregando…",
+        "low": "Baixo",
+        "network_fees": "Taxas de rede",
+        "surging": "Em alta",
+        "very_low": "Muito baixo"
+      },
+      "learn": {
+        "learn": "Aprender",
+        "cards": {
+          "get_started": {
+            "title": "Comece com Rainbow",
+            "description": "Bem-vindo ao Rainbow! Estamos muito felizes que você esteja aqui. Criamos este guia para ajudar com o básico do Rainbow e te orientar em sua nova jornada em Web3 e Ethereum."
+          },
+          "backups": {
+            "title": "A Importância dos Backups",
+            "description": "Manter sua carteira segura, protegida e com backups é essencial para a posse da carteira. Aqui vamos falar sobre por que é importante fazer o backup da sua carteira e os diferentes métodos que você pode utilizar para fazer backup."
+          },
+          "crypto_and_wallets": {
+            "title": "Criptomoedas e Carteiras",
+            "description": "Em um nível muito simples, uma carteira é apenas uma chave criptográfica pessoal e única (como mostrado abaixo). Aplicativos de carteira como o Rainbow são interfaces de usuário que permitem criar, armazenar e gerenciar chaves criptográficas sem a necessidade de habilidades técnicas ou conhecimentos."
+          },
+          "protect_wallet": {
+            "title": "Proteja sua Carteira",
+            "description": "Uma das melhores partes de ter uma carteira Ethereum como Rainbow é que você tem total controle sobre o seu dinheiro. Ao contrário de uma conta bancária do Wells Fargo ou uma corretora de criptomoedas como a Coinbase, nós não seguramos seus ativos em seu nome."
+          },
+          "connect_to_dapp": {
+            "title": "Conectar a um site ou aplicativo",
+            "description": "Agora que você tem uma carteira Ethereum, você pode fazer login em determinados sites usando-a. Em vez de criar novas contas e senhas para cada site que você interage, basta conectar sua carteira."
+          },
+          "avoid_scams": {
+            "title": "Evitar golpes de criptomoedas",
+            "description": "Aqui na Rainbow, um dos nossos objetivos é tornar a exploração do novo mundo Ethereum divertida, amigável e segura. Sabe o que não é nada disso? Golpes. Eles são ruins e ninguém gosta deles. Queremos ajudá-lo a evitá-los, por isso escrevemos este breve guia para ajudá-lo a fazer exatamente isso!"
+          },
+          "understanding_web3": {
+            "title": "Compreendendo a Web3",
+            "description": "A internet vem evoluindo desde que foi criada e passou por muitas eras. A Web1 começou durante os anos 1990 e foi um período marcado por pessoas se conectando à internet e lendo o que estava lá, mas não publicando ou contribuindo."
+          },
+          "manage_connections": {
+            "title": "Gerenciar Conexões e Redes",
+            "description": "Muitos dos sites ou aplicativos aos quais você conecta sua carteira exigem que você esteja usando uma rede específica. Atualmente, a maioria dos sites usa a rede principal do Ethereum e novas conexões com sua carteira normalmente são configuradas para esta rede."
+          },
+          "supported_networks": {
+            "title": "Redes Suportadas",
+            "description": "Até recentemente, Rainbow e muitos outros projetos de blockchain eram compatíveis apenas com o Ethereum - o livro razão público descentralizado do mundo. O Ethereum é extremamente seguro e altamente confiável, mas nem sempre é adequado para velocidade e eficiência."
+          },
+          "collect_nfts": {
+            "title": "Colete NFTs no OpenSea",
+            "description": "NFTs são itens colecionáveis digitais que podem ser possuídos e negociados. A sigla \"NFT\" significa token não fungível, e eles podem ser desde cartas de troca digitais até arte digital. Existem até mesmo NFTs que funcionam como certificados de autenticidade para itens físicos."
+          }
+        },
+        "categories": {
+          "essentials": "Essenciais",
+          "staying_safe": "Manter-se seguro",
+          "beginners_guides": "Guias para iniciantes",
+          "blockchains_and_fees": "Blockchains e taxas",
+          "what_is_web3": "O que é Web3?",
+          "apps_and_connections": "Aplicativos e conexões",
+          "navigating_your_wallet": "Navegando em sua carteira"
+        }
+      },
+      "ledger": {
+        "title": "Emparelhe uma carteira de hardware",
+        "body": "Conecte seu Ledger Nano X ao Rainbow através do Bluetooth."
+      },
+      "receive": {
+        "receive_assets": "Receba ativos",
+        "copy_address": "Copiar Endereço",
+        "description": "Você também pode pressionar longamente o endereço\nacima para copiá-lo."
+      }
+    },
+    "check_identifier": {
+      "title": "Autenticação Necessária",
+      "description": "Parece que você pode ter trocado de dispositivo ou reinstalado o Rainbow. Por favor, autentique-se para que possamos validar se seus dados da chave mestra ainda estão em bom estado.",
+      "action": "Autenticar",
+      "dismiss": "Dispensar",
+      "error_alert": {
+        "title": "Erro ao Validar a Chave Mestra",
+        "message": "Encontramos um erro ao validar seus dados da chave mestra. Por favor, tente novamente. Se o problema persistir, entre em contato com o suporte.",
+        "contact_support": "Contactar Suporte",
+        "cancel": "Cancelar"
+      },
+      "failure_alert": {
+        "title": "Dados Inválidos da Chave Mestra",
+        "message": "Não conseguimos verificar a integridade dos seus dados da chave mestra. Por favor, restaure sua carteira e tente novamente. Se o problema persistir, entre em contato com o suporte.",
+        "action": "Continuar"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "Estimando Taxa de Gás...",
+        "gas_error": "Erro de Gás",
+        "quote_error": "Erro na Cotação",
+        "no_route_found": "Nenhuma Rota Encontrada",
+        "fetching_quote": "Buscando Cotação...",
+        "merkl_claimable": "%{dappName} Cofre",
+        "merkl_claimable_description": "Estratégia %{assetSymbols}",
+        "select_a_network": "Selecione uma Rede",
+        "select_a_token": "Selecione um Token",
+        "amount_to_claim_on_network": "%{amount} para reivindicar na %{network}",
+        "claim": "Reivindicar",
+        "claiming": "Reivindicando",
+        "claim_in_progress": "Reivindicação em Progresso...",
+        "claimed": "Reivindicado!",
+        "claiming_failed": "Reivindicação falhou",
+        "insufficient_funds": "Fundos insuficientes",
+        "hold_to_claim": "Pressione para Solicitar",
+        "creator_lp_fees": "Taxas do Criador LP",
+        "rainbow_token_launcher": "Rainbow Token Launcher",
+        "claim_amount": "Reivindicar %{amount}",
+        "done": "Concluído",
+        "try_again": "Tente Novamente",
+        "tokens_on_the_way": "Tokens a caminho!",
+        "a_token": "um token",
+        "a_network": "uma rede",
+        "swap_failed": "Troca Falhou",
+        "receive": "Receber",
+        "on": "ligado",
+        "reset": "Redefinir"
+      }
+    },
+    "cloud": {
+      "backup_success": "Sua carteira foi salva com sucesso!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "Contatos",
+      "input_placeholder": "Nome",
+      "my_wallets": "Minhas carteiras",
+      "options": {
+        "add": "Adicionar Contato",
+        "cancel": "Cancelar",
+        "delete": "Excluir Contato",
+        "edit": "Editar Contato",
+        "view": "Visualizar Perfil"
+      },
+      "send_header": "Enviar",
+      "suggestions": "Sugestões",
+      "to_header": "Para",
+      "watching": "Observando"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "Ops! Não conseguimos reconhecer esta URL!",
+      "tried_to_use_android": "Tentou usar o pacote Android",
+      "tried_to_use_ios": "Tentou usar o pacote do iOS"
+    },
+    "developer_settings": {
+      "alert": "Alerta",
+      "analyze_env_variables": "Analisar Variáveis de Ambiente",
+      "analyze_react_query": "Analisar Consulta React",
+      "analyze_user_assets_query": "Analisar Consulta de Ativos do Usuário",
+      "applied": "APLICADO",
+      "backups_deleted_successfully": "Backups excluídos com sucesso",
+      "clear_async_storage": "Limpar AsyncStorage",
+      "clear_pending_txs": "Limpar transações pendentes",
+      "clear_image_cache": "Limpar cache de imagens",
+      "clear_image_metadata_cache": "Limpar Cache de Metadados da Imagem",
+      "clear_local_storage": "Limpar Armazenamento Local",
+      "clear_mmkv_storage": "Limpar Armazenamento MMKV",
+      "clear_react_query_cache": "Limpar Cache de Consulta React",
+      "connect_to_anvil": "Conectar ao Anvil",
+      "copy_fcm_token": "Copiar Token FCM",
+      "copy_log_lines": "Copiar Linhas de Log",
+      "copy_signing_wallet_address": "Copiar Endereço da Carteira de Assinatura",
+      "disconnect_to_anvil": "Desconectar do Anvil",
+      "crash_app_render_error": "App de Falha (Erro de Renderização)",
+      "enable_testnets": "Ativar Testnets",
+      "installing_update": "Instalando Atualização",
+      "navigation_entry_point": "Ponto de Entrada de Navegação",
+      "no_update": "Sem Atualização",
+      "not_applied": "NÃO APLICADO",
+      "notifications_debug": "Depuração de Notificações",
+      "remove_all_backups": "Remover Todos os Backups",
+      "keychain": {
+        "menu_title": "Redefinir Keychain",
+        "delete_wallets": "Excluir Todas as Carteiras",
+        "alert_title": "Cuidado!",
+        "alert_body": "🚨🚨🚨 \nIsso deletará permanentemente todas as chaves privadas e dados da sua carteira, por favor, certifique-se de ter feito backup de tudo antes de prosseguir!! \n🚨🚨🚨"
+      },
+      "restart_app": "Reiniciar App",
+      "reset_experimental_config": "Redefinir Configuração Experimental",
+      "status": "Status",
+      "sync_codepush": "Sincronizar CodePush",
+      "simulate_device_transfer": "Simular transferência de dispositivo",
+      "headers": {
+        "normie_settings": "Configurações de Normie",
+        "rainbow_developer_settings": "Configurações de Desenvolvedor do Rainbow",
+        "feature_flags": "Flags de Recursos",
+        "delegation_settings": "Configurações de Delegação"
+      },
+      "delegation_settings": {
+        "clear_store": "Limpar armazenamento de delegação",
+        "simulate_disable_smart_wallet": "Simular desativação da Smart Wallet",
+        "simulate_disable_single_network": "Simular desativação de rede única",
+        "simulate_disable_third_party": "Simular desativação de terceiros",
+        "simulate_alert_vulnerability": "Simular alerta de vulnerabilidade",
+        "simulate_alert_bug": "Simular alerta de bug",
+        "simulate_alert_unrecognized": "Simular alerta não reconhecido",
+        "simulate_alert_unspecified": "Simular alerta não especificado"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "Todos os principais tokens DeFi em um só lugar",
+        "today_suffix": "hoje",
+        "trading_at_prefix": "Negociação em"
+      },
+      "search": {
+        "search_ethereum": "Pesquisar em todo o Ethereum",
+        "search_ethereum_short": "Pesquisar Ethereum",
+        "search": "Pesquisar",
+        "discover": "Descobrir"
+      },
+      "strategies": {
+        "strategies_title": "Estratégias",
+        "yearn_finance_description": "Estratégias inteligentes de rendimento da yearn.finance"
+      },
+      "title_discover": "Descobrir",
+      "title_search": "Pesquisar",
+      "top_movers": {
+        "disabled_testnets": "Os principais movimentadores estão desativados em Testnets",
+        "top_movers_title": "Principais Movimentadores"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "Taxas anualizadas",
+          "pool_size": "Tamanho do pool",
+          "profit_30_days": "Lucro 30d",
+          "volume_24_hours": "Volume 24h"
+        },
+        "disabled_testnets": "Os pools estão desativados em Testnets",
+        "error_loading_uniswap": "Ocorreu um erro ao carregar os dados do pool da Uniswap",
+        "show_more": "Mostrar mais",
+        "title_pools": "Pools da Uniswap"
+      },
+      "op_rewards": {
+        "card_subtitle": "Ganhe tokens OP toda vez que fizer uma transferência ou troca na Optimism.",
+        "card_title": "$OP Recompensas",
+        "button_title": "􀐚 Ver meus ganhos"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "Ops!",
+      "restart_rainbow": "Reiniciar Rainbow",
+      "something_went_wrong": "Algo deu errado.",
+      "wallets_are_safe": "Não se preocupe, suas carteiras estão seguras! Basta reiniciar o aplicativo para voltar aos negócios."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "Expira em %{minutes}m",
+        "from_divider": "de",
+        "to_divider": "para",
+        "token": "Token",
+        "view_on": "Visualizar em %{blockExplorerName}",
+        "view_on_etherscan": "Visualizar no Etherscan",
+        "copy_contract_address": "Copiar Endereço do Contrato"
+      },
+      "all_networks": "Todas as redes",
+      "filter_by_network": "Filtrar por rede",
+      "my_tokens": "Meus Tokens",
+      "flip": "Virar",
+      "max": "Máx",
+      "movers": {
+        "loser": "Perdedor",
+        "mover": "Movimentador"
+      },
+      "long_wait": {
+        "prefix": "Longa Espera",
+        "time": "Até %{estimatedWaitTime} para fazer a troca"
+      },
+      "no_results": {
+        "description": "Alguns tokens não possuem liquidez suficiente para realizar uma troca bem-sucedida.",
+        "description_l2": "Alguns tokens não têm liquidez suficiente na Camada 2 para executar uma troca bem-sucedida.",
+        "description_no_assets": "Você não tem nenhum token para %{action}.",
+        "nothing_found": "Nada encontrado",
+        "nothing_here": "Nada aqui!",
+        "nothing_to_send": "Nada para enviar"
+      },
+      "quote_errors": {
+        "501": "Nenhuma cotação disponível",
+        "no_quote_available": "Nenhuma cotação disponível",
+        "502": "Liquidez insuficiente",
+        "insufficient_liquidity": "Liquidez insuficiente",
+        "503": "Taxa na Transferência de Token",
+        "fee_on_transfer": "Taxa na Transferência de Token",
+        "504": "Nenhuma rota encontrada",
+        "no_route_found": "Nenhuma rota encontrada"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "Tempo de espera prolongado",
+          "description": "Aprox. %{time}",
+          "description_prefix": "Aprox."
+        },
+        "unknown_price": {
+          "title": "Valor de mercado desconhecido",
+          "description": "Se decidir continuar, certifique-se de que está satisfeito com o valor cotado."
+        },
+        "losing_prefix": "Perdendo",
+        "small_market": "Mercado Pequeno",
+        "small_market_try_smaller_amount": "Pequeno mercado — tente um valor menor",
+        "you_are_losing": "Você está perdendo %{priceImpact}",
+        "you_are_losing_prefix": "Você está perdendo",
+        "label": "Possível perda"
+      },
+      "source": {
+        "rainbow": "Automático",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "Configurações",
+      "use_defaults": "Usar Padrões",
+      "done": "Concluído",
+      "losing": "Perdendo",
+      "high": "Alto",
+      "slippage_tolerance": "Derrapagem Máxima",
+      "source_picker": "Rotas de Trocas passando por",
+      "swapping_for_prefix": "Trocar por",
+      "view_details": "Ver detalhes",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 Ponte",
+        "crosschainMatchSection": "􀤆 Em outras redes",
+        "favoriteTokenSection": "􀋃 Favoritos",
+        "lowLiquidityTokenSection": "􀇿 Baixa Liquidez",
+        "unverifiedTokenSection": "􀇿 Não Verificado",
+        "verifiedTokenSection": "􀇻 Verificado",
+        "unswappableTokenSection": "􀘰 Nenhuma rota comercial"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "Sobre %{assetName}",
+        "balance": "Saldo",
+        "get_asset": "Obter %{assetSymbol}",
+        "market_cap": "Capitalização de mercado",
+        "l2_disclaimer": "Esse %{symbol} está na rede %{network}",
+        "l2_disclaimer_send": "Enviando na rede %{network}",
+        "l2_disclaimer_dapp": "Este aplicativo na rede %{network}",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "Página inicial",
+          "website": "Website",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X (Twitter)",
+          "farcaster": "Farcaster",
+          "other": "Outro",
+          "search_on_twitter": "Buscar no X"
+        },
+        "uniswap_liquidity": "Liquidez Uniswap",
+        "value": "Valor",
+        "volume_24_hours": "Volume 24h",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "O valor é menor que",
+          "due_to_low_liquidity": "devido à baixa liquidez"
+        },
+        "menu": {
+          "view_on": "Visualizar em %{blockExplorerName}",
+          "share": "Compartilhar",
+          "copy_contract_address": "Copiar Endereço do Contrato",
+          "pin": "Pin",
+          "unpin": "Desafixar",
+          "hide": "Ocultar",
+          "unhide": "Mostrar"
+        },
+        "no_data_available": "Nenhum Dado Disponível"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "Estatísticas do Mercado",
+          "circulating_supply": "Oferta Circulante",
+          "max_supply": "Fornecimento Máximo",
+          "fully_diluted_valuation": "Valorização Totalmente Diluída",
+          "created_by": "Criado por",
+          "market_cap": "Valor de Mercado",
+          "created": "Criado",
+          "volume_24_hours": "Volume 24h",
+          "rank": "Classificação"
+        },
+        "buy": {
+          "title": "Comprar",
+          "pay_with": "Comprar com",
+          "available_balance": "Saldo Disponível",
+          "open_swaps": "Operações Abertas",
+          "low_balance": "Saldo Baixo"
+        },
+        "claim": {
+          "claim_button": "Solicitar Airdrop",
+          "created_by": "Criado por %{creator}",
+          "title": "Reivindicar"
+        },
+        "about": {
+          "title": "Sobre",
+          "created_by": "Criador",
+          "protocol": "Protocolo",
+          "created_via": "Criado por",
+          "what_is": "O que é %{assetName}?"
+        },
+        "details": {
+          "title": "Detalhes",
+          "what_is": "O que é %{assetName}?"
+        },
+        "history": {
+          "title": "Histórico",
+          "tabs": {
+            "all": "Todos",
+            "buys": "Compras",
+            "sells": "Vendas"
+          },
+          "more": "Mais",
+          "less": "Menos",
+          "bought": "Comprado",
+          "sold": "Vendido",
+          "received": "Recebido",
+          "sent": "Enviado",
+          "unknown": "Desconhecido"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "FECHAR",
+            "h": "H",
+            "l": "L",
+            "o": "ABRIR",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "Nenhum"
+        },
+        "all_time": "Todo o Tempo",
+        "date": {
+          "months": {
+            "month_00": "Jan",
+            "month_01": "Fev",
+            "month_02": "Mar",
+            "month_03": "Abr",
+            "month_04": "Maio",
+            "month_05": "Junho",
+            "month_06": "Julho",
+            "month_07": "Agosto",
+            "month_08": "Setembro",
+            "month_09": "Outubro",
+            "month_10": "Novembro",
+            "month_11": "Dezembro"
+          }
+        },
+        "no_chart_data": "Nenhum Dado de Gráfico",
+        "no_price_data": "Nenhum Dado de Preço",
+        "past_timespan": "Passado %{formattedTimespan}",
+        "today": "Dia Passado",
+        "token_pool": "Piscina %{tokenName}"
+      },
+      "contact_profile": {
+        "name": "Nome"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "Taxas anualizadas",
+        "fees_earned": "Taxas ganhas",
+        "half": "Metade",
+        "pool_makeup": "Composição da Pool",
+        "pool_shares": "Participações na Pool",
+        "pool_size": "Tamanho do pool",
+        "pool_volume_24h": "Volume da Pool nas últimas 24 horas",
+        "total_value": "Valor total",
+        "underlying_tokens": "Tokens subjacentes"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "À venda",
+        "last_sale": "Preço da última venda"
+      },
+      "swap": {
+        "swap": "Trocar",
+        "bridge": "Ponte",
+        "losing": "Perdendo",
+        "on": "Ligado",
+        "off": "Desativado",
+        "price_impact": "Impacto no preço",
+        "price_row_per_token": "por",
+        "slippage_message": "Este é um mercado pequeno, então você está obtendo um preço ruim. Tente uma negociação menor!",
+        "swapping_via": "Trocando via",
+        "unicorn_one": "aquele unicórnio",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "Visualizar em %{blockExplorerName}",
+        "network_switcher": "Trocando na rede %{network}",
+        "settling_time": "Tempo de resolução estimado",
+        "swap_max_alert": {
+          "title": "Tem certeza?",
+          "message": "Você está prestes a trocar todos os %{inputCurrencyAddress} disponíveis em sua carteira. Se você quiser trocar de volta para %{inputCurrencyAddress}, talvez você não consiga pagar a taxa.\n\nVocê gostaria de ajustar automaticamente o saldo para deixar algum %{inputCurrencyAddress}?",
+          "no_thanks": "Não, obrigado",
+          "auto_adjust": "Ajuste automático"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "Insuficiente %{symbol}",
+          "message": "Você tem insuficientes %{symbol} para cobrir as taxas para trocar a quantidade máxima."
+        }
+      },
+      "swap_details": {
+        "reward": "Recompensa",
+        "exchange_rate": "Taxa de câmbio",
+        "rainbow_fee": "Taxa Rainbow incluída",
+        "refuel": "Tokens de rede adicionais",
+        "review": "Revisão",
+        "show_details": "Mais detalhes",
+        "hide_details": "Ocultar detalhes",
+        "price_impact": "Diferença de valor",
+        "minimum_received": "Mínimo recebido",
+        "maximum_sold": "Máximo vendido",
+        "token_contract": "%{token} contrato",
+        "number_of_exchanges": "%{number} Exchanges",
+        "number_of_steps": "%{number} Passos",
+        "input_exchange_rate": "1 %{inputSymbol} para %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} para %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "Automático",
+        "degen_mode": "Modo Degen",
+        "degen_mode_description": "Pule a etapa de revisão para trocar mais rápido",
+        "maximum_sold": "Máximo Vendido",
+        "minimum_received": "Valor Mínimo Recebido",
+        "preferred_network": "Rede Preferida",
+        "rainbow_fee": "Taxa Rainbow incluída",
+        "smart_wallet_activation_fee": "Taxa est. da Smart Wallet",
+        "settings": "Configurações"
+      },
+      "token_index": {
+        "get_token": "Obter %{assetSymbol}",
+        "makeup_of_token": "Composição de 1 %{assetSymbol}",
+        "underlying_tokens": "Tokens subjacentes"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "O acesso à biblioteca de fotos foi negado",
+          "failed_to_save_image": "Falha ao salvar a imagem",
+          "image_download_permission": "Permissão para download de imagens",
+          "nft_image": "Imagem de NFT",
+          "your_permission_is_required": "É necessário permissão para salvar imagens no dispositivo"
+        }
+      },
+      "unique_expanded": {
+        "about": "Sobre %{assetFamilyName}",
+        "attributes": "Atributos",
+        "collection_website": "Site da Coleção",
+        "configuration": "Configuração",
+        "copy": "Copiar",
+        "copy_token_id": "Copiar ID do Token",
+        "description": "Descrição",
+        "discord": "Discord",
+        "edit": "Editar",
+        "expires_in": "Expira em",
+        "expires_on": "Expira em",
+        "floor_price": "Preço mínimo",
+        "for_sale": "À venda",
+        "in_showcase": "No Showcase",
+        "last_sale_price": "Preço da última venda",
+        "manager": "Gerente",
+        "open_in_web_browser": "Abrir no navegador da Web",
+        "owner": "Proprietário",
+        "profile_info": "Informações do perfil",
+        "properties": "Propriedades",
+        "registrant": "Registrante",
+        "resolver": "Resolvedor",
+        "save_to_photos": "Salvar em Fotos",
+        "sell_for_x": "Vender por %{price}",
+        "set_primary_name": "Definir como meu nome ENS",
+        "share_token_info": "Compartilhar Info %{uniqueTokenName}",
+        "showcase": "Vitrine",
+        "toast_added_to_showcase": "Adicionado à vitrine",
+        "toast_removed_from_showcase": "Removido da vitrine",
+        "refreshing": "Atualizando metadados...",
+        "reported": "Reportado como spam",
+        "twitter": "X (Twitter)",
+        "view_all_with_property": "Ver tudo com propriedade",
+        "view_collection": "Ver coleção",
+        "view_on_marketplace": "Ver no Marketplace...",
+        "view_on_block_explorer": "Visualizar em %{blockExplorerName}",
+        "view_on_marketplace_name": "Ver em %{marketplaceName}",
+        "view_on_platform": "Veja no %{platform}",
+        "view_on_web": "Veja na Web",
+        "refresh": "Atualizar Metadados",
+        "report": "Reportar como spam",
+        "hide": "Ocultar",
+        "unhide": "Mostrar"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "Você encontrou um Tesouro! Porque você possui um NFT Smolverse, desbloqueou um Ícone Personalizado!",
+      "smol_title": "Você desbloqueou\nRainbow 􀆄 SMOL",
+      "optimism_description": "Para celebrar os NFTs no Optimism, Rainbow e Optimism se uniram para lançar um Ícone de Aplicativo em edição limitada para Exploradores Otimistas como você!",
+      "optimism_title": "Você desbloqueou\nRainbow 􀆄 Optimism",
+      "zora_description": "Um ícone Rainbow Zorb em edição especial feito para meditações mágicas.",
+      "zora_title": "Você desbloqueou\nRainbow 􀆄 Zora",
+      "finiliar_description": "Um ícone Rainbow Fini em edição especial que mantém você atualizado sobre o preço do gás, faça sol ou chuva.",
+      "finiliar_title": "Você desbloqueou um\nRainbow Fini",
+      "golddoge_description": "Um ícone Rainbow dourado em edição limitada para comemorar o 17º aniversário de Kabosu.",
+      "golddoge_title": "Você desbloqueou\nRainbow 􀆄 DOGE",
+      "raindoge_description": "Um ícone Rainbow em edição limitada para comemorar o 17º aniversário de Kabosu.",
+      "raindoge_title": "Você desbloqueou\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "Um ícone Rainbow Pooly em edição especial para apoiadores da liberdade.",
+      "pooly_title": "Você desbloqueou um\nRainbow Pooly",
+      "zorb_description": "Um Rainbow Zorb em edição especial: 100% do que você ama, mais rápido e eficiente.",
+      "zorb_title": "Você desbloqueou\nRainbow Zorb Energy!",
+      "poolboy_description": "Um ícone especial Rainbow x Poolsuite para um verão on-chain.",
+      "poolboy_title": "Você desbloqueou o\nRainbow Poolboy!",
+      "adworld_description": "Como um Cidadão do Mundo Rainbow, você agora pode desbloquear um ícone especial AdWorld x Rainbow.",
+      "adworld_title": "Bem-vindo ao Mundo Rainbow!",
+      "farcaster_description": "Nosso ícone de aplicativo mais chato, inspirado no minimalismo enfadonho do Farcaster.",
+      "farcaster_title": "Você desbloqueou\nRainbowcast",
+      "redacted_description": "Um ícone Rainbow exclusivo para os verdadeiros apreciadores de Gdupi.",
+      "redacted_title": "Você desbloqueou o\nRedacted Rainbow",
+      "baggy_description": "Das ruas para a cadeia, esta pequena bolsa guarda sua dose portátil de vibrações Rainbow. Sinta as cores e perceba a diferença.",
+      "baggy_title": "Você desbloqueou Rainbow Baggy",
+      "chonks_description": "Imagine o vento em seu cabelo Rainbow, dirigindo pela 101, sentindo-se Chonky.",
+      "chonks_title": "Você desbloqueou\n o Ícone Mais Chonky",
+      "mog_description": "Dominação cósmica do mundo sem esforço, mogando em cores.",
+      "mog_title": "Você desbloqueou\nRainbow Mogs",
+      "rnbw_description": "Uma evolução brilhante do ícone do Rainbow, forjada a partir de 420 oz de pura crença.",
+      "rnbw_title": "Você desbloqueou\n $RNBW Dourado",
+      "button": "Desbloqueie o ícone"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "Por %{fromNetwork}, o Rainbow não pode preparar trocas com base na quantidade de %{outputToken} que você gostaria de receber. \n\n Tente inserir a quantidade de %{inputToken} que você gostaria de trocar.",
+        "title": "Insira %{inputToken} em vez disso",
+        "title_crosschain": "Insira %{fromNetwork} %{inputToken} em vez disso",
+        "text_crosschain": "O Rainbow não pode preparar trocas com base na quantidade de %{outputToken} que você gostaria de receber. \n\n Tente inserir a quantidade de %{inputToken} que você gostaria de trocar.",
+        "text_bridge": "O Rainbow não pode preparar uma ponte com base na quantidade de %{outputToken} que você gostaria de receber no destino %{toNetwork} . \n\n Tente informar a quantidade de %{fromNetwork} %{inputToken} que você gostaria de transferir através da ponte.",
+        "title_empty": "Escolha um Token"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} está disponível na %{networks}. Para mover %{tokenSymbol} entre redes, utilize uma Ponte como Hop.",
+        "title_plural": "Disponível em %{length} Redes",
+        "title_singular": "Disponível em %{network} Rede"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} é uma rede de Camada 2 que funciona sobre o Ethereum, permitindo transações mais baratas e rápidas, ao mesmo tempo em que se beneficia da segurança subjacente do Ethereum.",
+        "title": "O que é %{chainName}?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum é uma rede de Camada 2 que funciona em cima do Ethereum, possibilitando transações mais baratas e rápidas, ao mesmo tempo em que se beneficia da segurança subjacente do Ethereum.\n\nEle agrupa várias transações juntas em um \"roll up\" antes de enviá-las para ficar permanentemente no Ethereum.",
+        "title": "O que é o Arbitrum?"
+      },
+      "add_to_backups": {
+        "title": "Fazendo backup do %{walletName}"
+      },
+      "backup": {
+        "title": "Importante"
+      },
+      "base_fee": {
+        "text_falling": "As taxas de \n\nestão diminuindo agora!",
+        "text_prefix": "A taxa base é definida pela rede Ethereum e varia dependendo de quão ocupada está a rede.",
+        "text_rising": "\n\nAs taxas estão subindo agora! É melhor usar uma taxa de base máxima mais alta para evitar uma transação travada.",
+        "text_stable": "\n\nO tráfego da rede está estável agora. Divirta-se!",
+        "text_surging": "\n\nAs taxas estão excepcionalmente altas agora! A menos que sua transação seja urgente, é melhor aguardar a redução das taxas.",
+        "title": "Taxa de base atual"
+      },
+      "failed_walletconnect": {
+        "text": "Ops, algo deu errado! O site pode estar enfrentando uma queda na conexão. Por favor, tente novamente mais tarde ou entre em contato com a equipe do site para obter mais detalhes.",
+        "title": "Falha na conexão"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "O dapp solicitou métodos de assinatura da carteira (RPC) que não são suportados pelo Rainbow.",
+        "title": "Falha na conexão"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "O dapp solicitou redes que não são suportadas pelo Rainbow.",
+        "title": "Falha na conexão"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "A rede especificada nesta solicitação não é suportada pelo Rainbow.",
+        "title": "Tratamento de falhas"
+      },
+      "floor_price": {
+        "text": "O preço mínimo de uma coleção é o menor preço solicitado de todos os itens atualmente à venda em uma coleção.",
+        "title": "Preço mínimo da coleção"
+      },
+      "gas": {
+        "text": "Esta é a \"taxa de gás\" usada pela blockchain %{networkName} para validar com segurança sua transação.\n\nEssa taxa varia dependendo da complexidade da sua transação e da movimentação da rede!",
+        "title": "Taxa de rede de %{networkName}"
+      },
+      "smart_wallet_activation": {
+        "text": "Esta transação inclui uma ativação única da Smart Wallet em %{networkName}. Isso atualiza sua carteira para oferecer suporte a transações em lote e outros recursos de conta inteligente.\n\nA taxa de ativação está incluída na taxa de rede desta troca.",
+        "title": "Ativação da Smart Wallet"
+      },
+      "max_base_fee": {
+        "text": "Essa é a taxa máxima base que você está disposto a pagar por essa transação.\n\nConfigurar uma taxa máxima base mais alta impede que sua transação fique presa caso as taxas aumentem.",
+        "title": "Taxa base máxima"
+      },
+      "miner_tip": {
+        "text": "A gorjeta para os mineradores vai diretamente para o minerador que confirma sua transação na rede.\n\nUma gorjeta maior torna sua transação mais provável de ser confirmada rapidamente.",
+        "title": "Gorjeta para o minerador"
+      },
+      "apechain": {
+        "text": "ApeChain é uma rede Layer 3 que funciona em cima do Arbitrum Orbit e Ethereum.\n\nEla melhora significativamente a utilidade do ApeCoin, promovendo uma economia robusta e dinâmica impulsionada pelo $APE.",
+        "title": "O que é ApeChain?"
+      },
+      "avalanche": {
+        "text": "Avalanche é uma sidechain, uma rede distinta que opera junto com o Ethereum e é compatível com ela.\n\nPermite transações mais baratas e rápidas, mas, ao contrário das redes de Camada 2, o Avalanche possui seus próprios mecanismos de segurança e consenso que diferem do Ethereum.",
+        "title": "O que é Avalanche?"
+      },
+      "base": {
+        "text": "Base é uma rede de Camada 2 que roda em cima do Ethereum, permitindo transações mais baratas e rápidas enquanto ainda se beneficia da segurança subjacente do Ethereum.\n\nEle agrupa muitas transações juntas em um \"roll up\" antes de enviá-las permanentemente para o Ethereum.",
+        "title": "O que é Base?"
+      },
+      "blast": {
+        "text": "Blast é uma rede de Camada 2 que opera sobre o Ethereum, permitindo transações mais baratas e rápidas, enquanto ainda se beneficia da segurança subjacente do Ethereum.\n\nTambém agrupa muitas transações juntas em um \"roll up\" antes de enviá-las permanentemente para o Ethereum.",
+        "title": "O que é Blast?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) é a blockchain da plataforma de negociação Binance. \n\nO BSC permite transações mais baratas e rápidas, mas, ao contrário de uma rede de Camada 2, ele possui seus próprios mecanismos de segurança e consenso diferentes do Ethereum.",
+        "title": "O que é a Binance Smart Chain?"
+      },
+      "degen": {
+        "text": "Degen Chain é uma rede Layer 3 que funciona em cima do Arbitrum e Ethereum.",
+        "title": "O que é Degen Chain?"
+      },
+      "gravity": {
+        "text": "Gravity é um blockchain de alta performance de Camada 1 construído pela Galxe, alcançando mais de um gigagas por segundo de throughput e finalização sub-segundo.\n\nEle utiliza um mecanismo de consenso AptosBFT em pipeline e um tempo de execução paralelo EVM, mantendo a segurança de Prova de Participação por meio de tecnologia de restaking.",
+        "title": "O que é Gravity?"
+      },
+      "gnosis": {
+        "text": "A Gnosis Chain é uma sidechain Ethereum de propriedade comunitária operada por um conjunto diverso de validadores em todo o mundo.\n\nEla se concentra na resiliência e neutralidade credível, oferecendo transações mais baratas e rápidas enquanto mantém seus próprios mecanismos de segurança e consenso.",
+        "title": "O que é Gnosis?"
+      },
+      "ink": {
+        "text": "Ink é uma rede Layer 2 construída no OP Stack, projetada para escalar o Ethereum fornecendo tempos de bloco sub-segundo e taxas de transação baixas.\n\nLançada pela Kraken e parte da Superchain, a Ink visa melhorar o desempenho e a acessibilidade para aplicações de finanças descentralizadas (DeFi).",
+        "title": "O que é Ink?"
+      },
+      "linea": {
+        "text": "Linea é uma blockchain de Camada 2 segura e de baixo custo, equivalente ao Ethereum, desenvolvida pela ConsenSys.\n\nHabilita transações mais rápidas e acessíveis sem comprometer a segurança e descentralização, visando integrar o próximo bilhão de usuários ao web3.",
+        "title": "O que é Linea?"
+      },
+      "opmainnet": {
+        "text": "O Otimismo é uma rede de camada 2 que roda em cima do Ethereum, permitindo transações mais baratas e rápidas, enquanto ainda se beneficia da segurança subjacente do Ethereum.\n\nEle agrupa muitas transações juntas em um \"roll up\" antes de enviá-las permanentemente para o Ethereum.",
+        "title": "O que é o Optimism?"
+      },
+      "polygon": {
+        "text": "Polygon é um sidechain, uma rede distinta que roda ao lado do Ethereum e é compatível com ele.\n\nEle permite transações mais baratas e rápidas, mas, ao contrário das redes de Camada 2, o Polygon possui seus próprios mecanismos de segurança e consenso diferentes do Ethereum.",
+        "title": "O que é o Polygon?"
+      },
+      "scroll": {
+        "text": "Scroll é uma solução de Layer 2 construída sobre o Ethereum, visando melhorar a escalabilidade e a eficiência das transações.\n\nEla emprega a tecnologia roll-up para agrupar transações, que são então submetidas ao Ethereum, beneficiando-se de sua infraestrutura de segurança.",
+        "title": "O que é Scroll?"
+      },
+      "sanko": {
+        "text": "Sanko é uma rede de Camada 3 que opera sobre o Arbitrum e Ethereum, focando em NFTs e jogos.\n\nEla usa AnyTrust Data Availability e provas de fraude para validação de estado, permitindo transações mais rápidas e baratas enquanto aproveita a segurança do Ethereum. Sanko apresenta um token nativo chamado DMT e emprega validadores na lista branca para propor e desafiar raízes de estado.",
+        "title": "O que é Sanko?"
+      },
+      "zksync": {
+        "text": "ZKsync é um protocolo Layer 2 projetado para escalar o Ethereum usando provas criptográficas avançadas de conhecimento zero.\n\nEle aumenta a capacidade de throughput do Ethereum enquanto mantém descentralização e segurança, permitindo transações mais rápidas e mais baratas.",
+        "title": "O que é Zksync?"
+      },
+      "zora": {
+        "text": "Zora é uma rede de Camada 2 que roda em cima do Ethereum, permitindo transações mais baratas e rápidas enquanto ainda se beneficia da segurança subjacente do Ethereum.\n\nEle agrupa muitas transações juntas em um \"roll up\" antes de enviá-las permanentemente para o Ethereum.",
+        "title": "O que é o Zora?"
+      },
+      "read_more": "Leia Mais",
+      "learn_more": "Saiba Mais",
+      "sending_to_contract": {
+        "text": "O endereço que você inseriu é de um contrato inteligente.\n\nExceto em situações raras, provavelmente você não deveria fazer isso. Você pode perder seus ativos ou eles podem ir para o lugar errado.\n\nVerifique o endereço, confirme com o destinatário ou entre em contato com o suporte primeiro.",
+        "title": "Segure seus cavalos!"
+      },
+      "verified": {
+        "text": "Tokens com um distintivo verificado significam que eles apareceram em pelo menos 3 outras listas externas de tokens.\n\nSempre faça sua própria pesquisa para garantir que esteja interagindo com um token confiável.",
+        "title": "Tokens Verificados"
+      },
+      "unverified": {
+        "fragment1": "Superfícies arco-íris o máximo possível de tokens, mas qualquer pessoa pode criar um token, ou afirmar representar um projeto com um contrato falso. \n\n Por favor, revise o ",
+        "fragment2": "contrato de token",
+        "fragment3": " e sempre pesquise para garantir que você interaja com tokens confiáveis.",
+        "title": "%{symbol} não foi verificado",
+        "go_back": "voltar"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "Você precisará obter outros tokens na %{networkName} para trocar por %{networkName} %{tokenName}. \n\n Fazer a ponte entre tokens para %{networkName} é fácil usando uma ponte como a Hop. Ainda curioso? ",
+        "fragment2": "Leia mais",
+        "fragment3": " sobre pontes.",
+        "title": "Nenhum token na %{networkName}"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "As exchanges não possuem tokens suficientes dos que você solicitou para concluir esta transação. \n\n Ainda curioso? ",
+        "fragment2": "Leia mais",
+        "fragment3": " sobre AMMs e liquidez de tokens.",
+        "title": "Liquidez Insuficiente"
+      },
+      "fee_on_transfer": {
+        "fragment1": "Esta troca falhará no Rainbow porque o %{tokenName} contrato adiciona taxas extras.  \n\n Leia ",
+        "fragment2": "nosso guia",
+        "fragment3": " para obter ajuda para trocar este token!",
+        "title": "Taxa na Transferência de Token"
+      },
+      "no_route_found": {
+        "fragment1": "Não foi possível encontrar uma rota para esta troca. ",
+        "fragment2": "Uma rota pode não existir para esta troca, ou o valor pode ser muito pequeno.",
+        "title": "Nenhuma rota encontrada"
+      },
+      "no_quote": {
+        "title": "Nenhuma cotação disponível",
+        "text": "Não conseguimos encontrar cotações para essa troca. Isso pode ser porque não há liquidez suficiente para a troca ou problemas com a implementação do token."
+      },
+      "cross_chain_swap": {
+        "title": "Espere por atrasos na ponte",
+        "text": "Essa troca pode demorar mais do que o esperado para ser concluída. \n\n As trocas entre cadeias diferentes requerem a transferência de fundos para a rede de destino, e as pontes às vezes podem demorar mais do que o esperado para transferir os fundos. Seus fundos permanecerão seguros durante este período."
+      },
+      "go_to_hop_with_icon": {
+        "text": "Ir para a Ponte Hop 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "A Rainbow cobra uma taxa de %{feePercentage} de trocas. Isso faz parte do que nos permite oferecer a melhor experiência Ethereum possível."
+      },
+      "swap_routing": {
+        "text": "Por padrão, a Rainbow escolhe a rota mais barata possível para sua troca. Se preferir usar especificamente 0x ou 1inch, você também pode fazer isso.",
+        "title": "Roteamento de Troca",
+        "still_curious": {
+          "fragment1": "Ainda está curioso? ",
+          "fragment2": "Leia mais",
+          "fragment3": " sobre a nossa abordagem para o roteamento de trocas."
+        }
+      },
+      "slippage": {
+        "text": "Deslizamento ocorre quando o preço de uma troca muda durante o tempo entre você enviar sua transação e sua confirmação. \n\nDefinir uma tolerância de deslizamento maior aumenta a probabilidade de sua troca ser bem-sucedida, mas pode resultar em você obter um preço pior.",
+        "title": "Slippage",
+        "still_curious": {
+          "fragment1": "Ainda está curioso? ",
+          "fragment2": "Leia mais",
+          "fragment3": " sobre o slippage e como isso afeta as trocas."
+        }
+      },
+      "swap_refuel": {
+        "title": "Nenhum %{networkName} %{gasToken} detectado",
+        "text": "Você não poderá usar %{networkName} sem %{networkName} %{gasToken}. Nós podemos agrupá-lo perfeitamente com esta ponte usando cerca de $3 de ETH da sua carteira.",
+        "button": "Adicionar $3 de %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "Nenhum %{networkName} %{gasToken} detectado",
+        "text": "Você não poderá usar %{networkName} sem %{networkName} %{gasToken}. Nós podemos agrupá-lo perfeitamente com esta ponte usando cerca de $3 de ETH subtraído desta troca.",
+        "button": "Ajustar e adicionar $3 de %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "Nenhum %{networkName} %{gasToken} detectado",
+        "text": "Você não poderá usar %{networkName} sem %{networkName} %{gasToken}. Se você prosseguir com essa transação, não poderá trocar, conectar ou transferir seus tokens %{networkName} sem adicionar %{networkName} %{gasToken} à sua carteira.",
+        "button": "Proceder mesmo assim"
+      },
+      "ens_primary_name": {
+        "title": "O que significa definir meu nome ENS?",
+        "text": "As pessoas poderão digitar seu nome .eth em dApps em vez do seu endereço Ethereum completo quando quiserem enviar algo para você, e os dApps poderão usar seu nome .eth e perfil para exibir informações sobre você. Isso também é conhecido como definir seu nome ENS como \"principal\"."
+      },
+      "ens_on_chain_data_warning": {
+        "title": "Atenção!",
+        "text": "Os dados que você fornecer aqui serão armazenados na blockchain Ethereum - o que significa que serão visíveis para todos e acessíveis por qualquer pessoa. Não compartilhe qualquer dado com o qual você não se sinta à vontade para tornar público."
+      },
+      "ens_manager": {
+        "title": "O que é o gerenciador .eth?",
+        "text": "O gerente de um nome .eth é capaz de definir e atualizar seus registros, criar subdomínios daquele nome ou gerenciar sua configuração. O gerente é definido pelo proprietário do nome .eth e também é conhecido como o controlador do nome ENS."
+      },
+      "ens_owner": {
+        "title": "O que é o proprietário do nome .eth?",
+        "text": "O proprietário de um nome .eth possui controle total e definitivo sobre esse nome. Eles podem transferir a propriedade do nome e permitir que outra pessoa administre o nome para eles, se assim escolherem (definindo registros etc.). O proprietário também é conhecido como o registrante do nome ENS."
+      },
+      "ens_resolver": {
+        "title": "O que é um resolvedor .eth?",
+        "text": "Um resolvedor é um contrato que mapeia do nome para o recurso (por exemplo, endereços de criptomoeda, hash de conteúdo, etc.). Os resolvedores são apontados pelo campo de resolvedor do registro."
+      },
+      "ens_configuration": {
+        "title": "O que significam essas opções?",
+        "text": "Ao enviar um nome ENS para outra pessoa e torná-la o novo proprietário do nome ENS, você pode querer configurá-lo antecipadamente para economizar uma transação futura para eles. O Rainbow permite que você limpe qualquer informação de perfil atualmente definida para o nome, configure o nome ENS para apontar para o endereço do destinatário e tornar o endereço do destinatário o administrador do nome."
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "Não é possível verificar o pacote! Isso pode ser uma farsa. Instalação bloqueada.",
+      "error": "ERRO",
+      "fedora": "Fedora",
+      "this_will_override_bundle": "Isso substituirá o seu pacote. Tenha cuidado. Você é um funcionário da Rainbow?",
+      "wait": "aguarde"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "Nome, ENS ou endereço",
+        "short_placeholder": "ENS ou endereço"
+      }
+    },
+    "gas": {
+      "gas_settings": "Configurações de Gás",
+      "card": {
+        "falling": "Caindo",
+        "rising": "Subindo",
+        "stable": "Estável",
+        "surging": "Em alta"
+      },
+      "speeds": {
+        "slow": "Lento",
+        "normal": "Normal",
+        "fast": "Rápido",
+        "urgent": "Urgente",
+        "custom": "Personalizado"
+      },
+      "unable_to_determine_selected_gas": "Incapaz de determinar o gás selecionado",
+      "network_fee": "Est. Taxa de Rede",
+      "current_base_fee": "Taxa de base atual",
+      "max_base_fee": "Taxa base máxima",
+      "miner_tip": "Gorjeta para o minerador",
+      "gas_price": "Preço do Gás",
+      "max_transaction_fee": "Taxa máxima da transação",
+      "warning_separator": "·",
+      "lower_than_suggested": "Baixa · pode ficar preso",
+      "higher_than_suggested": "Alta · pagando demais",
+      "likely_to_fail": "Baixa · provavelmente falhará",
+      "max_base_fee_too_low_error": "Baixa · provavelmente falhará",
+      "tip_too_low_error": "Baixa · provavelmente falhará",
+      "alert_message_higher_miner_tip_needed": "É recomendado definir uma dica de minerador maior para evitar problemas.",
+      "alert_message_higher_max_base_fee_needed": "Recomenda-se definir uma taxa máxima de base mais alta para evitar problemas.",
+      "alert_message_lower": "Verifique se você digitou a quantidade correta - provavelmente está pagando mais do que precisa!",
+      "alert_title_higher_max_base_fee_needed": "Taxa máxima de base baixa - a transação pode ficar presa!",
+      "alert_title_higher_miner_tip_needed": "Gorjeta do minerador baixa - a transação pode ficar presa!",
+      "alert_title_lower_max_base_fee_needed": "Taxa máxima de base alta!",
+      "alert_title_lower_miner_tip_needed": "Gorjeta do minerador alta!",
+      "proceed_anyway": "Continuar mesmo assim",
+      "edit_max_bass_fee": "Editar Taxa Máxima de Base",
+      "edit_miner_tip": "Editar Gorjeta do Minerador"
+    },
+    "homepage": {
+      "back": "Voltar para rainbow.me",
+      "coming_soon": "Em breve.",
+      "connect_ledger": {
+        "button": "Conectar ao Ledger",
+        "description": "Conectar e assinar com o seu ",
+        "link_text": "carteira de hardware Ledger",
+        "link_title": "Comprar uma carteira de hardware Ledger"
+      },
+      "connect_metamask": {
+        "button": "Conectar ao MetaMask",
+        "description": "Conectar a ",
+        "link_text": "carteira de navegador MetaMask",
+        "link_title": "carteira de navegador MetaMask"
+      },
+      "connect_trezor": {
+        "button": "Conectar ao Trezor",
+        "description": "Conectar e assinar com o seu ",
+        "link_text": "carteira de hardware Trezor",
+        "link_title": "Comprar uma carteira de hardware Trezor"
+      },
+      "connect_trustwallet": {
+        "button": "Conectar ao Trust Wallet",
+        "description_part_one": "Use o ",
+        "description_part_three": " aplicativo para conectar.",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "navegador de dapps",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "Descubra o Navegador de DApps Trust",
+        "link_title_wallet": "Descubra a Trust Wallet"
+      },
+      "connect_walletconnect": {
+        "button": "Usar WalletConnect",
+        "button_mobile": "Conectar com WalletConnect",
+        "description": "Escanear um código QR para vincular sua carteira móvel ",
+        "description_mobile": "Conectar a qualquer carteira que suporte ",
+        "link_text": "usando o WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "Usar WalletConnect",
+        "link_title_mobile": "Conectar com WalletConnect"
+      },
+      "reassurance": {
+        "access_link": "Sem acesso aos seus fundos",
+        "assessment": "Resultados da nossa avaliação de segurança",
+        "security": "Trabalhamos arduamente para garantir que seus fundos estejam seguros. Essa ferramenta nunca acessa suas chaves privadas, o que reduz enormemente a área de ataque. Se você estiver familiarizado com programação, pode verificar nosso código no GitHub.",
+        "security_title": "Quão seguro é o Balance Manager?",
+        "source": "Veja nosso código-fonte",
+        "text_mobile": "Você precisa usar uma carteira Ethereum para acessar o Balance Manager para visualizar, enviar e trocar seus Ether e tokens baseados em Ethereum.",
+        "tracking_link": "Nós não rastreamos você",
+        "work": "Esta é uma ferramenta baseada na web para ajudá-lo a gerenciar os fundos em sua carteira. Ela faz isso conectando-se à sua carteira por meio de sua Interface de Programação de Aplicativos (API). Aqui estão alguns pontos importantes sobre como projetamos o Balance Manager:",
+        "work_title": "Como o Gerenciador funciona?"
+      },
+      "discover_web3": "Descubra o Web3"
+    },
+    "image_picker": {
+      "cancel": "Cancelar",
+      "confirm": "Ativar acesso à biblioteca",
+      "message": "Isso permite que o Rainbow use suas fotos da sua biblioteca",
+      "title": "O Rainbow gostaria de acessar suas fotos"
+    },
+    "input": {
+      "asset_amount": "Quantidade",
+      "donation_address": "Endereço do Gerenciador de Saldo",
+      "email": "E-mail",
+      "email_placeholder": "seu@email.com",
+      "input_placeholder": "Digite aqui",
+      "input_text": "Entrada",
+      "password": "Senha",
+      "password_placeholder": "••••••••••",
+      "private_key": "Chave Privada",
+      "recipient_address": "Endereço do destinatário"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "Confira meus itens colecionáveis no 🌈 Rainbow em %{showcaseUrl}",
+        "check_out_this_wallet": "Confira os itens colecionáveis desta carteira no 🌈 Rainbow em %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "Fazendo backup...",
+      "creating_wallet": "Criando carteira...",
+      "importing_wallet": "Importando...",
+      "restoring": "Restaurando..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "Clique para copiar para a área de transferência",
+      "coming_soon": "Em breve...",
+      "exchange_not_available": "Não estamos mais dando suporte à Shapeshift devido aos seus novos requisitos KYC. Estamos trabalhando no suporte a provedores de câmbio diferentes.",
+      "failed_ledger_connection": "Falha ao conectar-se ao Ledger, por favor verifique o seu dispositivo",
+      "failed_request": "Solicitação falhou, por favor atualize",
+      "failed_trezor_connection": "Falha ao conectar-se ao Trezor, por favor verifique o seu dispositivo",
+      "failed_trezor_popup_blocked": "Permita pop-ups no Balance para usar seu Trezor",
+      "learn_more": "Saiba mais",
+      "no_interactions": "Nenhuma interação encontrada para esta conta",
+      "no_transactions": "Nenhuma transação encontrada para esta conta",
+      "no_unique_tokens": "Nenhum token único encontrado para esta conta",
+      "opensea_footer": " é um mercado para tokens únicos (ou 'não fungíveis'). As pessoas negociam no mercado e isso lhes dá valor. Você pode penhorar seus tokens para obter dinheiro. Tudo isso roda na rede Ethereum. ",
+      "opensea_header": "Como isso funciona por baixo dos panos?",
+      "page_not_found": "404 Página não encontrada",
+      "please_connect_ledger": "Por favor, conecte e desbloqueie o Ledger e em seguida selecione Ethereum",
+      "please_connect_trezor": "Por favor, conecte seu Trezor e siga as instruções",
+      "power_by": "Desenvolvido por",
+      "walletconnect_not_unlocked": "Por favor, conecte-se usando o WalletConnect",
+      "web3_not_available": "Por favor, instale a extensão MetaMask para Chrome",
+      "web3_not_unlocked": "Por favor, desbloqueie sua carteira MetaMask",
+      "web3_unknown_network": "Rede desconhecida, por favor mude para outra"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "Mintes",
+        "no_data_found": "Nenhum dado encontrado.",
+        "card": {
+          "x_ago": "%{timeElapsed} atrás",
+          "one_mint_past_hour": "1 minte passada hora",
+          "x_mints_past_hour": "%{numMints} mintes passada hora",
+          "x_mints": "%{numMints} mintes",
+          "mint": "Minte",
+          "free": "GRÁTIS"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "Ver Todos os Mintes",
+        "mints": "Mintes",
+        "collection_cell": {
+          "free": "GRÁTIS"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "Minte Destacado",
+        "one_mint": "1 minte",
+        "x_mints": "%{numMints} mintes",
+        "x_past_hour": "%{numMints} última hora"
+      },
+      "filter": {
+        "all": "Todos",
+        "free": "Grátis",
+        "paid": "Pago"
+      }
+    },
+    "modal": {
+      "approve_tx": "Aprovar transação em %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "Parece que o iCloud Drive não está habilitado no seu dispositivo.\n\n Você quer ver como habilitá-lo?",
+            "label": "iCloud Não Habilitado",
+            "no_thanks": "Não, obrigado",
+            "show_me": "Sim, Mostrar-me"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "Faça backup da sua carteira",
+            "cloud_platform": "Faça backup para %{cloudPlatformName}",
+            "manual": "Faça backup manualmente"
+          },
+          "description": "Não perca sua carteira! Salve uma cópia criptografada em %{cloudPlatformName}",
+          "title": "Como você gostaria de fazer o backup da sua carteira?"
+        },
+        "existing": {
+          "button": {
+            "later": "Talvez depois",
+            "now": "Fazer backup agora"
+          },
+          "description": "Você possui carteiras que ainda não foram feitas backup. Faça backup delas caso você perca este dispositivo.",
+          "title": "Você gostaria de fazer backup?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "Faça backup para %{cloudPlatformName}",
+            "no_thanks": "Não, obrigado"
+          },
+          "description": "Não perca sua carteira! Salve uma cópia criptografada em %{cloudPlatformName}.",
+          "title": "Você gostaria de fazer backup?"
+        }
+      },
+      "confirm_tx": "Confirmar transação de %{walletName}",
+      "default_wallet": " Carteira",
+      "deposit_dropdown_label": "Trocar meu",
+      "deposit_input_label": "Pagar",
+      "donate_title": "Enviar do %{walletName} para o Gerenciador de Saldo",
+      "exchange_fee": "Taxa de troca",
+      "exchange_max": "Troca máxima",
+      "exchange_title": "Troca de %{walletName}",
+      "external_link_warning": {
+        "go_back": "voltar",
+        "visit_external_link": "Visitar link externo?",
+        "you_are_attempting_to_visit": "Você está tentando visitar um link que não está afiliado ao Rainbow."
+      },
+      "gas_average": "Média",
+      "gas_fast": "Rápido",
+      "gas_fee": "Taxa",
+      "gas_slow": "Lento",
+      "helper_max": "Máx",
+      "helper_min": "Min",
+      "helper_price": "Preço",
+      "helper_rate": "Taxa",
+      "helper_value": "Valor",
+      "invalid_address": "Endereço inválido",
+      "new": "Novo",
+      "previous_short": "Prev.",
+      "receive_title": "Receber para %{walletName}",
+      "send_max": "Enviar máximo",
+      "send_title": "Enviar de %{walletName}",
+      "tx_confirm_amount": "Quantidade",
+      "tx_confirm_fee": "Taxa de transação",
+      "tx_confirm_recipient": "Destinatário",
+      "tx_confirm_sender": "Remetente",
+      "tx_fee": "Taxa de transação",
+      "tx_hash": "Hash da Transação",
+      "tx_verify": "Verifique sua transação aqui",
+      "withdrawal_dropdown_label": "Para",
+      "withdrawal_input_label": "Obter"
+    },
+    "minting": {
+      "hold_to_mint": "Segurar Para Cunhar",
+      "minting": "Criando...",
+      "minted": "Criado",
+      "mint_unavailable": "Cunhagem Indisponível",
+      "mint_on_mintdotfun": "􀮶 Cunhar em mint.fun",
+      "error_minting": "Erro Criando",
+      "mint_price": "Preço da Cunhagem",
+      "free": "Grátis",
+      "by": "Por",
+      "unknown": "desconhecido",
+      "max": "Máx",
+      "nft_count": "%{number} NFTs",
+      "description": "Descrição",
+      "total_minted": "Total Cunhado",
+      "first_event": "Primeiro Evento",
+      "last_event": "Último Evento",
+      "max_supply": "Fornecimento Máximo",
+      "contract": "Contrato",
+      "network": "Rede",
+      "could_not_find_collection": "Não foi possível encontrar a coleção",
+      "unable_to_find_check_again": "Não conseguimos encontrar esta coleção, verifique o endereço e a rede ou tente novamente mais tarde",
+      "mintdotfun_unsupported_network": "Mint.fun não suporta esta rede"
+    },
+    "nfts": {
+      "selling": "Vendendo",
+      "sort": {
+        "ABC": "Abc",
+        "abc": "Abc",
+        "MOST_RECENT": "Recente",
+        "most_recent": "Mais Recente",
+        "FLOOR_PRICE": "Preço do Piso",
+        "floor_price": "Preço do Piso",
+        "order": {
+          "asc": "Ordem crescente",
+          "desc": "Ordem decrescente"
+        }
+      },
+      "empty": "Colecionáveis",
+      "collect_now": "Colecione Agora",
+      "will_appear_here": "Suas Colecionáveis Aparecerão Aqui"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 Oferta",
+          "plural": "%{numOffers} Ofertas"
+        },
+        "button": "Ver Todas as Ofertas",
+        "expired": "Expirado"
+      },
+      "sheet": {
+        "title": "Ofertas",
+        "total": "Total",
+        "above_floor": "acima do piso",
+        "below_floor": "abaixo do piso",
+        "no_offers_found": "Nenhuma oferta encontrada"
+      },
+      "sort_menu": {
+        "highest": "Mais Alta",
+        "from_floor": "A Partir do Piso",
+        "recent": "Recente"
+      },
+      "single_offer_sheet": {
+        "title": "Oferta",
+        "expires_in": "Expira em %{timeLeft}",
+        "floor_price": "Preço do Piso",
+        "marketplace": "Mercado",
+        "marketplace_fees": "%{marketplace} Taxas",
+        "creator_royalties": "Direitos do Criador",
+        "receive": "Receber",
+        "proceeds": "Recebimentos",
+        "view_offer": "Ver Oferta",
+        "offer_expired": "Oferta Expirada",
+        "expired": "Expirado",
+        "hold_to_sell": "Segure para Vender",
+        "selling": "Vendendo",
+        "error": {
+          "title": "Erro ao vender NFT",
+          "message": "Por favor, contate o suporte do Rainbow para assistência."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "Falha ao obter transações da Conta",
+        "failed_get_gas_prices": "Falha ao obter preços de Gas do Ethereum",
+        "failed_get_tx_fee": "Falha ao estimar taxa de transação",
+        "failed_scanning_qr_code": "Falha ao escanear o código QR, por favor tente novamente",
+        "generic_error": "Algo deu errado, por favor tente novamente",
+        "insufficient_balance": "Saldo insuficiente nesta conta",
+        "insufficient_for_fees": "Saldo insuficiente para cobrir taxas de transação",
+        "invalid_address": "Endereço inválido, por favor verifique novamente",
+        "invalid_address_scanned": "Endereço Inválido Escaneado, por favor tente novamente",
+        "invalid_private_key_scanned": "Chave Privada Inválida Escaneada, por favor tente novamente",
+        "no_accounts_found": "Nenhuma Conta Ethereum Encontrada"
+      },
+      "info": {
+        "address_copied_to_clipboard": "Endereço copiado para a área de transferência"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "Atividade",
+        "trades_count": "%{count} NEGOCIAÇÕES",
+        "no_previous_trades": "Nenhuma Negociação Anterior"
+      },
+      "common": {
+        "not_available": "N/A",
+        "current_price": "Preço Atual",
+        "title": "Perps",
+        "error_submitting_order": "Erro ao enviar ordem",
+        "submitting": "Enviando...",
+        "more": "Mais",
+        "error": "Erro",
+        "cancel": "Cancelar",
+        "close": "Fechar",
+        "add": "Adicionar",
+        "liq_price": "Preço de liquidação",
+        "liq": "liq."
+      },
+      "add_to_position": {
+        "title": "Adicionar à Posição",
+        "new_total": "Novo Total"
+      },
+      "feature_card": {
+        "title": "Perps",
+        "subtitle": "Negociação de alto risco, alta recompensa"
+      },
+      "actions": {
+        "fund_wallet": "Financiar Minha Carteira",
+        "new_position": "Nova Posição",
+        "close_position": "Fechar Posição",
+        "open_position": "Abrir Posição"
+      },
+      "account": {
+        "available_balance": "Saldo Disponível"
+      },
+      "markets": {
+        "title": "Mercados",
+        "view_all": "Ver Tudo",
+        "up_to": "ATÉ",
+        "already_open": "Já Aberto"
+      },
+      "deposit": {
+        "title": "Depósito",
+        "no_balance": "Sem Saldo",
+        "receive": "Receber",
+        "slider_label": "Depositando",
+        "zero_amount_error": "Digite um valor para depositar",
+        "confirm_button_text": "Segurar para Depositar",
+        "confirm_button_loading_text": "Depositando...",
+        "confirm_button_zero_text": "Insira um valor",
+        "confirm_button_over_balance_text": "Fundos insuficientes",
+        "confirm_button_error_text": "Erro na Cotação",
+        "quote_error": "􀇿 Nenhuma cotação disponível",
+        "insufficient_balance": "􀫲 Fundos insuficientes",
+        "insufficient_gas": "Gasolina insuficiente",
+        "gas_sponsored": "Grátis",
+        "invalid_route_recipient_error": "A rota da bridge n\u0003o est\u0003a mirando na sua conta. Tente novamente.",
+        "missing_recipient_error": "Faltando endere\u0007o do destinat\u0003rio",
+        "no_wallet_connected": "Nenhuma carteira conectada",
+        "unknown_execution_error": "Erro desconhecido ao processar o dep\u0003sito"
+      },
+      "withdraw": {
+        "title": "Retirar",
+        "slider_label": "Sacando",
+        "confirm_button_text": "Segure para Sacar",
+        "confirm_button_loading_text": "Sacando...",
+        "available_balance_suffix": " Disponível",
+        "confirm_button_zero_text": "Insira um valor",
+        "confirm_button_over_balance_text": "Fundos insuficientes",
+        "info_card_title_prefix": "Sacando para ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "Novas redes em breve. Saques atualmente incluem uma taxa de $1,00 do Hyperliquid."
+      },
+      "position_side": {
+        "long": "Longo",
+        "short": "Curto"
+      },
+      "positions": {
+        "entry": "ENTRADA",
+        "mark_price": "PREÇO DE MARCAÇÃO",
+        "mark_price_full": "Preço de Marcação",
+        "open_positions": "Posições Abertas",
+        "no_open_positions": "Nenhuma Posição Aberta",
+        "position_value": "Valor da Posição",
+        "entry_price": "Preço de Entrada",
+        "funding": "Financiamento",
+        "liquidation_price": "Preço de Liquidação",
+        "total": "Total",
+        "learn_more_about_perps": "Saiba mais sobre Perps",
+        "open": "Abrir",
+        "close": "Fechar"
+      },
+      "new_position": {
+        "hold_to_long": "Segurar para Longo",
+        "hold_to_short": "Segurar para Curto",
+        "liquidated_at": "Liquidado em",
+        "from_current_price": "do preço atual",
+        "details": "Detalhes",
+        "funding_rate": "Taxa de Financiamento",
+        "max_slippage": "Derrapagem Máxima",
+        "no_liquidation_risk": "Sem Risco de Liquidação",
+        "trading_without_leverage": "Negociando sem alavancagem"
+      },
+      "inputs": {
+        "amount": "Quantidade",
+        "available": "Disponível",
+        "max": "Máx",
+        "maximum_amount_is": "A quantidade máxima é",
+        "minimum": "Mínimo",
+        "minimum_amount_is": "A quantidade mínima é",
+        "no_balance": "Sem Saldo"
+      },
+      "about": {
+        "title": "Sobre",
+        "read_more": "Leia mais",
+        "volume_24h": "Volume 24h",
+        "open_interest": "Juros em aberto",
+        "funding": "Financiamento"
+      },
+      "history": {
+        "title": "Histórico",
+        "no_trades": "Sem negociações",
+        "trade_execution": {
+          "take_profit_executed": "Lucro Realizado",
+          "stop_loss_executed": "Perda Realizada",
+          "long_opened": "Longo Aberto",
+          "short_opened": "Curto Aberto",
+          "long_closed": "Longo Fechado",
+          "short_closed": "Curto Fechado",
+          "long_liquidated": "Longo Liquidado",
+          "short_liquidated": "Curto Liquidado"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "Mercado",
+        "entry_price": "Preço de entrada",
+        "close_price": "Preço de fechamento",
+        "date": "Data",
+        "profit": "Lucro",
+        "loss": "Perda",
+        "outcome": {
+          "liquidated": "Liquidadado",
+          "opened": "Aberto",
+          "lost": "Perdido",
+          "earned": "Ganho"
+        }
+      },
+      "trigger_orders": {
+        "title": "Ordens de Gatilho",
+        "take_profit": "Obter Lucro",
+        "stop_loss": "Stop Loss",
+        "sell": "Vender",
+        "cancel_failed": "Falha ao cancelar ordem",
+        "add_stop_loss": "Adicionar Stop Loss",
+        "add_take_profit": "Adicionar Obter Lucro",
+        "price": "Preço",
+        "projected_profit": "Lucro Projetado",
+        "projected_loss": "Perda Projetada",
+        "add": "Adicionar",
+        "adding": "Adicionando...",
+        "above": "acima",
+        "below": "abaixo",
+        "must_be": "Deve ser",
+        "failed_to_create": "Falha ao criar ordem de gatilho",
+        "gain": "Ganho",
+        "loss": "Perda"
+      },
+      "search": {
+        "search_markets": "Buscar mercados",
+        "markets_count": "%{count} MERCADOS",
+        "choose_a_market": "ESCOLHER UM MERCADO",
+        "no_markets_found": "Nenhum mercado encontrado"
+      },
+      "close_position": {
+        "estimated_loss": "Perda Estimada",
+        "estimated_profit": "Lucro Estimado",
+        "minimum_amount_is": "A quantidade mínima é",
+        "closing": "Fechando...",
+        "hold_to_close": "Segurar para Fechar"
+      },
+      "explain_sheet": {
+        "next": "Avançar",
+        "got_it": "Entendi",
+        "title": "Perps",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "Futuros Perpétuos"
+            ],
+            "subtitle_parts": [
+              "Aposte nos movimentos de preços. Abra e feche posições quando quiser, sem vencimento.\nPowered by Hyperliquid."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "Ir",
+              "Longo",
+              "ou",
+              "Curto"
+            ],
+            "subtitle_parts": [
+              "Longo quando você acha que o preço vai subir. Curto quando acha que vai cair. Lucro quando acerta a direção."
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "Negociar com Alavancagem"
+            ],
+            "subtitle_parts": [
+              "A alavancagem amplifica seu risco. Ganhos maiores quando você acerta. Perdas mais rápidas, e liquidação, quando você erra."
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "Por Volume",
+        "by_change": "Por Mudança",
+        "by_price": "Por Preço"
+      },
+      "leverage": "Alavancagem",
+      "up_to": "Até"
+    },
+    "points": {
+      "points": {
+        "try_again": "Tente Novamente"
+      }
+    },
+    "pools": {
+      "deposit": "Depósito",
+      "pools_title": "Pools",
+      "withdraw": "Retirar"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "Editar perfil",
+        "unwatch_ens": "Parar de acompanhar %{ensName}",
+        "unwatch_ens_title": "Tem certeza de que deseja parar de acompanhar %{ensName}?",
+        "watch": "Acompanhar",
+        "watching": "Observando"
+      },
+      "banner": {
+        "register_name": "Crie seu Perfil ENS",
+        "and_create_ens_profile": "Pesquisar nomes .eth disponíveis"
+      },
+      "select_ens_name": "Meus nomes ENS",
+      "confirm": {
+        "confirm_registration": "Confirmar Registro",
+        "confirm_updates": "Confirmar Atualizações",
+        "duration_plural": "%{content} anos",
+        "duration_singular": "1 ano",
+        "estimated_fees": "Taxas estimadas de rede",
+        "estimated_total": "Total estimado",
+        "estimated_total_eth": "Total estimado em ETH",
+        "extend_by": "Prorrogar por",
+        "extend_registration": "Prorrogar Registro",
+        "hold_to_begin": "Segurar para começar",
+        "hold_to_confirm": "Segurar para confirmar",
+        "hold_to_extend": "Segurar para prorrogar",
+        "hold_to_register": "Segurar para registrar",
+        "insufficient_bnb": "BNB insuficiente",
+        "insufficient_eth": "ETH insuficiente",
+        "last_step": "Última etapa",
+        "last_step_description": "Confirme abaixo para registrar seu nome e configurar seu perfil",
+        "new_expiration_date": "Nova data de expiração",
+        "registration_cost": "Custo de registro",
+        "registration_details": "Detalhes de registro",
+        "registration_duration": "Registrar nome por",
+        "requesting_register": "Solicitando o Registro",
+        "reserving_name": "Reservando seu Nome",
+        "set_ens_name": "Definir como meu nome ENS principal",
+        "set_name_registration": "Definir como Nome Principal",
+        "speed_up": "Acelerar",
+        "suggestion": "Compre mais anos agora para economizar em taxas",
+        "transaction_pending": "Transação pendente",
+        "transaction_pending_description": "Você será levado para a próxima etapa automaticamente quando essa transação for confirmada na blockchain",
+        "wait_one_minute": "Aguarde por um minuto",
+        "wait_one_minute_description": "Este período de espera garante que outra pessoa não possa registrar este nome antes de você"
+      },
+      "create": {
+        "add_cover": "Adicionar Capa",
+        "back": "􀆉 Voltar",
+        "bio": "Bio",
+        "bio_placeholder": "Adicionar uma biografia ao seu perfil",
+        "btc": "Bitcoin",
+        "cancel": "Cancelar",
+        "choose_nft": "Escolha um NFT",
+        "content": "Conteúdo",
+        "content_placeholder": "Adicionar um hash de conteúdo",
+        "discord": "Discord",
+        "doge": "Dogecoin",
+        "email": "E-mail",
+        "invalid_email": "E-mail inválido",
+        "email_placeholder": "Adicione seu e-mail",
+        "invalid_username": "Nome de usuário %{app} inválido",
+        "eth": "Ethereum",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "Endereço %{coin} inválido",
+        "invalid_content_hash": "Hash de conteúdo inválido",
+        "keywords": "Palavras-chave",
+        "keywords_placeholder": "Adicionar palavras-chave",
+        "label": "Crie seu perfil",
+        "ltc": "Litecoin",
+        "name": "Nome",
+        "name_placeholder": "Adicionar um nome de exibição",
+        "notice": "Aviso",
+        "notice_placeholder": "Adicionar um aviso",
+        "pronouns": "Pronomes",
+        "pronouns_placeholder": "Adicionar pronomes",
+        "reddit": "Reddit",
+        "remove": "Remover",
+        "review": "Revisão",
+        "skip": "Pular",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X (Twitter)",
+        "upload_photo": "Enviar uma Foto",
+        "uploading": "Enviando",
+        "username_placeholder": "nome de usuário",
+        "wallet_placeholder": "Adicionar um endereço %{coin}",
+        "website": "Website",
+        "invalid_website": "URL inválida",
+        "website_placeholder": "Adicionar seu website"
+      },
+      "details": {
+        "add_to_contacts": "Adicionar aos Contatos",
+        "copy_address": "Copiar Endereço",
+        "open_wallet": "Abrir Carteira",
+        "remove_from_contacts": "Remover dos Contatos",
+        "share": "Compartilhar",
+        "view_on_etherscan": "Visualizar no Etherscan"
+      },
+      "edit": {
+        "label": "Editar seu perfil"
+      },
+      "intro": {
+        "choose_another_name": "Escolher outro nome ENS",
+        "create_your": "Criar Seu",
+        "ens_profile": "Perfil ENS",
+        "find_your_name": "Encontre seu nome",
+        "my_ens_names": "Meus nomes ENS",
+        "portable_identity_info": {
+          "description": "Leve seu nome e perfil ENS entre sites. Sem mais cadastros.",
+          "title": "Uma identidade digital portátil"
+        },
+        "search_new_ens": "Encontre um Novo Nome",
+        "search_new_name": "Buscar um novo nome ENS",
+        "stored_on_blockchain_info": {
+          "description": "Seu perfil é armazenado diretamente no Ethereum e é de sua propriedade.",
+          "title": "Armazenado no Ethereum"
+        },
+        "edit_name": "Editar %{name}",
+        "use_existing_name": "Usar um nome ENS existente",
+        "use_name": "Usar %{name}",
+        "wallet_address_info": {
+          "description": "Enviar para nomes ENS em vez de endereços de carteira difíceis de lembrar.",
+          "title": "Um endereço de carteira melhor"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "Cancelar",
+        "alert_confirm": "Continuar mesmo assim",
+        "alert_message": "`Você está prestes a interromper o processo de registro.\n  Você precisará iniciá-lo novamente, o que significa que precisará enviar uma transação adicional.`",
+        "alert_title": "Tem certeza?",
+        "finish": "Finalizar",
+        "in_progress": "Em progresso"
+      },
+      "profile_avatar": {
+        "choose_from_library": "Escolher da Biblioteca",
+        "create_profile": "Criar Perfil",
+        "edit_profile": "Editar Perfil",
+        "pick_emoji": "Escolher um Emoji",
+        "shuffle_emoji": "Embaralhar Emoji",
+        "remove_photo": "Remover Foto",
+        "view_profile": "Visualizar Perfil"
+      },
+      "search": {
+        "header": "Encontre seu nome",
+        "description": "Pesquisar nomes ENS disponíveis",
+        "available": "🥳 Disponível",
+        "taken": "😭 Tirado",
+        "registered_on": "Este nome foi registrado pela última vez em %{content}",
+        "price": "%{content} / Ano",
+        "expiration": "Até %{content}",
+        "3_char_min": "Mínimo 3 caracteres",
+        "already_registering_name": "Você já está registrando este nome",
+        "estimated_total_cost_1": "Custo total estimado de",
+        "estimated_total_cost_2": "com taxas de rede atuais",
+        "loading_fees": "Carregando taxas de rede…",
+        "clear": "􀅉 Limpar",
+        "continue": "Continuar 􀆊",
+        "finish": "Terminar 􀆊",
+        "and_create_ens_profile": "Pesquisar nomes .eth disponíveis",
+        "register_name": "Crie seu Perfil ENS"
+      },
+      "search_validation": {
+        "invalid_domain": "Este é um domínio inválido",
+        "tld_not_supported": "Este TLD não é suportado",
+        "subdomains_not_supported": "Subdomínios não são suportados",
+        "invalid_length": "Seu nome deve ter pelo menos 3 caracteres",
+        "invalid_special_characters": "Seu nome não pode incluir caracteres especiais"
+      },
+      "records": {
+        "since": "Desde"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "Configurar",
+          "permissions_not_enabled": "Ativar"
+        },
+        "secondary_button": "Agora não",
+        "info_row_1": {
+          "title": "Para todas as atividades da sua carteira",
+          "description": "Receba notificações sobre atividades em suas carteiras ou carteiras que você está acompanhando."
+        },
+        "info_row_2": {
+          "title": "Ultra rápido",
+          "description": "Saiba instantaneamente quando uma transação for confirmada na blockchain."
+        },
+        "info_row_3": {
+          "title": "Personalizável",
+          "description": "Enviar, receber, vender, criar, trocar e muito mais. Escolha o que deseja."
+        },
+        "header": "Notificações",
+        "subheader": "APRESENTANDO"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "Você está gostando do Rainbow? 🥰",
+        "leave_a_review": "Deixe uma avaliação na App Store!",
+        "no": "Não",
+        "yes": "Sim"
+      }
+    },
+    "poaps": {
+      "title": "Você encontrou um POAP!",
+      "view_on_poap": "Ver no POAP 􀮶",
+      "mint_poap": "􀑒 Criar POAP",
+      "minting": "Criando...",
+      "minted": "POAP Criado!",
+      "error": "Erro Criando",
+      "error_messages": {
+        "limit_exceeded": "Esse POAP já está totalmente criado!",
+        "event_expired": "Esse POAP já está expirado!",
+        "unknown": "Erro Desconhecido"
+      }
+    },
+    "rewards": {
+      "total_earnings": "Ganhos Totais",
+      "you_earned": "Você ganhou ",
+      "pending_earnings": "Ganhos Pendentes",
+      "next_airdrop": "Próximo Airdrop",
+      "last_airdrop": "Última distribuição aérea",
+      "my_stats": "Minhas estatísticas",
+      "swapped": "Troca concluída",
+      "bridged": "Ponte concluída",
+      "position": "Posição",
+      "leaderboard": "Tabela de classificação",
+      "leaderboard_data_refresh_notice": "Atualizações periodicamente durante o dia. Volte em breve se sua atividade recente não estiver refletida.",
+      "program_paused": "􀊗 Pausado",
+      "program_paused_description": "A competição está atualmente pausada e será retomada em breve. Volte mais tarde para atualizações.",
+      "program_finished": "􀜪 Terminado",
+      "program_finished_description": "O primeiro concurso terminou. A tabela de classificação final e as recompensas de bônus são mostradas abaixo.",
+      "days_left": "%{days} dias restantes",
+      "data_powered_by": "Dados fornecidos por",
+      "current_value": "Valor atual",
+      "rewards_claimed": "Recompensas semanais recebidas",
+      "refreshes_next_week": "Atualiza na próxima semana",
+      "all_rewards_claimed": "Todas as recompensas desta semana foram recebidas",
+      "rainbow_users_claimed": "Usuários Rainbow receberam %{amount}",
+      "refreshes_in_with_days": "Atualiza em %{days} dias %{hours} horas",
+      "refreshes_in_without_days": "Atualiza em %{hours} horas",
+      "percent": "%{percent}% de recompensa",
+      "error_title": "Algo deu errado",
+      "error_text": "Verifique sua conexão com a internet e verifique novamente mais tarde.",
+      "ended_title": "Programa encerrado",
+      "ended_text": "Fique ligado para o que temos guardado para você!",
+      "info": {
+        "title": "Ganhe OP para trocas e pontes",
+        "description": "Receba dinheiro de volta trocando ou fazendo ponte para o Optimism. Recompensas distribuídas mensalmente."
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "Airdrops toda semana",
+          "text": "Troque na Optimism ou faça uma ponte para a Optimism para ganhar recompensas OP. No final de cada semana, as recompensas que você ganhou serão enviadas para sua carteira."
+        },
+        "amount_distributed": {
+          "title": "67.850 OP toda semana",
+          "text": "Até 67.850 OP em recompensas serão distribuídas toda semana. Se as recompensas semanais acabarem, as recompensas serão pausadas temporariamente e retomadas na semana seguinte."
+        },
+        "bridge": {
+          "title": "Ganhe 0,125% em pontes",
+          "text": "Enquanto as recompensas estiverem ativas, fazer pontes de tokens verificados para a Optimism renderá aproximadamente 0,125% em OP.\n\nAs estatísticas são atualizadas periodicamente ao longo do dia. Volte em breve se você não vê sua ponte recente refletida aqui."
+        },
+        "swap": {
+          "title": "Ganhe 0,425% em trocas",
+          "text": "Enquanto as recompensas estiverem ativas, trocar tokens verificados na Optimism vai te render aproximadamente 0.425% de volta em OP.\n\nAs estatísticas são atualizadas periodicamente ao longo do dia. Verifique novamente em breve se você não vê suas trocas recentes refletidas aqui."
+        },
+        "position": {
+          "title": "Posição no Quadro de Líderes",
+          "text": "Quanto mais OP você ganha ao trocar e transferir, mais alto você vai subir no quadro de líderes. Se você estiver entre os 100 primeiros no final da competição, você receberá recompensas adicionais de até 8.000 OP."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "Alcance Completo",
+        "out_of_range": "Fora do Alcance",
+        "in_range": "Dentro do Alcance"
+      },
+      "lp_allocation": {
+        "other": "Outro"
+      },
+      "open_dapp": "Abrir 􀮶",
+      "deposits": "Depósitos",
+      "borrows": "Empréstimos",
+      "stakes": "Apostado",
+      "rewards": "Recompensas",
+      "pools": "Pools"
+    },
+    "profile": {
+      "title": "Atividade"
+    },
+    "savings": {
+      "deposit": "Depósito",
+      "deposit_from_wallet": "Depósito da Carteira",
+      "earned_lifetime_interest": "Ganho %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100 Anos",
+        "10_year": "10 Anos",
+        "20_year": "20 Anos",
+        "50_year": "50 Anos",
+        "5_year": "5 Anos",
+        "est": "Estimado",
+        "label": "Ganhos",
+        "monthly": "Mensal",
+        "yearly": "Anual"
+      },
+      "get_prefix": "Obter",
+      "label": "Poupanças",
+      "on_your_dollars_suffix": "em seus dólares",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "Com dólares digitais como Dai, poupar",
+      "with_digital_dollars_line_2": "renda mais do que nunca",
+      "withdraw": "Retirar",
+      "zero_currency": "R$0,00"
+    },
+    "send_feedback": {
+      "copy_email": "Copiar endereço de e-mail",
+      "email_error": {
+        "description": "Você gostaria de copiar manualmente o endereço de e-mail de feedback para a área de transferência?",
+        "title": "Erro ao abrir o cliente de e-mail"
+      },
+      "no_thanks": "Não, obrigado"
+    },
+    "settings": {
+      "backup": "Wallets & Backup",
+      "delete_backups": "Excluir todos os backups do %{cloudPlatform}",
+      "confirm_delete_backups": "Confirmar e excluir backups",
+      "manage_backups": "Gerenciar backups de %{cloudPlatformOrEmail}",
+      "confirm_delete_backups_description": "Tem certeza de que deseja excluir os backups da carteira %{cloudPlatform}?",
+      "google_account_used": "Conta do Google usada para backups",
+      "backup_switch_google_account": "Trocar de conta do Google",
+      "backup_sign_out": "Sair",
+      "backup_sign_in": "Entrar",
+      "backup_loading": "Carregando...",
+      "backup_google_account": "Conta do Google",
+      "currency": {
+        "title": "Moeda",
+        "ETH": {
+          "label": "Ethereum",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "Dólar Americano",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "Euro",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "Libra Esterlina",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "Dólar Australiano",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "Yuan Chinês",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "Won Sul-Coreano",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "Iene Japonês",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "Rublo Russo",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "Rúpia Indiana",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "Lira Turca",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "Dólar Canadense",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "Dólar Neozelandês",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "Rand Sul-Africano",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "Ícone do Aplicativo",
+      "developer": "Configurações de Desenvolvedor",
+      "done": "Concluído",
+      "feedback_and_reports": "Feedback e Relatos de Erros",
+      "follow_us_on_twitter": "Siga-nos no X",
+      "hey_friend_message": "👋️ Olá amigo! Você deveria baixar o Rainbow, é minha carteira Ethereum favorita 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "Configurações",
+      "language": "Idioma",
+      "learn": "Saiba mais sobre o Ethereum",
+      "network": "Rede",
+      "notifications": "Notificações",
+      "notifications_section": {
+        "my_wallets": "Minhas Carteiras",
+        "points": "Pontos",
+        "watched_wallets": "Carteiras Monitoradas",
+        "allow_notifications": "Permitir Notificações",
+        "sent": "Enviado",
+        "received": "Recebido",
+        "purchased": "Comprado",
+        "sold": "Vendido",
+        "minted": "Criado",
+        "swapped": "Troca concluída",
+        "approvals": "Aprovado",
+        "other": "Contratos e Mais",
+        "all": "Todos",
+        "off": "Desativado",
+        "plus_n_more": "+ %{n} mais",
+        "no_permissions": "Parece que suas permissões de notificação estão desativadas. Por favor, habilite-as nas Configurações para receber notificações do Rainbow.",
+        "no_watched_wallets": "Você não está monitorando nenhuma carteira.",
+        "no_owned_wallets": "Você não possui nenhuma carteira no Rainbow. Crie uma carteira ou importe uma com sua frase secreta.",
+        "open_system_settings": "Abrir Configurações",
+        "unsupported_network": "As notificações estão disponíveis apenas para transações na Ethereum Mainnet no momento.",
+        "change_network": "Alterar sua Rede",
+        "no_first_time_permissions": "Por favor, permita que o Rainbow envie notificações para você.",
+        "first_time_allow_notifications": "Permitir Notificações",
+        "error_alert_title": "Falha na Assinatura",
+        "error_alert_content": "Por favor, tente novamente mais tarde.",
+        "offline_alert_content": "Parece que você não possui conexão com a internet.\n\nPor favor, tente novamente mais tarde.",
+        "no_settings_for_address_title": "Nenhuma configuração para essa carteira",
+        "no_settings_for_address_content": "Não há configurações para esta carteira.\nPor favor, tente reiniciar o aplicativo ou tente novamente mais tarde."
+      },
+      "privacy": "Privacidade",
+      "privacy_section": {
+        "public_showcase": "Mostruário Público",
+        "when_public": "Quando público, seu Mostruário NFT será visível em seu perfil do Rainbow!",
+        "when_public_prefix": "Quando público, seu Mostruário NFT será visível em seu perfil da web Rainbow! Você pode visualizar seu perfil em",
+        "view_profile": "Visualizar perfil",
+        "analytics_toggle": "Análise",
+        "analytics_toggle_description": "Ajude o Rainbow a melhorar seus produtos e serviços permitindo a análise de dados de uso. Os dados coletados não estão associados a você ou à sua conta."
+      },
+      "restore": "Restaurar para implantação original",
+      "review": "Revisar Rainbow",
+      "share_rainbow": "Compartilhar Rainbow",
+      "theme": "Tema",
+      "theme_section": {
+        "system": "Sistema",
+        "dark": "Escuro",
+        "light": "Claro"
+      },
+      "icon_change": {
+        "title": "Confirmar alteração de ícone",
+        "warning": "A alteração do seu ícone pode fazer com que o Rainbow seja reiniciado.",
+        "confirm": "Confirmar",
+        "cancel": "Cancelar"
+      },
+      "support": {
+        "title": "Suporte e Feedback",
+        "entry": {
+          "contact_support": "Contactar Suporte",
+          "contact_support_description": "Suporte por e-mail personalizado para problemas, dúvidas ou questões urgentes",
+          "get_started": "Comece Agora",
+          "category_picker_description": "Com o que você precisa de ajuda?",
+          "share_feedback": "Compartilhar Feedback",
+          "share_feedback_description": "Envie ideias por e-mail ou apenas diga oi",
+          "faqs_and_guides": "FAQs e Guias"
+        },
+        "category": {
+          "getting_started": {
+            "name": "Introdução",
+            "description": "Configuração, noções básicas, redes"
+          },
+          "backup_recovery": {
+            "name": "Backup e Recuperação",
+            "description": "Restaurar, criar backups"
+          },
+          "tokens_transactions": {
+            "name": "Tokens e Transações",
+            "description": "Tokens ausentes, saldos"
+          },
+          "bridge_swap": {
+            "name": "Bridge e Swap",
+            "description": "Cross-chain, problemas de swap"
+          },
+          "rewards": {
+            "name": "Recompensas",
+            "description": "Recompensas, airdrops, lançamentos"
+          },
+          "security": {
+            "name": "Preocupações de Segurança",
+            "description": "Carteira comprometida, frase perdida"
+          },
+          "partnership": {
+            "name": "Consulta de Parceria",
+            "description": "Negócios, integrações"
+          },
+          "other": {
+            "name": "Outra Coisa",
+            "description": "Outras dúvidas"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "Desculpe, você já se inscreveu com este e-mail",
+      "generic_error": "Ops, algo deu errado",
+      "sending": "Enviando...",
+      "successful": "Verifique seu e-mail",
+      "too_many_signup_request": "Muitas solicitações de inscrição, por favor, tente novamente mais tarde"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "Segure para Trocar",
+        "hold_to_bridge": "Segure para Transferir",
+        "earning_rewards": "Ganhar Recompensas",
+        "save": "Salvar",
+        "enter_amount": "Insira um valor",
+        "review": "Revisão",
+        "fetching_prices": "Buscando",
+        "swapping": "Trocando",
+        "select_token": "Selecionar Token",
+        "insufficient_funds": "Fundos insuficientes",
+        "insufficient": "Insuficiente",
+        "quote_error": "Erro na Cotação"
+      },
+      "aggregators": {
+        "rainbow": "Rainbow"
+      },
+      "bridging": "Conectando",
+      "swapping": "Trocando",
+      "max": "Máx",
+      "select": "Selecionar",
+      "token_to_get": "Token a Receber",
+      "token_to_swap": "Token a Trocar",
+      "no_balance": "Sem Saldo",
+      "find_a_token_to_buy": "Encontrar um token para comprar",
+      "search_your_tokens": "Buscar seus tokens",
+      "error_executing_swap": "Erro ao executar a troca",
+      "sponsorship_unavailable": "Swaps gratuitos est\u0000e3o temporariamente indispon\u0000edveis nesta rede. Tente novamente com taxas de rede.",
+      "tokens_input": {
+        "tokens": "Tokens",
+        "sort": "Ordenar",
+        "available": "disponível",
+        "token_balance": "Saldo do token",
+        "networks": "Redes",
+        "filter_by_network": "Filtrar por rede",
+        "switch_networks": "Mudar de Redes",
+        "nothing_found_description": "Alguns tokens não têm liquidez suficiente para realizar uma %{action} bem-sucedida.",
+        "nothing_found_description_l2": "Alguns tokens não têm liquidez suficiente em layer 2 para realizar uma %{action} bem-sucedida.",
+        "output_quotes_disabled": "Cotações de saída desativadas"
+      },
+      "choose_token": "Escolher Token",
+      "gas": {
+        "custom": "Personalizado",
+        "edit_price": "Editar Preço do Gás",
+        "enter_price": "Digite o Preço do Gás",
+        "estimated_fee": "Taxa Estimada",
+        "fast": "Rápido",
+        "network_fee": "Taxa da Rede",
+        "normal": "Normal",
+        "slow": "Lento",
+        "gas_sponsored": "Grátis"
+      },
+      "loading": "Carregando...",
+      "modal_types": {
+        "bridge": "Ponte",
+        "confirm": "Confirmar",
+        "deposit": "Depósito",
+        "receive": "Receber",
+        "swap": "Trocar",
+        "get_symbol_with": "Obter %{symbol} com",
+        "withdraw": "Retirar",
+        "withdraw_symbol": "Retirar %{symbol}"
+      },
+      "unknown": "Desconhecido",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "Tem certeza?",
+          "this_transaction_will_cost_you_more": "Essa transação custará mais do que o valor para o qual você está trocando, você tem certeza de que deseja continuar?"
+        },
+        "edit_price": "Editar Preço do Gás",
+        "invalid_price": {
+          "message": "Você precisa inserir um valor válido",
+          "title": "Preço do Gás Inválido"
+        },
+        "too_high": {
+          "message": "Verifique se você digitou a quantidade correta - provavelmente está pagando mais do que precisa!",
+          "title": "Preço do Gás Alto!"
+        },
+        "too_low": {
+          "message": "É recomendado definir um preço de gás mais alto para evitar problemas.",
+          "title": "Preço do Gás Baixo - a transação pode ficar presa!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "Nada encontrado",
+      "section_header": {
+        "recent": "Recente",
+        "popular": "Popular no Rainbow",
+        "favorites": "Favoritos",
+        "bridge": "Ponte",
+        "verified": "Verificado",
+        "unverified": "Não verificado",
+        "on_other_networks": "Em Outras Redes"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "Adicionar aos Contatos",
+        "cancel": "☠️ Cancelar",
+        "close": "Fechar",
+        "speedUp": "🚀 Acelerar",
+        "trySwapAgain": "Tentar Swap Novamente",
+        "viewContact": "Visualizar Contato"
+      },
+      "pending_title": "Pendente",
+      "dropped_title": "Desconsiderado",
+      "type": {
+        "savings": "Poupanças",
+        "cancelled": "Transação Cancelada",
+        "burn": {
+          "pending": "Queimando",
+          "confirmed": "Queimado",
+          "failed": "Falha na Queima"
+        },
+        "cancel": {
+          "pending": "Cancelando",
+          "confirmed": "Cancelado",
+          "failed": "Falha no Cancelamento"
+        },
+        "speed_up": {
+          "pending": "Acelerando",
+          "confirmed": "Acelerado",
+          "failed": "Falha ao Acelerar"
+        },
+        "send": {
+          "pending": "Enviando",
+          "confirmed": "Enviado",
+          "failed": "Falha no Envio"
+        },
+        "receive": {
+          "pending": "Recebendo",
+          "confirmed": "Recebido",
+          "failed": "Falha ao Receber"
+        },
+        "withdraw": {
+          "pending": "Sacando",
+          "confirmed": "Sacado",
+          "failed": "Saque Falhou"
+        },
+        "deposit": {
+          "pending": "Depositando",
+          "confirmed": "Depositado",
+          "failed": "Depósito Falhou"
+        },
+        "mint": {
+          "pending": "Cunhando",
+          "confirmed": "Criado",
+          "failed": "Cunhagem Falhou"
+        },
+        "approve": {
+          "pending": "Aprovando",
+          "confirmed": "Aprovado",
+          "failed": "Aprovação Falhou"
+        },
+        "contract_interaction": {
+          "pending": "Interação Pendente",
+          "confirmed": "Interagido",
+          "failed": "Interação Falhou"
+        },
+        "launch": {
+          "pending": "Lançando",
+          "confirmed": "Lançado",
+          "failed": "Falha ao Lançar"
+        },
+        "swap": {
+          "pending": "Trocando",
+          "confirmed": "Troca concluída",
+          "failed": "Troca Falhou"
+        },
+        "borrow": {
+          "pending": "Tomando emprestado",
+          "confirmed": "Emprestado",
+          "failed": "Empréstimo falhou"
+        },
+        "claim": {
+          "pending": "Reivindicando",
+          "confirmed": "Reivindicado",
+          "failed": "Reivindicação falhou"
+        },
+        "deployment": {
+          "pending": "Implantando",
+          "confirmed": "Implantado",
+          "failed": "Implantação falhou"
+        },
+        "repay": {
+          "pending": "Pagando",
+          "confirmed": "Pago",
+          "failed": "Pagamento falhou"
+        },
+        "stake": {
+          "pending": "Apostando",
+          "confirmed": "Apostado",
+          "failed": "Aposta falhou"
+        },
+        "unstake": {
+          "pending": "Desapostando",
+          "confirmed": "Desapostado",
+          "failed": "Desaposta falhou"
+        },
+        "purchase": {
+          "pending": "Comprando",
+          "confirmed": "Comprado",
+          "failed": "Falha na Compra"
+        },
+        "revoke": {
+          "pending": "Revogando",
+          "confirmed": "Revogado",
+          "failed": "Revogação Falhou"
+        },
+        "delegate": {
+          "pending": "Delegando",
+          "confirmed": "Aprovado",
+          "failed": "Falha na delegação"
+        },
+        "revoke_delegation": {
+          "pending": "Revogando",
+          "confirmed": "Revogado",
+          "failed": "Revogação Falhou"
+        },
+        "sale": {
+          "pending": "Vendendo",
+          "confirmed": "Vendido",
+          "failed": "Venda Falhou"
+        },
+        "bridge": {
+          "pending": "Conectando",
+          "confirmed": "Ponte concluída",
+          "failed": "Conexão Falhou"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "Distribuído",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "Envolvendo",
+          "confirmed": "Envolvido",
+          "failed": "Falha ao Envelopar"
+        },
+        "unwrap": {
+          "pending": "Desenvolvendo",
+          "confirmed": "Desenvolvido",
+          "failed": "Falha ao Desembrulhar"
+        },
+        "bid": {
+          "pending": "Licitando",
+          "confirmed": "Lance",
+          "failed": "Lance Falhou"
+        }
+      },
+      "approvals": {
+        "no_allowance": "Sem Permissão",
+        "unlimited": "Ilimitado"
+      },
+      "no_value": "Sem valor",
+      "savings": "Poupanças",
+      "signed": "Assinado",
+      "contract_interaction": "Interacção de Contrato",
+      "delegate_description": "Delegação da carteira",
+      "revoke_delegation_description": "Delegação da carteira",
+      "deposited_with_token": "Depositado %{name}",
+      "withdrew_with_token": "Retirou %{name}"
+    },
+    "transaction_details": {
+      "from": "De",
+      "to": "Para",
+      "value": "Valor",
+      "hash": "Tx Hash",
+      "you": "Você",
+      "network_fee": "Taxa da Rede",
+      "hash_copied": "Copiado o hash da transação",
+      "address_copied": "Endereço copiado",
+      "smart_account": "Conta inteligente",
+      "try_again": "Tentar novamente",
+      "context_menu": {
+        "copy_address": "Copiar Endereço",
+        "send": "Enviar",
+        "add_contact": "Adicionar aos Contatos",
+        "edit_contact": "Editar Contato"
+      },
+      "actions_menu": {
+        "speed_up": "Acelerar",
+        "cancel": "Cancelar",
+        "remove": "Remover"
+      }
+    },
+    "time": {
+      "today_caps": "Hoje",
+      "today": "hoje",
+      "yesterday_caps": "Ontem",
+      "yesterday": "ontem",
+      "this_month_caps": "Este Mês",
+      "days": {
+        "long": {
+          "plural": "dias",
+          "singular": "dia"
+        },
+        "micro": "d",
+        "short": {
+          "plural": "dias",
+          "singular": "dia"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "horas",
+          "singular": "hora"
+        },
+        "micro": "h",
+        "short": {
+          "plural": "hrs",
+          "singular": "hr"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "milissegundos",
+          "singular": "milissegundo"
+        },
+        "micro": "ms",
+        "short": {
+          "plural": "ms",
+          "singular": "ms"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "minutos",
+          "singular": "minuto"
+        },
+        "micro": "m",
+        "short": {
+          "plural": "mins",
+          "singular": "min"
+        }
+      },
+      "now": "Agora",
+      "seconds": {
+        "long": {
+          "plural": "segundos",
+          "singular": "segundo"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "secs",
+          "singular": "sec"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "Copiado \"%{copiedText}\"",
+      "invalid_paste": "Você não pode colar isso aqui"
+    },
+    "tokens_tab": {
+      "unknown_token": "Token desconhecido"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "Associe seu Nano X",
+      "connect_your_ledger": "Conecte seu Ledger Nano X ao Rainbow via Bluetooth. Se esta for a primeira vez, o Rainbow solicitará acesso ao Bluetooth.",
+      "learn_more_about_ledger": "Saiba mais sobre o Ledger",
+      "pair_a_new_ledger": "Associe um novo Ledger",
+      "looking_for_devices": "Procurando dispositivos",
+      "confirm_on_device": "Confirmar no dispositivo",
+      "transaction_rejected": "Transação rejeitada",
+      "please_try_again": "Por favor, tente novamente se desejar continuar",
+      "connected_and_ready": "O seu Ledger está conectado, por favor, revise e confirme a transação no seu dispositivo.",
+      "make_sure_bluetooth_enabled": "Certifique-se de ter o Bluetooth ativado e o seu Ledger Nano X desbloqueado.",
+      "device_connected": "Dispositivo conectado",
+      "almost_done": "Quase pronto. Antes de finalizar, você precisa ativar a assinatura cega no seu dispositivo Ledger.",
+      "enable_blind_signing": "Ativar assinatura cega",
+      "blind_signing_enabled": "Ativar assinatura cega",
+      "blind_signing_description": "A assinatura cega permite que seu dispositivo aprove a assinatura de transações de contratos inteligentes.",
+      "learn_more": "Saiba Mais",
+      "finish_importing": "Finalizar importação",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "No Ledger, abra o aplicativo ETH",
+          "description": "Conecte e desbloqueie seu dispositivo e abra o aplicativo Ethereum (ETH)."
+        },
+        "step_2": {
+          "title": "Acesse as configurações",
+          "description": "Pressione o botão direito para navegar até Configurações. Em seguida, pressione ambos os botões para validar que seu dispositivo Ledger exibe Assinatura Cega."
+        },
+        "step_3": {
+          "title": "Ativar assinatura cega",
+          "description": "Pressione ambos os botões para ativar a assinatura cega para transações. Se o dispositivo exibir Ativado, você está pronto para prosseguir."
+        }
+      },
+      "unlock_ledger": "Desbloquear Ledger",
+      "open_eth_app": "Abrir o aplicativo ETH",
+      "open_eth_app_description": "O aplicativo Ethereum precisa estar aberto no seu Ledger para prosseguir com a transação.",
+      "enter_passcode": "Digite sua senha para desbloquear o Ledger. Uma vez desbloqueado, abra o aplicativo Ethereum pressionando ambos os botões ao mesmo tempo.",
+      "errors": {
+        "off_or_locked": "Verifique se o dispositivo está desbloqueado",
+        "no_eth_app": "Abra o aplicativo Eth em seu dispositivo",
+        "unknown": "Erro desconhecido, feche e reabra esta janela"
+      },
+      "pairing_error_alert": {
+        "title": "Erro de conexão",
+        "body": "Por favor, tente novamente, se os problemas persistirem, feche o aplicativo e tente novamente"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "Adicionar outra carteira",
+        "cancel": "Cancelar",
+        "copy_contract_address": "Copiar Endereço do Contrato",
+        "delete": "Excluir Carteira",
+        "delete_confirm": "Tem certeza de que deseja excluir esta carteira?",
+        "edit": "Editar Carteira",
+        "hide": "Ocultar",
+        "create_wallet_group": "Criar carteira",
+        "create_wallet_group_placeholder": "Grupo da Carteira %{numWalletGroups}",
+        "import_wallet": "Adicionar Carteira",
+        "input": "Entrada de Transação",
+        "notifications": {
+          "action_title": "Configurações de Notificação",
+          "alert_title": "Nenhuma configuração para essa carteira",
+          "alert_message": "Não há configurações para esta carteira.\nPor favor, tente reiniciar o aplicativo ou tente novamente mais tarde."
+        },
+        "pair_hardware_wallet": "Associar um Ledger Nano X",
+        "paste": "Colar",
+        "pin": "Pin",
+        "reject": "Rejeitar",
+        "remove": "Remover Carteira",
+        "remove_confirm": "Tem certeza de que deseja remover esta carteira?",
+        "send": "Enviar",
+        "to": "Para",
+        "unhide": "Mostrar",
+        "unpin": "Desafixar",
+        "value": "Valor",
+        "view_on": "Visualizar em %{blockExplorerName}"
+      },
+      "add_cash": {
+        "card_notice": "Funciona com a maioria dos cartões de débito",
+        "interstitial": {
+          "other_amount": "Outro valor"
+        },
+        "need_help_button_email_subject": "suporte",
+        "need_help_button_label": "Obter Suporte",
+        "on_the_way_line_1": "Seu %{currencySymbol} está a caminho",
+        "on_the_way_line_2": "e chegará em breve",
+        "purchase_failed_order_id": "ID do Pedido: %{orderId}",
+        "purchase_failed_subtitle": "Você não foi cobrado.",
+        "purchase_failed_support_subject": "Falha na Compra",
+        "purchase_failed_support_subject_with_order_id": "Falha na compra - Pedido %{orderId}",
+        "purchase_failed_title": "Desculpe, sua compra falhou.",
+        "purchasing_dai_requires_eth_message": "Antes de comprar DAI, você precisa ter ETH na sua carteira!",
+        "purchasing_dai_requires_eth_title": "Você não tem nenhum ETH!",
+        "running_checks": "Executando verificações...",
+        "success_message": "Está aqui 🥳",
+        "watching_mode_confirm_message": "A carteira que você possui está em modo somente leitura, portanto, você não pode controlar o que há dentro. Tem certeza de que deseja adicionar dinheiro a %{truncatedAddress}?",
+        "watching_mode_confirm_title": "Você está no Modo de Observação"
+      },
+      "add_cash_v2": {
+        "sheet_title": "Escolha uma opção de pagamento para comprar cripto",
+        "fees_title": "Taxas",
+        "instant_title": "Imediato",
+        "method_title": "Método",
+        "methods_title": "Método",
+        "network_title": "Rede",
+        "networks_title": "Redes",
+        "generic_error": {
+          "title": "Algo deu errado",
+          "message": "Nossa equipe foi notificada e analisará o problema o mais rápido possível.",
+          "button": "OK"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "Desculpe, erro de autenticação",
+          "message": "Para sua segurança, você deve se autenticar antes de comprar criptomoedas com a Ratio."
+        },
+        "support_emails": {
+          "help": "Preciso de ajuda para comprar criptomoedas com %{provider}",
+          "account_recovery": "Recuperação de conta para compra de criptomoedas"
+        },
+        "sheet_empty_state": {
+          "title": "Não é possível encontrar seu provedor preferido?",
+          "description": "Verifique novamente em breve para mais opções"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "Compra realizada com sucesso!",
+            "text": "Ainda não oferecemos suporte completo para este ativo, mas estamos trabalhando nisso! Você deverá vê-lo aparecer em sua carteira em breve."
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "Finalizar Importação",
+        "looks_like_imported_public_address": "\nParece que você importou esta carteira usando apenas o endereço público. Para controlar o que está dentro, você precisará importar primeiro a chave privada ou frase secreta.",
+        "nevermind": "Esquecer",
+        "this_wallet_in_watching_mode": "Esta carteira está atualmente no modo de \"Visualização\"!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "Parece que você não possui esse ativo em sua carteira...",
+        "invalid_ethereum_url": "URL do Ethereum inválida",
+        "ooops": "Ops!",
+        "this_action_not_supported": "Esta ação não é suportada no momento :("
+      },
+      "assets": {
+        "no_price": "Saldos Pequenos"
+      },
+      "authenticate": {
+        "please": "Faça a autenticação"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} carteira",
+        "wallet_count_gt_one": "%{numAccounts} carteiras",
+        "and_more_wallets": "E %{moreWalletCount} mais carteiras",
+        "create_new_wallet": "Criar uma nova carteira",
+        "create_new_wallet_description": "Criar uma nova carteira usando esta Frase Secreta",
+        "backed_up": "Foi feito backup",
+        "backed_up_manually": "Backup manual feito",
+        "imported": "Importado",
+        "cloud_backup_title": "Backup em Nuvem",
+        "not_backed_up": "Não foi feito backup",
+        "not_backed_up_to_cloud_message": "Este %{backupType} não está em seu último backup. Faça backup no %{cloudPlatform} agora para poder restaurá-lo caso perca seu dispositivo ou adquira um novo.",
+        "not_backed_up_message": "Este %{backupType} não está respaldado. Faça backup agora para poder restaurá-lo caso perca seu dispositivo ou adquira um novo.",
+        "backed_up_message": "Você optou por salvar este %{backupType} você mesmo. Certifique-se de ter armazenado em um local seguro.",
+        "backed_up_to_cloud_message": "Todas as suas carteiras estão respaldadas no %{cloudPlatform}. Se você perder seu dispositivo ou adquirir um novo, poderá recuperar as carteiras exibidas abaixo.",
+        "cloud_backup_out_of_date_description": "Algumas de suas carteiras não estão em seu último backup. Faça backup no %{cloudPlatform} agora para poder restaurá-las caso perca seu dispositivo ou adquira um novo.",
+        "cloud_backup_description": "Faça backup de suas carteiras com segurança para %{cloudPlatform}, assim poderá restaurá-las caso perca seu dispositivo ou adquira um novo.",
+        "cloud_backup_link": "Saiba mais…",
+        "view_secret_phrase": "Ver Frase Secreta",
+        "view_private_key": "Ver Chave Privada",
+        "copy_wallet_address": "Copiar Endereço",
+        "edit_smart_wallet": "Editar Smart Wallet"
+      },
+      "delegations": {
+        "active": "Ativo",
+        "not_active": "Não ativo",
+        "smart_wallet": "Smart Wallet",
+        "smart_wallet_description": "As smart wallets permitem uma experiência de carteira mais rápida, mais barata e mais confiável.",
+        "activated_networks": "Redes ativadas",
+        "other_smart_accounts": "Outras contas inteligentes",
+        "delegated_to": "Delegado para %{name}",
+        "delegated_to_another_wallet": "Delegado para outra carteira",
+        "enable_smart_wallet": "Ativar Smart Wallet",
+        "disable_smart_wallet": "Desativar Smart Wallet",
+        "enabled_description": "Você vai perder transações mais rápidas e custos de rede menores",
+        "disabled_description": "As atualizações entrarão em vigor na sua próxima troca",
+        "will_delegate_callout": "Inclui ativação da smart wallet",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "Desativar Smart Wallet",
+          "disable_smart_wallet_subtitle": "Isso revogará todas as delegações ativas e desativará os recursos da Smart Wallet.",
+          "disable_smart_wallet_button": "Mantenha para desativar",
+          "disable_single_network_title": "Desativar na %{network}",
+          "disable_single_network_subtitle": "Isso removerá a delegação da Smart Wallet para esta rede.",
+          "disable_single_network_button": "Mantenha para desativar",
+          "disable_third_party_title": "Desativar conta",
+          "disable_third_party_subtitle": "Sua carteira está delegada a uma Smart Wallet diferente. Desative para usar o Rainbow.",
+          "disable_third_party_button": "Mantenha para desativar",
+          "alert_vulnerability_title": "Segurança da Smart Wallet",
+          "alert_vulnerability_subtitle": "Uma vulnerabilidade foi detectada no contrato da sua Smart Wallet. Revogue-o como precaução para proteger seus ativos.",
+          "alert_vulnerability_button": "Mantenha para revogar",
+          "alert_bug_title": "Problema na Smart Wallet",
+          "alert_bug_subtitle": "Um problema foi detectado com o contrato da sua Smart Wallet. Revogue-o para melhorar sua experiência de carteira.",
+          "alert_bug_button": "Mantenha para revogar",
+          "alert_unrecognized_title": "Delegação arriscada",
+          "alert_unrecognized_subtitle": "Um contrato de delegação não reconhecido e arriscado foi detectado. Revogue-o para proteger sua carteira.",
+          "alert_unrecognized_button": "Mantenha para revogar",
+          "alert_unspecified_title": "Problema de delegação",
+          "alert_unspecified_subtitle": "Sua carteira está atualmente delegada a um contrato inteligente arriscado. Revogue-o para proteger sua carteira.",
+          "alert_unspecified_button": "Mantenha para revogar",
+          "revoking": "Revogando...",
+          "done": "Concluído",
+          "next": "Avançar",
+          "try_again": "Tente Novamente",
+          "gas_fee": "para revogar na %{chainName}"
+        }
+      },
+      "balance_title": "Saldo",
+      "buy": "Comprar",
+      "change_wallet": {
+        "loading_balance": "Carregando saldo...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "Observando",
+        "ledger": "Ledger",
+        "delegated": "Delegado",
+        "alt_delegation": "Delegação alternativa",
+        "not_delegated": "Não delegado",
+        "disabled": "Desativado",
+        "wallets": "Carteiras",
+        "all_wallets": "Todas as Carteiras",
+        "total_balance": "Saldo Total",
+        "edit_hint_tooltip": {
+          "title": "Personalizar Suas Carteiras",
+          "subtitle": {
+            "prefix": "Toque no",
+            "action": "Editar",
+            "suffix": "botão acima para configurar"
+          }
+        },
+        "address_menu": {
+          "edit": "Editar Carteira",
+          "copy": "Copiar Endereço",
+          "settings": "Configurações da Carteira",
+          "notifications": "Configurações de Notificação",
+          "remove": "Remover Carteira"
+        }
+      },
+      "connected_apps": "Aplicativos conectados",
+      "copy": "Copiar",
+      "copy_address": "Copiar Endereço",
+      "diagnostics": {
+        "authenticate_with_pin": "Autenticar com PIN",
+        "restore": {
+          "address": "Endereço",
+          "created_at": "Criado em",
+          "heads_up_title": "Atenção!",
+          "key": "Chave",
+          "label": "Rótulo",
+          "restore": "Restaurar",
+          "secret": "Segredo",
+          "this_action_will_completely_replace": "Essa ação vai substituir completamente esta carteira. Tem certeza?",
+          "type": "Tipo",
+          "yes_i_understand": "Sim, eu entendo"
+        },
+        "secret": {
+          "copy_secret": "Copiar Segredo",
+          "okay_i_understand": "Ok, eu entendo",
+          "reminder_title": "Lembrete",
+          "these_words_are_for_your_eyes_only": "Essas palavras são apenas para seus olhos. Sua frase secreta dá acesso à sua carteira inteira. \n\n       Tenha muito cuidado com ela."
+        },
+        "uuid": "Seu UUID",
+        "uuid_copied": "􀁣 UUID copiado",
+        "uuid_description": "Este identificador nos permite encontrar relatórios de erros e travamentos do seu aplicativo.",
+        "loading": "Carregando...",
+        "app_state_diagnostics_title": "Estado do Aplicativo",
+        "app_state_diagnostics_description": "Permite que você tire uma captura do estado do aplicativo para compartilhá-lo com nossa equipe de suporte.",
+        "wallet_diagnostics_title": "Carteira",
+        "sheet_title": "Diagnósticos",
+        "pin_auth_title": "Autenticação por PIN",
+        "you_need_to_authenticate_with_your_pin": "Você precisa autenticar com seu PIN para acessar as informações secretas da sua carteira.",
+        "share_application_state": "Compartilhar despejo do estado do aplicativo",
+        "wallet_details_title": "Detalhes da Carteira",
+        "wallet_details_description": "Abaixo estão os detalhes de todas as carteiras adicionadas ao Rainbow."
+      },
+      "error_displaying_address": "Erro ao exibir endereço",
+      "feedback": {
+        "cancel": "Não, obrigado",
+        "choice": "Você gostaria de copiar manualmente o endereço de e-mail de feedback para a área de transferência?",
+        "copy_email_address": "Copiar endereço de e-mail",
+        "email_subject": "📱 Feedback do Beta do Rainbow",
+        "error": "Erro ao abrir o cliente de e-mail",
+        "send": "Enviar Feedback"
+      },
+      "import_failed_invalid_private_key": "A importação falhou devido a uma chave privada inválida. Por favor, tente novamente.",
+      "intro": {
+        "create_wallet": "Criar uma Carteira",
+        "instructions": "Por favor, não armazene mais na sua carteira do que está disposto a perder.",
+        "warning": "Este é um software alfa.",
+        "welcome": "Bem-vindo ao Rainbow"
+      },
+      "invalid_address_title": "Endereço inválido",
+      "invalid_address_message": "Verifique novamente o uso de maiúsculas e minúsculas e tente de novo.",
+      "invalid_ens_name": "Este não é um nome ENS válido",
+      "invalid_unstoppable_name": "Esse não é um nome válido do Unstoppable",
+      "label": "Carteiras",
+      "loading": {
+        "error": "Houve um erro ao carregar a carteira. Por favor, feche o aplicativo e tente novamente.",
+        "message": "Carregando"
+      },
+      "message_signing": {
+        "failed_signing": "Falha ao assinar a mensagem",
+        "message": "Mensagem",
+        "request": "Requisição de Assinatura de Mensagem",
+        "sign": "Assinar Mensagem"
+      },
+      "my_account_address": "Meu endereço da conta:",
+      "network_title": "Rede",
+      "new": {
+        "choose_wallet_group": {
+          "title": "Escolha o Grupo da Carteira",
+          "description": "Escolha o grupo da carteira no qual você deseja criar uma nova carteira, ou crie um novo."
+        },
+        "new_wallet_group": {
+          "title": "Novo Grupo da Carteira",
+          "description": "Crie um novo grupo de carteiras"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "Se você fez backup anteriormente no %{cloudPlatform}, toque aqui para restaurá-lo.",
+              "description_with_latest_backup_date": "Último backup %{fromNow} às %{time}",
+              "title": "Restaurar de %{platform}",
+              "no_backups": "Nenhum backup encontrado",
+              "no_google_backups": "Não foi possível encontrar nenhum backup no Google Drive. Verifique se você está conectado na conta correta."
+            },
+            "create_new": {
+              "description": "Criar uma nova carteira de uma das suas frases de segurança",
+              "title": "Criar uma nova carteira"
+            },
+            "hardware_wallet": {
+              "description": "Adicionar contas do seu hardware wallet Bluetooth",
+              "title": "Conecte sua carteira de hardware"
+            },
+            "seed": {
+              "description": "Use sua Frase Secreta do Rainbow, MetaMask, ou outra carteira",
+              "title": "Importar uma Frase Secreta ou Chave Privada"
+            },
+            "watch": {
+              "description": "Observar um nome ENS ou um endereço público",
+              "title": "Observar carteira"
+            }
+          },
+          "first_wallet": {
+            "description": "Importe sua própria carteira ou acompanhe a de outra pessoa",
+            "title": "Adicione sua primeira carteira"
+          },
+          "additional_wallet": {
+            "description": "Crie uma nova carteira ou adicione uma existente",
+            "title": "Adicionar outra carteira"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "Colar",
+          "continue": "Continuar",
+          "import": {
+            "title": "Restaurar uma carteira",
+            "description": "Restaurar com uma frase de recuperação ou chave privada do Rainbow ou de outra carteira de criptomoeda",
+            "placeholder": "Digite uma frase de recuperação ou chave privada",
+            "button": "Importar"
+          },
+          "watch": {
+            "title": "Acompanhe um endereço",
+            "placeholder": "Digite um endereço Ethereum ou nome ENS",
+            "button": "Acompanhar"
+          },
+          "watch_or_import": {
+            "title": "Adicione uma carteira",
+            "placeholder": "Digite uma frase secreta, chave privada, endereço Ethereum ou nome ENS"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "Parece que você já importou esta carteira!",
+          "oops": "Ops!"
+        },
+        "already_have_wallet": "Eu já tenho um",
+        "create_wallet": "Criar Carteira",
+        "enter_seeds_placeholder": "Frase secreta, chave privada, endereço Ethereum ou nome ENS",
+        "get_new_wallet": "Obter uma nova carteira",
+        "import_wallet": "Importar Carteira",
+        "name_wallet": "Nomear sua carteira",
+        "terms": "Ao prosseguir, você concorda com os ",
+        "terms_link": "Termos de Uso"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "Escolha seu PIN",
+        "confirm_your_pin": "Confirme seu PIN",
+        "still_blocked": "Ainda bloqueado",
+        "too_many_tries": "Muitas tentativas!",
+        "type_your_pin": "Digite seu PIN",
+        "you_need_to_wait_minutes_plural": "Você precisa esperar %{minutesCount} minutos antes de tentar novamente",
+        "you_still_need_to_wait": "Você ainda precisa esperar ~ %{timeAmount} %{unitName} antes de tentar novamente"
+      },
+      "push_notifications": {
+        "please_enable_body": "Parece que você está usando o WalletConnect. Por favor, habilite as notificações push para ser notificado de solicitações de transações do WalletConnect.",
+        "please_enable_title": "O Rainbow gostaria de enviar notificações push para você"
+      },
+      "qr": {
+        "camera_access_needed": "Acesso à câmera necessário para escanear!",
+        "enable_camera_access": "Habilitar acesso à câmera",
+        "error_mounting_camera": "Erro ao montar a câmera",
+        "find_a_code": "Encontre um código para escanear",
+        "qr_1_app_connected": "1 aplicativo conectado",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} Aplicativos Conectados",
+        "scan_to_connect": "Escanear para conectar",
+        "scan_to_pay_or_connect": "Escanear para pagar ou conectar",
+        "simulator_mode": "Modo Simulador",
+        "sorry_could_not_be_recognized": "Desculpe, este código QR não pôde ser reconhecido.",
+        "unrecognized_qr_code_title": "Código QR não reconhecido"
+      },
+      "settings": {
+        "copy_address": "Copiar endereço",
+        "copy_address_capitalized": "Copiar Endereço",
+        "copy_seed_phrase": "Copiar frase secreta",
+        "hide_seed_phrase": "Ocultar frase secreta",
+        "show_seed_phrase": "Mostrar frase secreta"
+      },
+      "something_went_wrong_importing": "Algo deu errado ao importar. Por favor, tente novamente!",
+      "sorry_cannot_add_ens": "Desculpe, não é possível adicionar este nome ENS neste momento. Por favor, tente novamente mais tarde!",
+      "sorry_cannot_add_unstoppable": "Desculpe, não é possível adicionar este nome Unstoppable neste momento. Por favor, tente novamente mais tarde!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "Houve um problema ao buscar os dados da transação. Por favor, tente novamente...",
+        "unable_to_speed_up": "Não é possível acelerar a transação"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "Autenticação Falhou",
+          "cancelled_transaction": "Falha ao enviar transação cancelada para WalletConnect",
+          "connection_expired": "Conexão Expirada",
+          "failed_sign_message": "Falha ao assinar a mensagem",
+          "failed_transaction": "Falha ao enviar transação",
+          "failed_transaction_status": "Falha ao enviar status de transação falhada",
+          "invalid_transaction": "Transação inválida",
+          "please_go_back_and_reconnect": "Por favor, volte para o dapp e reconecte-o à sua carteira",
+          "transaction_status": "Falha ao enviar status da transação"
+        },
+        "speed_up": {
+          "speed_up_title": "Acelerar transação",
+          "cancel_tx_title": "Cancelar transação",
+          "speed_up_text": "Isso tentará cancelar sua transação pendente. Isso requer a transmissão de outra transação!",
+          "cancel_tx_text": "Isso acelerará sua transação pendente substituindo-a. Ainda há uma chance de sua transação original ser confirmada primeiro!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "Limpar informações do perfil",
+          "point_name_to_recipient": "Apontar esse nome para o endereço da carteira do destinatário",
+          "transfer_control": "Transferir controle para o destinatário",
+          "has_a_wallet_that_supports": "O endereço para o qual estou enviando suporta %{networkName}",
+          "im_not_sending_to_an_exchange": "Não estou enviando para uma exchange"
+        },
+        "errors": {
+          "unpredictable_gas": "Oh não! Não conseguimos estimar o limite de gás. Por favor, tente novamente.",
+          "insufficient_funds": "Oh não! O preço do gás mudou e você não tem mais fundos suficientes para esta transação. Por favor, tente novamente com um valor menor.",
+          "generic": "Oh não! Ocorreu um problema ao enviar a transação. Por favor tente novamente."
+        },
+        "complete_check": "Concluir as verificações",
+        "ens_configuration_options": "Opções de configuração de ENS",
+        "confirm": "Confirmar transação",
+        "max": "Máx",
+        "placeholder_title": "Espaço reservado",
+        "request": "Solicitação de transação",
+        "send": "Enviar transação",
+        "sending_title": "Enviando",
+        "you_own_this_wallet": "Você é o proprietário desta carteira",
+        "first_time_send": "Primeiro envio",
+        "previous_send": "%{number} envio anterior",
+        "previous_sends": "%{number} envios anteriores"
+      },
+      "wallet_connect": {
+        "error": "Erro ao inicializar com WalletConnect",
+        "failed_to_disconnect": "Falha ao desconectar todas as sessões do WalletConnect",
+        "failed_to_send_request_status": "Falha ao enviar status da solicitação para o WalletConnect.",
+        "missing_fcm": "Não é possível inicializar o WalletConnect: falta o token de notificação por push. Por favor, tente novamente.",
+        "walletconnect_session_has_expired_while_trying_to_send": "A sessão do WalletConnect expirou ao tentar enviar o status da solicitação. Por favor, reconecte."
+      },
+      "wallet_title": "Carteira"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "Copiar endereço de e-mail",
+        "no_thanks": "Não, obrigado",
+        "message": "Gostaria de copiar manualmente nosso endereço de email de suporte para a sua área de transferência?",
+        "title": "Erro ao abrir o cliente de e-mail",
+        "subject": "Suporte Rainbow"
+      },
+      "wallet_alert": {
+        "message_support": "Mensagem de Suporte",
+        "close": "Fechar",
+        "learn_more": "Saiba Mais",
+        "message": "Para ajuda, por favor contate o suporte! \nNós retornaremos em breve!",
+        "title": "Ocorreu um erro"
+      }
+    },
+    "walletconnect": {
+      "connecting": "Conectando",
+      "loading": "Carregando",
+      "wants_to_connect": "deseja conectar-se à sua carteira",
+      "wants_to_connect_to_network": "quer se conectar à rede %{network}",
+      "available_networks": "Redes Disponíveis",
+      "change_network": "Alterar Rede",
+      "connected_apps": "Aplicativos Conectados",
+      "no_connected_apps": "Ainda nenhum aplicativo conectado 😢",
+      "disconnect": "Desconectar",
+      "go_back_to_your_browser": "Volte para o seu navegador",
+      "paste_uri": {
+        "button": "Cole URI da sessão",
+        "message": "Cole abaixo o URI do WalletConnect",
+        "title": "Nova Sessão do WalletConnect"
+      },
+      "none": "Nenhum",
+      "switch_network": "Trocar Rede",
+      "switch_wallet": "Trocar Carteira",
+      "titles": {
+        "connect": "Você está conectado!",
+        "reject": "Conexão cancelada",
+        "sign": "Mensagem assinada!",
+        "sign_canceled": "Transação cancelada!",
+        "transaction_canceled": "Transação cancelada!",
+        "transaction_sent": "Transação enviada!"
+      },
+      "unknown_application": "Aplicativo Desconhecido",
+      "connection_failed": "Falha na conexão",
+      "failed_to_connect_to": "Falha ao conectar a %{appName}",
+      "go_back": "voltar",
+      "requesting_network": "Solicitando rede %{num}",
+      "requesting_networks": "Solicitando redes %{num}",
+      "unknown_dapp": "Dapp Desconhecido",
+      "unknown_url": "URL Desconhecido",
+      "approval_sheet_network": "Rede",
+      "approval_sheet_networks": "%{length} Redes",
+      "auth": {
+        "signin_title": "Entrar",
+        "signin_prompt": "Deseja entrar em %{name} com sua carteira?",
+        "signin_with": "Entrar com",
+        "signin_button": "Continuar",
+        "signin_notice": "Ao continuar, você assinará uma mensagem gratuita provando que você é proprietário desta carteira",
+        "error_alert_title": "A autenticação falhou",
+        "error_alert_description": "Algo deu errado. Por favor, tente novamente ou entre em contato com nossa equipe de suporte."
+      },
+      "menu_options": {
+        "disconnect": "Desconectar",
+        "connect": "Conectar",
+        "switch_wallet": "Trocar Carteira",
+        "switch_network": "Trocar Rede",
+        "available_networks": "Redes Disponíveis"
+      },
+      "errors": {
+        "go_back": "voltar",
+        "generic_title": "Falha na conexão",
+        "generic_error": "Algo deu errado. Por favor, tente novamente ou entre em contato com nossa equipe de suporte.",
+        "pairing_timeout": "Esta sessão expirou antes que uma conexão pudesse ser estabelecida. Isso geralmente ocorre devido a um erro de rede. Por favor, tente novamente.",
+        "pairing_unsupported_methods": "O Dapp solicitou métodos RPC de carteira que não são suportados pelo Rainbow.",
+        "pairing_unsupported_networks": "O dapp solicitou redes que não são suportadas pelo Rainbow.",
+        "read_only_wallet_on_signing_method": "Parece que você está usando uma carteira somente de leitura, que não é permitido para esta solicitação.",
+        "namespaces_invalid": "Houve um problema com os espaços de nomes solicitados pelo dapp. Por favor, tente novamente ou entre em contato com as equipes de suporte do Rainbow e/ou dapp.",
+        "request_invalid": "A solicitação continha parâmetros inválidos. Por favor, tente novamente ou entre em contato com as equipes de suporte do Rainbow e/ou do Dapp.",
+        "eth_sign": "Rainbow não suporta eth_sign legado devido a preocupações de segurança.  \n Entre em contato com as equipes de suporte do Rainbow e/ou dapp se tiver alguma dúvida.",
+        "request_unsupported_network": "A rede especificada nesta solicitação não é suportada pelo Rainbow.",
+        "request_unsupported_methods": "O método RPC especificado nesta solicitação não é suportado pelo Rainbow.",
+        "no_accounts_found": "Nenhuma conta encontrada nos namespaces aprovados."
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "Este aplicativo provavelmente é malicioso",
+          "description": "Assinar mensagens ou transações deste aplicativo pode resultar na perda de seus ativos"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "Solicitação de Mensagem",
+          "transaction_request": "Solicitação de transação"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "Não Há Suficiente %{symbol}",
+            "likely_to_fail": "Provável de Falhar",
+            "simulation_unavailable": "Simulação Indisponível",
+            "simulation_result": "Resultado da Simulação",
+            "simulating": "Simulando",
+            "proceed_carefully": "Proceda com Cautela",
+            "suspicious_transaction": "Transação Suspeita"
+          },
+          "messages": {
+            "no_changes": "Nenhuma Mudança Detectada",
+            "need_more_native": "Você vai precisar de mais %{symbol} em %{network} para pagar por esta transação. Consiga mais %{symbol} abaixo para continuar com este pedido.",
+            "unavailable_personal_sign": "Simulação para sinais pessoais ainda não é suportada",
+            "unavailable_zora_network": "Simulação em Zora ainda não é suportada",
+            "failed_to_simulate": "A simulação falhou, o que sugere que sua transação provavelmente falhará. Isso pode ser um problema com o aplicativo que está usando.",
+            "tx_api_error": "Não conseguimos determinar se sua transação será bem-sucedida ou falhará. Proceda com cautela.",
+            "warning": "Nenhum comportamento malicioso conhecido foi detectado, mas esta transação possui características que podem representar um risco para a sua carteira.",
+            "malicious": "Assinar esta transação pode resultar na perda de acesso a tudo em sua carteira."
+          },
+          "event_row": {
+            "unlimited": "Ilimitado",
+            "types": {
+              "send": "Enviar",
+              "receive": "Receber",
+              "approve": "Aprovar",
+              "revoke": "Revogar"
+            }
+          }
+        },
+        "details_card": {
+          "title": "Detalhes",
+          "types": {
+            "chain": "Rede",
+            "contract": "Contrato",
+            "contract_created": "Contrato Criado",
+            "to": "Para",
+            "function": "Função",
+            "source_code": "Código Fonte",
+            "nonce": "Nonce"
+          },
+          "unknown": "Desconhecido"
+        },
+        "message_card": {
+          "title": "Mensagem",
+          "copy": "Copiar"
+        },
+        "profile_section": {
+          "signing_with": "Assinando com",
+          "free_to_sign": "Livre para assinar",
+          "no_native_balance": "Não %{symbol}",
+          "on_network": "em %{network}"
+        },
+        "buttons": {
+          "cancel": "Cancelar",
+          "confirm": "􀎽 Enviar Transação",
+          "confirming": "Confirmando",
+          "get_native_token": "Pegar %{symbol}",
+          "buy_native_token": "Comprar %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "minuto atrás",
+          "minutes_ago": "minutos atrás",
+          "hour_ago": "hora atrás",
+          "hours_ago": "horas atrás",
+          "today": "Hoje",
+          "day_ago": "dia atrás",
+          "days_ago": "dias atrás",
+          "week_ago": "semana atrás",
+          "weeks_ago": "semanas atrás",
+          "month_ago": "mês atrás",
+          "months_ago": "meses atrás"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "Conexão offline, por favor verifique sua conexão com a internet",
+      "user_is_online": "Conectado! Você está online novamente"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "Pesquisar ou digitar site"
+      },
+      "control_panel": {
+        "connected": "Conectado",
+        "not_connected": "Desconectado",
+        "switch_wallet": "Trocar Carteira",
+        "switch_network": "Trocar Rede",
+        "disconnect": "Desconectar",
+        "favorite": "Favorito",
+        "undo_favorite": "Desfazer",
+        "connect": "Conectar",
+        "swap": "Trocar",
+        "bridge": "Ponte",
+        "more": "Mais"
+      },
+      "error": {
+        "title": "Algo deu errado",
+        "default_msg": "Houve um erro ao carregar a página. Por favor, tente novamente."
+      },
+      "no_wc_needed": {
+        "title": "Ops!",
+        "description": "Parece que você está tentando se conectar a esta dapp via WalletConnect. Isto não é mais necessário com o navegador in-app do Rainbow. Volte e escolha \"MetaMask\" e tudo deve funcionar bem.",
+        "cta": "Entendi"
+      },
+      "provider_error": {
+        "unsupported_chain": "Rede não suportada",
+        "no_active_session": "Você precisa se conectar à dapp antes de tentar trocar de rede"
+      },
+      "homepage": {
+        "trending": "Tendências",
+        "recents": "Recentes",
+        "favorites": "Favoritos"
+      },
+      "search": {
+        "find_apps_and_more": "Encontre aplicativos e mais",
+        "more_results": "Mais Resultados",
+        "search": "Pesquisar"
+      },
+      "menus": {
+        "favorite": "Favorito",
+        "home": "Início",
+        "undo_favorite": "Desfazer Favorito",
+        "remove": "Remover",
+        "forward": "Avançar",
+        "back": "Voltar",
+        "share": "Compartilhar",
+        "close_all_tabs": "Fechar todas as %{numberOfClosableTabs} Abas",
+        "close_both_tabs": "Fechar Ambas as Abas",
+        "close_this_tab": "Fechar Esta Aba",
+        "close_tab": "Fechar Aba",
+        "new_tab": "Nova Aba"
+      }
+    },
+    "trending_tokens": {
+      "all": "Todos",
+      "no_results": {
+        "title": "Nenhum resultado",
+        "body": "Tente procurar em um período de tempo maior ou em uma rede ou categoria diferente."
+      },
+      "and": "e",
+      "and_others": {
+        "one": "e %{count} outro",
+        "other": "e %{count} outros"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "Tendências",
+          "RAINBOW": "Rainbow",
+          "NEW": "Novo",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "Ordenar",
+            "menuOption": "Padrão"
+          },
+          "VOLUME": "Volume",
+          "MARKET_CAP": "Valor de Mercado",
+          "TOP_GAINERS": "Maiores Ganhos",
+          "TOP_LOSERS": "Maiores Perdas"
+        },
+        "time": {
+          "H12": "12 Horas",
+          "H12_ABBREVIATED": "12h",
+          "H24": "24 Horas",
+          "H24_ABBREVIATED": "24h",
+          "D7": "1 Semana",
+          "D3": "3 Dias"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "Personalizar Redes",
+        "tap_the": "Toque no",
+        "button_to_set_up": "botão abaixo para configurar"
+      },
+      "drop_here_to_unpin": "Solte Aqui para Desafixar",
+      "edit": "Editar",
+      "network": "Rede",
+      "networks": "Redes",
+      "drag_to_rearrange": "Arraste para Reorganizar",
+      "show_less": "Mostrar Menos",
+      "more": "Mais",
+      "show_more": "Mais Redes",
+      "all_networks": "Todas as redes",
+      "search": "Pesquisar"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "Endereço ou ENS",
+        "suggested_users": "USUÁRIOS SUGERIDOS",
+        "airdrop_lists": "LISTAS DE AIRDROP",
+        "max_recipients_reached": "Máximo de %{maxRecipientCount} destinatários atingido"
+      },
+      "image_upload_error": {
+        "title": "Desculpe, houve um erro ao carregar sua imagem.",
+        "subtitle": "Por favor, tente novamente."
+      },
+      "network_field": {
+        "balance": "Saldo: %{balance}",
+        "not_enough_funds": "Fundos insuficientes para lançar um token"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "Saldo Disponível: %{balance}",
+        "title": "Pré-comprar tokens"
+      },
+      "review": {
+        "token_allocation": "Alocação de Token",
+        "your_share": "Sua parcela",
+        "airdropping": "Realizando Airdrop",
+        "about": "Sobre",
+        "total_cost": "Custo total",
+        "initial_price": "Preço inicial",
+        "market_cap": "Capitalização de mercado",
+        "total_supply": "Oferta total",
+        "network": "Rede"
+      },
+      "creating": {
+        "deploying": "Implantando %{symbol}..."
+      },
+      "success": {
+        "title": "%{symbol} está ao vivo!",
+        "congrats": "Parabéns, você acabou de lançar %{name} no mundo! Compartilhe para espalhar a vibração."
+      },
+      "input_errors": {
+        "too_long": "Muito longo, amigo.",
+        "invalid_input": "Entrada inválida",
+        "symbol_required": "Símbolo é obrigatório",
+        "name_required": "Nome é obrigatório",
+        "too_big": "Muito grande.",
+        "must_be_greater_than_0": "Deve ser maior que 0",
+        "amount_is_greater_than_balance": "Quantidade é maior que o saldo",
+        "amount_is_greater_than_max_prebuy_amount": "Excede o valor máximo de pré-compra de %{maxPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_is_less_than_min_prebuy_amount": "Deve exceder o valor mínimo de pré-compra de %{minPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_too_small": "Quantia muito pequena! Tente um pouco mais!"
+      },
+      "titles": {
+        "total_supply": "Oferta total",
+        "ticker": "Símbolo",
+        "name": "Nome",
+        "network": "Rede",
+        "description": "Descrição",
+        "airdrop": "Airdrop para amigos",
+        "required_info": "INFORMAÇÃO OBRIGATÓRIA",
+        "about": "SOBRE",
+        "token_allocation": "ALOCACÃO DE TOKEN",
+        "token_allocation_breakdown": "Resumo da Alocação de Token",
+        "mcap": "MCAP"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "Digite o nome da moeda",
+        "describe_your_coin": "Descreva sua moeda"
+      },
+      "buttons": {
+        "hold_to_create": "Mantenha para Criar",
+        "creating": "Criando...",
+        "share_link": "Compartilhar Link",
+        "token_allocation_info": "Mais Informações",
+        "got_it": "Entendi",
+        "cancel": "Cancelar"
+      },
+      "header": {
+        "new_coin": "Nova Moeda",
+        "review": "Revisão",
+        "creating": "Criando"
+      },
+      "links": {
+        "x": {
+          "name": "X (Twitter)",
+          "placeholder": "Nome de Usuário"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "Canal"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "Nome de Usuário"
+        },
+        "website": {
+          "name": "Website",
+          "placeholder": "https://pagina-inicial.com"
+        },
+        "other": {
+          "name": "Outro",
+          "placeholder": "https://outro.com"
+        },
+        "add_more": "Adicionar Mais"
+      },
+      "discard_and_exit": "Descartar e Sair",
+      "airdrops_sheet": {
+        "claim_button_text": "Reivindicar",
+        "empty_state_title": "Ainda Sem Airdrops",
+        "title": "Solicitar Moedas do Rainbow"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "CARREGANDO",
+          "subtitle_has_airdrops": "DISPONÍVEL PARA SOLICITAR",
+          "subtitle_no_airdrops": "AINDA SEM AIRDROPS",
+          "title": "Distribuições",
+          "title_singular": "Distribuição"
+        },
+        "launch": {
+          "line_one": "Lançar\n",
+          "line_two": "sua Moeda"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "por",
+        "claiming": "Reivindicando",
+        "created_by": "Criado por %{name}",
+        "gifted_to": "Presenteado para",
+        "hold_to_claim": "Pressione para Solicitar",
+        "hold_to_retry": "Pressione para Tentar Novamente",
+        "successfully_claimed": "Solicitado Com Sucesso",
+        "title": "Solicitar $%{symbol}",
+        "to_claim_on": "para solicitar na %{network}",
+        "view_coin": "Ver Moeda",
+        "you": "Você"
+      },
+      "errors": {
+        "header": "Erro ao lançar o token",
+        "contract_interaction_failed": "Interação de contrato falhou",
+        "gas_estimation_failed": "Falha na estimativa de gás",
+        "insufficient_funds": "Fundos insuficientes",
+        "unknown_error": "Erro Desconhecido",
+        "transaction_failed": "Falha na transação",
+        "wallet_connection_error": "Erro de conexão da carteira",
+        "invalid_params": "Parâmetros inválidos",
+        "missing_required_param": "Parâmetros obrigatórios ausentes",
+        "unsupported_network": "O lançamento de tokens não é compatível com esta rede"
+      }
+    },
+    "done": "Concluído",
+    "copy": "Copiar",
+    "paste": "Colar",
+    "new": "Novo",
+    "market_data": {
+      "vol": "VOL",
+      "price": "PREÇO",
+      "mcap": "MCAP"
+    },
+    "king_of_hill": {
+      "title": "Plataforma de Lançamento",
+      "launch": "Lançar",
+      "current_king": "REI ATUAL",
+      "last_winner": "Último vencedor",
+      "no_previous_winner": "Nenhum vencedor anterior",
+      "round_ends_in": "A rodada termina em",
+      "how_it_works": "Como funciona",
+      "starting_next_round": "Iniciando a próxima rodada",
+      "left": "RESTANTE",
+      "king_of_the_hill": "Rei da Colina",
+      "name": "Nome",
+      "explain_sheet": {
+        "next": "Avançar",
+        "got_it": "Entendi",
+        "steps": {
+          "step_1": {
+            "title": "A corrida está ao vivo",
+            "subtitle_parts": [
+              "O rei atual é o token criado nos últimos 30 dias com o máximo",
+              " volume de compra ",
+              "hoje."
+            ]
+          },
+          "step_2": {
+            "title": "Uma coroa por dia",
+            "subtitle_parts": [
+              "Às",
+              " meia-noite (0:00 UTC), ",
+              "o token líder é coroado o vencedor diário."
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "Previsões",
+        "subtitle": "Aposte em eventos do mundo real"
+      },
+      "explain_sheet": {
+        "next": "Avançar",
+        "get_started": "Comece Agora",
+        "title": "Previsões",
+        "steps": {
+          "step_1": {
+            "title": "Previsões",
+            "subtitle_parts": [
+              "Experimente uma nova maneira de seguir o que está acontecendo nos mercados. Alimentado por Polymarket"
+            ]
+          },
+          "step_2": {
+            "title": "Aposte em Quase Qualquer Coisa",
+            "subtitle_parts": [
+              "Escolha um mercado que você gosta, coloque sua posição e veja para onde vai."
+            ]
+          },
+          "step_3": {
+            "title": "Escolha Seu Resultado",
+            "subtitle_parts": [
+              "Cada mercado tem opções claras. Escolha aquela em que você acredita e acompanhe seu desempenho."
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "Previsões"
+      },
+      "new_position": {
+        "title": "Fazer Aposta",
+        "amount": "Quantidade",
+        "chance_of_outcome": "Chance de Resultado",
+        "to_win": "Para Ganhar",
+        "spread": "Spread",
+        "hold_to_place_bet": "Segure para Fazer Aposta",
+        "placing_bet": "Fazendo Aposta...",
+        "approving_trading": "Aprovando a negociação...",
+        "converting_collateral": "Convertendo a garantia...",
+        "confirming_order": "Confirmando Pedido...",
+        "deposit_funds": "Deposite Fundos",
+        "average_price": "Preço Médio",
+        "no_liquidity_title": "Sem Liquidez",
+        "no_liquidity_description": "Não há vendedores para este resultado.",
+        "insufficient_liquidity_title": "Liquidez Insuficiente",
+        "insufficient_liquidity_description": "Tente um valor menor para esta ordem.",
+        "errors": {
+          "not_enough_liquidity": "Não há liquidez suficiente para realizar o pedido completo.",
+          "please_lower_amount": "Por favor, reduza o valor e tente novamente.",
+          "no_liquidity_at_price": "Não há liquidez neste preço.",
+          "trading_approval_failed_title": "Não foi possível aprovar a negociação",
+          "trading_approval_failed_message": "Por favor, tente novamente.",
+          "collateral_conversion_failed_title": "Não foi possível converter a garantia",
+          "collateral_conversion_failed_message": "Por favor, tente novamente."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "Pressione para Solicitar",
+        "hold_to_clear": "Mantenha para Limpar",
+        "hold_to_cash_out": "Segurar para Retirar",
+        "claiming": "Reivindicando...",
+        "clearing": "Limpando...",
+        "cashing_out": "Retirando...",
+        "confirming_order": "Confirmando Pedido...",
+        "position_value": "Valor da Posição"
+      },
+      "cash_out": {
+        "title": "Retirada de Aposta",
+        "current_price": "Preço Atual",
+        "average_price": "Preço Médio",
+        "profit_loss": "Lucro / Perda",
+        "receive": "Receber",
+        "spread": "Spread",
+        "cash_out": "Retirar",
+        "no_liquidity_title": "Sem Liquidez",
+        "no_liquidity_description": "Não há compradores para este resultado.",
+        "insufficient_liquidity_title": "Liquidez Insuficiente",
+        "insufficient_liquidity_description": "Tente um valor menor para sacar."
+      },
+      "search": {
+        "placeholder": "Pesquisar por mercados de previsão",
+        "input_placeholder": "Buscar mercados",
+        "no_results": "Nenhum resultado encontrado"
+      },
+      "event": {
+        "outcomes": "Resultados",
+        "about": "Sobre",
+        "show_rules": "Mostrar Regras",
+        "rules": "Regras",
+        "end_date": "Data de Término",
+        "resolution_source": "Fonte de Resolução",
+        "category": "Categoria",
+        "hide_resolved": "Ocultar Resolvidos",
+        "show_resolved": "Mostrar Resolvidos",
+        "open_positions": "Posições Abertas",
+        "market_resolved": "MERCADO RESOLVIDO",
+        "volume_suffix": "VOL",
+        "show_less": "Mostrar Menos",
+        "show_more": "Mostrar Mais",
+        "resolved": "Resolvido"
+      },
+      "position": {
+        "outcome": "Resultado",
+        "odds": "Probabilidades",
+        "bet": "Aposta",
+        "won": "Ganhou",
+        "to_win": "Para Ganhar",
+        "claim": "Reivindicar",
+        "clear": "Limpar",
+        "cash_out": "Retirar",
+        "no_open_positions": "Nenhuma posição aberta",
+        "won_badge": "GANHOU",
+        "lost_badge": "PERDEU",
+        "learn_more": "Saiba mais sobre Previsões"
+      },
+      "tabs": {
+        "browse": "Navegar",
+        "portfolio": "Portfólio"
+      },
+      "market": {
+        "buy_outcome": "Comprar %{outcome}"
+      },
+      "bet_types": {
+        "winner": "Vencedor",
+        "spreads": "Spreads",
+        "totals": "Totais",
+        "other": "Outro"
+      },
+      "sports": {
+        "vs": "vs",
+        "live": "Ao vivo",
+        "game_best_of": "Jogo %{currentPeriod} - Melhor de %{bestOf}",
+        "final": "Final",
+        "no_games": "Nenhum jogo hoje ou amanhã"
+      },
+      "outcomes": {
+        "yes": "Sim",
+        "yes_badge": "SIM",
+        "no_badge": "NÃO"
+      },
+      "errors": {
+        "title": "Erro",
+        "failed_to_place_bet": "Falha ao fazer aposta. Por favor, tente novamente.",
+        "failed_to_cash_out": "Falha ao retirar posição. Por favor, tente novamente.",
+        "failed_to_claim": "Falha ao reivindicar posição. Por favor, tente novamente."
+      },
+      "account": {
+        "hide_lost_bets": "Ocultar Apostas Perdidas",
+        "show_lost_bets": "Mostrar Apostas Perdidas",
+        "lost_bets_dont_clear": "As apostas perdidas não são removidas automaticamente. Você pode limpá-las abaixo."
+      },
+      "in_review": "Em revisão"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "Apresentando",
+        "rainbow_token": "Token Rainbow",
+        "description_prefix": "Diga olá para ",
+        "description_suffix": " Verifique agora se você está qualificado para o airdrop.",
+        "check_eligibility": "Verificar qualificação"
+      },
+      "feature_card": {
+        "subtitle": "Diga olá para $RNBW, verifique sua qualificação agora."
+      },
+      "claim": {
+        "claim_title": "Reivindicar $RNBW",
+        "available_to_claim": "Disponível para Reivindicação",
+        "your_airdrop": "Seu Airdrop",
+        "your_airdrop_description": "Obrigado por usar a Rainbow. Seu airdrop é calculado com base na sua atividade anterior.",
+        "claim_failed_title": "Erro ao reivindicar recompensas",
+        "claim_failed_message": "Por favor, tente novamente.",
+        "claim_later": "Reivindicar depois",
+        "almost_there": "Quase lá..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "Airdrop reivindicado",
+        "you_claimed": "Você reivindicou"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "Recompensas reivindicadas",
+        "you_claimed": "Você reivindicou"
+      },
+      "airdrop": {
+        "no_airdrop": "Sem Airdrop",
+        "no_airdrop_description": "Esta carteira não recebeu um airdrop.",
+        "already_claimed": "Já reivindicado",
+        "already_claimed_description": "Você já reivindicou seu airdrop."
+      },
+      "airdrop_card": {
+        "your_airdrop": "Seu Airdrop"
+      },
+      "how_to_earn": {
+        "earn_rewards": "Ganhar Recompensas",
+        "description": "Ganhe $RNBW fazendo swap de tokens. Mais formas de ganhar em breve."
+      },
+      "loading_labels": {
+        "checking_historical_activity": "Verificando atividade histórica...",
+        "checking_eligibility": "Verificando qualificação...",
+        "claiming_rewards": "Reivindicando recompensas...",
+        "submitting_transaction": "Enviando transação...",
+        "claiming_airdrop": "Reivindicando airdrop...",
+        "counting_your_points": "Contando seus pontos...",
+        "oh_i_see": "Ah, entendi..."
+      },
+      "longer_than_usual": "A reivindicação está demorando mais do que o normal. Pode levar até um minuto."
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "Distribuição",
+        "rewards": "Recompensas"
+      },
+      "shared": {
+        "tier_label": "N\u0003vel %{tierName}",
+        "loyalty_progress": "Progresso de fidelidade",
+        "fee_cashback": "Cashback de taxas"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "Fazer stake para o pr\u0003ximo n\u0003vel"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "Fazer stake para desbloquear"
+      },
+      "staking_card": {
+        "stake": "Fazer stake",
+        "enable_staking": "Ativar staking",
+        "buy_rnbw": "Comprar RNBW",
+        "unstake": "Desapostar",
+        "available_to_stake": "disponível para apostar",
+        "available_to_add": "disponível para adicionar",
+        "minimum_stake_amount_required": "Você precisa de pelo menos %{minStakeAmount} RNBW para fazer staking"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "Ganhos vitalícios",
+        "exit_fee_rewards": "Recompensas da taxa de saída"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "Ponto de equilíbrio atingido!",
+        "earned_prefix": "Você ganhou ",
+        "earned_middle": " do pool. Só ",
+        "earned_suffix": " a mais para chegar ao lucro puro."
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "Segure para Apostar",
+        "confirm_button_error": "Não foi possível apostar",
+        "confirm_button_loading": "Apostando...",
+        "confirm_button_over_balance": "RNBW insuficiente",
+        "confirm_button_zero_amount": "Insira um valor",
+        "execution_error_title": "Erro ao Apostar",
+        "insufficient_gas": "Gas insuficiente",
+        "quote_error": "Não foi possível preparar a aposta",
+        "receive": "As recompensas serão reivindicadas automaticamente",
+        "title": "Apostar $RNBW",
+        "minimum_amount": "Mínimo de 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "APRESENTANDO",
+        "title": "Apostando",
+        "description": "Faça staking de RNBW para desbloquear níveis de status e benefícios exclusivos para membros.",
+        "fee_cashback": "Cashback de taxas",
+        "fee_cashback_subtitle": "Receba até 100% das taxas como RNBW em staking.",
+        "exit_fee_title": "Taxa de Saída de %{exitFeePercentage}%",
+        "exit_fee_subtitle": "Você pode fazer unstake a qualquer momento. Basta pagar uma taxa de saída de %{exitFeePercentage}% que é distribuída a outros stakers.",
+        "stay_in_to_earn_more": "Fique para ganhar mais",
+        "stay_in_to_earn_more_subtitle": "Quando alguém faz unstake do seu RNBW, as taxas de saída voltam para quem ainda está no pool.",
+        "enable_staking": "Ativar staking"
+      },
+      "unstake_sheet": {
+        "exit_fee": "Taxa de Saída",
+        "warning_description": "Fazer unstake cobrará uma taxa de %{exitFeePercentage}% sobre o seu saldo atualmente em staking.",
+        "unstake_failed_title": "Desaposta falhou",
+        "unstake_failed_message": "Ocorreu um erro ao desapostar seu RNBW. Tente novamente.",
+        "unstake_title": "Desapostar $%{symbol}",
+        "receive": "Receber",
+        "total_return": "Retorno Total",
+        "hold_to_unstake": "Segure para Desapostar",
+        "unstaking": "Desapostando..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "Restaurar sua carteira",
+      "restore": "Restaurar",
+      "dismiss": "Dispensar",
+      "cause_passcode_disabled": "Parece que você pode ter desativado seu código de acesso.",
+      "cause_switched_devices": "Parece que você pode ter trocado de dispositivo.",
+      "resolution_enable_passcode": "Para usar sua carteira, reative-a nas configurações do seu dispositivo.",
+      "resolution_restore_backup": "Para usar sua carteira, restaure a partir de um backup ou reimporte sua frase secreta de recuperação."
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "Ganhar Recompensas",
+      "this_transaction_will_earn": "Esta transação renderá aproximadamente "
+    }
+  }
+}

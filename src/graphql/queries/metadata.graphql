@@ -1,0 +1,478 @@
+# https://metadata.p.rainbow.me/v1/graph
+
+query getContractFunction($chainID: Int!, $hex: String!) {
+  contractFunction(chainID: $chainID, hex: $hex) {
+    text
+  }
+}
+
+query getEnsMarquee {
+  ensMarquee {
+    accounts {
+      name
+      address
+      avatar
+    }
+  }
+}
+
+fragment rewardsAmount on RewardsAmount {
+  usd
+  token
+}
+
+fragment baseQuery on Rewards {
+  meta {
+    title
+    distribution {
+      next
+      total
+      left
+    }
+    status
+    end
+    token {
+      asset {
+        assetCode
+        decimals
+        iconURL
+        name
+        chainID
+        symbol
+      }
+    }
+    color
+  }
+}
+
+query getRewardsDataForWallet($address: String!) {
+  rewards(project: OPTIMISM, address: $address) {
+    ...baseQuery
+    earnings {
+      total {
+        ...rewardsAmount
+      }
+      multiplier {
+        amount
+        breakdown {
+          amount
+          qualifier
+        }
+      }
+      pending {
+        ...rewardsAmount
+      }
+      daily {
+        day
+        usd
+        token
+      }
+      updatedAt
+    }
+    stats {
+      actions {
+        type
+        amount {
+          ...rewardsAmount
+        }
+        rewardPercent
+      }
+    }
+  }
+}
+
+query getdApp($shortName: String!, $url: String!, $status: Boolean!) {
+  dApp(shortName: $shortName, url: $url) {
+    name
+    status @include(if: $status)
+    colors {
+      primary
+      fallback
+      shadow
+    }
+    iconURL
+    url
+    description
+    shortName
+  }
+}
+
+query getdApps {
+  dApps {
+    name
+    shortName
+    description
+    url
+    iconURL
+    colors {
+      primary
+      fallback
+      shadow
+    }
+    status
+    report {
+      url
+    }
+    trending
+  }
+}
+
+fragment transactionSimulationAsset on TransactionSimulationAsset {
+  assetCode
+  decimals
+  iconURL
+  name
+  network
+  symbol
+  type
+  interface
+  tokenId
+  status
+}
+
+fragment change on TransactionSimulationChange {
+  asset {
+    ...transactionSimulationAsset
+  }
+  price
+  quantity
+}
+fragment target on TransactionSimulationTarget {
+  address
+  name
+  iconURL
+  function
+  created
+  sourceCodeStatus
+}
+
+fragment simulationError on TransactionError {
+  message
+  type
+}
+
+query simulateTransactions($chainId: Int!, $transactions: [Transaction!], $domain: String, $currency: String) {
+  simulateTransactions(chainID: $chainId, transactions: $transactions, domain: $domain, currency: $currency) {
+    error {
+      ...simulationError
+    }
+    scanning {
+      result
+      description
+    }
+    gas {
+      used
+      estimate
+    }
+    report {
+      url
+    }
+    simulation {
+      in {
+        ...change
+      }
+      out {
+        ...change
+      }
+      approvals {
+        asset {
+          ...transactionSimulationAsset
+        }
+        spender {
+          ...target
+        }
+        quantityAllowed
+        quantityAtRisk
+      }
+      meta {
+        transferTo {
+          ...target
+        }
+        to {
+          ...target
+        }
+      }
+      delegation {
+        address
+        name
+        iconURL
+        created
+        sourceCodeStatus
+      }
+    }
+  }
+}
+
+query simulateMessage($address: String!, $chainId: Int!, $message: Message!, $domain: String!) {
+  simulateMessage(address: $address, chainID: $chainId, message: $message, domain: $domain) {
+    error {
+      ...simulationError
+    }
+    scanning {
+      result
+      description
+    }
+    simulation {
+      in {
+        ...change
+      }
+      out {
+        ...change
+      }
+      approvals {
+        asset {
+          ...transactionSimulationAsset
+        }
+        spender {
+          ...target
+        }
+        quantityAllowed
+        quantityAtRisk
+      }
+      meta {
+        to {
+          ...target
+        }
+      }
+    }
+  }
+}
+
+fragment TokenAllTimeFragment on TokenAllTime {
+  highDate
+  highValue
+  lowDate
+  lowValue
+}
+
+fragment TokenColorsFragment on TokenColors {
+  fallback
+  primary
+  shadow
+}
+
+fragment TokenLinkFragment on TokenLink {
+  url
+}
+
+fragment TokenLinksFragment on TokenLinks {
+  facebook {
+    ...TokenLinkFragment
+  }
+  homepage {
+    ...TokenLinkFragment
+  }
+  rainbow {
+    ...TokenLinkFragment
+  }
+  other {
+    ...TokenLinkFragment
+  }
+  farcaster {
+    ...TokenLinkFragment
+  }
+  reddit {
+    ...TokenLinkFragment
+  }
+  telegram {
+    ...TokenLinkFragment
+  }
+  twitter {
+    ...TokenLinkFragment
+  }
+}
+
+fragment TokenPriceChartFragment on TokenPriceChart {
+  points
+  timeEnd
+  timeStart
+}
+
+fragment TokenPriceChartsFragment on TokenPriceCharts {
+  day {
+    ...TokenPriceChartFragment
+  }
+  hour {
+    ...TokenPriceChartFragment
+  }
+  max {
+    ...TokenPriceChartFragment
+  }
+  month {
+    ...TokenPriceChartFragment
+  }
+  week {
+    ...TokenPriceChartFragment
+  }
+  year {
+    ...TokenPriceChartFragment
+  }
+}
+
+query externalToken($address: String!, $chainId: Int!, $currency: String) {
+  token(address: $address, chainID: $chainId, currency: $currency) {
+    colors {
+      ...TokenColorsFragment
+    }
+    decimals
+    iconUrl
+    name
+    networks
+    transferable
+    price {
+      relativeChange24h
+      value
+    }
+    symbol
+    type
+  }
+}
+
+query tokenMetadata($address: String!, $chainId: Int!, $currency: String) {
+  token(address: $address, chainID: $chainId, currency: $currency) {
+    asset {
+      assetClass
+      issuer {
+        name
+        iconUrl
+      }
+      underlyingAsset {
+        name
+        ticker
+        iconUrl
+      }
+    }
+    circulatingSupply
+    colors {
+      ...TokenColorsFragment
+    }
+    description
+    fullyDilutedValuation
+    iconUrl
+    links {
+      ...TokenLinksFragment
+    }
+    marketCap
+    name
+    networks
+    price {
+      relativeChange24h
+      value
+    }
+    rainbow
+    rainbowTokenDetails {
+      onchainData {
+        creatorAddress
+      }
+    }
+    launchpad {
+      creatorAddress
+      isLaunchpadAvailable
+      launchpad {
+        name
+        protocol
+        protocolIconURL
+        socialInterface
+        socialInterfaceIconURL
+        platform
+        platformIconURL
+      }
+    }
+    totalSupply
+    volume1d
+  }
+}
+
+query priceChart(
+  $chainId: Int!
+  $address: String!
+  $currency: String
+  $day: Boolean!
+  $hour: Boolean!
+  $week: Boolean!
+  $month: Boolean!
+  $year: Boolean!
+) {
+  token(chainID: $chainId, address: $address, currency: $currency) {
+    priceCharts {
+      day @include(if: $day) {
+        points
+      }
+      hour @include(if: $hour) {
+        points
+      }
+      week @include(if: $week) {
+        points
+      }
+      month @include(if: $month) {
+        points
+      }
+      year @include(if: $year) {
+        points
+      }
+    }
+  }
+}
+
+query trendingDApps($period: DAppRankingPeriod) {
+  dApps(trending: true, period: $period) {
+    name
+    shortName
+    description
+    url
+    iconURL
+    colors {
+      primary
+      fallback
+      shadow
+    }
+    status
+    report {
+      url
+    }
+    trending
+  }
+}
+
+query interactionsWithToken($chainID: Int!, $address: String!, $tokenAddress: String!, $currency: String) {
+  tokenInteractions(chainID: $chainID, address: $address, tokenAddress: $tokenAddress, currency: $currency) {
+    interactedAt
+    chainID
+    direction
+    type
+    amount
+    price
+    transactionHash
+    explorerLabel
+    explorerURL
+  }
+}
+
+query marketStats($chainID: Int!, $address: String!) {
+  stats(chainID: $chainID, address: $address) {
+    bucketCount
+    lastTransaction
+    liquidityPool {
+      address
+      token0Address
+      token1Address
+    }
+    summary {
+      duration
+      start
+      end
+      stats {
+        transactions
+        buys
+        sells
+        volume
+        buyVolume
+        sellVolume
+        uniques
+        buyers
+        sellers
+        priceChangePct
+      }
+    }
+  }
+}

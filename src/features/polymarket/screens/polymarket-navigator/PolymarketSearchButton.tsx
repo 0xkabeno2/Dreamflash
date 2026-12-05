@@ -1,0 +1,58 @@
+import React, { memo } from 'react';
+import { Platform, StyleSheet, View } from 'react-native';
+
+import { LinearGradient } from 'expo-linear-gradient';
+import { BlurView } from 'react-native-blur-view';
+
+import { ButtonPressAnimation } from '@/components/animations/ButtonPressAnimation';
+import { Box, globalColors, TextIcon, useColorMode } from '@/design-system';
+import { opacity } from '@/design-system/utils/opacity';
+import { InnerShadow } from '@/features/polymarket/components/InnerShadow';
+import { POLYMARKET_BACKGROUND_LIGHT } from '@/features/polymarket/constants';
+import { PolymarketNavigation } from '@/features/polymarket/navigation/polymarketNavigation';
+import Routes from '@/navigation/routesNames';
+import { THICK_BORDER_WIDTH } from '@/styles/constants';
+
+export const PolymarketSearchButton = memo(function PolymarketSearchButton() {
+  const { isDarkMode } = useColorMode();
+
+  const lightShadowProps = !isDarkMode ? { backgroundColor: POLYMARKET_BACKGROUND_LIGHT, shadow: '24px' as const } : {};
+
+  return (
+    <ButtonPressAnimation onPress={() => PolymarketNavigation.navigate(Routes.POLYMARKET_SEARCH_SCREEN)}>
+      <Box
+        borderWidth={isDarkMode ? 2 : THICK_BORDER_WIDTH}
+        borderColor={{ custom: isDarkMode ? opacity('#DC91F4', 0.06) : globalColors.white100 }}
+        justifyContent="center"
+        alignItems="center"
+        borderRadius={29}
+        height={58}
+        width={58}
+        // eslint-disable-next-line react/jsx-props-no-spreading
+        {...lightShadowProps}
+      >
+        <View style={StyleSheet.absoluteFill}>
+          <LinearGradient
+            style={[StyleSheet.absoluteFill, { opacity: isDarkMode ? 0.07 : 0.5 }]}
+            colors={isDarkMode ? ['#DC91F4', opacity('#DC91F4', 0.5)] : [globalColors.white100, opacity('#F5F5F7', 0)]}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 0, y: 1 }}
+          />
+          {isDarkMode && (
+            <>
+              {Platform.OS === 'ios' ? (
+                <BlurView blurIntensity={24} blurStyle={'dark'} style={StyleSheet.absoluteFill} />
+              ) : (
+                <View style={[StyleSheet.absoluteFill, { backgroundColor: '#190F1C' }]} />
+              )}
+            </>
+          )}
+          {isDarkMode && <InnerShadow borderRadius={29} color={opacity('#DC91F4', 0.14)} blur={5} dx={0} dy={1} />}
+        </View>
+        <TextIcon size="icon 21px" weight="heavy" color={{ custom: isDarkMode ? '#C863E8' : globalColors.grey100 }}>
+          {'􀊫'}
+        </TextIcon>
+      </Box>
+    </ButtonPressAnimation>
+  );
+});

@@ -1,0 +1,129 @@
+name: Dreamflash Android
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dreamflash-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build signed APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      NODE_OPTIONS: --max-old-space-size=6144
+      SENTRY_DISABLE_AUTO_UPLOAD: 'true'
+      GRADLE_OPTS: -Dorg.gradle.jvmargs="-Xmx6g -XX:MaxMetaspaceSize=1g"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android/sdk/ndk/2* || true
+          df -h /
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: '17'
+
+      - name: Write .env (no secrets committed)
+        env:
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          ALCHEMY_API_KEY: ${{ secrets.ALCHEMY_API_KEY }}
+          KEY_PW: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          cp .env.example .env
+          sed -i 's/^ENABLE_DEV_MODE=.*/ENABLE_DEV_MODE=0/' .env
+          MASTER=$(printf '%s' "${KEY_PW}dreamflash-master" | sha256sum | cut -d' ' -f1)
+          HASHKEY=$(printf '%s' "${KEY_PW}dreamflash-hash" | sha256sum | cut -d' ' -f1)
+          {
+            echo "ETHERSCAN_API_KEY=${ETHERSCAN_API_KEY}"
+            echo "ALCHEMY_API_KEY=${ALCHEMY_API_KEY}"
+            echo "METADATA_BASE_URL=https://metadata.p.rainbow.me"
+            echo "RAINBOW_MASTER_KEY=${MASTER}"
+            echo "SECURE_WALLET_HASH_KEY=${HASHKEY}"
+          } >> .env
+
+      - name: Placeholder google-services.json
+        run: |
+          cat > android/app/google-services.json <<'JSON'
+          {
+            "project_info": {"project_number": "000000000000", "project_id": "dreamflash-local", "storage_bucket": "dreamflash-local.appspot.com"},
+            "client": [{
+              "client_info": {"mobilesdk_app_id": "1:000000000000:android:0000000000000000", "android_client_info": {"package_name": "app.dream.flash"}},
+              "oauth_client": [],
+              "api_key": [{"current_key": "AIzaSyDreamflashPlaceholderKey000000000"}],
+              "services": {"appinvite_service": {"other_platform_oauth_client": []}}
+            }],
+            "configuration_version": "1"
+          }
+          JSON
+
+      - name: Install JS dependencies
+        run: |
+          npm i -g patch-package rn-nodeify
+          corepack enable
+          yarn install --immutable
+
+      - name: Generate GraphQL + networks
+        run: |
+          yarn graphql-codegen:install
+          (cd src/graphql && yarn codegen)
+          yarn fetch:networks
+
+      - name: Decode keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/dreamflash.jks"
+
+      - name: Install NDK
+        run: |
+          NDK_VERSION=$(grep -m1 -oP 'ndkVersion\s*=\s*"\K[^"]+' android/build.gradle)
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "ndk;${NDK_VERSION}" > /dev/null
+
+      - name: Build release APK (arm64)
+        working-directory: android
+        env:
+          STORE_PW: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PW: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          ./gradlew assembleRelease --no-daemon \
+            -PreactNativeArchitectures=arm64-v8a \
+            -PRNEF_UPLOAD_STORE_FILE="$RUNNER_TEMP/dreamflash.jks" \
+            -PRNEF_UPLOAD_STORE_PASSWORD="$STORE_PW" \
+            -PRNEF_UPLOAD_KEY_ALIAS="$KEY_ALIAS" \
+            -PRNEF_UPLOAD_KEY_PASSWORD="$KEY_PW"
+
+      - name: Rename APK
+        run: |
+          V=$(grep -m1 -oP '^\s*versionName\s+"\K[^"]+' android/app/build.gradle)
+          mkdir -p out
+          cp android/app/build/outputs/apk/release/app-release.apk "out/Dreamflash-v${V}.apk"
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dreamflash-apk
+          path: out/*.apk
+          retention-days: 30
+
+      - name: Publish GitHub release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: out/*.apk
+          generate_release_notes: true

@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "छुपाएं",
+      "label_24h": "24h",
+      "label_asset": "सम्पत्ति",
+      "label_price": "मूल्य",
+      "label_quantity": "मात्रा",
+      "label_status": "स्थिति",
+      "label_total": "कुल",
+      "low_market_value": "निम्न बाजार मूल्य के साथ",
+      "no_market_value": "कोई बाजार मूल्य नहीं है",
+      "show": "दिखाएं",
+      "show_all": "सभी दिखाएं",
+      "show_less": "कम दिखाएं",
+      "tab_tokens": "Tokens",
+      "tab_balances_empty_state": "बैलेंस",
+      "tab_balances_tooltip": "इथेरियम और टोकन बैलेंस",
+      "tab_claimables": "दावा करने योग्य",
+      "tab_collectibles": "संग्रह",
+      "tab_interactions": "इंटरैक्शंज",
+      "tab_interactions_tooltip": "स्मार्ट संविदा इंटरैक्शन्स",
+      "tab_investments": "पूल्स",
+      "tab_savings": "बचत",
+      "tab_showcase": "शोकेस",
+      "tab_perps": "परप्स",
+      "tab_polymarket": "पेशगोई",
+      "tab_positions": "पोजीशन्स",
+      "tab_rewards": "इनाम",
+      "tab_transactions": "लेन-देन",
+      "tab_transactions_tooltip": "लेन-देन और टोकन स्थानांतरण",
+      "tab_uniquetokens": "अद्वितीय टोकन्स",
+      "tab_uniquetokens_tooltip": "अद्वितीय टोकन्स",
+      "token": "टोकन",
+      "tokens": "टोकन्स",
+      "tx_failed": "विफल",
+      "tx_fee": "शुल्क",
+      "tx_from": "से",
+      "tx_from_lowercase": "से",
+      "tx_hash": "लेन-देन हैश",
+      "tx_pending": "लंबित",
+      "tx_received": "प्राप्त किया",
+      "tx_self": "स्वयं",
+      "tx_sent": "भेजा",
+      "tx_timestamp": "Timestamp",
+      "tx_to": "करने के लिए",
+      "tx_to_lowercase": "करने के लिए",
+      "unknown_token": "अज्ञात टोकन"
+    },
+    "activity_list": {
+      "title": "गतिविधि",
+      "empty_state": {
+        "default_label": "अभी तक कोई लेन-देन नहीं",
+        "recycler_label": "अभी तक कोई लेन-देन नहीं",
+        "testnet_label": "आपका टेस्टनेट लेन-देन इतिहास अब शुरू होता है!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "या अपने वॉलेट में ETH भेजें",
+        "send_from_another_source": "Coinbase से भेजें या किसी अन्य एक्सचेंज से-या एक दोस्त से पुछें!"
+      },
+      "limit_left_this_week": "$%{remainingLimit} इस सप्ताह बचा हुआ है",
+      "limit_left_this_year": "$%{remainingLimit} इस वर्ष बचा हुआ है",
+      "test_eth": {
+        "add_from_faucet": "फॉसेट से जोड़ें",
+        "or_send_test_eth": "या अपने वॉलेट में टेस्ट ETH भेजें",
+        "request_test_eth": "कृपया %{testnetName} नल से टेस्ट ETH मांगें",
+        "send_test_eth_from_another_source": "दूसरे %{testnetName} वॉलेट से टेस्ट ETH भेजें—या किसी मित्र से मांगें!"
+      },
+      "to_get_started_android": "शुरुआत करने के लिए, कुछ ETH खरीदें",
+      "to_get_started_ios": "शुरू करने के लिए, ऐपल पे के साथ कुछ ETH खरीदें",
+      "weekly_limit_reached": "साप्ताहिक सीमा पूरी हो चुकी है",
+      "yearly_limit_reached": "वार्षिक सीमा पूरी हो चुकी है"
+    },
+    "assets": {
+      "unkown_token": "अज्ञात टोकन"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "गतिविधियाँ",
+        "animals": "जानवर और प्रकृति",
+        "flags": "ध्वज",
+        "food": "खाद्य और पेय",
+        "objects": "वस्त्रों",
+        "smileys": "मुस्कान और लोग",
+        "symbols": "प्रतीक",
+        "travel": "यात्रा और स्थान"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "आपको बैकअप प्रक्रिया के साथ आगे बढ़ने के लिए प्रमाणित करने की आवश्यकता है",
+        "decrypting_data": "गलत पासवर्ड! कृपया पुनः प्रयास करें.",
+        "no_backups_found": "हमें आपका पिछला बैकअप नहीं मिला!",
+        "cant_get_encrypted_data": "हमें इस समय आपके बैकअप तक पहुंचने में असमर्थ थे। कृपया बाद में पुनः प्रयास करें.",
+        "missing_pin": "आपके पिन कोड को प्रसंस्करण करते समय कुछ गलत हुआ। कृपया बाद में पुनः प्रयास करें.",
+        "generic": "बैकअप करने की कोशिश करते समय त्रुटि। त्रुटि कोड: %{errorCodes}",
+        "no_keys_found": "कोई कुंजी नहीं मिली। कृपया पुनः प्रयास करें।",
+        "backup_not_found": "बैकअप नहीं मिला। कृपया पुनः प्रयास करें।",
+        "no_account_found": "बैकअप फाइलें प्राप्त करने में असमर्थ। सुनिश्चित करें कि आप लॉग इन हैं।",
+        "damaged_wallet": "वॉलेट का बैकअप लेने में असमर्थ। कुंजी श्रृंखला डेटा गायब है।"
+      },
+      "wrong_pin": "आपके द्वारा दर्ज किया गया पिन कोड गलत था और हम बैकअप नहीं बना सकते। कृपया सही कोड के साथ पुनः प्रयास करें।",
+      "already_backed_up": {
+        "backed_up": "बैकअप हो गया",
+        "backed_up_manually": "मैन्युअली बैकअप हो गया",
+        "backed_up_message": "आपका वॉलेट बैकअप हो चुका है",
+        "imported": "आयात किया गया",
+        "imported_message": "आपका वॉलेट आयात किया गया था"
+      },
+      "wallet_group_title_plural": "वॉलेट समूह %{walletGroupNumber}",
+      "wallet_group_title_singular": "वॉलेट समूह",
+      "private_key_plural": "प्राइवेट की %{privateKeyNumber}",
+      "private_key_singluar": "निजी कुंजी",
+      "backup_deleted_successfully": "बैकअप सफलतापूर्वक हटा दिए गए",
+      "cloud": {
+        "no_backups": "कोई बैकअप नहीं मिला",
+        "failed_to_fetch_backups": "बैकअप लाने में विफल",
+        "retry": "पुनः प्रयास करें",
+        "refresh": "ताज़ा करें",
+        "syncing_cloud_store": "%{cloudPlatformName} पर सिंक कर रहा है",
+        "fetching_backups": "%{cloudPlatformName} से बैकअप प्राप्त करना",
+        "back_up_to_platform": "कृपया %{cloudPlatformName}पर बैकअप करें",
+        "restore_from_platform": "%{cloudPlatformName}से वापस पाएं",
+        "restoration_in_progress": "बहाली प्रगति पर है",
+        "how_would_you_like_to_backup": "आप अपने वॉलेट का बैकअप कैसे लेना चाहेंगे?",
+        "manage_platform_backups": "%{cloudPlatformName} बैकअप देखें",
+        "cloud_platform_backup_settings": "%{cloudPlatformName} बैकअप सेटिंग्स",
+        "cloud_backup": "क्लाउड बैकअप",
+        "backing_up": "बैकअप हो रहा है...",
+        "backup_success": "सफलतापूर्वक बैकअप",
+        "backup_failed": "बैकअप विफल",
+        "manual_backup": "मैनुअल बैकअप",
+        "back_to_cloud_platform_now": "%{cloudPlatform} पर अब बैकअप करें",
+        "add_wallet_to_cloud_backups": "क्या आप इस वॉलेट को अपने क्लाउड बैकअप में जोड़ना चाहेंगे?",
+        "enable_cloud_backups": "क्लाउड बैकअप सक्षम करें",
+        "mayber_later": "शायद बाद में",
+        "recommended_for_beginners": "शुरुआती लोगों के लिए अनुशंसित।",
+        "choose_backup": "जिस बैकअप को आप पुनर्स्थापित करना चाहते हैं उसे चुनें",
+        "backup_to_cloud_now": "%{cloudPlatformName} पर अब बैकअप करें",
+        "choose_backup_cloud_description": "अपने वॉलेट का सुरक्षित रूप से %{cloudPlatform} पर बैकअप करें ताकि यदि आप अपना डिवाइस खो दें या एक नया प्राप्त करें, तो आप इसे पुनर्स्थापित कर सकें।",
+        "choose_backup_manual_description": "अपने गुप्त अनु वाक्यांश को एक सुरक्षित स्थान पर सहेजकर अपना वॉलेट मैन्युअली बैकअप करें।",
+        "enable_cloud_backups_description": "यदि आप अपने वॉलेट्स का बैकअप मैन्युअली करना पसंद करते हैं, तो आप नीचे कर सकते हैं।",
+        "latest_backup": "सबसे हालिया बैकअप: %{date}",
+        "back_up_all_wallets_to_cloud": "सभी वॉलेट्स का बैकअप %{cloudPlatformName} पर करें",
+        "most_recent_backup": "सबसे हालिया बैकअप",
+        "out_of_date": "पुराना",
+        "up_to_date": "अप टू डेट",
+        "older_backups": "पुराने बैकअप",
+        "no_older_backups": "कोई पुराने बैकअप नहीं",
+        "older_backups_title": "%{date} पर %{time}",
+        "statuses": {
+          "not_enabled": "सक्रिय नहीं है",
+          "syncing": "सिंक हो रहा है",
+          "out_of_date": "पुराना",
+          "up_to_date": "अप टू डेट"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "यह पासवर्ड",
+          "not": "नहीं",
+          "a_password_youll_remember_part_two": "रिकवरीयोग्य। सुनिश्चित करें कि आप एक ऐसा पासवर्ड चुनें जिसे आप याद रखें।",
+          "backup_password": "पासवर्ड",
+          "choose_a_password": "अपने बैकअप को सुरक्षित करने के लिए एक पासवर्ड बनाएं",
+          "confirm_backup": "बैकअप की पुष्टि करें",
+          "enter_backup_password": "अपना बैकअप पासवर्ड दर्ज करें",
+          "to_restore_from_backup": "इस बैकअप से पुनर्स्थापित करने के लिए, वह पासवर्ड दर्ज करें जिसे आपने बैकअप करते समय बनाया था",
+          "confirm_password": "पासवर्ड की पुष्टि करें",
+          "confirm_placeholder": "पासवर्ड पुनः दर्ज करें",
+          "it_cant_be_recovered": "यह पुनः प्राप्त नहीं किया जा सकता!",
+          "minimum_characters": "न्यूनतम %{minimumLength} वर्ण",
+          "passwords_dont_match": "पासवर्ड मेल नहीं खाते",
+          "strength": {
+            "level1": "कमजोर पासवर्ड",
+            "level2": "अच्छा पासवर्ड",
+            "level3": "शानदार पासवर्ड",
+            "level4": "मजबूत पासवर्ड"
+          },
+          "use_a_longer_password": "एक लंबा पासवर्ड उपयोग करें"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "%{cloudPlatformName} पर बैकअप में जोड़ें",
+        "backup_password_placeholder": "बैकअप पासवर्ड",
+        "confirm_backup": "बैकअप की पुष्टि करें",
+        "enter_backup_description": "अपने %{cloudPlatformName} बैकअप में इस वॉलेट को जोड़ने के लिए, अपना मौजूदा बैकअप पासवर्ड दर्ज करें",
+        "enter_backup_password": "बैकअप पासवर्ड दर्ज करें"
+      },
+      "explainers": {
+        "backup": "इस पासवर्ड को मत भूलिए! यह आपके %{cloudPlatformName} पासवर्ड से अलग है, और आपको इसे सुरक्षित स्थान पर सहेजना चाहिए।\n\nआपको भविष्य में बैकअप से अपना वॉलेट पुनर्स्थापित करने के लिए इसकी जरूरत पड़ेगी।",
+        "add_to_backups": "आपके पास एक से अधिक वॉलेट हैं, जिन्हें बैकअप की आवश्यकता है। सुरक्षा कारणों से, हम वर्तमान में एक समय में केवल एक वॉलेट का बैकअप लेने में सक्षम हैं।",
+        "if_lose_cloud": "यदि आप इस उपकरण को खो देते हैं, तो आप %{cloudPlatformName}से अपना एन्क्रिप्टेड वॉलेट बैकअप पुनर्प्राप्त कर सकते हैं।",
+        "if_lose_imported": "यदि आप इस उपकरण को खो देते हैं, तो आप अपने वॉलेट को मूल रूप से आयात की गई कुंजी के साथ पुनर्स्थापित कर सकते हैं।",
+        "if_lose_manual": "यदि आप इस उपकरण को खो देते हैं, तो आप अपने वॉलेट को आपके द्वारा सहेजे गए गुप्त वाक्यांश के साथ पुनर्स्थापित कर सकते हैं।"
+      },
+      "manual": {
+        "backup_manually": "मैन्युअल बैकअप",
+        "label": "अपना %{typeName} सहेजें",
+        "with_your_label": "आपका %{typeName}",
+        "backup_manually_now": "क्या आप इस वॉलेट का बैकअप लेना चाहेंगे?",
+        "back_up_now": "अब बैकअप करें",
+        "already_backed_up": "पहले से ही बैकअप किया गया है",
+        "pkey": {
+          "confirm_save": "􀆅 मैंने अपनी कुंजी सहेज ली है",
+          "save_them": "इसे कॉपी करें और इसे अपने पासवर्ड मैनेजर में, या किसी अन्य सुरक्षित स्थान पर सहेजें।",
+          "these_keys": "यह आपके वॉलेट की कुंजी है!",
+          "description": "जिसके पास भी यह कुंजी होगी, वह आपके वॉलेट तक पहुंच सकता है! कृपया इसे कभी भी साझा न करें।"
+        },
+        "seed": {
+          "confirm_save": "􀆅 मैंने इन शब्दों को सहेज लिया है",
+          "save_them": "उन्हें लिखें या अपने पासवर्ड प्रबंधक में सेव करें।",
+          "these_keys": "ये शब्द आपके वॉलेट की कुंजी हैं!",
+          "description": "ये शब्द आपके वॉलेट की कुंजी हैं। सुनिश्चित करें कि आप इन्हें किसी सुरक्षित स्थान पर सहेजें।"
+        },
+        "create_new_secret_phrase": "नई गुप्त वाक्यांश बनाएँ"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "अपने वॉलेट का बैकअप लें",
+        "dont_risk": "अपने पैसे का जोखिम न लें! अगर आप इस उपकरण को खो देते हैं, तो आप अपने वॉलेट को वापस पा सकें, इसलिए उसका बैकअप लें।",
+        "not_backed_up": "बैकअप नहीं लिया गया"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "बैकअप पासवर्ड",
+        "confirm_backup": "बैकअप की पुष्टि करें",
+        "enter_backup_password": "बैकअप पासवर्ड दर्ज करें",
+        "enter_backup_password_description": "अपने वॉलेट को वापस पाने के लिए, आपके द्वारा बनाया गया बैकअप पासवर्ड दर्ज करें",
+        "error_while_restoring": "बैकअप को वापस लाते समय त्रुटि",
+        "incorrect_pin_code": "गलत पिन कोड",
+        "incorrect_password": "गलत पासवर्ड",
+        "restore_from_cloud_platform": "%{cloudPlatformName}से वापस पाएं"
+      },
+      "secret": {
+        "anyone_who_has_these": "जिसके पास भी ये शब्द हैं, वो आपके पूरे वॉलेट की पहुंच प्राप्त कर सकता है!",
+        "biometrically_secured": "आपका खाता बायोमेट्रिक डाटा, जैसे कि अंगुली का निशान या चेहरा पहचान, के साथ सुरक्षित किया गया है। अपनी वसूली वाक्यांश को देखने के लिए, अपने फोन की सेटिंग्स में बायोमेट्रिक्स को चालू करें।",
+        "no_seed_phrase": "हम आपका बीज वाक्यांश पुनः प्राप्त नहीं कर सके। कृपया सुनिश्चित करें कि आपने बायोमेट्रिक डाटा, जैसे कि आपका अंगुली का निशान या चेहरा पहचान, का उपयोग करके या अपना पिन कोड सही ढंग से दर्ज करके सही तरीके से प्रमाणित किया है।",
+        "copy_to_clipboard": "क्लिपबोर्ड पर कॉपी करें",
+        "for_your_eyes_only": "केवल आपकी आँखों के लिए",
+        "private_key_title": "निजी कुंजी",
+        "secret_phrase_title": "गुप्त वाक्यांश",
+        "show_recovery": "वसूली %{typeName}दिखाएं",
+        "view_private_key": "निजी कुंजी देखें",
+        "view_secret_phrase": "गुप्त वाक्यांश देखें",
+        "you_need_to_authenticate": "आपको अपनी वसूली %{typeName}तक पहुंचने के लिए प्रमाणित करने की आवश्यकता है"
+      },
+      "warning": {
+        "before_you_proceed": "जारी रखने से पहले",
+        "title": "अपने %{typeName} को देखें",
+        "never_share": "कभी भी अपनी %{typeName} साझा न करें या इसे ऐप्स या वेबसाइटों में न डालें।",
+        "access": "कोई भी आपकी %{typeName} के साथ आपकी पूरी वॉलेट तक पहुंच सकता है।",
+        "hide": "यह सुनिश्चित करें कि कोई भी आपकी स्क्रीन नहीं देख सकता है जब आप अपनी %{typeName} देख रहे हों।",
+        "support": "रेनबो समर्थन कभी भी आपसे आपकी %{typeName} नहीं मांगेगा।",
+        "button": "􀎽 अपनी %{typeName} दिखाएं"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "ब्लूटूथ बंद है",
+        "message": "कृपया इस सुविधा का उपयोग करने के लिए ब्लूटूथ चालू करें",
+        "open_settings": "सेटिंग्स खोलें",
+        "cancel": "रद्द करें"
+      },
+      "permissions_alert": {
+        "title": "ब्लूटूथ अनुमतियां",
+        "message": "कृपया इस सुविधा का उपयोग करने के लिए अपनी सेटिंग्स में ब्लूटूथ अनुमतियां सक्षम करें",
+        "open_settings": "सेटिंग्स खोलें",
+        "cancel": "रद्द करें"
+      }
+    },
+    "button": {
+      "add": "जोड़ें",
+      "add_cash": "नकद जोड़ें",
+      "add_to_list": "सूची में जोड़ें",
+      "all": "सभी",
+      "attempt_cancellation": "निरस्त करने का प्रयास करें",
+      "buy_eth": "इथेरियम खरीदें",
+      "cancel": "रद्द करें",
+      "close": "बंद करें",
+      "confirm": "पुष्टि करें",
+      "confirm_exchange": {
+        "deposit": "जमा करने के लिए दबाएं रखें",
+        "enter_amount": "एक राशि दर्ज करें",
+        "fetching_quote": "भाव खोज रहा है",
+        "insufficient_eth": "अपर्याप्त ETH",
+        "insufficient_bnb": "अपर्याप्त BNB",
+        "insufficient_funds": "अपर्याप्त धन",
+        "insufficient_liquidity": "􀅵 अपर्याप्त तरलता",
+        "fee_on_transfer": "􀅵 हस्तांतरण टोकन पर शुल्क",
+        "no_route_found": "􀅵 कोई रूट नहीं मिला",
+        "insufficient_matic": "अपर्याप्त MATIC",
+        "insufficient_token": "अपर्याप्त %{tokenName}",
+        "invalid_fee": "अमान्य शुल्क",
+        "invalid_fee_lowercase": "अमान्य शुल्क",
+        "loading": "लोड हो रहा है...",
+        "no_quote_available": "􀅵 कोई भाव उपलब्ध नहीं है",
+        "review": "समीक्षा करें",
+        "submitting": "सबमिट करें",
+        "swap": "बदलने के लिए होल्ड करें",
+        "bridge": "ब्रिज करने के लिए होल्ड करें",
+        "swap_anyway": "फिर भी बदलें",
+        "symbol_balance_too_low": "%{symbol} बैलेंस बहुत कम",
+        "view_details": "विवरण देखें",
+        "withdraw": "निकासी के लिए होल्ड करें"
+      },
+      "connect": "कनेक्ट करें",
+      "connect_walletconnect": "WalletConnect का उपयोग करें",
+      "continue": "जारी रखें",
+      "delete": "हटाएं",
+      "dismiss": "खारिज करें",
+      "disconnect_account": "लॉग आउट",
+      "donate": "ETH दान करें",
+      "done": "हो गया",
+      "edit": "संपादित करें",
+      "exchange": "विनिमय",
+      "exchange_again": "फिर से विनिमय करें",
+      "exchange_search_placeholder": "टोकन खोजें",
+      "exchange_search_placeholder_network": "%{network}पर टोकन खोजें",
+      "favorites": "पसंदीदा",
+      "go_back": "वापस जाएँ",
+      "go_back_lowercase": "वापस जाएँ",
+      "got_it": "समझ गया",
+      "hide": "छुपाएं",
+      "hold_to_authorize": {
+        "authorizing": "प्राधिकरण देना",
+        "confirming_on_ledger": "लेजर पर पुष्टि कर रहा है",
+        "hold_keyword": "रोकें",
+        "tap_keyword": "टैप करें",
+        "hold_to_claim": "दावे के लिए दबाए रखें",
+        "claiming": "दावा किया जा रहा है..."
+      },
+      "hold_to_send": "भेजने के लिए रोकें",
+      "import": "आयात करें",
+      "learn_more": "अधिक जानें",
+      "less": "कम",
+      "loading": "लोड हो रहा है",
+      "more": "अधिक",
+      "my_qr_code": "मेरा QR कोड",
+      "next": "अगला",
+      "no_thanks": "नहीं, धन्यवाद",
+      "notify_me": "सूचित करें",
+      "offline": "ऑफ़लाइन",
+      "ok": "ठीक है",
+      "okay": "ठीक है",
+      "paste": "चिपकाएं",
+      "paste_address": "चिपकाएं",
+      "paste_seed_phrase": "चिपकाएं",
+      "pin": "पिन",
+      "proceed": "आगे बढ़ें",
+      "proceed_anyway": "फिर भी आगे बढ़ें",
+      "receive": "प्राप्त करें",
+      "remove": "हटाएं",
+      "save": "सहेजें",
+      "skip": "छोड़ें",
+      "send": "भेजें",
+      "send_another": "एक और भेजें",
+      "share": "साझा करें",
+      "swap": "अदला-बदली करें",
+      "try_again": "पुनः प्रयास करें",
+      "unhide": "अदृश्यता रद्द करें",
+      "unpin": "अनपिन",
+      "view": "देखें",
+      "hidden": "छुपा हुआ",
+      "claim": "दावा करें"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "अपनी ENS प्रोफ़ाइल बनाएं",
+        "body": "अपने वॉलेट एड्रेस को पूरी तरह आपके द्वारा स्वामित्व वाली प्रोफ़ाइल से बदलें।"
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "एक .eth नाम पंजीकृत करें"
+      },
+      "eth": {
+        "today": "आज"
+      },
+      "gas": {
+        "average": "औसत",
+        "gwei": "Gwei",
+        "high": "उच्च",
+        "loading": "लोड हो रहा है…",
+        "low": "निम्न",
+        "network_fees": "नेटवर्क शुल्क",
+        "surging": "उछाल",
+        "very_low": "बहुत कम"
+      },
+      "learn": {
+        "learn": "सीखना",
+        "cards": {
+          "get_started": {
+            "title": "रेनबो के साथ शुरू हो जाएं",
+            "description": "रेनबो में आपका स्वागत है! हम बहुत खुश हैं कि आप यहां हैं। हमने यह गाइड बनाई है ताकि रेनबो की मूल बातों में मदद कर सकें और आपको अपने नए Web3 और Ethereum यात्रा पर शुरू कर सकें।"
+          },
+          "backups": {
+            "title": "बैकअप का महत्व",
+            "description": "अपने वॉलेट को सुरक्षित, सुरक्षित और बैकअप में रखना वॉलेट मालिकाना के लिए आवश्यक है। यहाँ हम बात करेंगे कि अपने वॉलेट का बैकअप क्यों महत्वपूर्ण है और आप किस प्रकार से बैकअप ले सकते हैं।"
+          },
+          "crypto_and_wallets": {
+            "title": "क्रिप्टो और वॉलेट्स",
+            "description": "एक बहुत ही साधारण स्तर पर, एक वॉलेट सिर्फ एक व्यक्तिगत और अद्वितीय क्रिप्टोग्राफिक कुंजी (निचे दिखाई दी है) है। Rainbow जैसे वॉलेट ऐप्स उपयोगकर्ता इंटरफेस होते हैं जो आपको तकनीकी कौशल या ज्ञान के बिना क्रिप्टोग्राफिक कुंजीयों को बनाने, संग्रहित करने, और प्रबंधित करने की अनुमति देते हैं।"
+          },
+          "protect_wallet": {
+            "title": "अपने वॉलेट की सुरक्षा करें",
+            "description": "Rainbow जैसे एथेरियम वॉलेट का होना इसलिए भी बेहतर है क्योंकि आप अपने पैसों के पूरी तरह से नियंत्रण में होते हैं। Wells Fargo के बैंक अकाउंट या Coinbase जैसे क्रिप्टो एक्सचेंज के बराबर, हम आपकी संपत्ति को आपकी ओर से नहीं रखते।"
+          },
+          "connect_to_dapp": {
+            "title": "एक वेबसाइट या एप्लिकेशन से कनेक्ट करें",
+            "description": "अब जबकि आपके पास एथेरियम वॉलेट है, आप इसका उपयोग करके कुछ वेबसाइटों में लॉगिन कर सकते हैं। हर वेबसाइट के साथ नए अकाउंट और पासवर्ड बनाने की बजाय, आप अपने वॉलेट को कनेक्ट करेंगे।"
+          },
+          "avoid_scams": {
+            "title": "क्रिप्टो घोटालों से बचें",
+            "description": "Rainbow में, हमारे लक्ष्यों में से एक है कि एथेरियम की नई दुनिया को अन्वेषण करना मज़ेदार, दोस्ताना और सुरक्षित बनाना। आपको पता है किसी को भी उनमें से कोई नहीं? घोटाले। वे मतलबी होते हैं, और कोई भी उन्हें पसंद नहीं करता है। हम चाहते हैं कि आप उनसे बचें, इसलिए हमने आपकी मदद करने के लिए यह संक्षिप्त गाइड लिखी है!"
+          },
+          "understanding_web3": {
+            "title": "Web3 को समझना",
+            "description": "इंटरनेट ने जबसे बना है, तबसे विकास कर रहा है, और यह कई युगों से गुजर चुका है। Web1 ने 1990 के दशक के दौरान शुरू हुआ, और यह एक समय था जब लोग इंटरनेट से जुड़ रहे थे और वहाँ क्या है यह पढ़ रहे थे, लेकिन खुद कॉन्ट्रिब्यूट या प्रकाशित नहीं कर रहे थे।"
+          },
+          "manage_connections": {
+            "title": "संबंध और नेटवर्क प्रबंधित करें",
+            "description": "आपके द्वारा अपने वॉलेट को कनेक्ट किए जाने वाले अधिकांश वेबसाइट्स या ऐप्लिकेशन्स आपसे मांगती हैं कि आप किसी विशेष नेटवर्क का उपयोग करें। वर्तमान में, अधिकांश वेबसाइट्स मुख्य Ethereum नेटवर्क का उपयोग करती हैं और आपके वॉलेट से नए कनेक्शन्स आमतौर पर इस नेटवर्क पर डिफ़ॉल्ट होते हैं।"
+          },
+          "supported_networks": {
+            "title": "समर्थित नेटवर्क",
+            "description": "हाल ही तक, Rainbow और कई अन्य ब्लॉकचेन प्रोजेक्ट्स केवल Ethereum के साथ ही संगत थे - दुनिया की सार्वजनिक डिसेंट्रलाइज़्ड लेजर। Ethereum अत्यंत सुरक्षित और उच्चतम विश्वसनीयता वाला है, लेकिन यह हमेशा गति और कार्यक्षमता के लिए अच्छी तरह से उपयुक्त नहीं होता है।"
+          },
+          "collect_nfts": {
+            "title": "OpenSea पर NFTs इकट्ठा करें",
+            "description": "NFTs वो डिजिटल संग्रहणीय वस्त्र हैं जिन्हें स्वामित्व और व्यापार किया जा सकता है। \"NFT\" एक संक्षिप्तीकरण है जिसका अर्थ होता है गैर-विपणन योग्य टोकन, और वे डिजिटल ट्रेडिंग कार्ड्स से लेकर डिजिटल कला के रूप में किसी भी चीज के रूप में आ सकते हैं। यहाँ तक कि कुछ NFTs शारीरिक वस्त्रों के लिए प्रमाणपत्र की भांति काम करते हैं।"
+          }
+        },
+        "categories": {
+          "essentials": "मूल बातें",
+          "staying_safe": "सुरक्षित रहना",
+          "beginners_guides": "शुरुआती मार्गदर्शिकाएं",
+          "blockchains_and_fees": "ब्लॉकचेन और शुल्क",
+          "what_is_web3": "वेब3 क्या है?",
+          "apps_and_connections": "एप्लिकेशन और कनेक्शन",
+          "navigating_your_wallet": "अपने वॉलेट को नेविगेट करना"
+        }
+      },
+      "ledger": {
+        "title": "हार्डवेयर वॉलेट को जोड़ें",
+        "body": "अपना Ledger Nano X को Rainbow से Bluetooth के माध्यम से जोड़ें।"
+      },
+      "receive": {
+        "receive_assets": "संपत्ति प्राप्त करें",
+        "copy_address": "पता कॉपी करें",
+        "description": "आप यह भी कर सकते हैं เพื่อ किसी अपने\nपते को कॉपी करने के लिए दबाएं।"
+      }
+    },
+    "check_identifier": {
+      "title": "प्रमाणीकरण आवश्यक",
+      "description": "ऐसा लगता है कि आपने डिवाइस बदल लिया है या रेनबो को पुनः स्थापित कर दिया है। कृपया प्रमाणीकरण करें ताकि हम आपके कीचेन डेटा को सत्यापित कर सकें कि यह अभी भी एक स्वस्थ स्थिति में है।",
+      "action": "प्रमाणित करें",
+      "dismiss": "खारिज करें",
+      "error_alert": {
+        "title": "कीचेन सत्यापन में त्रुटि",
+        "message": "आपके कीचेन डेटा को सत्यापित करते समय हमें एक त्रुटि का सामना करना पड़ा। कृपया पुनः प्रयास करें। यदि समस्या बनी रहती है, तो कृपया समर्थन से संपर्क करें।",
+        "contact_support": "समर्थन से संपर्क करें",
+        "cancel": "रद्द करें"
+      },
+      "failure_alert": {
+        "title": "अमान्य कीचेन डेटा",
+        "message": "हम आपके कीचेन डेटा की अखंडता की पुष्टि करने में असमर्थ थे। कृपया अपना वॉलेट बहाल करें और पुनः प्रयास करें। यदि समस्या बनी रहती है, तो कृपया समर्थन से संपर्क करें।",
+        "action": "जारी रखें"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "गैस शुल्क का अनुमान लगा रहे हैं...",
+        "gas_error": "गैस त्रुटि",
+        "quote_error": "कोट त्रुटि",
+        "no_route_found": "कोई मार्ग नहीं मिला",
+        "fetching_quote": "कोट प्राप्त कर रहे हैं...",
+        "merkl_claimable": "%{dappName} वाल्ट",
+        "merkl_claimable_description": "%{assetSymbols} रणनीति",
+        "select_a_network": "एक नेटवर्क चुनें",
+        "select_a_token": "एक टोकन का चयन करें",
+        "amount_to_claim_on_network": "%{amount} को %{network} पर दावा करने के लिए",
+        "claim": "दावा करें",
+        "claiming": "दावा कर रहा है",
+        "claim_in_progress": "दावा प्रगति पर है...",
+        "claimed": "दावा किया हुआ!",
+        "claiming_failed": "दावा विफल",
+        "insufficient_funds": "अपर्याप्त धन",
+        "hold_to_claim": "दावे के लिए दबाए रखें",
+        "creator_lp_fees": "निर्माता LP फीस",
+        "rainbow_token_launcher": "रेनबो टोकन लॉन्चर",
+        "claim_amount": "दावा %{amount}",
+        "done": "हो गया",
+        "try_again": "फिर से प्रयास करें",
+        "tokens_on_the_way": "टोकन रास्ते में हैं!",
+        "a_token": "एक टोकन",
+        "a_network": "एक नेटवर्क",
+        "swap_failed": "आदान-प्रदान विफल",
+        "receive": "प्राप्त करें",
+        "on": "शुरू",
+        "reset": "रीसेट करें"
+      }
+    },
+    "cloud": {
+      "backup_success": "आपका वॉलेट सफलतापूर्वक बैकअप कर दिया गया है!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "संपर्क",
+      "input_placeholder": "नाम",
+      "my_wallets": "मेरे वॉलेट",
+      "options": {
+        "add": "संपर्क जोड़ें",
+        "cancel": "रद्द करें",
+        "delete": "संपर्क हटाएं",
+        "edit": "संपर्क संपादित करें",
+        "view": "प्रोफ़ाइल देखें"
+      },
+      "send_header": "भेजें",
+      "suggestions": "सुझाव",
+      "to_header": "करने के लिए",
+      "watching": "देख रहा है"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "अरे वाह! हम इस URL को पहचानने में सक्षम नहीं थे!",
+      "tried_to_use_android": "Android बंडल का उपयोग करने का प्रयास किया",
+      "tried_to_use_ios": "iOS बंडल का उपयोग करने का प्रयास किया"
+    },
+    "developer_settings": {
+      "alert": "अलर्ट",
+      "analyze_env_variables": "ENV वेरिएबल्स का विश्लेषण करें",
+      "analyze_react_query": "React Query का विश्लेषण करें",
+      "analyze_user_assets_query": "उपयोगकर्ता संपत्तियों का विश्लेषण करें",
+      "applied": "लागू किया गया",
+      "backups_deleted_successfully": "बैकअप सफलतापूर्वक हटा दिए गए",
+      "clear_async_storage": "AsyncStorage साफ़ करें",
+      "clear_pending_txs": "लंबित लेनदेन साफ़ करें",
+      "clear_image_cache": "छवि कैश साफ करें",
+      "clear_image_metadata_cache": "छवि मेटाडाटा कैश साफ करें",
+      "clear_local_storage": "लोकल स्टोरेज साफ़ करें",
+      "clear_mmkv_storage": "MMKV स्टोरेज साफ़ करें",
+      "clear_react_query_cache": "React Query कैश साफ़ करें",
+      "connect_to_anvil": "Anvil से जुड़ें",
+      "copy_fcm_token": "FCM टोकन कॉपी करें",
+      "copy_log_lines": "लॉग लाइन्स कॉपी करें",
+      "copy_signing_wallet_address": "हस्ताक्षर वॉलेट पता कॉपी करें",
+      "disconnect_to_anvil": "Anvil से डिस्कनेक्ट करें",
+      "crash_app_render_error": "ऐप क्रैश करें (रेंडर त्रुटि)",
+      "enable_testnets": "टेस्टनेट्स सक्षम करें",
+      "installing_update": "अपडेट इंस्टॉल कर रहा है",
+      "navigation_entry_point": "नेविगेशन एंट्री पॉइंट",
+      "no_update": "कोई अपडेट नहीं है",
+      "not_applied": "लागू नहीं किया गया",
+      "notifications_debug": "सूचनाएं डीबग",
+      "remove_all_backups": "सभी बैकअप्स को हटाएं",
+      "keychain": {
+        "menu_title": "कीचेन रीसेट करें",
+        "delete_wallets": "सभी वॉलेट्स हटाएं",
+        "alert_title": "सतर्क रहें!",
+        "alert_body": "🚨🚨🚨 \nयह आपके सभी वॉलेट्स की प्राइवेट कुंजियाँ और डेटा को स्थायी रूप से हटा देगा, कृपया सुनिश्चित करें कि आपने प्रक्रिया की शुरुआत से पहले सभी चीजों का बैकअप बना लिया है!! \n🚨🚨🚨"
+      },
+      "restart_app": "ऍप रीस्टार्ट करें",
+      "reset_experimental_config": "प्रायोगिक कॉन्फ़िग को रीसेट करें",
+      "status": "स्थिति",
+      "sync_codepush": "CodePush सिंक करें",
+      "simulate_device_transfer": "उपकरण स्थानांतरण का अनुकरण करें",
+      "headers": {
+        "normie_settings": "नॉर्मी सेटिंग्स",
+        "rainbow_developer_settings": "Rainbow डेवलपर सेटिंग्स",
+        "feature_flags": "फ़ीचर फ़्लैग्स",
+        "delegation_settings": "डेलीगेशन सेटिंग्स"
+      },
+      "delegation_settings": {
+        "clear_store": "डेलीगेशन स्टोर साफ़ करें",
+        "simulate_disable_smart_wallet": "स्मार्ट वॉलेट को अक्षम करने का सिमुलेशन करें",
+        "simulate_disable_single_network": "सिंगल नेटवर्क को अक्षम करने का सिमुलेशन करें",
+        "simulate_disable_third_party": "थर्ड पार्टी को अक्षम करने का सिमुलेशन करें",
+        "simulate_alert_vulnerability": "अलर्ट भेद्यता का सिमुलेशन करें",
+        "simulate_alert_bug": "अलर्ट बग का सिमुलेशन करें",
+        "simulate_alert_unrecognized": "अलर्ट अपरिचित का सिमुलेशन करें",
+        "simulate_alert_unspecified": "अलर्ट अनिर्दिष्ट का सिमुलेशन करें"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "एक में सभी शीर्ष डेफ़ी टोकन",
+        "today_suffix": "आज",
+        "trading_at_prefix": "व्यापार कर रहा है"
+      },
+      "search": {
+        "search_ethereum": "इथेरियम की सभी खोजें",
+        "search_ethereum_short": "इथेरियम खोजें",
+        "search": "खोज",
+        "discover": "खोज"
+      },
+      "strategies": {
+        "strategies_title": "रणनीतियाँ",
+        "yearn_finance_description": "स्मार्ट यील्ड रणनीतियाँ yearn.finance से"
+      },
+      "title_discover": "खोज",
+      "title_search": "खोज",
+      "top_movers": {
+        "disabled_testnets": "टॉप मूवर्स टेस्टनेट्स पर डिसेबल हैं",
+        "top_movers_title": "टॉप मूवर्स"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "वार्षिकीकृत शुल्क",
+          "pool_size": "पूल का आकार",
+          "profit_30_days": "30डी नफ़ा",
+          "volume_24_hours": "24घंटे की मात्रा"
+        },
+        "disabled_testnets": "पूल टेस्टनेट पर निष्क्रिय हैं",
+        "error_loading_uniswap": "यूनिस्वैप पूल डाटा लोड करते समय एक त्रुटि हुई",
+        "show_more": "और दिखाएं",
+        "title_pools": "यूनिस्वैप पूल"
+      },
+      "op_rewards": {
+        "card_subtitle": "हर बार जब आप लगातार या स्वैप करते हैं तो ओपी टोकन प्राप्त करें।",
+        "card_title": "$OP पुरस्कार",
+        "button_title": "􀐚 मेरी कमाई देखें"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "ओह!",
+      "restart_rainbow": "रेनबो फिर से शुरू करें",
+      "something_went_wrong": "कुछ गलत हुआ।",
+      "wallets_are_safe": "चिंता मत करो, आपके वॉलेट सुरक्षित हैं! बिज़नेस करने के लिए बस ऐप को पुनः आरंभ करें."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "में समयावधि समाप्त %{minutes}m",
+        "from_divider": "से",
+        "to_divider": "करने के लिए",
+        "token": "टोकन",
+        "view_on": "देखें %{blockExplorerName}पर",
+        "view_on_etherscan": "Etherscan पर देखें",
+        "copy_contract_address": "कॉंट्रैक्ट एड्रेस कॉपी करें"
+      },
+      "all_networks": "सभी नेटवर्क",
+      "filter_by_network": "नेटवर्क के आधार पर फ़िल्टर करें",
+      "my_tokens": "मेरे टोकन",
+      "flip": "पलटें",
+      "max": "अधिकतम",
+      "movers": {
+        "loser": "हारने वाला",
+        "mover": "वह जो बदलाव लाता है"
+      },
+      "long_wait": {
+        "prefix": "लंबा इंतजार",
+        "time": "स्वैप करने के लिए %{estimatedWaitTime} तक"
+      },
+      "no_results": {
+        "description": "कुछ टोकें ऐसे हैं जिनके पास सफल स्वैप करने के लिए पर्याप्त तरलता नहीं है.",
+        "description_l2": "कुछ टोकनों के पास सफल स्वैप करने के लिए पर्याप्त परत 2 तरलता नहीं होती है।",
+        "description_no_assets": "आपके पास %{action}करने के लिए कोई टोकन नहीं हैं।",
+        "nothing_found": "कुछ नहीं मिला",
+        "nothing_here": "यहां कुछ नहीं है!",
+        "nothing_to_send": "भेजने के लिए कुछ नहीं"
+      },
+      "quote_errors": {
+        "501": "कोई भाव उपलब्ध नहीं है",
+        "no_quote_available": "कोई भाव उपलब्ध नहीं है",
+        "502": "अपर्याप्त तरलता",
+        "insufficient_liquidity": "अपर्याप्त तरलता",
+        "503": "हस्तांतरण टोकन पर शुल्क",
+        "fee_on_transfer": "हस्तांतरण टोकन पर शुल्क",
+        "504": "कोई मार्ग नहीं मिला",
+        "no_route_found": "कोई मार्ग नहीं मिला"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "लंबा इंतजार",
+          "description": "अनुमानित %{time}",
+          "description_prefix": "लगभग।"
+        },
+        "unknown_price": {
+          "title": "बाजार मूल्य अज्ञात",
+          "description": "यदि आप जारी रखने का निर्णय लेते हैं, तो सुनिश्चित करें कि आप उद्धृत राशि से संतुष्ट हैं।"
+        },
+        "losing_prefix": "हानि हो रही है",
+        "small_market": "लघु बाजार",
+        "small_market_try_smaller_amount": "छोटा बाजार — एक छोटी राशि आज़माएँ",
+        "you_are_losing": "आप %{priceImpact} खो रहे हैं",
+        "you_are_losing_prefix": "आप खो रहे हैं",
+        "label": "संभावित हानि"
+      },
+      "source": {
+        "rainbow": "ऑटो",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "सेटिंग्स",
+      "use_defaults": "डिफ़ॉल्ट्स का उपयोग करें",
+      "done": "हो गया",
+      "losing": "हानि हो रही है",
+      "high": "उच्च",
+      "slippage_tolerance": "अधिकतम स्लिपेज",
+      "source_picker": "स्वैप को रूट करें वाया",
+      "swapping_for_prefix": "के लिए स्वैप करें",
+      "view_details": "विवरण देखें",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 पुल",
+        "crosschainMatchSection": "􀤆 अन्य नेटवर्क पर",
+        "favoriteTokenSection": "􀋃 पसंदीदा",
+        "lowLiquidityTokenSection": "􀇿 कम तरलता",
+        "unverifiedTokenSection": "􀇿 अप्रमाणित",
+        "verifiedTokenSection": "􀇻 सत्यापित",
+        "unswappableTokenSection": "􀘰 कोई व्यापार मार्ग नहीं"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "के बारे में %{assetName}",
+        "balance": "बैलेंस",
+        "get_asset": "प्राप्त करें %{assetSymbol}",
+        "market_cap": "बाजार की सीमा",
+        "l2_disclaimer": "यह %{symbol} का नेटवर्क पर है %{network}",
+        "l2_disclaimer_send": "भेजना नेटवर्क पर %{network}",
+        "l2_disclaimer_dapp": "यह ऐप नेटवर्क पर %{network}",
+        "social": {
+          "facebook": "फेसबुक",
+          "homepage": "होमपेज",
+          "website": "वेबसाइट",
+          "reddit": "रेडिट",
+          "telegram": "टेलीग्राम",
+          "twitter": "एक्स (ट्विटर)",
+          "farcaster": "फ़ारकास्टर",
+          "other": "अन्य",
+          "search_on_twitter": "एक्स पर खोजें"
+        },
+        "uniswap_liquidity": "यूनिस्वैप लिक्विडिटी",
+        "value": "मूल्य",
+        "volume_24_hours": "24घंटे की मात्रा",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "मूल्य इसके से कम है",
+          "due_to_low_liquidity": "􀇿 कम तरलता के कारण"
+        },
+        "menu": {
+          "view_on": "देखें %{blockExplorerName}पर",
+          "share": "साझा करें",
+          "copy_contract_address": "कॉंट्रैक्ट एड्रेस कॉपी करें",
+          "pin": "पिन",
+          "unpin": "अनपिन",
+          "hide": "छुपाएं",
+          "unhide": "अदृश्यता रद्द करें"
+        },
+        "no_data_available": "कोई डेटा उपलब्ध नहीं है"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "बाजार आँकड़े",
+          "circulating_supply": "प्रचलन आपूर्ति",
+          "max_supply": "अधिकतम आपूर्ति",
+          "fully_diluted_valuation": "पूरी तरह से विलय का मूल्यांकन",
+          "created_by": "द्वारा बनाया गया",
+          "market_cap": "मार्केट कैप",
+          "created": "निर्मित",
+          "volume_24_hours": "24 घंटे की मात्रा",
+          "rank": "क्रम"
+        },
+        "buy": {
+          "title": "खरीदें",
+          "pay_with": "के साथ खरीदें",
+          "available_balance": "उपलब्ध शेष राशि",
+          "open_swaps": "खुली अदला बदली",
+          "low_balance": "कम शेष राशि"
+        },
+        "claim": {
+          "claim_button": "एयरड्रॉप का दावा करें",
+          "created_by": "%{creator} द्वारा बनाई गई",
+          "title": "दावा करें"
+        },
+        "about": {
+          "title": "के बारे में",
+          "created_by": "निर्माता",
+          "protocol": "प्रोटोकॉल",
+          "created_via": "के माध्यम से बनाया गया",
+          "what_is": "%{assetName} क्या है?"
+        },
+        "details": {
+          "title": "विवरण",
+          "what_is": "%{assetName} क्या है?"
+        },
+        "history": {
+          "title": "इतिहास",
+          "tabs": {
+            "all": "सभी",
+            "buys": "खरीद",
+            "sells": "बेच"
+          },
+          "more": "अधिक",
+          "less": "कम",
+          "bought": "खरीदा",
+          "sold": "बेच दिया",
+          "received": "प्राप्त किया",
+          "sent": "भेजा",
+          "unknown": "अज्ञात"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "बंद करें",
+            "h": "H",
+            "l": "एल",
+            "o": "खोलें",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "कोई नहीं"
+        },
+        "all_time": "सभी समय",
+        "date": {
+          "months": {
+            "month_00": "जनवरी",
+            "month_01": "फ़रवरी",
+            "month_02": "मार्च",
+            "month_03": "अप्रैल",
+            "month_04": "मई",
+            "month_05": "जून",
+            "month_06": "जुलाई",
+            "month_07": "अगस्त",
+            "month_08": "सितम्बर",
+            "month_09": "अक्टूबर",
+            "month_10": "नवम्बर",
+            "month_11": "दिसम्बर"
+          }
+        },
+        "no_chart_data": "कोई चार्ट डेटा नहीं",
+        "no_price_data": "कोई मूल्य डेटा नहीं",
+        "past_timespan": "भूतकाल %{formattedTimespan}",
+        "today": "बीता हुआ दिन",
+        "token_pool": "%{tokenName} पूल"
+      },
+      "contact_profile": {
+        "name": "नाम"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "वार्षिकीकृत शुल्क",
+        "fees_earned": "फीस कमाई",
+        "half": "आधा",
+        "pool_makeup": "पूल संगठन",
+        "pool_shares": "पूल हिस्से",
+        "pool_size": "पूल का आकार",
+        "pool_volume_24h": "24h पूल मात्रा",
+        "total_value": "कुल मूल्य",
+        "underlying_tokens": "आधार टोकन"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "बिक्री के लिए",
+        "last_sale": "अंतिम बिक्री मूल्य"
+      },
+      "swap": {
+        "swap": "अदला-बदली करें",
+        "bridge": "ब्रिज",
+        "losing": "हानि हो रही है",
+        "on": "पर",
+        "off": "बंद",
+        "price_impact": "मूल्य प्रभाव",
+        "price_row_per_token": "प्रति",
+        "slippage_message": "यह एक छोटा बाजार है, इसलिए आपको खराब मूल्य मिल रहा है। एक छोटा काम करके देखें!",
+        "swapping_via": "स्वैप करना via",
+        "unicorn_one": "वह यूनिकॉर्न वाला",
+        "uniswap_v2": "यूनिस्वैप v2",
+        "view_on": "देखें %{blockExplorerName}पर",
+        "network_switcher": "%{network} नेटवर्क पर स्वैप करना",
+        "settling_time": "अनुमानित समाधान समय",
+        "swap_max_alert": {
+          "title": "क्या आप सुनिश्चित हैं?",
+          "message": "आप अपने वॉलेट में उपलब्ध सभी %{inputCurrencyAddress} को स्वैप करने जा रहे हैं। यदि आप वापस %{inputCurrencyAddress}में स्वैप करना चाहते हैं, तो शुल्क की आपकी उचितता हो सकती है।\n\nक्या आप कुछ %{inputCurrencyAddress}छोड़ने के लिए संतुलन को स्वचालित रूप से समायोजित करना चाहते हैं?",
+          "no_thanks": "नहीं, धन्यवाद",
+          "auto_adjust": "स्वचालित समायोजन"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "अपर्याप्त %{symbol}",
+          "message": "आपके पास अधिकतम राशि अदला-बदली करने के लिए शुल्क के लिए अपर्याप्त %{symbol} है।"
+        }
+      },
+      "swap_details": {
+        "reward": "मुकाम",
+        "exchange_rate": "विनिमय दर",
+        "rainbow_fee": "पॉर रैनबो शुल्क शामिल है",
+        "refuel": "एक्स्ट्रा नेटवर्क टोकन",
+        "review": "समीक्षा करें",
+        "show_details": "अधिक विवरण",
+        "hide_details": "विवरण छुपाएं",
+        "price_impact": "मूल्य में अंतर",
+        "minimum_received": "न्यूनतम प्राप्त",
+        "maximum_sold": "अधिकतम बिक्री",
+        "token_contract": "%{token} अनुबंध",
+        "number_of_exchanges": "%{number} एक्सचेंज",
+        "number_of_steps": "%{number} कदम",
+        "input_exchange_rate": "1 %{inputSymbol} के लिए %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} के लिए %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "ऑटो",
+        "degen_mode": "Degen मोड",
+        "degen_mode_description": "फ़ास्ट स्वैप के लिए समीक्षा चरण को छोड़ें",
+        "maximum_sold": "अधिकतम बेचा गया",
+        "minimum_received": "न्यूनतम प्राप्त",
+        "preferred_network": "पसंदीदा नेटवर्क",
+        "rainbow_fee": "रेनबो शुल्क शामिल",
+        "smart_wallet_activation_fee": "अनुमानित Smart Wallet शुल्क",
+        "settings": "सेटिंग्स"
+      },
+      "token_index": {
+        "get_token": "प्राप्त करें %{assetSymbol}",
+        "makeup_of_token": "1 %{assetSymbol}का मेकअप",
+        "underlying_tokens": "आधार टोकन"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "फोटो लाइब्रेरी की पहुंच अस्वीकार कर दी गई थी",
+          "failed_to_save_image": "छवि सहेजने में विफल",
+          "image_download_permission": "छवि डाउनलोड की अनुमति",
+          "nft_image": "NFT छवि",
+          "your_permission_is_required": "आपकी अनुमति की आवश्यकता है ताकि आप अपने डिवाइस में छवियां सहेज सकें"
+        }
+      },
+      "unique_expanded": {
+        "about": "के बारे में %{assetFamilyName}",
+        "attributes": "गुण",
+        "collection_website": "संग्रहण वेबसाइट",
+        "configuration": "कॉन्फ़िगरेशन",
+        "copy": "कॉपी",
+        "copy_token_id": "टोकन आईडी कॉपी करें",
+        "description": "विवरण",
+        "discord": "डिस्कॉर्ड",
+        "edit": "संपादित करें",
+        "expires_in": "में समय सीमा समाप्त",
+        "expires_on": "पर समय सीमा समाप्त",
+        "floor_price": "फ्लोर मूल्य",
+        "for_sale": "बिक्री के लिए",
+        "in_showcase": "शोकेस में",
+        "last_sale_price": "अंतिम बिक्री मूल्य",
+        "manager": "प्रबंधक",
+        "open_in_web_browser": "वेब ब्राउज़र में खोलें",
+        "owner": "मालिक",
+        "profile_info": "प्रोफ़ाइल जानकारी",
+        "properties": "गुण",
+        "registrant": "पंजीकृत",
+        "resolver": "रिज़ॉल्वर",
+        "save_to_photos": "फ़ोटो में सहेजें",
+        "sell_for_x": "%{price} के लिए बेचें",
+        "set_primary_name": "मेरा ENS नाम के रूप में सेट करें",
+        "share_token_info": "शेयर करें %{uniqueTokenName} जानकारी",
+        "showcase": "शोकेस",
+        "toast_added_to_showcase": "शोकेस में जोड़ा गया",
+        "toast_removed_from_showcase": "शोकेस से निकाला गया",
+        "refreshing": "मेटाडाटा ताज़ा किया जा रहा है...",
+        "reported": "स्पैम के रूप में रिपोर्ट किया गया",
+        "twitter": "एक्स (ट्विटर)",
+        "view_all_with_property": "संपत्ति के साथ सभी देखें",
+        "view_collection": "संग्रह देखें",
+        "view_on_marketplace": "मार्केटप्लेस पर देखें...",
+        "view_on_block_explorer": "देखें %{blockExplorerName}पर",
+        "view_on_marketplace_name": "देखें %{marketplaceName}पर",
+        "view_on_platform": "%{platform}पर देखें",
+        "view_on_web": "वेब पर देखें",
+        "refresh": "मेटाडाटा ताज़ा करें",
+        "report": "स्पैम के रूप में रिपोर्ट करें",
+        "hide": "छुपाएं",
+        "unhide": "अदृश्यता रद्द करें"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "आपने ख़ज़ाना पाया! क्योंकि आप एक स्मॉलवर्स NFT धारक हैं, आपने एक कस्टम आइकन अनलॉक किया है!",
+      "smol_title": "आपने अनलॉक कर लिया है\nरेनबो 􀆄 SMOL",
+      "optimism_description": "ऑप्टिमिज्म पर NFTs का जश्न मनाने के लिए, रेनबो और ऑप्टिमिज्म ने एक सीमित संस्करण ऐप आइकन को रिलीज़ करने के लिए साझेदारी की है, विशेष रूप से आपके जैसे ऑप्टिमिस्टिक एक्सप्लोरर्स के लिए!",
+      "optimism_title": "आपने अनलॉक कर लिया है\nरेनबो 􀆄 ऑप्टिमिज्म",
+      "zora_description": "एक विशेष संस्करण रेनबो ज़ॉर्ब आइकन जो जादुई विचारों के लिए बनाया गया है।",
+      "zora_title": "आपने अनलॉक कर लिया है\nरेनबो 􀆄 ज़ोरा",
+      "finiliar_description": "एक विशेष संस्करण रेनबो फिनी आइकन जो आपको गैस की कीमत के बारे में अद्यतित रखता है, बारिश हो या धूप।",
+      "finiliar_title": "आपने अनलॉक कर लिया है\nरेनबो फिनी",
+      "golddoge_description": "काबोसु के 17वें जन्मदिन के उपलक्ष्य में एक सीमित संस्करण स्वर्ण रेनबो ऐप आइकन।",
+      "golddoge_title": "आपने अनलॉक कर लिया है\nरेनबो 􀆄 DOGE",
+      "raindoge_description": "काबोसु के 17वें जन्मदिन के उपलक्ष्य में एक सीमित संस्करण रेनबो ऐप आइकन।",
+      "raindoge_title": "आपने अनलॉक कर लिया है\nरेनबो 􀆄 द डॉगी NFT",
+      "pooly_description": "स्वतंत्रता के समर्थकों के लिए एक विशेष संस्करण रेनबो पूली आइकन।",
+      "pooly_title": "आपने अनलॉक कर लिया है\nरेनबो पूली",
+      "zorb_description": "एक विशेष संस्करण रेनबो ज़ॉर्ब:\n100% वही जो आपको पसंद है, तेज़ और अधिक कुशल।",
+      "zorb_title": "आपने अनलॉक कर लिया है\nरेनबो ज़ॉर्ब ऊर्जा!",
+      "poolboy_description": "ऑनचेन समर के लिए एक विशेष संस्करण रेनबो एक्स पूलसूट आइकन।",
+      "poolboy_title": "आपने अनलॉक कर लिया है\nरेनबो पूलबॉय!",
+      "adworld_description": "रेनबो वर्ल्ड नागरिक के रूप में, आप अब एक विशेष संस्करण अनलॉक कर सकते हैं\nएडवर्ल्ड एक्स रेनबो ऐप आइकन।",
+      "adworld_title": "रेनबो वर्ल्ड में आपका स्वागत है!",
+      "farcaster_description": "हमारा सबसे बोरिंग ऐप आइकन, फारकास्टर के सुस्त न्यूनतमवाद से प्रेरित।",
+      "farcaster_title": "आपने अनलॉक कर लिया है\nरेनबो कास्ट",
+      "redacted_description": "सच्चे Gdupi एनजॉयर्स के लिए एक अनन्य Rainbow आइकन।",
+      "redacted_title": "आपने\nरेडैक्टेड रेनबो को अनलॉक कर दिया",
+      "baggy_description": "सड़कों से लेकर चेन तक, यह छोटा बैग आपकी पोर्टेबल रेनबो वाइब्स की खुराक को पकड़े हुए है। रंगों का स्वाद लें, और अंतर महसूस करें।",
+      "baggy_title": "आपने अनलॉक कर लिया है\n रेनबो बैगी",
+      "chonks_description": "कल्पना करें कि Rainbow बालों में हवा है, 101 पर चलाते हुए, Chonky को महसूस कर रहे हैं।",
+      "chonks_title": "आपने Chonkiest आइकन अनलॉक कर लिया है",
+      "mog_description": "आसान ब्रह्मांडीय विश्व वर्चस्व, रंगों में मोगिंग।",
+      "mog_title": "आपने अनलॉक कर लिया है\nRainbow Mogs",
+      "rnbw_description": "Rainbow आइकन का एक चमकदार विकास, 420oz शुद्ध विश्वास से गढ़ा गया।",
+      "rnbw_title": "आपने अनलॉक किया है\n गोल्डन $RNBW",
+      "button": "आइकन पकड़ें"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "%{fromNetwork}के लिए, इंद्रधनुष वह राशि तैयार नहीं कर सकता %{outputToken} आपको प्राप्त करने के लिए आधारित स्वैप। \n\n आपको स्वैप करने के लिए %{inputToken} राशि दर्ज करने की कोशिश करें.",
+        "title": "%{inputToken} बजाय दर्ज करें",
+        "title_crosschain": "%{fromNetwork} %{inputToken} के बजाय दर्ज करें",
+        "text_crosschain": "रेनबो आपको प्राप्त करने की इच्छा रखने वाली %{outputToken} राशि के आधार पर swaps तैयार नहीं कर सकता। \n\n बजाय आप %{inputToken} राशि दर्ज करने की कोशिश करें जिसे आप swap करना चाहते हैं।",
+        "text_bridge": "Rainbow आपको प्राप्त करने की इच्छा रखने वाली %{outputToken} राशि के आधार पर एक bridge तैयार नहीं कर सकता %{toNetwork} गंतव्य पर। \n\n बजाय आप %{fromNetwork} %{inputToken} राशि दर्ज करने की कोशिश करें जिसे आप bridge करना चाहते हैं।",
+        "title_empty": "एक टोकन चुनें"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} %{networks}पर उपलब्ध है। %{tokenSymbol} को नेटवर्क्स के बीच स्थानांतरित करने के लिए, Hop जैसे ब्रिज का उपयोग करें।",
+        "title_plural": "%{length} नेटवर्क्स पर उपलब्ध",
+        "title_singular": "%{network} नेटवर्क पर उपलब्ध"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} एक Layer 2 नेटवर्क है जो Ethereum के ऊपर चलता है, जिससे सस्ते और तेजी से लेनदेन संभव होते हैं, जबकि अभी भी Ethereum की अंतर्निहित सुरक्षा का लाभ मिलता है।",
+        "title": "%{chainName} क्या है?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum एक Layer 2 नेटवर्क है जो Ethereum के ऊपर चलता है, इससे सस्ते और तेज लेनदेन संभव होते हैं जबकि Ethereum की आधारभूत सुरक्षा का लाभ भी मिलता है।\n\nयह बहुत सारे लेनदेनों को एक \"roll up\" में बंधलन करता है इसके पहले कि वे Ethereum पर स्थायी रूप से रहने के लिए भेजे जाएँ।",
+        "title": "Arbitrum क्या है?"
+      },
+      "add_to_backups": {
+        "title": "%{walletName} का बैकअप लेना"
+      },
+      "backup": {
+        "title": "महत्वपूर्ण"
+      },
+      "base_fee": {
+        "text_falling": "\n\nशुल्क अभी घट रहे हैं!",
+        "text_prefix": "बेस शुल्क को Ethereum नेटवर्क द्वारा निर्धारित किया जाता है और यह नेटवर्क के व्यस्त होने के आधार पर बदलता है।",
+        "text_rising": "\n\nफीस अभी बढ़ी जा रही हैं! एक अटक लेन-देन से बचने के लिए इसे अधिकतम बेस फीस का उपयोग करना सर्वोत्तम है।",
+        "text_stable": "\n\nनेटवर्क यातायात अभी स्थिर है। मजे कीजिये!",
+        "text_surging": "\n\nफीस अभी असामान्य रूप से उच्च हैं! यदि आपका लेन-देन आवश्यकता से अधिक नहीं है, तो फीस गिरने का इंतजार करना सर्वोत्तम है।",
+        "title": "वर्तमान बेस फीस"
+      },
+      "failed_walletconnect": {
+        "text": "अरे वाह, कुछ गलत हो गया! साइट में एक कनेक्शन आउटेज हो सकता है। बाद में पुन: प्रयास करें या अधिक विवरण के लिए साइट की टीम से संपर्क करें।",
+        "title": "कनेक्शन विफल"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "डैप ने वॉलेट साइनिंग (RPC) पद्धतियों का अनुरोध किया जो रेनबो द्वारा समर्थित नहीं हैं।",
+        "title": "कनेक्शन विफल"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "दडैप ने नेटवर्क का अनुरोध किया जो रेनबो द्वारा समर्थित नहीं हैं।",
+        "title": "कनेक्शन विफल"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "इस अनुरोध में निर्दिष्ट नेटवर्क को रेनबो द्वारा समर्थित नहीं किया जाता है।",
+        "title": "हैंडल करने में विफल"
+      },
+      "floor_price": {
+        "text": "एक संग्रह की न्यूनतम मूल्य निर्धारण वर्तमान में बिक्री के लिए सभी वस्त्रों में सबसे कम मांग कीमत होती है।",
+        "title": "संग्रह का न्यूनतम मूल्य"
+      },
+      "gas": {
+        "text": "\"गैस शुल्क\" %{networkName} ब्लॉकचेन द्वारा आपके लेन-देन की सुरक्षित पुष्टि करने का उपयोग होता है।\n\nइस शुल्क में भिन्नता होती है, आपके लेन-देन की जटिलता और नेटवर्क की व्यस्तता पर निर्भर करती है!",
+        "title": "%{networkName} नेटवर्क शुल्क"
+      },
+      "smart_wallet_activation": {
+        "text": "इस लेन-देन में %{networkName} पर एक बार का Smart Wallet सक्रियण शामिल है। यह आपके वॉलेट को बैच किए गए लेन-देन और अन्य स्मार्ट अकाउंट सुविधाओं का समर्थन करने के लिए अपग्रेड करता है।\n\nसक्रियण शुल्क इस स्वैप के लिए नेटवर्क शुल्क में शामिल है।",
+        "title": "Smart Wallet सक्रियण"
+      },
+      "max_base_fee": {
+        "text": "यह अधिकतम मूल शुल्क है जिसे आप इस लेन-देन के लिए चुकाने के लिए तैयार हैं।\n\nअधिकतम मूल शुल्क को अधिक निर्धारित करना शुल्क बढ़ने पर आपके लेन-देन को अटकने से बचाता है।",
+        "title": "अधिकतम मूल शुल्क"
+      },
+      "miner_tip": {
+        "text": "खनकर्मी का टिप सीधे नेटवर्क पर आपके ट्रांजैक्शन की पुष्टि करने वाले खनकर्मी को जाता है।\n\nएक उच्च टिप आपके लेन-देन को त्वरित रूप से पुष्टि की अधिक संभावना बनाता है।",
+        "title": "खनकर्मी का टिप"
+      },
+      "apechain": {
+        "text": "ApeChain एक लेयर <b>3</b> नेटवर्क है जो Arbitrum Orbit और Ethereum के ऊपर चलता है।\n\nयह ApeCoin की उपयोगिता को बहुत बढ़ाता है, $APE द्वारा संचालित एक मजबूत और गतिशील अर्थव्यवस्था को बढ़ावा देता है।",
+        "title": "ApeChain क्या है?"
+      },
+      "avalanche": {
+        "text": "Avalanche एक साइडचेन है, एक अलग नेटवर्क जो Ethereum के साथ चलता है और उसके अनुकूलित है।\n\nयह सस्ते और तेज़ ट्रांजेक्शनों की अनुमति देता है, लेकिन लेयर 2 नेटवर्क के विपरीत, Avalanche का अपना सुरक्षा और सहमति प्रणाली है जो Ethereum से भिन्न है।",
+        "title": "Avalanche क्या है?"
+      },
+      "base": {
+        "text": "Base एक Layer 2 नेटवर्क है जो Ethereum के ऊपर चलता है, जिससे सस्ते और तेज़ लेन-देन संभव होते हैं, फिर भी Ethereum की अधिकृत सुरक्षा से लाभ मिलता है।\n\nयह \"roll up\" में कई लेन-देनों को एक साथ जोड़ता है, फिर उन्हें Ethereum पर स्थायी रूप से रहने के लिए भेजता है।",
+        "title": "बेस क्या है?"
+      },
+      "blast": {
+        "text": "Blast एक लेयर 2 नेटवर्क है जो Ethereum के ऊपर चलता है, जिससे सस्ते और तेज़ ट्रांजेक्शनों को सक्षम बनाता है जबकि अभी भी Ethereum की मौलिक सुरक्षा का लाभ उठाता है।\n\nयह कई ट्रांजेक्शनों को एक \"रोल अप\" में बांधता है जब उन्हें स्थायी रूप से Ethereum पर भेजने के लिए।",
+        "title": "Blast क्या है?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) व्यापार प्लेटफॉर्म Binance के लिए ब्लॉकचेन है। \n\nBSC सस्ते और तेज लेन-देन की सुविधा देता है, लेकिन Layer 2 नेटवर्क के विपरीत, इसके पास अपने स्वयं के सुरक्षा और सहमति मेकनिज़म हैं जो Ethereum से भिन्न हैं।",
+        "title": "बाइनेंस स्मार्ट चेन क्या है?"
+      },
+      "degen": {
+        "text": "Degen Chain एक लेयर <b>3</b> नेटवर्क है जो Arbitrum Orbit और Ethereum के ऊपर चलता है।",
+        "title": "Degen Chain क्या है?"
+      },
+      "gravity": {
+        "text": "ग्रेविटी एक उच्च-प्रदर्शन लेयर 1 ब्लॉकचेन है जिसे गैलेक्स द्वारा निर्मित किया गया है, जो एक गीगागास प्रति सेकंड से अधिक थ्रूपुट और उप-द्वितीय अंतिमता प्राप्त करता है।\n\nयह एक पाइपलाइनयुक्त AptosBFT सहमति इंजन और समानांतर EVM रनटाइम का उपयोग करता है, पुनःस्टेकिंग तकनीक के माध्यम से प्रूफ-ऑफ-स्टेक सुरक्षा बनाए रखते हुए।",
+        "title": "ग्रेविटी क्या है?"
+      },
+      "gnosis": {
+        "text": "ग्नोसिस चेन एक सामुदायिक स्वामित्व वाली Ethereum साइडचेन है जो दुनिया भर में अलग-अलग वैलिडेटर्स द्वारा संचालित है।\n\nयह लचीलापन और निष्पक्ष न्यूट्रैलिटी पर ध्यान केंद्रित करती है, सस्ती और तेज़ लेन-देन की पेशकश करता है जबकि अपनी स्वयं की सुरक्षा और सहमति तंत्र को बना रहती है।",
+        "title": "ग्नोसिस क्या है?"
+      },
+      "ink": {
+        "text": "Ink एक लेयर 2 नेटवर्क है जो OP स्टैक पर निर्मित है, Ethereum को स्केल करने के लिए डिजाइन किया गया है ताकि सब-सेकंड ब्लॉक टाइम और कम लेन-देन शुल्क प्रदान किया जा सके।\n\nयह Kraken द्वारा अनलॉक किया गया है, और Superchain का हिस्सा है, Ink वित्तीय विकेंद्रित (DeFi) अनुप्रयोगों की प्रदर्शन और पहुंच बढ़ाने का प्रयास करता है।",
+        "title": "Ink क्या है?"
+      },
+      "linea": {
+        "text": "लीनेया एक सुरक्षित, कम लागत वाली, इथेरियम-समकक्ष लेयर 2 ब्लॉकचेन है जिसे ConsenSys द्वारा विकसित किया गया है।\n\nयह तेज और अधिक किफायती लेनदेन को सक्षम करती है बिना सुरक्षा और विकेंद्रीकरण को प्रभावित किए, और अगले अरब उपयोगकर्ताओं को Web3 में शामिल करने का लक्ष्य रखती है।",
+        "title": "लीनेया क्या है?"
+      },
+      "opmainnet": {
+        "text": "आशावाद एक परत २ नेटवर्क है जो ईथेरियम के ऊपर चलता है, यह सस्ती और तेज़ लेनदेन को सक्षम करता है जबकि अभी भी ईथेरियम की आधारभूत सुरक्षा से लाभ उठाता है। यह एक \"रोल अप\" में कई लेनदेन को एक साथ बंधेली करता है, पहले उन्हें ईथेरियम पर स्थायी रूप से रहने के लिए भेजता है।",
+        "title": "आशावाद क्या है?"
+      },
+      "polygon": {
+        "text": "Polygon एक साइडचेन है, एक अलग नेटवर्क जो Ethereum के साथ चलता है और इसके साथ संगत है।\n\nयह सस्ते और तेज लेन-देन की सुविधा देता है, लेकिन Layer 2 नेटवर्क के विपरीत, Polygon के पास अपने स्वयं के सुरक्षा और सहमति मेकनिज़म हैं जो Ethereum से भिन्न हैं।",
+        "title": "Polygon क्या है?"
+      },
+      "scroll": {
+        "text": "स्क्रॉल एक लेयर 2 समाधान है जो Ethereum के ऊपर निर्मित है, जिसका उद्देश्यता है स्केलेबिलिटी और लेन-देन कुशलता को बढ़ाना।\n\nयह रोल-अप प्रौद्योगिकी का उपयोग करता है ताकि लेन-देन को बंडल किया जा सके, जिसे फिर Ethereum को प्रस्तुत किया जाता है, इसकी सुरक्षा बुनियादी ढांचा का लाभ उठाते हुए।",
+        "title": "स्क्रॉल क्या है?"
+      },
+      "sanko": {
+        "text": "Sanko एक लेयर 3 नेटवर्क है जो Arbitrum और Ethereum के ऊपर चलता है, NFTs और गेमिंग पर ध्यान केंद्रित करता है।\n\nयह राज्य सत्यापन के लिए AnyTrust डेटा उपलब्धता और धोखाधड़ी प्रमाणों का उपयोग करता है, जिससे Ethereum की सुरक्षा का लाभ उठाकर तेज़ और सस्ता लेन-देन संभव हो पाती है। Sanko में एक स्थानीक टोकन कहा जाता है DMT और राज्य रूट्स के प्रस्ताव और चुनौती के लिए व्हाइटलिस्ट किए गए वैलिडेटर्स का उपयोग करता है।",
+        "title": "Sanko क्या है?"
+      },
+      "zksync": {
+        "text": "ZKsync एक लेयर 2 प्रोटोकॉल है जो इथेरियम को स्केल करने के लिए उन्नत शून्य-ज्ञान क्रिप्टोग्राफिक प्रमाणों का उपयोग करता है।\n\nयह इथेरियम की थ्रूपुट बढ़ाता है जबकि विकेंद्रीकरण और सुरक्षा बनाए रखते हुए, जिससे तेज और सस्ते लेन-देन सक्षम होते हैं।",
+        "title": "Zksync क्या है?"
+      },
+      "zora": {
+        "text": "Zora एक Layer 2 नेटवर्क है जो Ethereum के ऊपर चलता है, जिससे सस्ते और तेज़ लेन-देन संभव होते हैं, फिर भी Ethereum की अधिकृत सुरक्षा से लाभ मिलता है।\n\nयह \"roll up\" में कई लेन-देनों को एक साथ जोड़ता है, फिर उन्हें Ethereum पर स्थायी रूप से रहने के लिए भेजता है।",
+        "title": "Zora क्या है?"
+      },
+      "read_more": "अधिक पढ़ें",
+      "learn_more": "अधिक जानें",
+      "sending_to_contract": {
+        "text": "आपके द्वारा दर्ज किया गया पता एक स्मार्ट कॉन्ट्रैक्ट के लिए है।\n\nऐसा करने से आपके संपत्ति की हानि हो सकती है या वह गलत स्थान पर जा सकती है।\n\nपते की जांच दोबारा करें, धारक के साथ सत्यापन करें, या पहले सहायता से संपर्क करें।",
+        "title": "अपने घोड़ों को रोको!"
+      },
+      "verified": {
+        "text": "एक सत्यापित बैज के साथ टोकन का अर्थ है कि वे कम से कम 3 अन्य बाहरी टोकन सूचियों पर दिखाई देते हैं।\n\nहमेशा अपनी खुद की शोध करें यह सुनिश्चित करने के लिए कि आप एक टोकन के साथ बातचीत कर रहे हैं, जिसपर आप विश्वास करते हैं।",
+        "title": "सत्यापित टोकन"
+      },
+      "unverified": {
+        "fragment1": "Rainbow जितने भी tokens संभव हो सतह पर लाता है, लेकिन कोई भी एक token बना सकता है, या एक नकली contract के साथ किसी प्रोजेक्ट का प्रतिनिधित्व करने का दावा कर सकता है। \n\n कृपया ",
+        "fragment2": "टोकन संविदा",
+        "fragment3": " की समीक्षा करें और हमेशा रिसर्च करें ताकि आप विश्वास कर सकें कि आपका संवाद जिन टोकन्स के साथ हो रहा है।",
+        "title": "%{symbol} की पुष्टि नहीं हुई है",
+        "go_back": "वापस जाएँ"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "आपको अन्य टोकन्स प्राप्त करने की आवश्यकता होगी %{networkName} पर, ताकि आप %{networkName} %{tokenName}स्वैप कर सकें। \n\n टोकन्स को %{networkName} पर ब्रिज करना आसान है, जैसे कि हॉप का उपयोग करके। अभी भी जिज्ञासा है? ",
+        "fragment2": "अधिक पढ़ें",
+        "fragment3": " पुलों के बारे में।",
+        "title": "कोई टोकन्स नहीं हैं %{networkName}पर"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "एक्सचेंजों के पास उपयोगकर्ताओं के अनुरोध की पूर्ति करने के लिए पर्याप्त टोकन्स नहीं हैं। \n\n अभी भी जिज्ञासा है? ",
+        "fragment2": "अधिक पढ़ें",
+        "fragment3": " AMMs और टोकन लिक्विडिटी के बारे में।",
+        "title": "अपर्याप्त लिक्विडिटी"
+      },
+      "fee_on_transfer": {
+        "fragment1": "यह स्वैप रेनबो में विफल हो जाएगा क्योंकि %{tokenName} अनुबंध अतिरिक्त शुल्क जोड़ता है।  \n\n पढ़ें ",
+        "fragment2": "हमारे मार्गदर्शिका",
+        "fragment3": " इस टोकन को स्वैप करने में मदद के लिए!",
+        "title": "हस्तांतरण टोकन पर शुल्क"
+      },
+      "no_route_found": {
+        "fragment1": "हमें इस स्वैप के लिए कोई रूट नहीं मिला। ",
+        "fragment2": "इस स्वैप के लिए शायद कोई रूट मौजूद नहीं है, या राशि बहुत छोटी हो सकती है।",
+        "title": "कोई रूट नहीं मिले"
+      },
+      "no_quote": {
+        "title": "कोई भाव उपलब्ध नहीं है",
+        "text": "हमें इस स्वैप के लिए कोई भाव नहीं मिले। यह हो सकता है क्योंकि या तो स्वैप करने के लिए पर्याप्त लिक्विडिटी नहीं है या टोकन कैसे लागू किया गया है, उसमें समस्याएं हो सकती हैं।"
+      },
+      "cross_chain_swap": {
+        "title": "ब्रिज विलंब की उम्मीद करें",
+        "text": "यह स्वैप पूरा होने में समय से अधिक समय ले सकता है। \n\n क्रॉस-चैन स्वैप्स के लिए धन को गंतव्य नेटवर्क पर ब्रिज करने की आवश्यकता होती है, और कभी-कभी ब्रिज को धन स्थानांतरित करने में अपेक्षित से अधिक समय लग सकता है। आपके धन इस समय दौरान सुरक्षित रहेंगे।"
+      },
+      "go_to_hop_with_icon": {
+        "text": "हॉप ब्रिज पर जाएं 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "रेनबो अदला बदली से %{feePercentage} शुल्क लेता है। यह हमें आपको संभवतः सबसे अच्छा इथेरियम अनुभव देने में सक्षम बनाता है।"
+      },
+      "swap_routing": {
+        "text": "डिफ़ॉल्ट रूप से, रेनबो आपके स्वैप के लिए सबसे सस्ता रूट चुनता है। यदि आप विशेष रूप से 0x या 1inch का उपयोग करना पसंद करते हैं, तो आप वह भी कर सकते हैं।",
+        "title": "स्वैप राउटिंग",
+        "still_curious": {
+          "fragment1": "अभी भी उत्सुक? ",
+          "fragment2": "अधिक पढ़ें",
+          "fragment3": " हमारे स्वैप राउटिंग के प्रैक्टिस के बारे में।"
+        }
+      },
+      "slippage": {
+        "text": "सर्वडा होता है जब आपके लेन-देन को सबमिट करने और उसकी पुष्टि के बीच के समय में एक स्वैप की कीमत बदल जाती है। \n\nउच्च सर्वडा सहनशीलता सेट करने से आपके स्वैप की सफलता की संभावना बढ़ जाती है, लेकिन इससे हो सकता है कि आपको खराब कीमत मिले।",
+        "title": "सर्वडा",
+        "still_curious": {
+          "fragment1": "अभी भी उत्सुक? ",
+          "fragment2": "अधिक पढ़ें",
+          "fragment3": " सर्वडा के बारे में और यह कैसे स्वैप्स को प्रभावित करता है।"
+        }
+      },
+      "swap_refuel": {
+        "title": "कोई %{networkName} %{gasToken} पता चला",
+        "text": "आप %{networkName} का उपयोग %{networkName} %{gasToken}के बिना नहीं कर सकेंगे। हम इस ब्रिज के साथ आपके वालेट से लगभग $3 की ETH को समर्थनरूप से बंध सकते हैं।",
+        "button": "%{networkName} %{gasToken}का $3 जोड़ें"
+      },
+      "swap_refuel_deduct": {
+        "title": "कोई %{networkName} %{gasToken} पता चला",
+        "text": "आप %{networkName} का उपयोग %{networkName} %{gasToken}के बिना नहीं कर पाएंगे। हम इसे इस पुल के साथ समरसता पूर्वक बंडल कर सकते हैं, जिसमें से लगभग $3 का ETH इस स्वैप से घटाया जाएगा।",
+        "button": "समायोजन करें और %{gasToken}का $3 जोड़ें"
+      },
+      "swap_refuel_notice": {
+        "title": "कोई %{networkName} %{gasToken} पता चला",
+        "text": "आप %{networkName} का उपयोग %{networkName} %{gasToken}के बिना नहीं कर पाएंगे। अगर आप इस लेन-देन के साथ चलते हैं, तो आपको अपने %{networkName} टोकन को स्वैप, पुल या ट्रांसफर करने में सक्षम नहीं हो पाएंगे, जब तक आप अपने वॉलेट में %{networkName} %{gasToken} नहीं जोड़ते हैं।",
+        "button": "फिर भी आगे बढ़ें"
+      },
+      "ens_primary_name": {
+        "title": "मेरे ENS नाम सेट करने का क्या अर्थ है?",
+        "text": "लोग जब आपको कुछ भेजना चाहेंगे तो आपके पूर्ण Ethereum पते के बजाय आपकी .eth नाम dApps में टाइप कर सकेंगे, और dApps आपके .eth नाम और प्रोफाइल का उपयोग करके आपकी जानकारी प्रदर्शित कर सकेंगे। इसे आपका ENS नाम \"प्राथमिक\" सेट करना भी कहा जाता है।"
+      },
+      "ens_on_chain_data_warning": {
+        "title": "ध्यान दें!",
+        "text": "आप यहाँ जो डेटा प्रदान करते हैं, वह Ethereum ब्लॉकचेन पर संग्रहीत किया जाएगा - अर्थात यह सभी के लिए दृश्यमान और किसी के भी द्वारा सुलभ होगा। ऐसा कोई डेटा साझा न करें जिससे आप सार्वजनिक करने में असहज हों।"
+      },
+      "ens_manager": {
+        "title": "क्या है .eth प्रबंधक?",
+        "text": ".eth नाम का प्रबंधक इसके अभिलेख सेट और अपडेट कर सकता है, उस नाम के उपडोमेन बना सकता है या उसकी कॉन्फ़िगरेशन प्रबंधित कर सकता है। प्रबंधक को .eth नाम के धारक द्वारा सेट किया जाता है और इसे ENS नाम का नियंत्रक भी कहा जाता है।"
+      },
+      "ens_owner": {
+        "title": "क्या है .eth नाम धारक?",
+        "text": ".eth नाम का मालिक उस नाम पर पूर्ण और अंतिम नियंत्रण रखता है। वे नाम का स्वामित्व हस्तांतरित कर सकते हैं और यदि वे चाहें तो किसी और को नाम का प्रबंधन करने की अनुमति दे सकते हैं (विवरण सेट करना आदि)। मालिक को भी ENS नाम का पंजीयक कहा जाता है।"
+      },
+      "ens_resolver": {
+        "title": ".eth रेसॉल्वर क्या होता है?",
+        "text": "रेसॉल्वर एक अनुबंध है जो नाम से संसाधन (जैसे, क्रिप्टोक्यूरेंसी पते, सामग्री हैश आदि) को मैप करता है। रेसॉल्वर को रजिस्टर के रेसॉल्वर फील्ड द्वारा इंगित किया जाता है।"
+      },
+      "ens_configuration": {
+        "title": "ये विकल्प क्या मतलब हैं?",
+        "text": "जब किसी ENS नाम को किसी और को भेजा जाता है और उन्हें नया ENS नाम का मालिक बनाया जाता है, तब आप उन्हें पहले से ही इसे कॉन्फ़िगर करना चाह सकते हैं और उन्हें भविष्य में एक लेनदेन से बचा सकते हैं। Rainbow आपको नाम के लिए वर्तमान में सेट की गई प्रोफ़ाइल जानकारी को साफ़ करने, ENS नाम को प्राप्तकर्ता के पते पर इंगित करने और प्राप्तकर्ता पते को नाम का प्रबंधक बनाने की अनुमति देता है।"
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "बंडल की पुष्टि नहीं की जा सकी! यह एक धोखाधड़ी हो सकती है। स्थापना अवरुद्ध।",
+      "error": "त्रुटि",
+      "fedora": "फेडोरा",
+      "this_will_override_bundle": "यह आपके बंडल को ओवरराइड करेगा। सावधान रहें। क्या आप एक रेनबो कर्मचारी हैं?",
+      "wait": "रुको"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "नाम, ईएनएस, या पता",
+        "short_placeholder": "ईएनएस या पता"
+      }
+    },
+    "gas": {
+      "gas_settings": "गैस सेटिंग्स",
+      "card": {
+        "falling": "गिर रहा है",
+        "rising": "उठता हुआ",
+        "stable": "स्थिर",
+        "surging": "उछाल"
+      },
+      "speeds": {
+        "slow": "धीमा",
+        "normal": "साधारण",
+        "fast": "तेज",
+        "urgent": "अत्यावश्यक",
+        "custom": "कस्टम"
+      },
+      "unable_to_determine_selected_gas": "चयनित गैस का निर्धारण करने में असमर्थ",
+      "network_fee": "अनुमानित नेटवर्क शुल्क",
+      "current_base_fee": "वर्तमान बेस फीस",
+      "max_base_fee": "अधिकतम मूल शुल्क",
+      "miner_tip": "खनकर्मी का टिप",
+      "gas_price": "गैस की कीमत",
+      "max_transaction_fee": "अधिकतम लेन-देन शुल्क",
+      "warning_separator": "·",
+      "lower_than_suggested": "कम · अटक सकता है",
+      "higher_than_suggested": "अधिक · अधिक भुगतान कर रहे हैं",
+      "likely_to_fail": "कम · असफल होने की संभावना",
+      "max_base_fee_too_low_error": "कम · असफल होने की संभावना",
+      "tip_too_low_error": "कम · असफल होने की संभावना",
+      "alert_message_higher_miner_tip_needed": "समस्याओं से बचने के लिए अधिक माइनर टिप की सेटिंग करने की सिफारिश की जाती है।",
+      "alert_message_higher_max_base_fee_needed": "समस्याओं से बचने के लिए अधिकतम आधार शुल्क सेट करने की सिफारिश की जाती है।",
+      "alert_message_lower": "दोहरी जांच करें कि आपने सही राशि दर्ज की है - आप संभवतः अधिक समय से अधिक भुगतान कर रहे हैं!",
+      "alert_title_higher_max_base_fee_needed": "न्यूनतम मूल शुल्क-लेन-देन अटक सकता है!",
+      "alert_title_higher_miner_tip_needed": "न्यूनतम खनन टिप - लेनदेन अटक सकता है!",
+      "alert_title_lower_max_base_fee_needed": "अधिकतम बेस शुल्क!",
+      "alert_title_lower_miner_tip_needed": "उच्च खननकर्ता टिप!",
+      "proceed_anyway": "फिर भी आगे बढ़ें",
+      "edit_max_bass_fee": "अधिकतम आधार शुल्क संपादित करें",
+      "edit_miner_tip": "खननकर्ता टिप संपादित करें"
+    },
+    "homepage": {
+      "back": "rainbow.me की ओर वापस जाएं",
+      "coming_soon": "जल्द आ रहा है।",
+      "connect_ledger": {
+        "button": "लेजर से कनेक्ट करें",
+        "description": "अपने साथ कनेक्ट और साइन करें ",
+        "link_text": "लेजर हार्डवेयर वॉलेट",
+        "link_title": "लेजर हार्डवेयर वॉलेट खरीदें"
+      },
+      "connect_metamask": {
+        "button": "मेटामास्क से कनेक्ट करें",
+        "description": "के साथ कनेक्ट करें ",
+        "link_text": "मेटामास्क ब्राउज़र वॉलेट",
+        "link_title": "मेटामास्क ब्राउज़र वॉलेट"
+      },
+      "connect_trezor": {
+        "button": "ट्रेज़र से कनेक्ट करें",
+        "description": "अपने साथ कनेक्ट और साइन करें ",
+        "link_text": "ट्रेज़र हार्डवेयर वॉलेट",
+        "link_title": "Trezor हार्डवेयर वॉलेट खरीदें"
+      },
+      "connect_trustwallet": {
+        "button": "Trust Wallet से कनेक्ट करें",
+        "description_part_one": "का उपयोग करें ",
+        "description_part_three": " ऐप कनेक्ट करने के लिए.",
+        "description_part_two": " ईथेरियम ",
+        "link_text_browser": "डैप ब्राउज़र",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "Trust DApp ब्राउज़र की खोज करें",
+        "link_title_wallet": "Trust Wallet की खोज करें"
+      },
+      "connect_walletconnect": {
+        "button": "WalletConnect का उपयोग करें",
+        "button_mobile": "WalletConnect के साथ कनेक्ट करें",
+        "description": "अपने मोबाइल वॉलेट को लिंक करने के लिए QR कोड स्कैन करें ",
+        "description_mobile": "जो कोई भी वॉलेट समर्थन करता है, उससे कनेक्ट करें ",
+        "link_text": "WalletConnect का उपयोग करके",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "WalletConnect का उपयोग करें",
+        "link_title_mobile": "WalletConnect के साथ कनेक्ट करें"
+      },
+      "reassurance": {
+        "access_link": "आपके धन तक कोई पहुंच नहीं",
+        "assessment": "हमारे सुरक्षा मूल्यांकन के परिणाम",
+        "security": "हम आपके धन की सुरक्षा सुनिश्चित करने के लिए अत्यधिक मेहनत करते हैं। यह उपकरण कभी आपकी निजी कुंजी को छूता नहीं है, इससे हमले के लिए सतह क्षेत्र में काफी कमी हो जाती है। यदि आप प्रोग्रामिंग के परिचित हैं, तो आप हमारा कोड GitHub पर देख सकते हैं।",
+        "security_title": "प्रबंधक कितना सुरक्षित है?",
+        "source": "हमारा स्रोत कोड देखें",
+        "text_mobile": "आपको अपने धन को रखने वाले और आधारित टोकन को देखने, भेजने और बदलने के लिए बैलेंस प्रबंधक तक पहुचने के लिए एथेरियम वालेट का उपयोग करना पड़ता है।",
+        "tracking_link": "हम आपका पीछा नहीं करते है",
+        "work": "यह एक वेब-आधारित उपकरण है जो आपके वॉलेट में धन प्रबंधित करने में मदद करता है। यह अपने एप्लिकेशन प्रोग्रामिंग इंटरफेस (API) के माध्यम से आपके वॉलेट से जुड़ता है। यहां विशेष रूप से उल्लेख किए गए बैलेंस प्रबंधक का डिजाइन कैसे किया गया है:",
+        "work_title": "मैनेजर कैसे काम करता है?"
+      },
+      "discover_web3": "Web3 की खोज करें"
+    },
+    "image_picker": {
+      "cancel": "रद्द करें",
+      "confirm": "पुस्तकालय की पहुँच सक्षम करें",
+      "message": "इससे अनुमति मिलती है कि Rainbow आपके संग्रह से आपकी तस्वीरों का उपयोग कर सके",
+      "title": "Rainbow को आपके फ़ोटो एक्सेस करना चाहिए"
+    },
+    "input": {
+      "asset_amount": "राशि",
+      "donation_address": "बैलेंस मैनेजर पता",
+      "email": "ईमेल",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "यहां टाइप करें",
+      "input_text": "इनपुट",
+      "password": "पासवर्ड",
+      "password_placeholder": "••••••••••",
+      "private_key": "निजी कुंजी",
+      "recipient_address": "प्राप्तकर्ता का पता"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "🌈 रेनबो पर मेरे संग्रहित उत्पादों की जाँच करें %{showcaseUrl}",
+        "check_out_this_wallet": "इस वॉलेट के संग्रहण को 🌈 रेनबो पर देखें %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "बैकअप हो रहा है...",
+      "creating_wallet": "वॉलेट बना रहा है...",
+      "importing_wallet": "आयात कर रहे हैं...",
+      "restoring": "पुनर्स्थापित कर रहा है..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "कॉपी करने के लिए क्लिक करें",
+      "coming_soon": "जल्द ही आ रहा है...",
+      "exchange_not_available": "हम अब शेपशिफ्ट का सपोर्ट नहीं कर रहे हैं क्योंकि उनके नए KYC आवश्यकताओं के कारण। हम अलग एक्सचेंज प्रदाताओं के लिए सपोर्ट पर काम कर रहे हैं।",
+      "failed_ledger_connection": "लेजर से कनेक्ट करने में विफल, कृपया अपनी डिवाइस चेक करें",
+      "failed_request": "अनुरोध विफल हुआ, कृपया रिफ्रेश करें",
+      "failed_trezor_connection": "त्रेज़र से कनेक्ट करने में विफल, कृपया अपनी डिवाइस चेक करें",
+      "failed_trezor_popup_blocked": "अपने त्रेज़ोर का उपयोग करने के लिए कृपया बैलेंस पर पॉपअप्स की अनुमति दें",
+      "learn_more": "अधिक जानें",
+      "no_interactions": "इस खाते के लिए कोई इंटरैक्शन नहीं मिला",
+      "no_transactions": "इस खाते के लिए कोई लेन-देन नहीं मिला",
+      "no_unique_tokens": "इस खाते के लिए कोई अद्वितीय टोकन नहीं मिला",
+      "opensea_footer": " एक अद्वितीय (या 'गैर-फंगिबल') टोकनों के लिए बाज़ार है। लोग बाजार में व्यापार करते हैं और इससे उन्हें मूल्य मिलता है। आप अपने टोकनों को गिरवी रखकर पैसे प्राप्त कर सकते हैं। यह सब ईथेरियम पर चलता है। ",
+      "opensea_header": "यह अंदर की तरफ कैसे काम करता है?",
+      "page_not_found": "404 पेज नहीं मिला",
+      "please_connect_ledger": "कृपया लेजर कनेक्ट करें और अनलॉक करें फिर ईथेरियम का चयन करें",
+      "please_connect_trezor": "कृपया अपना ट्रेज़र कनेक्ट करें और निर्देशों का पालन करें",
+      "power_by": "द्वारा संचालित",
+      "walletconnect_not_unlocked": "कृपया WalletConnect का उपयोग करके कनेक्ट करें",
+      "web3_not_available": "कृपया MetaMask क्रोम एक्सटेंशन इंस्टॉल करें",
+      "web3_not_unlocked": "कृपया अपना MetaMask वॉलेट अनलॉक करें",
+      "web3_unknown_network": "अज्ञात नेटवर्क, कृपया दूसरे पर स्विच करें"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "मिंट्स",
+        "no_data_found": "कोई डेटा नहीं मिला।",
+        "card": {
+          "x_ago": "%{timeElapsed} पहले",
+          "one_mint_past_hour": "1 मिंट पिछले घंटे",
+          "x_mints_past_hour": "%{numMints} मिंट्स पिछले घंटे",
+          "x_mints": "%{numMints} मिंट्स",
+          "mint": "मिंट",
+          "free": "मुफ्त"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "सभी मिंट्स देखें",
+        "mints": "मिंट्स",
+        "collection_cell": {
+          "free": "मुफ्त"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "विशेष रुप से प्रदर्शित मिंट",
+        "one_mint": "1 मिंट",
+        "x_mints": "%{numMints} मिंट्स",
+        "x_past_hour": "%{numMints} पिछले घंटे"
+      },
+      "filter": {
+        "all": "सभी",
+        "free": "मुफ्त",
+        "paid": "भुगतान किया"
+      }
+    },
+    "modal": {
+      "approve_tx": "लेन-देन को मंजूरी दें %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "लगता है कि आपके डिवाइस पर iCloud ड्राइव सक्षम नहीं है।\n\n क्या आप देखना चाहेंगे कि इसे कैसे सक्षम किया जाता है?",
+            "label": "iCloud सक्षम नहीं है",
+            "no_thanks": "नहीं, धन्यवाद",
+            "show_me": "हां, मुझे दिखाएं"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "अपने वॉलेट का बैकअप लें",
+            "cloud_platform": "कृपया %{cloudPlatformName}पर बैकअप करें",
+            "manual": "मैन्युअल रूप से बैकअप"
+          },
+          "description": "अपना वॉलेट ना खोएं! %{cloudPlatformName}पर एक एन्क्रिप्टेड कॉपी सेव करें।",
+          "title": "आप अपने वॉलेट का बैकअप कैसे लेना चाहेंगे?"
+        },
+        "existing": {
+          "button": {
+            "later": "शायद बाद में",
+            "now": "अब बैकअप करें"
+          },
+          "description": "आपके पास कई ऐसे वॉलेट हैं जिनका अभी तक बैकअप नहीं हुआ है। अगर आप इस डिवाइस को खो दें तो उन्हें बैकअप करें।",
+          "title": "क्या आप बैकअप करना चाहेंगे?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "कृपया %{cloudPlatformName}पर बैकअप करें",
+            "no_thanks": "नहीं, धन्यवाद"
+          },
+          "description": "अपना वॉलेट ना खोएं! %{cloudPlatformName}पर एक एन्क्रिप्टेड कॉपी सेव करें।",
+          "title": "क्या आप बैकअप करना चाहेंगे?"
+        }
+      },
+      "confirm_tx": "लेन-देन की पुष्टि करें %{walletName}",
+      "default_wallet": " वॉलेट",
+      "deposit_dropdown_label": "मेरा विनिमय करें",
+      "deposit_input_label": "भुगतान करें",
+      "donate_title": "%{walletName} से बैलेंस प्रबंधक को भेजें",
+      "exchange_fee": "एक्सचेंज फ़ीस",
+      "exchange_max": "अधिकतम विनिमय करें",
+      "exchange_title": "विनिमय करें %{walletName}",
+      "external_link_warning": {
+        "go_back": "वापस जाएँ",
+        "visit_external_link": "बाहरी लिंक पर जाएं?",
+        "you_are_attempting_to_visit": "आप एक ऐसे लिंक पर जा रहे हैं जो रेनबो के साथ जुड़ा नहीं है।"
+      },
+      "gas_average": "औसत",
+      "gas_fast": "तेज",
+      "gas_fee": "शुल्क",
+      "gas_slow": "धीमा",
+      "helper_max": "अधिकतम",
+      "helper_min": "न्यूनतम",
+      "helper_price": "मूल्य",
+      "helper_rate": "दर",
+      "helper_value": "मूल्य",
+      "invalid_address": "अमान्य पता",
+      "new": "नया",
+      "previous_short": "पिछला।",
+      "receive_title": "%{walletName}को प्राप्त करें",
+      "send_max": "अधिकतम भेजें",
+      "send_title": "%{walletName}से भेजें",
+      "tx_confirm_amount": "राशि",
+      "tx_confirm_fee": "लेन-देन शुल्क",
+      "tx_confirm_recipient": "प्राप्तकर्ता",
+      "tx_confirm_sender": "भेजने वाला",
+      "tx_fee": "लेन-देन शुल्क",
+      "tx_hash": "लेन-देन हैश",
+      "tx_verify": "यहाँ अपने लेन-देन की पुष्टि करें",
+      "withdrawal_dropdown_label": "के लिए",
+      "withdrawal_input_label": "प्राप्त करें"
+    },
+    "minting": {
+      "hold_to_mint": "मिन्ट करने के लिए रखें",
+      "minting": "मिंटिंग...",
+      "minted": "मिंट किया",
+      "mint_unavailable": "मिंट उपलब्ध नहीं है",
+      "mint_on_mintdotfun": "मिंटडॉटफन पर मिंट करें",
+      "error_minting": "मिंटिंग त्रुटि",
+      "mint_price": "मिंट कीमत",
+      "free": "मुफ्त",
+      "by": "द्वारा",
+      "unknown": "अज्ञात",
+      "max": "अधिकतम",
+      "nft_count": "%{number} NFTs",
+      "description": "विवरण",
+      "total_minted": "कुल मिंट हुए",
+      "first_event": "पहली घटना",
+      "last_event": "अंतिम घटना",
+      "max_supply": "अधिकतम आपूर्ति",
+      "contract": "संविदा",
+      "network": "नेटवर्क",
+      "could_not_find_collection": "कलेक्शन नहीं मिला",
+      "unable_to_find_check_again": "हम इस कलेक्शन को नहीं ढूंढ पा रहे हैं, पता और नेटवर्क की जाँच करें या बाद में पुनः प्रयास करें",
+      "mintdotfun_unsupported_network": "मिंटडॉटफन इस नेटवर्क का समर्थन नहीं करता"
+    },
+    "nfts": {
+      "selling": "बिक्री",
+      "sort": {
+        "ABC": "एबीसी",
+        "abc": "एबीसी",
+        "MOST_RECENT": "हाल का",
+        "most_recent": "सबसे हालिया",
+        "FLOOR_PRICE": "मंजिल मूल्य",
+        "floor_price": "मंजिल मूल्य",
+        "order": {
+          "asc": "आरोही क्रम",
+          "desc": "अवरोही क्रम"
+        }
+      },
+      "empty": "संग्रह",
+      "collect_now": "अभी इकट्ठा करें",
+      "will_appear_here": "आपके संग्रह योग्य सामग्री यहाँ दिखाई देंगे"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 ऑफ़र",
+          "plural": "%{numOffers} ऑफ़र"
+        },
+        "button": "सभी ऑफ़र देखें",
+        "expired": "समाप्त हो चुका"
+      },
+      "sheet": {
+        "title": "प्रस्ताव",
+        "total": "कुल",
+        "above_floor": "मंजिल के ऊपर",
+        "below_floor": "मंजिल के नीचे",
+        "no_offers_found": "कोई प्रस्ताव नहीं मिला"
+      },
+      "sort_menu": {
+        "highest": "उच्चतम",
+        "from_floor": "मंजिल से",
+        "recent": "हाल का"
+      },
+      "single_offer_sheet": {
+        "title": "प्रस्ताव",
+        "expires_in": "में समाप्त होता है %{timeLeft}",
+        "floor_price": "मंजिल मूल्य",
+        "marketplace": "बाज़ार",
+        "marketplace_fees": "%{marketplace} फीस",
+        "creator_royalties": "निर्माता रॉयल्टी",
+        "receive": "प्राप्त करें",
+        "proceeds": "आय",
+        "view_offer": "प्रस्ताव देखें",
+        "offer_expired": "प्रस्ताव समाप्त हो चुका है",
+        "expired": "समाप्त हो चुका",
+        "hold_to_sell": "बेचने के लिए रखें",
+        "selling": "बिक्री",
+        "error": {
+          "title": "NFT बेचने में त्रुटि",
+          "message": "सहायता के लिए कृपया रेनबो सपोर्ट से संपर्क करें।"
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "खाता लेन-देन प्राप्त करने में विफल",
+        "failed_get_gas_prices": "इथेरियम गैस की कीमतों को प्राप्त करने में विफल",
+        "failed_get_tx_fee": "लेन-देन शुल्क का अनुमान लगाने में विफल",
+        "failed_scanning_qr_code": "QR कोड स्कैन करने में विफल, कृपया पुनः प्रयास करें",
+        "generic_error": "कुछ गलत हो गया, कृपया पुनः प्रयास करें",
+        "insufficient_balance": "इस खाते में पर्याप्त शेष नहीं है",
+        "insufficient_for_fees": "लेन-देन शुल्क को कवर करने के लिए पर्याप्त शेष नहीं है",
+        "invalid_address": "पता अमान्य है, कृपया फिर से जांचें",
+        "invalid_address_scanned": "अमान्य पता स्कैन किया गया, कृपया पुनः प्रयास करें",
+        "invalid_private_key_scanned": "अमान्य निजी कुंजी स्कैन की गई, कृपया पुनः प्रयास करें",
+        "no_accounts_found": "कोई ईथेरियम खाता नहीं मिला"
+      },
+      "info": {
+        "address_copied_to_clipboard": "पता क्लिपबोर्ड में कॉपी किया गया"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "गतिविधि",
+        "trades_count": "%{count} ट्रेड्स",
+        "no_previous_trades": "कोई पिछला व्यापार नहीं"
+      },
+      "common": {
+        "not_available": "उपलब्ध नहीं",
+        "current_price": "वर्तमान मूल्य",
+        "title": "परप्स",
+        "error_submitting_order": "ऑर्डर सबमिट करने में त्रुटि",
+        "submitting": "संदेश भेजा जा रहा है...",
+        "more": "अधिक",
+        "error": "त्रुटि",
+        "cancel": "रद्द करें",
+        "close": "बंद करें",
+        "add": "जोड़ें",
+        "liq_price": "लिक्विडेशन मूल्य",
+        "liq": "लिक्विड"
+      },
+      "add_to_position": {
+        "title": "स्थिति में जोड़ें",
+        "new_total": "नया कुल"
+      },
+      "feature_card": {
+        "title": "परप्स",
+        "subtitle": "उच्च जोखिम, उच्च लाभ व्यापार"
+      },
+      "actions": {
+        "fund_wallet": "वॉलेट फंड करें",
+        "new_position": "नया स्थान",
+        "close_position": "स्थान बंद करें",
+        "open_position": "स्थान खोलें"
+      },
+      "account": {
+        "available_balance": "उपलब्ध शेष राशि"
+      },
+      "markets": {
+        "title": "बाज़ार",
+        "view_all": "सभी देखें",
+        "up_to": "तक",
+        "already_open": "पहले से खुला"
+      },
+      "deposit": {
+        "title": "जमा",
+        "no_balance": "कोई बैलेंस नहीं",
+        "receive": "प्राप्त करें",
+        "slider_label": "जमा कर रहे हैं",
+        "zero_amount_error": "जमा करने के लिए राशि दर्ज करें",
+        "confirm_button_text": "जमा करने के लिए दबाएं रखें",
+        "confirm_button_loading_text": "जमा कर रहे हैं...",
+        "confirm_button_zero_text": "राशि दर्ज करें",
+        "confirm_button_over_balance_text": "अपर्याप्त धन",
+        "confirm_button_error_text": "कोट त्रुटि",
+        "quote_error": "􀇿 कोई भाव उपलब्ध नहीं है",
+        "insufficient_balance": "􀫲 अपर्याप्त धन",
+        "insufficient_gas": "अपर्याप्त गैस",
+        "gas_sponsored": "मुफ्त",
+        "invalid_route_recipient_error": "ब्रिज रूट आपके अकाउंट को लक्षित नहीं कर रहा है। कृपया फिर से प्रयास करें।",
+        "missing_recipient_error": "प्राप्तकर्ता का पता मौजूद नहीं है",
+        "no_wallet_connected": "कोई वॉलेट कनेक्ट नहीं है",
+        "unknown_execution_error": "डिपॉजिट प्रोसेस करते समय अज्ञात त्रुटि"
+      },
+      "withdraw": {
+        "title": "निकासी",
+        "slider_label": "निकासी कर रहे हैं",
+        "confirm_button_text": "निकासी के लिए होल्ड करें",
+        "confirm_button_loading_text": "निकासी कर रहे हैं...",
+        "available_balance_suffix": " उपलब्ध",
+        "confirm_button_zero_text": "राशि दर्ज करें",
+        "confirm_button_over_balance_text": "अपर्याप्त धन",
+        "info_card_title_prefix": "की ओर निकाल रहे हैं ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "अतिरिक्त नेटवर्क्स जल्द आ रहे हैं। वर्तमान में निकासी में $1.00 हायपरलिक्विड शुल्क शामिल है।"
+      },
+      "position_side": {
+        "long": "लंबा",
+        "short": "छोटा"
+      },
+      "positions": {
+        "entry": "प्रवेश",
+        "mark_price": "मार्क मूल्य",
+        "mark_price_full": "मार्क मूल्य",
+        "open_positions": "खुली स्थितियां",
+        "no_open_positions": "कोई खुली स्थिति नहीं",
+        "position_value": "स्थिति का मूल्य",
+        "entry_price": "प्रवेश मूल्य",
+        "funding": "फंडिंग",
+        "liquidation_price": "लिक्विडेशन मूल्य",
+        "total": "कुल",
+        "learn_more_about_perps": "Perps के बारे में अधिक जानें",
+        "open": "खोलें",
+        "close": "बंद करें"
+      },
+      "new_position": {
+        "hold_to_long": "लंबा करने के लिए पकड़ें",
+        "hold_to_short": "छोटा करने के लिए पकड़ें",
+        "liquidated_at": "पर लिक्विडेट किया",
+        "from_current_price": "वर्तमान मूल्य से",
+        "details": "विवरण",
+        "funding_rate": "फंडिंग दर",
+        "max_slippage": "अधिकतम स्लिपेज",
+        "no_liquidation_risk": "कोई लिक्विडेशन जोखिम नहीं",
+        "trading_without_leverage": "बिना लीवरेज के ट्रेडिंग"
+      },
+      "inputs": {
+        "amount": "राशि",
+        "available": "उपलब्ध",
+        "max": "अधिकतम",
+        "maximum_amount_is": "अधिकतम राशि है",
+        "minimum": "न्यूनतम",
+        "minimum_amount_is": "न्यूनतम राशि है",
+        "no_balance": "कोई बैलेंस नहीं"
+      },
+      "about": {
+        "title": "के बारे में",
+        "read_more": "अधिक पढ़ें",
+        "volume_24h": "24 घंटे की मात्रा",
+        "open_interest": "ओपन इंटरेस्ट",
+        "funding": "फंडिंग"
+      },
+      "history": {
+        "title": "इतिहास",
+        "no_trades": "कोई ट्रेड नहीं",
+        "trade_execution": {
+          "take_profit_executed": "लाभ प्राप्त किया",
+          "stop_loss_executed": "स्टॉप हानि निष्पादित",
+          "long_opened": "लंबा खोला गया",
+          "short_opened": "छोटा खोला गया",
+          "long_closed": "लंबा बंद किया गया",
+          "short_closed": "छोटा बंद किया गया",
+          "long_liquidated": "लंबा लिक्विडेट किया गया",
+          "short_liquidated": "छोटा लिक्विडेट किया गया"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "बाज़ार",
+        "entry_price": "प्रवेश मूल्य",
+        "close_price": "समापन मूल्य",
+        "date": "तिथि",
+        "profit": "मुनाफ़ा",
+        "loss": "हानि",
+        "outcome": {
+          "liquidated": "लिक्विडेटेड",
+          "opened": "खुला",
+          "lost": "खो गया",
+          "earned": "कमाया"
+        }
+      },
+      "trigger_orders": {
+        "title": "ट्रिगर ऑर्डर्स",
+        "take_profit": "लाभ प्राप्त करें",
+        "stop_loss": "स्टॉप हानि",
+        "sell": "बेचें",
+        "cancel_failed": "ऑर्डर रद्द करने में विफल",
+        "add_stop_loss": "स्टॉप हानि जोड़ें",
+        "add_take_profit": "लाभ जोड़ें",
+        "price": "मूल्य",
+        "projected_profit": "अनुमानित लाभ",
+        "projected_loss": "अनुमानित हानि",
+        "add": "जोड़ें",
+        "adding": "जोड़ रहे हैं...",
+        "above": "से ऊपर",
+        "below": "से नीचे",
+        "must_be": "होना चाहिए",
+        "failed_to_create": "ट्रिगर ऑर्डर बनाना विफल",
+        "gain": "लाभ",
+        "loss": "हानि"
+      },
+      "search": {
+        "search_markets": "बाज़ार खोजें",
+        "markets_count": "%{count} बाज़ार",
+        "choose_a_market": "एक बाज़ार चुनें",
+        "no_markets_found": "कोई मार्केट नहीं मिला"
+      },
+      "close_position": {
+        "estimated_loss": "अनुमानित हानि",
+        "estimated_profit": "अनुमानित लाभ",
+        "minimum_amount_is": "न्यूनतम राशि है",
+        "closing": "बंद कर रहे हैं...",
+        "hold_to_close": "बंद करने के लिए पकड़ें"
+      },
+      "explain_sheet": {
+        "next": "अगला",
+        "got_it": "समझ गया",
+        "title": "परप्स",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "पारंपरिक वायदा"
+            ],
+            "subtitle_parts": [
+              "मूल्य परिवर्तनों पर सट्टा लगाएं। अपनी इच्छानुसार स्थिति खोलें और बंद करें, कोई समाप्ति नहीं।\nHyperliquid द्वारा संचालित।"
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "जाओ",
+              "लंबा",
+              "या",
+              "छोटा"
+            ],
+            "subtitle_parts": [
+              "जब आपको लगता है कि मूल्य बढ़ेगा तो लंबा करें। जब आपको लगता है कि यह गिरेगा तब छोटा करें। जब आप सही दिशा में रहें तो लाभ कमाएं।"
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "लीवरेज के साथ व्यापार करें"
+            ],
+            "subtitle_parts": [
+              "लीवरेज आपके जोखिम को बढ़ाता है। जब आप सही हों तो बड़े लाभ। जब आप गलत हों तो तेजी से हानि और लिक्विडेशन।"
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "वॉल्यूम के अनुसार",
+        "by_change": "बदलाव के अनुसार",
+        "by_price": "कीमत के अनुसार"
+      },
+      "leverage": "लीवरेज",
+      "up_to": "ऊपर तक"
+    },
+    "points": {
+      "points": {
+        "try_again": "फिर से प्रयास करें"
+      }
+    },
+    "pools": {
+      "deposit": "जमा",
+      "pools_title": "पूल्स",
+      "withdraw": "निकासी"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "प्रोफ़ाइल संपादित करें",
+        "unwatch_ens": "अनवॉच %{ensName}",
+        "unwatch_ens_title": "क्या आप वाकई %{ensName}को अनवॉच करना चाहते हैं?",
+        "watch": "देखो",
+        "watching": "देख रहा है"
+      },
+      "banner": {
+        "register_name": "अपनी ENS प्रोफाइल बनाएं",
+        "and_create_ens_profile": "उपलब्ध .eth नामों की खोज करें"
+      },
+      "select_ens_name": "मेरे ENS नाम",
+      "confirm": {
+        "confirm_registration": "पंजीकरण की पुष्टि करें",
+        "confirm_updates": "अपडेट्स की पुष्टि करें",
+        "duration_plural": "%{content} साल",
+        "duration_singular": "1 साल",
+        "estimated_fees": "अनुमानित नेटवर्क शुल्क",
+        "estimated_total": "अनुमानित कुल",
+        "estimated_total_eth": "ETH में अनुमानित कुल",
+        "extend_by": "द्वारा बढ़ाएं",
+        "extend_registration": "पंजीकरण बढ़ाएं",
+        "hold_to_begin": "शुरुआत करने के लिए धरना",
+        "hold_to_confirm": "पुष्टि करने के लिए धरना",
+        "hold_to_extend": "बढ़ाने के लिए धरना",
+        "hold_to_register": "पंजीकरण के लिए धरना",
+        "insufficient_bnb": "अपर्याप्त BNB",
+        "insufficient_eth": "अपर्याप्त ETH",
+        "last_step": "एक अंतिम कदम",
+        "last_step_description": "अपना नाम पंजीकृत कराने और अपनी प्रोफ़ाइल कॉन्फ़िगर करने के लिए नीचे पुष्टि करें",
+        "new_expiration_date": "नई समाप्ति तिथि",
+        "registration_cost": "पंजीकरण लागत",
+        "registration_details": "पंजीकरण विवरण",
+        "registration_duration": "नाम का पंजीकरण करें",
+        "requesting_register": "पंजीकरण के लिए अनुरोध",
+        "reserving_name": "आपके नाम की आरक्षण",
+        "set_ens_name": "मेरे प्राथमिक ENS नाम के रूप में सेट करें",
+        "set_name_registration": "प्राथमिक नाम के रूप में सेट करें",
+        "speed_up": "स्पीड अप",
+        "suggestion": "अब अधिक वर्ष खरीदें ताकि फीस में बचत हो सके",
+        "transaction_pending": "लेनदेन लंबित है",
+        "transaction_pending_description": "जब यह लेनदेन ब्लॉकचेन पर पुष्टि मिल जाती है तो आप स्वचालित रूप से अगले चरण पर ले जाए जाएंगे",
+        "wait_one_minute": "एक मिनट का इंतजार करें",
+        "wait_one_minute_description": "यह प्रतीक्षा काल सुनिश्चित करता है कि एक और व्यक्ति आप से पहले इस नाम को पंजीकृत नहीं कर सकता"
+      },
+      "create": {
+        "add_cover": "कवर जोड़ें",
+        "back": "􀆉 वापस",
+        "bio": "जीवनी",
+        "bio_placeholder": "अपने प्रोफाइल में एक जीवनी जोड़ें",
+        "btc": "बिटकॉइन",
+        "cancel": "रद्द करें",
+        "choose_nft": "एक NFT चुनें",
+        "content": "सामग्री",
+        "content_placeholder": "एक सामग्री हैश जोड़ें",
+        "discord": "डिस्कॉर्ड",
+        "doge": "डोगकॉइन",
+        "email": "ईमेल",
+        "invalid_email": "अमान्य ईमेल",
+        "email_placeholder": "अपना ईमेल जोड़ें",
+        "invalid_username": "अमान्य %{app} उपयोगकर्ता नाम",
+        "eth": "ईथेरियम",
+        "github": "गिटहब",
+        "instagram": "इंस्टाग्राम",
+        "invalid_asset": "अमान्य %{coin} पता",
+        "invalid_content_hash": "अवैध सामग्री हैश",
+        "keywords": "कीवर्ड",
+        "keywords_placeholder": "कीवर्ड जोड़े",
+        "label": "अपनी प्रोफ़ाइल बनाएं",
+        "ltc": "लाइटकोइन",
+        "name": "नाम",
+        "name_placeholder": "एक प्रदर्शन नाम जोड़ें",
+        "notice": "सूचना",
+        "notice_placeholder": "सूचना जोड़ें",
+        "pronouns": "सर्वनाम",
+        "pronouns_placeholder": "सर्वनाम जोड़ें",
+        "reddit": "रेडिट",
+        "remove": "हटाएं",
+        "review": "समीक्षा करें",
+        "skip": "छोड़ें",
+        "snapchat": "स्नैपचैट",
+        "telegram": "टेलीग्राम",
+        "twitter": "एक्स (ट्विटर)",
+        "upload_photo": "एक फ़ोटो अपलोड करें",
+        "uploading": "अपलोड हो रहा है",
+        "username_placeholder": "उपयोगकर्ता नाम",
+        "wallet_placeholder": "एक %{coin} पता जोड़ें",
+        "website": "वेबसाइट",
+        "invalid_website": "अमान्य URL",
+        "website_placeholder": "अपनी वेबसाइट जोड़ें"
+      },
+      "details": {
+        "add_to_contacts": "संपर्कों में जोड़ें",
+        "copy_address": "पता कॉपी करें",
+        "open_wallet": "वॉलेट खोलें",
+        "remove_from_contacts": "संपर्कों से निकालें",
+        "share": "साझा करें",
+        "view_on_etherscan": "Etherscan पर देखें"
+      },
+      "edit": {
+        "label": "अपनी प्रोफ़ाइल संपादित करें"
+      },
+      "intro": {
+        "choose_another_name": "एक अन्य ENS नाम चुनें",
+        "create_your": "अपना बनाएं",
+        "ens_profile": "ENS प्रोफ़ाइल",
+        "find_your_name": "अपना नाम खोजें",
+        "my_ens_names": "मेरे ENS नाम",
+        "portable_identity_info": {
+          "description": "अपना ENS नाम और प्रोफ़ाइल वेबसाइटों के बीच ले जाएँ। अब और साइनअप की जरूरत नहीं।",
+          "title": "एक पोर्टेबल डिजिटल पहचान"
+        },
+        "search_new_ens": "एक नया नाम खोजें",
+        "search_new_name": "एक नया ENS नाम खोजें",
+        "stored_on_blockchain_info": {
+          "description": "आपकी प्रोफ़ाइल सीधे ईथेरियम पर संग्रहीत होती है और आपके द्वारा स्वामित्व रखी जाती है।",
+          "title": "ईथेरियम पर संग्रहीत"
+        },
+        "edit_name": "संपादित करें %{name}",
+        "use_existing_name": "मौजूदा ENS नाम का उपयोग करें",
+        "use_name": "उपयोग करें %{name}",
+        "wallet_address_info": {
+          "description": "ENS नामों के लिए भेजें, बजाय मुश्किल से याद रखने वाले वॉलेट पतों के।",
+          "title": "एक बेहतर वॉलेट पता"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "रद्द करें",
+        "alert_confirm": "फिर भी आगे बढ़ें",
+        "alert_message": "`आप पंजीकरण प्रक्रिया को रोकने वाले हैं।\n  आपको फिर से इसे शुरू करना होगा जिसका अर्थ है कि आपको एक अतिरिक्त लेनदेन भेजना होगा।`",
+        "alert_title": "क्या आप सुनिश्चित हैं?",
+        "finish": "समाप्त",
+        "in_progress": "प्रगति में"
+      },
+      "profile_avatar": {
+        "choose_from_library": "पुस्तकालय से चुनें",
+        "create_profile": "प्रोफ़ाइल बनाएं",
+        "edit_profile": "प्रोफ़ाइल को संपादित करें",
+        "pick_emoji": "एक इमोजी चुनें",
+        "shuffle_emoji": "इमोजी को शफ़ल करें",
+        "remove_photo": "फ़ोटो हटाएं",
+        "view_profile": "प्रोफ़ाइल देखें"
+      },
+      "search": {
+        "header": "अपना नाम खोजें",
+        "description": "उपलब्ध ENS नामों की खोज करें",
+        "available": "🥳 उपलब्ध",
+        "taken": "😭 लिया गया",
+        "registered_on": "इस नाम का अंतिम पंजीकरण %{content}पर किया गया था",
+        "price": "%{content} / वर्ष",
+        "expiration": "तिल %{content}",
+        "3_char_min": "न्यूनतम 3 वर्ण",
+        "already_registering_name": "आप पहले ही इस नाम का पंजीकरण कर रहे हैं",
+        "estimated_total_cost_1": "का अनुमानित कुल खर्च",
+        "estimated_total_cost_2": "वर्तमान नेटवर्क शुल्क के साथ",
+        "loading_fees": "नेटवर्क शुल्क लोड कर रहा है…",
+        "clear": "􀅉 हटाएं",
+        "continue": "जारी रखें 􀆊",
+        "finish": "समाप्त करें 􀆊",
+        "and_create_ens_profile": "उपलब्ध .eth नामों की खोज करें",
+        "register_name": "अपनी ENS प्रोफाइल बनाएं"
+      },
+      "search_validation": {
+        "invalid_domain": "यह एक अमान्य डोमेन है",
+        "tld_not_supported": "यह TLD समर्थित नहीं है",
+        "subdomains_not_supported": "उपडोमेन समर्थित नहीं हैं",
+        "invalid_length": "आपके नाम में कम से कम 3 वर्ण होने चाहिए",
+        "invalid_special_characters": "आपका नाम विशेष वर्ण नहीं शामिल कर सकता"
+      },
+      "records": {
+        "since": "से"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "कॉन्फ़िगर करें",
+          "permissions_not_enabled": "सक्षम करें"
+        },
+        "secondary_button": "अभी नहीं",
+        "info_row_1": {
+          "title": "आपकी सभी वॉलेट गतिविधियों के लिए",
+          "description": "आपके वॉलेट्स या वॉलेट्स की गतिविधि के बारे में सूचित हों।"
+        },
+        "info_row_2": {
+          "title": "आश्चर्यजनक रूप से तेज",
+          "description": "जानें कि ट्रांसैक्शन का सम्बोधन ब्लॉकचेन पर तुरंत होता है।"
+        },
+        "info_row_3": {
+          "title": "अनुकूलनीय",
+          "description": "भेजे, प्राप्त करे, बेचे, मिंट, स्वैप, और बहुत कुछ। चुनें कि आप क्या चाहते हैं।"
+        },
+        "header": "सूचनाएं",
+        "subheader": "परिचयकरण"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "क्या आप रेनबो का आनंद ले रहे हैं? 🥰",
+        "leave_a_review": "ऐप स्टोर पर एक समीक्षा छोड़ें!",
+        "no": "नहीं",
+        "yes": "हां"
+      }
+    },
+    "poaps": {
+      "title": "आपने एक POAP पाया!",
+      "view_on_poap": "POAP पर देखें 􀮶",
+      "mint_poap": "􀑒 POAP मिंट",
+      "minting": "मिंटिंग...",
+      "minted": "POAP मिंटेड!",
+      "error": "मिंटिंग त्रुटि",
+      "error_messages": {
+        "limit_exceeded": "यह POAP पूरी तरह से मिंट आउट हो चुका है!",
+        "event_expired": "यह POAP मिंट समाप्त हो गया है!",
+        "unknown": "अज्ञात त्रुटि"
+      }
+    },
+    "rewards": {
+      "total_earnings": "कुल कमाई",
+      "you_earned": "आपने कमाया ",
+      "pending_earnings": "लंबित आय",
+      "next_airdrop": "अगला एयरड्रॉप",
+      "last_airdrop": "अंतिम एयरड्रॉप",
+      "my_stats": "मेरे आंकड़े",
+      "swapped": "स्वैप",
+      "bridged": "ब्रिज्ड",
+      "position": "स्थान",
+      "leaderboard": "लीडरबोर्ड",
+      "leaderboard_data_refresh_notice": "दिन भर में नियमित रूप से अपडेट होता है। अगर आपकी हाल की गतिविधि नहीं दिख रही है तो जल्दी देखें।",
+      "program_paused": "􀊗 ठहराया गया",
+      "program_paused_description": "प्रतियोगिता को वर्तमान में ठहराया गया है और यह जल्दी ही फिर से शुरू होगा। अपडेट के लिए बाद में जाँचें।",
+      "program_finished": "􀜪 समाप्त",
+      "program_finished_description": "पहली प्रतियोगिता समाप्त हो गई है। अंतिम लीडरबोर्ड और बोनस पुरस्कार नीचे दिखाए गए हैं।",
+      "days_left": "%{days} दिन बाकी",
+      "data_powered_by": "डेटा संचालित द्वारा",
+      "current_value": "वर्तमान मूल्य",
+      "rewards_claimed": "साप्ताहिक पुरस्कारों का दावा किया",
+      "refreshes_next_week": "अगले सप्ताह ताजगी करता है",
+      "all_rewards_claimed": "सभी पुरस्कार इस सप्ताह का दावा किया गया है",
+      "rainbow_users_claimed": "रेनबो उपयोगकर्ताओं ने %{amount} का दावा किया",
+      "refreshes_in_with_days": "%{days} दिनों में ताजगी होती है %{hours} घंटे",
+      "refreshes_in_without_days": "ताजगी होती है %{hours} घंटे",
+      "percent": "%{percent}% पुरस्कार",
+      "error_title": "कुछ गलत हुआ",
+      "error_text": "कृपया अपना इंटरनेट कनेक्शन चेक करें और बाद में देखें।",
+      "ended_title": "कार्यक्रम समाप्त हो गया",
+      "ended_text": "हमारे पास आपके लिए अगला क्या है, उसके लिए बने रहें!",
+      "info": {
+        "title": "स्वैप और ब्रिजिंग के लिए ओपी कमाएं",
+        "description": "ऑप्टिमिज्म पर स्वैप करके नकद वापस प्राप्त करें। पुरस्कार मासिक रूप में वितरित होते हैं।"
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "हर हफ्ते एयरड्रॉप्स",
+          "text": "आप Optimism पर Swap करें या Optimism के लिए पुल बनाएं तो OP पुरस्कार प्राप्त करें। प्रत्येक सप्ताह के अंत में, आपके द्वारा कमाए गए पुरस्कार आपके वॉलेट में एयरड्रॉप हो जाएंगे।"
+        },
+        "amount_distributed": {
+          "title": "67,850 OP हर सप्ताह",
+          "text": "हर सप्ताह 67,850 OP का पुरस्कार वितरित किया जाएगा। यदि साप्ताहिक पुरस्कार समाप्त हो जाते हैं, तो इनामों का अस्थायी रूप से विराम लगेगा और अगले सप्ताह जारी होगा।"
+        },
+        "bridge": {
+          "title": "Earn 0.125% on Bridging",
+          "text": "जबकि पुरस्कार लाइव हों, तो Optimism पर वेरीफाइड टोकनों को ब्रिज करने से आपको लगभग 0.125% वापस OP में मिलेगा।\n\nस्थिति का अद्यतन दिन भर में कई बार होता रहता है। यदि आप अपना हाल ही में किया गया ब्रिजिंग यहां नहीं देखते हैं, तो जल्द ही वापस जांचें।"
+        },
+        "swap": {
+          "title": "Earn 0.425% on Swaps",
+          "text": "जबकि पुरस्कार लाइव हों, तो Optimism पर वेरीफाइड टोकनों को स्वैप करने से आपको लगभग 0.425% वापस OP में मिलेगा।\n\nस्थिति का अद्यतन दिन भर में कई बार होता रहता है। यदि आप अपना हाल ही में किया गया स्वैप यहां नहीं देखते हैं, तो जल्द ही वापस जांचें।"
+        },
+        "position": {
+          "title": "Leaderboard Position",
+          "text": "आप जितना OP आप अदला-बदली और ब्रिजिंग द्वारा कमा रहे हैं, आप उत्तराधिकारी पर उतना ऊंचा चढ़ेंगे। यदि आप प्रतियोगिता के अंत में टॉप 100 में हैं, तो आपको 8,000 OP तक बोनस इनाम मिलेंगे।"
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "पूर्ण श्रेणी",
+        "out_of_range": "श्रेणी से बाहर",
+        "in_range": "श्रेणी के अंदर"
+      },
+      "lp_allocation": {
+        "other": "अन्य"
+      },
+      "open_dapp": "खोलें 􀮶",
+      "deposits": "जमाकर रकम",
+      "borrows": "उधार",
+      "stakes": "शेयर जमा किया है",
+      "rewards": "इनाम",
+      "pools": "पूल्स"
+    },
+    "profile": {
+      "title": "गतिविधि"
+    },
+    "savings": {
+      "deposit": "जमा",
+      "deposit_from_wallet": "वॉलेट से जमा करें",
+      "earned_lifetime_interest": "कमाया %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100-वर्ष",
+        "10_year": "10-वर्ष",
+        "20_year": "20-वर्ष",
+        "50_year": "50-वर्ष",
+        "5_year": "5-वर्ष",
+        "est": "अनुमानित",
+        "label": "कमाई",
+        "monthly": "मासिक",
+        "yearly": "वार्षिक"
+      },
+      "get_prefix": "प्राप्त करें",
+      "label": "बचत",
+      "on_your_dollars_suffix": "अपने डॉलर्स पर",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "डिजिटल डॉलर्स जैसे कि Dai के साथ, बचत",
+      "with_digital_dollars_line_2": "आपको पहले से अधिक कमाता है",
+      "withdraw": "निकासी",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "ईमेल पता कॉपी करें",
+      "email_error": {
+        "description": "क्या आप हमारे प्रतिक्रिया ईमेल पते को अपने क्लिपबोर्ड में मैन्युअल रूप से कॉपी करना चाहेंगे?",
+        "title": "ईमेल क्लाइंट लांच करने में त्रुटि"
+      },
+      "no_thanks": "नहीं, धन्यवाद"
+    },
+    "settings": {
+      "backup": "वॉलेट और बैकअप",
+      "delete_backups": "सभी %{cloudPlatform} बैकअप हटाएं",
+      "confirm_delete_backups": "पुष्टि करें और बैकअप हटाएं",
+      "manage_backups": "%{cloudPlatformOrEmail} बैकअप प्रबंधित करें",
+      "confirm_delete_backups_description": "क्या आप वाकई अपने %{cloudPlatform} वॉलेट बैकअप हटाना चाहते हैं?",
+      "google_account_used": "बैकअप के लिए उपयोग किया गया गूगल खाता",
+      "backup_switch_google_account": "गूगल खाता स्विच करें",
+      "backup_sign_out": "साइन आउट",
+      "backup_sign_in": "साइन इन",
+      "backup_loading": "लोड हो रहा है...",
+      "backup_google_account": "Google खाता",
+      "currency": {
+        "title": "मुद्रा",
+        "ETH": {
+          "label": "ईथेरियम",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "अमेरिकी डॉलर",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "यूरो",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "ब्रिटिश पाउंड",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "ऑस्ट्रेलियन डॉलर",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "चीनी युआन",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "दक्षिण कोरियाई वॉन",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "जापानी येन",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "रूसी रूबल",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "भारतीय रुपया",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "तुर्की लीरा",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "कैनेडियन डॉलर",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "न्यूज़ीलैंड डॉलर",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "दक्षिण अफ़्रीकी रैंड",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "ऐप आइकन",
+      "developer": "डेवलपर सेटिंग्स",
+      "done": "हो गया",
+      "feedback_and_reports": "प्रतिक्रिया और बग रिपोर्ट्स",
+      "follow_us_on_twitter": "हमें एक्स पर फॉलो करें",
+      "hey_friend_message": "👋️ हे मित्र! आपको रेनबो डाउनलोड करना चाहिए, यह मेरा पसंदीदा Ethereum वॉलेट है 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "सेटिंग्स",
+      "language": "भाषा",
+      "learn": "Ethereum के बारे में जानें",
+      "network": "नेटवर्क",
+      "notifications": "सूचनाएं",
+      "notifications_section": {
+        "my_wallets": "मेरे वॉलेट",
+        "points": "अंक",
+        "watched_wallets": "देखे गए वॉलेट",
+        "allow_notifications": "सूचनाएँ अनुमति दें",
+        "sent": "भेजा",
+        "received": "प्राप्त किया",
+        "purchased": "खरीदा",
+        "sold": "बेच दिया",
+        "minted": "मिंट किया",
+        "swapped": "स्वैप",
+        "approvals": "मंजूरी दी",
+        "other": "अनुबंध और अधिक",
+        "all": "सभी",
+        "off": "बंद",
+        "plus_n_more": "+ %{n} अधिक",
+        "no_permissions": "ऐसा लगता है कि आपकी अधिसूचना अनुमतियां निष्क्रिय हैं। कृपया Rainbow से अधिसूचनाएं प्राप्त करने के लिए उन्हें सेटिंग्स में सक्षम करें।",
+        "no_watched_wallets": "आप किसी भी वॉलेट को नहीं देख रहे हैं।",
+        "no_owned_wallets": "आपके पास Rainbow में कोई वॉलेट नहीं है। एक वॉलेट बनाएं या अपने सीक्रेट फ़्रेज़ के साथ एक आयात करें।",
+        "open_system_settings": "सेटिंग्स खोलें",
+        "unsupported_network": "अधिसूचनाएं इस समय केवल Ethereum Mainnet लेनदेन के लिए उपलब्ध हैं।",
+        "change_network": "अपना नेटवर्क बदलें",
+        "no_first_time_permissions": "कृपया Rainbow को आपको अधिसूचनाएं भेजने की अनुमति दें।",
+        "first_time_allow_notifications": "सूचनाएँ अनुमति दें",
+        "error_alert_title": "सदस्यता विफल",
+        "error_alert_content": "कृपया बाद में पुनः प्रयास करें।",
+        "offline_alert_content": "ऐसा प्रतीत होता है कि आपका कोई इंटरनेट कनेक्शन नहीं है।\n\nकृपया बाद में पुनः प्रयास करें।",
+        "no_settings_for_address_title": "इस वॉलेट के लिए कोई सेटिंग्स नहीं",
+        "no_settings_for_address_content": "इस बटुए के लिए कोई सेटिंग्स नहीं हैं।\nकृपया ऐप को पुनः आरंभ करने का प्रयास करें या फिर बाद में पुनः प्रयास करें।"
+      },
+      "privacy": "गोपनीयता",
+      "privacy_section": {
+        "public_showcase": "सार्वजनिक प्रदर्शनी",
+        "when_public": "जब सार्वजनिक होगा, तो आपका NFT प्रदर्शनी आपके रेनबो प्रोफ़ाइल पर दिखाई देगा!",
+        "when_public_prefix": "जब सार्वजनिक होगा, तो आपका NFT प्रदर्शनी आपके रेनबो वेब प्रोफ़ाइल पर दिखाई देगा! आप अपने प्रोफ़ाइल को देख सकते हैं",
+        "view_profile": "अपना प्रोफ़ाइल देखें",
+        "analytics_toggle": "एनालिटिक्स",
+        "analytics_toggle_description": "उपयोग डेटा के विश्लेषण द्वारा रेनबो को उत्पादों और सेवाओं में सुधार करने में मदद करें। संग्रहित डेटा आप या आपके खाते से जुड़ा नहीं होता है।"
+      },
+      "restore": "मूल संग्रहण पर वापस",
+      "review": "रेनबो समीक्षा करें",
+      "share_rainbow": "रेनबो साझा करें",
+      "theme": "थीम",
+      "theme_section": {
+        "system": "सिस्टम",
+        "dark": "डार्क",
+        "light": "लाइट"
+      },
+      "icon_change": {
+        "title": "पुष्टि चिह्न परिवर्तन",
+        "warning": "आपका चिह्न परिवर्तन करने से Rainbow को पुनः शुरू होने का कारण बन सकता है।",
+        "confirm": "पुष्टि करें",
+        "cancel": "रद्द करें"
+      },
+      "support": {
+        "title": "सहायता और प्रतिक्रिया",
+        "entry": {
+          "contact_support": "समर्थन से संपर्क करें",
+          "contact_support_description": "समस्याओं, प्रश्नों या तत्काल चिंताओं के लिए व्यक्तिगत ईमेल सहायता",
+          "get_started": "शुरुआत करें",
+          "category_picker_description": "आपको किसमें मदद चाहिए?",
+          "share_feedback": "फ़ीडबैक साझा करें",
+          "share_feedback_description": "हमें अपने विचार ईमेल करें या बस नमस्ते कहें",
+          "faqs_and_guides": "अक्सर पूछे जाने वाले सवाल और गाइड"
+        },
+        "category": {
+          "getting_started": {
+            "name": "आरंभ कैसे करें",
+            "description": "सेटअप, बुनियादी बातें, नेटवर्क"
+          },
+          "backup_recovery": {
+            "name": "बैकअप और रिकवरी",
+            "description": "पुनर्स्थापित करें, बैकअप बनाएं"
+          },
+          "tokens_transactions": {
+            "name": "टोकन और लेन-देन",
+            "description": "गुम टोकन, बैलेंस"
+          },
+          "bridge_swap": {
+            "name": "ब्रिज और स्वैप",
+            "description": "क्रॉस-चेन, स्वैप समस्याएं"
+          },
+          "rewards": {
+            "name": "रिवार्ड्स",
+            "description": "रिवार्ड्स, एयरड्रॉप, लॉन्च"
+          },
+          "security": {
+            "name": "सुरक्षा संबंधी चिंताएँ",
+            "description": "समझौता किया गया वॉलेट, खोया हुआ फ़्रेज़"
+          },
+          "partnership": {
+            "name": "पार्टनरशिप पूछताछ",
+            "description": "व्यवसाय, इंटीग्रेशन"
+          },
+          "other": {
+            "name": "कुछ और",
+            "description": "अन्य प्रश्न"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "क्षमा करें, आपने पहले ही इस ईमेल के साथ साइन अप किया हुआ है",
+      "generic_error": "अरे, कुछ गलत हो गया",
+      "sending": "भेज रहा है...",
+      "successful": "अपना ईमेल देखें",
+      "too_many_signup_request": "बहुत सारे साइनअप अनुरोध, कृपया बाद में पुनः प्रयास करें"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "बदलने के लिए होल्ड करें",
+        "hold_to_bridge": "ब्रिज करने के लिए होल्ड करें",
+        "earning_rewards": "रिवार्ड्स अर्जित करना",
+        "save": "सहेजें",
+        "enter_amount": "राशि दर्ज करें",
+        "review": "समीक्षा करें",
+        "fetching_prices": "प्राप्त किया जा रहा है",
+        "swapping": "स्वापिंग",
+        "select_token": "टोकन चुनें",
+        "insufficient_funds": "अपर्याप्त धन",
+        "insufficient": "पर्याप्त",
+        "quote_error": "कोट त्रुटि"
+      },
+      "aggregators": {
+        "rainbow": "रेनबो"
+      },
+      "bridging": "ब्रिजिंग",
+      "swapping": "स्वापिंग",
+      "max": "अधिकतम",
+      "select": "चुनें",
+      "token_to_get": "प्राप्त करने के लिए टोकन",
+      "token_to_swap": "स्वैप करने के लिए टोकन",
+      "no_balance": "कोई बैलेंस नहीं",
+      "find_a_token_to_buy": "खरीदने के लिए टोकन खोजें",
+      "search_your_tokens": "अपने टोकन खोजें",
+      "error_executing_swap": "स्वैप निष्पादित करते समय त्रुटि",
+      "sponsorship_unavailable": "इस नेटवर्क पर मुफ़्त स्वैप अस्थायी रूप से उपलब्ध नहीं हैं। कृपया नेटवर्क शुल्क के साथ फिर से प्रयास करें।",
+      "tokens_input": {
+        "tokens": "Tokens",
+        "sort": "Sort",
+        "available": "उपलब्ध",
+        "token_balance": "Token Balance",
+        "networks": "नेटवर्क",
+        "filter_by_network": "नेटवर्क के आधार पर फ़िल्टर करें",
+        "switch_networks": "नेटवर्क बदलें",
+        "nothing_found_description": "कुछ टोकनों में सफलतापूर्वक %{action} करने के लिए पर्याप्त तरलता नहीं है।",
+        "nothing_found_description_l2": "कुछ टोकनों में सफलतापूर्वक %{action} करने के लिए पर्याप्त लेयर 2 तरलता नहीं है।",
+        "output_quotes_disabled": "आउटपुट कोट्स अक्षम"
+      },
+      "choose_token": "टोकन चुनें",
+      "gas": {
+        "custom": "कस्टम",
+        "edit_price": "गैस मूल्य संपादित करें",
+        "enter_price": "गैस मूल्य दर्ज करें",
+        "estimated_fee": "अनुमानित शुल्क",
+        "fast": "तेज",
+        "network_fee": "नेटवर्क शुल्क",
+        "normal": "साधारण",
+        "slow": "धीमा",
+        "gas_sponsored": "मुफ्त"
+      },
+      "loading": "लोड हो रहा है...",
+      "modal_types": {
+        "bridge": "ब्रिज",
+        "confirm": "पुष्टि करें",
+        "deposit": "जमा",
+        "receive": "प्राप्त करें",
+        "swap": "अदला-बदली करें",
+        "get_symbol_with": "%{symbol} प्राप्त करें इसके साथ",
+        "withdraw": "निकासी",
+        "withdraw_symbol": "निकासी %{symbol}"
+      },
+      "unknown": "अज्ञात",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "क्या आप सुनिश्चित हैं?",
+          "this_transaction_will_cost_you_more": "इस लेनदेन से आपको आपकी अदलाबदली के मूल्य से अधिक खर्च होंगे, क्या आप जारी रखना चाहते हैं?"
+        },
+        "edit_price": "गैस मूल्य संपादित करें",
+        "invalid_price": {
+          "message": "आपको एक वैध राशि दर्ज करने की आवश्यकता है",
+          "title": "अमान्य गैस मूल्य"
+        },
+        "too_high": {
+          "message": "दोहरी जांच करें कि आपने सही राशि दर्ज की है - आप संभवतः अधिक समय से अधिक भुगतान कर रहे हैं!",
+          "title": "उच्च गैस मूल्य!"
+        },
+        "too_low": {
+          "message": "समस्याओं से बचने के लिए अधिक गैस मूल्य सेट करने की सिफारिश की जाती है।",
+          "title": "कम गैस मूल्य-लेन-देन अटक सकता है!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "कुछ नहीं मिला",
+      "section_header": {
+        "recent": "हाल का",
+        "popular": "रेनबो में लोकप्रिय",
+        "favorites": "पसंदीदा",
+        "bridge": "ब्रिज",
+        "verified": "सत्यापित",
+        "unverified": "असत्यापित",
+        "on_other_networks": "अन्य नेटवर्कों पर"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "संपर्कों में जोड़ें",
+        "cancel": "☠️ रद्द करें",
+        "close": "बंद करें",
+        "speedUp": "🚀 गति बढ़ाएं",
+        "trySwapAgain": "फिर से स्वैप की कोशिश करें",
+        "viewContact": "संपर्क देखें"
+      },
+      "pending_title": "लंबित",
+      "dropped_title": "छोड़ दिया",
+      "type": {
+        "savings": "बचत",
+        "cancelled": "ट्रांजेक्शन रद्द कर दिया गया",
+        "burn": {
+          "pending": "जला रहा है",
+          "confirmed": "जला हुआ",
+          "failed": "जलने में विफल"
+        },
+        "cancel": {
+          "pending": "रद्द कर रहा है",
+          "confirmed": "रद्द किया गया",
+          "failed": "रद्द करने में विफल रहा"
+        },
+        "speed_up": {
+          "pending": "गति बढ़ाएं",
+          "confirmed": "स्पीड अप",
+          "failed": "गति बढ़ाने में विफल"
+        },
+        "send": {
+          "pending": "भेज रहा है",
+          "confirmed": "भेजा",
+          "failed": "भेजने में विफल"
+        },
+        "receive": {
+          "pending": "प्राप्त",
+          "confirmed": "प्राप्त किया",
+          "failed": "प्राप्त विफल"
+        },
+        "withdraw": {
+          "pending": "निकासी कर रहे हैं",
+          "confirmed": "निकासी हो गई",
+          "failed": "निकासी विफल"
+        },
+        "deposit": {
+          "pending": "जमा कर रहे हैं",
+          "confirmed": "जमा हो गया",
+          "failed": "जमा विफल"
+        },
+        "mint": {
+          "pending": "मिंटिंग",
+          "confirmed": "मिंट किया",
+          "failed": "मुद्रा विफल"
+        },
+        "approve": {
+          "pending": "मंजूरी दे रहे हैं",
+          "confirmed": "मंजूरी दी",
+          "failed": "मंजूरी विफल"
+        },
+        "contract_interaction": {
+          "pending": "इंटरैक्शन लंबित",
+          "confirmed": "इंटरैक्ट किया",
+          "failed": "इंटरैक्शन विफल"
+        },
+        "launch": {
+          "pending": "शुरू करना",
+          "confirmed": "शुरू किया",
+          "failed": "शुरू विफल"
+        },
+        "swap": {
+          "pending": "स्वापिंग",
+          "confirmed": "स्वैप",
+          "failed": "आदान-प्रदान विफल"
+        },
+        "borrow": {
+          "pending": "उधार ले रहा है",
+          "confirmed": "उधार लिया",
+          "failed": "उधार विफल"
+        },
+        "claim": {
+          "pending": "दावा कर रहा है",
+          "confirmed": "दावा किया हुआ",
+          "failed": "दावा विफल"
+        },
+        "deployment": {
+          "pending": "लागू कर रहा है",
+          "confirmed": "लागू हुआ",
+          "failed": "लागू करने में विफल"
+        },
+        "repay": {
+          "pending": "चुकता कर रहा है",
+          "confirmed": "चुकता कर दिया",
+          "failed": "चुकता करने में विफल"
+        },
+        "stake": {
+          "pending": "शेयर जमा कर रहा है",
+          "confirmed": "शेयर जमा किया है",
+          "failed": "शेयर जमा करने में विफल"
+        },
+        "unstake": {
+          "pending": "शेयर निष्काशित कर रहा है",
+          "confirmed": "शेयर निष्काशित कर दिया",
+          "failed": "शेयर निष्काशन में विफल"
+        },
+        "purchase": {
+          "pending": "खरीद रहे हैं",
+          "confirmed": "खरीदा",
+          "failed": "खरीदारी विफल"
+        },
+        "revoke": {
+          "pending": "रोकथाम कर रहे हैं",
+          "confirmed": "रद्द कर दिया",
+          "failed": "रोकथाम विफल"
+        },
+        "delegate": {
+          "pending": "डेलिगेट कर रहे हैं",
+          "confirmed": "मंजूरी दी",
+          "failed": "डेलिगेशन विफल"
+        },
+        "revoke_delegation": {
+          "pending": "रोकथाम कर रहे हैं",
+          "confirmed": "रद्द कर दिया",
+          "failed": "रोकथाम विफल"
+        },
+        "sale": {
+          "pending": "बिक्री",
+          "confirmed": "बेच दिया",
+          "failed": "बिक्री विफल"
+        },
+        "bridge": {
+          "pending": "ब्रिजिंग",
+          "confirmed": "ब्रिज्ड",
+          "failed": "ब्रिज विफल"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "एयरड्रॉप किया",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "लपेट रहे हैं",
+          "confirmed": "लपेट लिया",
+          "failed": "लपेट विफल"
+        },
+        "unwrap": {
+          "pending": "अनलॉक कर रहे हैं",
+          "confirmed": "अनलॉक किया",
+          "failed": "अनव्रैप विफल रहा"
+        },
+        "bid": {
+          "pending": "बोली लगाना",
+          "confirmed": "बोली",
+          "failed": "बोली विफल रही"
+        }
+      },
+      "approvals": {
+        "no_allowance": "कोई अनुमति नहीं",
+        "unlimited": "असीमित"
+      },
+      "no_value": "कोई मूल्य नहीं",
+      "savings": "बचत",
+      "signed": "हस्ताक्षरित",
+      "contract_interaction": "अनुबंध संवाद",
+      "delegate_description": "वॉलेट डेलिगेशन",
+      "revoke_delegation_description": "वॉलेट डेलिगेशन",
+      "deposited_with_token": "जमा कर दिया %{name}",
+      "withdrew_with_token": "निकाल दिया %{name}"
+    },
+    "transaction_details": {
+      "from": "से",
+      "to": "करने के लिए",
+      "value": "मूल्य",
+      "hash": "Tx हैश",
+      "you": "तुम",
+      "network_fee": "नेटवर्क शुल्क",
+      "hash_copied": "􀁣 लेनदेन हैश कॉपी किया गया",
+      "address_copied": "􀁣 पता कॉपी किया गया",
+      "smart_account": "स्मार्ट अकाउंट",
+      "try_again": "􀅉 पुन: प्रयास करें",
+      "context_menu": {
+        "copy_address": "पता कॉपी करें",
+        "send": "भेजें",
+        "add_contact": "संपर्कों में जोड़ें",
+        "edit_contact": "संपर्क संपादित करें"
+      },
+      "actions_menu": {
+        "speed_up": "स्पीड अप",
+        "cancel": "रद्द करें",
+        "remove": "हटाएं"
+      }
+    },
+    "time": {
+      "today_caps": "आज",
+      "today": "आज",
+      "yesterday_caps": "कल",
+      "yesterday": "कल",
+      "this_month_caps": "इस महीने",
+      "days": {
+        "long": {
+          "plural": "दिन",
+          "singular": "दिन"
+        },
+        "micro": "डी",
+        "short": {
+          "plural": "दिन",
+          "singular": "दिन"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "घंटे",
+          "singular": "घंटा"
+        },
+        "micro": "घ",
+        "short": {
+          "plural": "घंटों",
+          "singular": "घंटा"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "मिलीसेकंड",
+          "singular": "मिलीसेकंड"
+        },
+        "micro": "मि.से.",
+        "short": {
+          "plural": "मि.से.",
+          "singular": "मि.से."
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "मिनट",
+          "singular": "मिनट"
+        },
+        "micro": "मि",
+        "short": {
+          "plural": "मिनट",
+          "singular": "मिनट"
+        }
+      },
+      "now": "अब",
+      "seconds": {
+        "long": {
+          "plural": "सेकंड",
+          "singular": "सेकंड"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "सेकंड",
+          "singular": "सेकंड"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "\"%{copiedText}\" कॉपी कर दिया गया",
+      "invalid_paste": "आप यहां पेस्ट नहीं कर सकते"
+    },
+    "tokens_tab": {
+      "unknown_token": "अज्ञात टोकन"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "अपने नैनो X को जोड़ें",
+      "connect_your_ledger": "अपने लेजर नैनो X को रेनबो के साथ ब्लूटूथ के माध्यम से जोड़ें। यदि यह आपकी पहली बार है, तो रेनबो ब्लूटूथ एक्सेस के लिए पूछेगा।",
+      "learn_more_about_ledger": "लेजर के बारे में अधिक जानें",
+      "pair_a_new_ledger": "एक नया लेजर जोड़ें",
+      "looking_for_devices": "उपकरणों की खोज कर रहे हैं",
+      "confirm_on_device": "उपकरण पर पुष्टि करें",
+      "transaction_rejected": "लेनदेन अस्वीकृत",
+      "please_try_again": "अगर आप जारी रखना चाहते हैं तो कृपया पुनः प्रयास करें",
+      "connected_and_ready": "आपका लेजर जुड़ चुका है, कृपया अपने उपकरण पर लेनदेन की समीक्षा करें और पुष्टि करें।",
+      "make_sure_bluetooth_enabled": "सुनिश्चित करें कि आपका ब्लूटूथ सक्षम है और आपका लेजर नैनो X अनलॉक है।",
+      "device_connected": "उपकरण जुड़ गया",
+      "almost_done": "लगभग हो गया। समाप्त करने से पहले आपको अपने लेजर उपकरण पर अंधा हस्ताक्षर सक्षम करना होगा।",
+      "enable_blind_signing": "अंधा हस्ताक्षर सक्षम करें",
+      "blind_signing_enabled": "अंधा हस्ताक्षर सक्षम हुआ",
+      "blind_signing_description": "अंधा हस्ताक्षर आपके उपकरण को एक स्मार्ट अनुबंध लेनदेन को स्वीकार करने में सक्षम बनाता है।",
+      "learn_more": "अधिक जानें",
+      "finish_importing": "आयात समाप्त करें",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "लेजर पर, ETH ऐप खोलें",
+          "description": "अपने उपकरण को जोड़ें और अनलॉक करें और Ethereum (ETH) एप्लिकेशन खोलें।"
+        },
+        "step_2": {
+          "title": "सेटिंग्स पर नेविगेट करें",
+          "description": "सेटिंग्स पर नेविगेट करने के लिए दाईं बटन दबाएं। फिर अपने लेजर उपकरण को मान्य करने के लिए दोनों बटन दबाएं जो अंधा हस्ताक्षर प्रदर्शित करता है।"
+        },
+        "step_3": {
+          "title": "अंधा हस्ताक्षर सक्षम करें",
+          "description": "लेनदेन के लिए अंधा हस्ताक्षर सक्षम करने के लिए दोनों बटन दबाएं। यदि उपकरण सक्षम प्रदर्शित करता है, तो आप ठीक हैं।"
+        }
+      },
+      "unlock_ledger": "लेजर अनलॉक करें",
+      "open_eth_app": "ETH ऐप को खोलें",
+      "open_eth_app_description": "लेनदेन के साथ आगे बढ़ने के लिए आपके लेजर पर Ethereum ऐप को खुला होना चाहिए।",
+      "enter_passcode": "अपने Ledger को अनलॉक करने के लिए अपना पासकोड दर्ज करें। एक बार अनलॉक होने पर, दोनों बटन एक साथ दबाकर Ethereum ऐप को खोलें।",
+      "errors": {
+        "off_or_locked": "सुनिश्चित करें कि आपकी डिवाइस अनलॉक है",
+        "no_eth_app": "अपने डिवाइस पर Eth App को खोलें",
+        "unknown": "अज्ञात त्रुटि, इस शीट को बंद करें और फिर से खोलें"
+      },
+      "pairing_error_alert": {
+        "title": "कनेक्ट करते समय त्रुटि",
+        "body": "कृपया पुनः प्रयास करें, यदि समस्याएं बनी रहती हैं तो ऐप को बंद करें और पुनः प्रयास करें"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "एक और वॉलेट जोड़ें",
+        "cancel": "रद्द करें",
+        "copy_contract_address": "कॉंट्रैक्ट एड्रेस कॉपी करें",
+        "delete": "वॉलेट हटाएँ",
+        "delete_confirm": "क्या आप वाकई इस वॉलेट को हटाना चाहते हैं?",
+        "edit": "वॉलेट संपादित करें",
+        "hide": "छुपाएं",
+        "create_wallet_group": "वॉलेट समूह बनाएं",
+        "create_wallet_group_placeholder": "वॉलेट समूह %{numWalletGroups}",
+        "import_wallet": "वॉलेट जोड़ें",
+        "input": "लेन-देन इनपुट",
+        "notifications": {
+          "action_title": "सूचना सेटिंग्स",
+          "alert_title": "इस वॉलेट के लिए कोई सेटिंग्स नहीं हैं",
+          "alert_message": "इस वॉलेट के लिए कोई सेटिंग्स नहीं हैं।\nकृपया ऐप को पुनः आरंभ करने का प्रयास करें या बाद में पुनः प्रयास करें।"
+        },
+        "pair_hardware_wallet": "एक लेजर नैनो एक्स जोड़ें",
+        "paste": "चिपकाएं",
+        "pin": "पिन",
+        "reject": "अस्वीकार",
+        "remove": "वॉलेट हटाएं",
+        "remove_confirm": "क्या आप वाकई इस वॉलेट को हटाना चाहते हैं?",
+        "send": "भेजें",
+        "to": "करने के लिए",
+        "unhide": "अदृश्यता रद्द करें",
+        "unpin": "अनपिन",
+        "value": "मूल्य",
+        "view_on": "देखें %{blockExplorerName}पर"
+      },
+      "add_cash": {
+        "card_notice": "सबसे अधिक डेबिट कार्ड के साथ काम करता है",
+        "interstitial": {
+          "other_amount": "अन्य राशि"
+        },
+        "need_help_button_email_subject": "सहायता",
+        "need_help_button_label": "सहायता पाएं",
+        "on_the_way_line_1": "आपका %{currencySymbol} रास्ते में है",
+        "on_the_way_line_2": "और जल्दी ही पहुंच जाएगा",
+        "purchase_failed_order_id": "आर्डर आईडी: %{orderId}",
+        "purchase_failed_subtitle": "आपका चार्ज नहीं किया गया।",
+        "purchase_failed_support_subject": "खरीदारी विफल",
+        "purchase_failed_support_subject_with_order_id": "खरीदारी विफल - आर्डर %{orderId}",
+        "purchase_failed_title": "क्षमा करें, आपकी खरीदारी असफल हुई।",
+        "purchasing_dai_requires_eth_message": "आपके DAI खरीदने से पहले आपके बटुए में कुछ ETH होना चाहिए!",
+        "purchasing_dai_requires_eth_title": "आपके पास कोई ETH नहीं है!",
+        "running_checks": "जांच चल रही है...",
+        "success_message": "यह यहां है 🥳",
+        "watching_mode_confirm_message": "आपका खुला बटुआ केवल पढ़ने के लिए है, इसलिए आप अंदर का नियंत्रण नहीं कर सकते। क्या आप वाकई %{truncatedAddress}को नकदी जोड़ना चाहते हैं?",
+        "watching_mode_confirm_title": "आप वॉचिंग मोड में हैं"
+      },
+      "add_cash_v2": {
+        "sheet_title": "क्रिप्टो खरीदने के लिए भुगतान विकल्प चुनें",
+        "fees_title": "शुल्क",
+        "instant_title": "तत्पर",
+        "method_title": "पद्धति",
+        "methods_title": "पद्धति",
+        "network_title": "नेटवर्क",
+        "networks_title": "नेटवर्क",
+        "generic_error": {
+          "title": "कुछ गलत हुआ",
+          "message": "हमारी टीम को सूचित किया गया है और वे इस पर जितनी जल्दी हो सके काम करेंगे।",
+          "button": "ठीक है"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "हमें खेद है, आपका प्रमाणीकरण असफल हुआ",
+          "message": "आपकी सुरक्षा के लिए, आपको Ratio के साथ क्रिप्टो खरीदने से पहले प्रमाणीकरण करना होगा।"
+        },
+        "support_emails": {
+          "help": "मुझे %{provider}के साथ क्रिप्टो खरीदने में मदद की जरूरत है",
+          "account_recovery": "क्रिप्टो खरीदारी के लिए खाता वसूली"
+        },
+        "sheet_empty_state": {
+          "title": "क्या आपको अपना पसंदीदा प्रदाता नहीं मिल रहा है?",
+          "description": "जल्द ही अधिक विकल्पों के लिए वापस जांचें"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "खरीदारी सफल!",
+            "text": "हमने इस संपत्ति का पूरी तरह से समर्थन अभी तक नहीं किया है, लेकिन हम इस पर काम कर रहे हैं! आपको इसे जल्द ही अपने वॉलेट में दिखाई देना चाहिए।"
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "आयात को समाप्त करें",
+        "looks_like_imported_public_address": "\nऐसा लगता है कि आपने इस वॉलेट को केवल इसके सार्वजनिक पते का उपयोग करके आयात किया है। जो कुछ भी अंदर है, उसको नियंत्रित करने के लिए, आपको पहले निजी कुंजी या गुप्त वाक्यांश को आयात करने की आवश्यकता होगी।",
+        "nevermind": "कोई बात नहीं",
+        "this_wallet_in_watching_mode": "यह वॉलेट वर्तमान में \"देखने\" मोड में है!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "लगता है कि आपके वॉलेट में उस संपत्ति नहीं है...",
+        "invalid_ethereum_url": "अमान्य इथियरियम url",
+        "ooops": "ओह!",
+        "this_action_not_supported": "यह कार्रवाई वर्तमान में समर्थित नहीं है :("
+      },
+      "assets": {
+        "no_price": "छोटी राशियां"
+      },
+      "authenticate": {
+        "please": "कृपया प्रमाणित करें"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} वॉलेट",
+        "wallet_count_gt_one": "%{numAccounts} वॉलेट्स",
+        "and_more_wallets": "और %{moreWalletCount} और वॉलेट्स",
+        "create_new_wallet": "नया वॉलेट बनाएं",
+        "create_new_wallet_description": "इस गुप्त वाक्यांश का उपयोग करके नया वॉलेट बनाएं",
+        "backed_up": "बैकअप हो गया",
+        "backed_up_manually": "मैन्युअली बैकअप हो गया",
+        "imported": "आयात किया गया",
+        "cloud_backup_title": "क्लाउड बैकअप",
+        "not_backed_up": "बैकअप नहीं लिया गया",
+        "not_backed_up_to_cloud_message": "यह %{backupType} आपकी अंतिम बैकअप में नहीं है। यदि आप अपना डिवाइस खो देते हैं या एक नया प्राप्त करते हैं तो इसे पुनर्स्थापित करने के लिए अभी %{cloudPlatform} को बैकअप करें।",
+        "not_backed_up_message": "इस %{backupType} का बैकअप नहीं लिया गया है। यदि आप अपना डिवाइस खो देते हैं या एक नया प्राप्त करते हैं तो इसे पुनर्स्थापित करने के लिए अभी बैकअप करें।",
+        "backed_up_message": "आपने इस %{backupType} को स्वयं सहेजने का विकल्प चुना है। सुनिश्चित करें कि आपने इसे सुरक्षित स्थान पर संग्रहीत किया है।",
+        "backed_up_to_cloud_message": "आपके सभी वॉलेट्स %{cloudPlatform} में बैकअप किए गए हैं। यदि आप अपना डिवाइस खो देते हैं या एक नया प्राप्त करते हैं, तो आप नीचे प्रदर्शित वॉलेट को पुनः प्राप्त कर पाएंगे।",
+        "cloud_backup_out_of_date_description": "आपके कुछ वॉलेट्स आपकी अंतिम बैकअप में नहीं हैं। यदि आप अपना डिवाइस खो देते हैं या एक नया प्राप्त करते हैं तो उन्हें पुनर्स्थापित करने के लिए अभी %{cloudPlatform} को बैकअप करें।",
+        "cloud_backup_description": "अपने वॉलेट्स को सुरक्षित रूप से %{cloudPlatform} में बैकअप करें ताकि आप उन्हें पुनर्स्थापित कर सकें यदि आप अपना डिवाइस खो देते हैं या एक नया प्राप्त करते हैं।",
+        "cloud_backup_link": "और जानें…",
+        "view_secret_phrase": "गुप्त वाक्यांश देखें",
+        "view_private_key": "निजी कुंजी देखें",
+        "copy_wallet_address": "पता कॉपी करें",
+        "edit_smart_wallet": "Smart Wallet संपादित करें"
+      },
+      "delegations": {
+        "active": "सक्रिय",
+        "not_active": "सक्रिय नहीं है",
+        "smart_wallet": "Smart Wallet",
+        "smart_wallet_description": "Smart wallets तेज़, सस्ता और अधिक विश्वसनीय वॉलेट अनुभव सक्षम करते हैं।",
+        "activated_networks": "सक्रिय किए गए नेटवर्क",
+        "other_smart_accounts": "अन्य स्मार्ट अकाउंट",
+        "delegated_to": "%{name} को डेलिगेट किया गया",
+        "delegated_to_another_wallet": "किसी अन्य वॉलेट को डेलिगेट किया गया",
+        "enable_smart_wallet": "Smart Wallet सक्षम करें",
+        "disable_smart_wallet": "Smart Wallet अक्षम करें",
+        "enabled_description": "आप तेज़ लेन-देन और कम नेटवर्क लागतों का लाभ नहीं उठा पाएंगे",
+        "disabled_description": "अपडेट आपके अगले स्वैप पर लागू होंगे",
+        "will_delegate_callout": "Smart Wallet सक्रियण शामिल है",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "Smart Wallet अक्षम करें",
+          "disable_smart_wallet_subtitle": "यह सभी सक्रिय डेलिगेशन को रद्द करेगा और Smart Wallet सुविधाओं को अक्षम करेगा।",
+          "disable_smart_wallet_button": "अक्षम करने के लिए दबाए रखें",
+          "disable_single_network_title": "%{network} पर अक्षम करें",
+          "disable_single_network_subtitle": "यह इस नेटवर्क के लिए Smart Wallet डेलिगेशन हटा देगा।",
+          "disable_single_network_button": "अक्षम करने के लिए दबाए रखें",
+          "disable_third_party_title": "खाता अक्षम करें",
+          "disable_third_party_subtitle": "आपका वॉलेट किसी अलग Smart Wallet को डेलिगेट किया गया है। Rainbow का उपयोग करने के लिए अक्षम करें।",
+          "disable_third_party_button": "अक्षम करने के लिए दबाए रखें",
+          "alert_vulnerability_title": "Smart Wallet सुरक्षा",
+          "alert_vulnerability_subtitle": "आपके Smart Wallet कॉन्ट्रैक्ट में एक भेद्यता का पता चला है। अपने एसेट्स की सुरक्षा के लिए एहतियात के तौर पर इसे रद्द करें।",
+          "alert_vulnerability_button": "रद्द करने के लिए दबाए रखें",
+          "alert_bug_title": "Smart Wallet समस्या",
+          "alert_bug_subtitle": "आपके Smart Wallet कॉन्ट्रैक्ट में एक समस्या का पता चला है। अपने वॉलेट अनुभव को बेहतर बनाने के लिए इसे रद्द करें।",
+          "alert_bug_button": "रद्द करने के लिए दबाए रखें",
+          "alert_unrecognized_title": "जोखिमभरा डेलिगेशन",
+          "alert_unrecognized_subtitle": "एक अपरिचित और जोखिमभरे डेलिगेशन कॉन्ट्रैक्ट का पता चला है। अपने वॉलेट को सुरक्षित करने के लिए इसे रद्द करें।",
+          "alert_unrecognized_button": "रद्द करने के लिए दबाए रखें",
+          "alert_unspecified_title": "डेलिगेशन समस्या",
+          "alert_unspecified_subtitle": "आपका वॉलेट वर्तमान में एक जोखिमभरे स्मार्ट कॉन्ट्रैक्ट को डेलिगेट किया गया है। अपने वॉलेट को सुरक्षित करने के लिए इसे रद्द करें।",
+          "alert_unspecified_button": "रद्द करने के लिए दबाए रखें",
+          "revoking": "रद्द किया जा रहा है...",
+          "done": "हो गया",
+          "next": "अगला",
+          "try_again": "फिर से प्रयास करें",
+          "gas_fee": "%{chainName} पर रद्द करने के लिए"
+        }
+      },
+      "balance_title": "बैलेंस",
+      "buy": "खरीदें",
+      "change_wallet": {
+        "loading_balance": "शेष लोड हो रहा है...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "देख रहा है",
+        "ledger": "लेजर",
+        "delegated": "डेलिगेट किया गया",
+        "alt_delegation": "वैकल्पिक डेलिगेशन",
+        "not_delegated": "डेलिगेट नहीं किया गया",
+        "disabled": "निष्क्रिय",
+        "wallets": "वॉलेट्स",
+        "all_wallets": "सभी वॉलेट",
+        "total_balance": "कुल शेष राशि",
+        "edit_hint_tooltip": {
+          "title": "अपने वॉलेट को कस्टम करें",
+          "subtitle": {
+            "prefix": "स्पर्श करें",
+            "action": "संपादित करें",
+            "suffix": "सेट अप करने के लिए ऊपर बटन"
+          }
+        },
+        "address_menu": {
+          "edit": "वॉलेट संपादित करें",
+          "copy": "पता कॉपी करें",
+          "settings": "वॉलेट सेटिंग्स",
+          "notifications": "सूचना सेटिंग्स",
+          "remove": "वॉलेट हटाएं"
+        }
+      },
+      "connected_apps": "जुड़े हुए एप्स",
+      "copy": "कॉपी",
+      "copy_address": "पता कॉपी करें",
+      "diagnostics": {
+        "authenticate_with_pin": "पिन से प्रमाणित करें",
+        "restore": {
+          "address": "पता",
+          "created_at": "बनाया गया",
+          "heads_up_title": "ध्यान दें!",
+          "key": "कुंजी",
+          "label": "लेबल",
+          "restore": "पुनर्स्थापित करें",
+          "secret": "गुप्त",
+          "this_action_will_completely_replace": "यह क्रिया इस वॉलेट को पूरी तरह से बदल देगी। क्या आप सुनिश्चित हैं?",
+          "type": "प्रकार",
+          "yes_i_understand": "हां, मैं समझता हूं"
+        },
+        "secret": {
+          "copy_secret": "गुप्त तत्व की प्रतिलिपि बनाएं",
+          "okay_i_understand": "ठीक है, मैं समझता हूं",
+          "reminder_title": "अनुस्मारक",
+          "these_words_are_for_your_eyes_only": "ये शब्द केवल आपकी आँखों के लिए हैं। आपका गुप्त वाक्यांश आपके पूरे वॉलेट तक पहुँच देता है। \n\n       इसके साथ बहुत सतर्क रहें।"
+        },
+        "uuid": "आपका UUID",
+        "uuid_copied": "􀁣 UUID कॉपी किया गया",
+        "uuid_description": "यह पहचानकर्ता हमें आपकी आवेदन त्रुटि और क्रैश रिपोर्ट्स को ढूंढने में मदद करता है।",
+        "loading": "लोड हो रहा है...",
+        "app_state_diagnostics_title": "ऐप स्थिति",
+        "app_state_diagnostics_description": "यह आपको एप्लिकेशन की स्थिति का स्नैपशॉट लेने की अनुमति देता है ताकि आप हमारी सपोर्ट टीम के साथ इसे साझा कर सकें।",
+        "wallet_diagnostics_title": "वॉलेट",
+        "sheet_title": "नैसर्गिक रोग",
+        "pin_auth_title": "पिन प्रमाणीकरण",
+        "you_need_to_authenticate_with_your_pin": "आपको अपने वॉलेट के रहस्यों तक पहुंचने के लिए अपने पिन से प्रमाणीत करने की आवश्यकता है",
+        "share_application_state": "आवेदन राज्य डंप साझा करें",
+        "wallet_details_title": "वॉलेट विवरण",
+        "wallet_details_description": "नीचे रेनबो में जोड़े गए सभी वॉलेट का विवरण है।"
+      },
+      "error_displaying_address": "पता प्रदर्शित करने में त्रुटि",
+      "feedback": {
+        "cancel": "नहीं, धन्यवाद",
+        "choice": "क्या आप हमारे प्रतिक्रिया ईमेल पते को अपने क्लिपबोर्ड में मैन्युअल रूप से कॉपी करना चाहेंगे?",
+        "copy_email_address": "ईमेल पता कॉपी करें",
+        "email_subject": "📱 रेनबो बेटा प्रतिक्रिया",
+        "error": "ईमेल क्लाइंट लांच करने में त्रुटि",
+        "send": "प्रतिक्रिया भेजें"
+      },
+      "import_failed_invalid_private_key": "अमान्य निजी कुंजी के कारण आयात विफल रहा। कृपया पुनः प्रयास करें।",
+      "intro": {
+        "create_wallet": "एक वॉलेट बनाएं",
+        "instructions": "कृपया अपने वॉलेट में इतना अधिक नहीं रखें जितना आप खोने के लिए तैयार हैं।",
+        "warning": "यह अल्फा सॉफ्टवेयर है।",
+        "welcome": "रेनबो में आपका स्वागत है"
+      },
+      "invalid_address_title": "अमान्य पता",
+      "invalid_address_message": "अक्षरों का केसिंग दोबारा जाँचें और फिर से कोशिश करें।",
+      "invalid_ens_name": "यह एक मान्य ENS नाम नहीं है",
+      "invalid_unstoppable_name": "यह एक मान्य अनरोकबल नाम नहीं है",
+      "label": "वॉलेट्स",
+      "loading": {
+        "error": "वॉलेट लोड करते समय एक त्रुटि हुई है। कृपया ऐप को किल करें और पुनः प्रयास करें।",
+        "message": "लोड हो रहा है"
+      },
+      "message_signing": {
+        "failed_signing": "संदेश हस्ताक्षरित करने में विफल",
+        "message": "संदेश",
+        "request": "संदेश हस्ताक्षरण अनुरोध",
+        "sign": "संदेश हस्ताक्षरित करें"
+      },
+      "my_account_address": "मेरा खाता पता:",
+      "network_title": "नेटवर्क",
+      "new": {
+        "choose_wallet_group": {
+          "title": "वॉलेट समूह चुनें",
+          "description": "नया वॉलेट बनाएं या एक नया वॉलेट समूह चुनें जिसके अंतर्गत एक नया वॉलेट बनाना चाहते हैं।"
+        },
+        "new_wallet_group": {
+          "title": "नया वॉलेट समूह",
+          "description": "नया वॉलेट समूह बनाएं"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "अगर आपने पहले %{cloudPlatform} में बैकअप किया था, तो पुनर्स्थापित करने के लिए यहां टैप करें।",
+              "description_with_latest_backup_date": "नवीनतम बैकअप %{fromNow} को %{time} पर",
+              "title": "%{platform}से पुनर्स्थापित करें",
+              "no_backups": "कोई बैकअप नहीं मिला",
+              "no_google_backups": "हमें गूगल ड्राइव पर कोई बैकअप नहीं मिला। सुनिश्चित करें कि आप सही खाते में लॉग इन हैं।"
+            },
+            "create_new": {
+              "description": "अपने किसी भी बीज वाक्य पर एक नया वॉलेट बनाएं",
+              "title": "एक नया वॉलेट बनाएं"
+            },
+            "hardware_wallet": {
+              "description": "अपने ब्लूटूथ हार्डवेयर वॉलेट से अकाउंट जोड़ें",
+              "title": "अपना हार्डवेयर वॉलेट कनेक्ट करें"
+            },
+            "seed": {
+              "description": "अपने गुप्त वाक्यांश द्वारा रेनबो, मेटामास्क, या किसी अन्य वॉलेट का उपयोग करें",
+              "title": "एक गुप्त वाक्यांश या निजी कुंजी आयात करें"
+            },
+            "watch": {
+              "description": "ए ई एन एस नाम या सार्वजनिक पता देखें",
+              "title": "एक वॉलेट देखें"
+            }
+          },
+          "first_wallet": {
+            "description": "अपना खुद का वॉलेट आयात करें या किसी और का देखें",
+            "title": "अपना पहला वॉलेट जोड़ें"
+          },
+          "additional_wallet": {
+            "description": "एक नया वॉलेट बनाएं या मौजूदा वाले को जोड़ें",
+            "title": "एक और वॉलेट जोड़ें"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "चिपकाएं",
+          "continue": "जारी रखें",
+          "import": {
+            "title": "एक वॉलेट को पुनर्स्थापित करें",
+            "description": "रैनबो या अन्य क्रिप्टो वॉलेट से एक रिकवरी फ़्रेज़ या निजी कुंजी के साथ पुनर्स्थापित करें",
+            "placeholder": "एक रिकवरी फ़्रेज़ या निजी कुंजी दर्ज करें",
+            "button": "आयात करें"
+          },
+          "watch": {
+            "title": "एक पता देखें",
+            "placeholder": "एक ईथेरियम पता या ENS नाम दर्ज करें",
+            "button": "देखो"
+          },
+          "watch_or_import": {
+            "title": "एक वॉलेट जोड़ें",
+            "placeholder": "एक गुप्त वाक्यांश, निजी कुंजी, इथेरियम पता, या ENS नाम दर्ज करें"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "ऐसा लगता है कि आपने पहले ही इस वॉलेट को आयात कर दिया है!",
+          "oops": "ओह!"
+        },
+        "already_have_wallet": "मेरे पास पहले से ही एक है",
+        "create_wallet": "वॉलेट बनाएं",
+        "enter_seeds_placeholder": "गुप्त वाक्यांश, निजी कुंजी, इथेरियम पता, या ENS नाम",
+        "get_new_wallet": "एक नया वॉलेट प्राप्त करें",
+        "import_wallet": "वॉलेट आयात करें",
+        "name_wallet": "अपने वॉलेट का नाम रखें",
+        "terms": "आगे बढ़ने के द्वारा, आप Rainbow के साथ सहमत होते हैं ",
+        "terms_link": "उपयोग की शर्तें"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "अपना पिन चुनें",
+        "confirm_your_pin": "अपने पिन की पुष्टि करें",
+        "still_blocked": "अभी भी अवरुद्ध है",
+        "too_many_tries": "बहुत सारे प्रयास!",
+        "type_your_pin": "अपना पिन टाइप करें",
+        "you_need_to_wait_minutes_plural": "आपको फिर से प्रयास करने से पहले %{minutesCount} मिनट इंतजार करने की आवश्यकता है",
+        "you_still_need_to_wait": "आपको अभी भी प्रयास करने से पहले ~ %{timeAmount} %{unitName} इंतजार करने की जरूरत है"
+      },
+      "push_notifications": {
+        "please_enable_body": "ऐसा लगता है कि आप WalletConnect का उपयोग कर रहे हैं। कृपया WalletConnect से लेनदेन अनुरोधों की सूचना प्राप्त करने के लिए पुश अधिसूचनाएं सक्षम करें।",
+        "please_enable_title": "Rainbow आपको पुश अधिसूचनाएं भेजना चाहता है"
+      },
+      "qr": {
+        "camera_access_needed": "स्कैन करने के लिए कैमरा पहुंच की आवश्यकता है!",
+        "enable_camera_access": "कैमरा पहुंच सक्षम करें",
+        "error_mounting_camera": "कैमरा माउंट करने में त्रुटि",
+        "find_a_code": "स्कैन करने के लिए एक कोड ढूंढें",
+        "qr_1_app_connected": "1 जुड़ा हुआ एप्लिकेशन",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} जुड़े हुए एप्लिकेशन",
+        "scan_to_connect": "स्कैन करने के लिए कनेक्ट करें",
+        "scan_to_pay_or_connect": "भुगतान करने या जुड़ने के लिए स्कैन करें",
+        "simulator_mode": "सिमुलेटर मोड",
+        "sorry_could_not_be_recognized": "क्षमा करें, इस QR कोड को पहचाना नहीं जा सका।",
+        "unrecognized_qr_code_title": "अपरिचित QR कोड"
+      },
+      "settings": {
+        "copy_address": "पता कॉपी करें",
+        "copy_address_capitalized": "पता कॉपी करें",
+        "copy_seed_phrase": "गुप्त वाक्यांश कॉपी करें",
+        "hide_seed_phrase": "गुप्त वाक्यांश छुपाएं",
+        "show_seed_phrase": "गुप्त वाक्यांश दिखाएं"
+      },
+      "something_went_wrong_importing": "आयात करते समय कुछ गलत हो गया। कृपया पुन: प्रयास करें!",
+      "sorry_cannot_add_ens": "माफ कीजिए, हम इस समय इस ENS नाम को नहीं जोड़ सकते। कृपया बाद में पुन: प्रयास करें!",
+      "sorry_cannot_add_unstoppable": "माफ कीजिए, हम इस समय इस Unstoppable नाम को नहीं जोड़ सकते। कृपया बाद में पुन: प्रयास करें!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "लेनदेन डाटा लाने में समस्या हुई। कृपया पुन: प्रयास करें...",
+        "unable_to_speed_up": "लेनदेन को तेजी से नहीं कर सकते"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "प्रमाणीकरण विफल",
+          "cancelled_transaction": "WalletConnect को रद्द की गई लेनदेन भेजने में विफल",
+          "connection_expired": "संपर्क समाप्त",
+          "failed_sign_message": "संदेश हस्ताक्षरित करने में विफल",
+          "failed_transaction": "लेनदेन भेजने में विफल",
+          "failed_transaction_status": "विफल लेनदेन स्थिति भेजने में विफल",
+          "invalid_transaction": "अमान्य लेनदेन",
+          "please_go_back_and_reconnect": "कृपया दाप के पीछे जाएं और इसे अपने वॉलेट से पुन: जोड़ें",
+          "transaction_status": "लेन-देन की स्थिति भेजने में विफल"
+        },
+        "speed_up": {
+          "speed_up_title": "लेनदेन को तेज करें",
+          "cancel_tx_title": "लेनदेन रद्द करें",
+          "speed_up_text": "यह आपके लंबित लेन-देन को रद्द करने की कोशिश करेगा। इसमें दूसरे लेन-देन का प्रसारण करना आवश्यक है!",
+          "cancel_tx_text": "यह आपके लंबित लेन-देन को बदलकर उसे तेज करेगा। फिर भी एक मौका है कि आपका मूल लेन-देन पहले पुष्टि कर देगा!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "प्रोफ़ाइल जानकारी साफ़ करें",
+          "point_name_to_recipient": "इस नाम को प्राप्तकर्ता के वॉलेट पते की ओर इशारा करें",
+          "transfer_control": "प्राप्तकर्ता को नियंत्रण स्थानांतरित करें",
+          "has_a_wallet_that_supports": "मैं संपर्क कर रहा हूं इसका समर्थन करता है %{networkName}",
+          "im_not_sending_to_an_exchange": "मैं एक विनिमय को नहीं भेज रहा"
+        },
+        "errors": {
+          "unpredictable_gas": "अरे नहीं! हमें गैस सीमा का अनुमान लगाने में समर्थ नहीं थे। कृपया फिर से प्रयास करें।",
+          "insufficient_funds": "अरे नहीं! गैस मूल्य बदल गया है और आपके पास इस लेन-देन के लिए पर्याप्त धन नहीं है। कृपया कम राशि के साथ फिर से प्रयास करें।",
+          "generic": "अरे नहीं! लेन-देन को सबमिट करने में एक समस्या थी। कृपया फिर से प्रयास करें।"
+        },
+        "complete_check": "पूर्ण जांच",
+        "ens_configuration_options": "ENS विन्यास विकल्प",
+        "confirm": "लेन-देन की पुष्टि करें",
+        "max": "अधिकतम",
+        "placeholder_title": "प्लेसहोल्डर",
+        "request": "लेन-देन अनुरोध",
+        "send": "लेन-देन भेजें",
+        "sending_title": "भेज रहा है",
+        "you_own_this_wallet": "आपका यह वॉलेट है",
+        "first_time_send": "पहली बार भेजें",
+        "previous_send": "%{number} पिछला भेजा गया",
+        "previous_sends": "%{number} पिछला भेजा गया"
+      },
+      "wallet_connect": {
+        "error": "वॉलेटकनेक्ट के साथ प्रारंभ करने में त्रुटि",
+        "failed_to_disconnect": "सभी WalletConnect सत्रों को डिस्कनेक्ट करने में विफल",
+        "failed_to_send_request_status": "WalletConnect को अनुरोध स्थिति भेजने में विफल रहा।",
+        "missing_fcm": "WalletConnect को आरंभ करने में असमर्थ: पुश अधिसूचना टोकन अनुपलब्ध। कृपया पुनः प्रयास करें।",
+        "walletconnect_session_has_expired_while_trying_to_send": "WalletConnect सत्र समाप्त हो गया है जबकि अनुरोध स्थिति भेजने की कोशिश कर रहा था। कृपया पुन: कनेक्ट करें।"
+      },
+      "wallet_title": "वॉलेट"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "ईमेल पता कॉपी करें",
+        "no_thanks": "नहीं, धन्यवाद",
+        "message": "क्या आप हमारे सहायता ईमेल पते को अपने क्लिपबोर्ड पर मैन्युअली कॉपी करना चाहते हैं?",
+        "title": "ईमेल क्लाइंट लांच करने में त्रुटि",
+        "subject": "रेनबो सपोर्ट"
+      },
+      "wallet_alert": {
+        "message_support": "संदेश सपोर्ट",
+        "close": "बंद करें",
+        "learn_more": "अधिक जानें",
+        "message": "मदद के लिए, कृपया सपोर्ट से सम्पर्क करें! \nहम जल्द ही आपसे संपर्क करेंगे!",
+        "title": "एक त्रुटि हुई है"
+      }
+    },
+    "walletconnect": {
+      "connecting": "जोड़ रहा है",
+      "loading": "लोड हो रहा है",
+      "wants_to_connect": "आपके वॉलेट के साथ कनेक्ट करना चाहता है",
+      "wants_to_connect_to_network": "नेटवर्क %{network} के साथ कनेक्ट करना चाहता है",
+      "available_networks": "उपलब्ध नेटवर्क",
+      "change_network": "नेटवर्क बदलें",
+      "connected_apps": "कनेक्टेड एप्स",
+      "no_connected_apps": "अभी कोई कनेक्टेड ऐप्स नहीं हैं 😢",
+      "disconnect": "डिसकनेक्ट",
+      "go_back_to_your_browser": "अपने ब्राउज़र पर वापस जाएं",
+      "paste_uri": {
+        "button": "सत्र URI पेस्ट करें",
+        "message": "नीचे WalletConnect URI पेस्ट करें",
+        "title": "नया WalletConnect सत्र"
+      },
+      "none": "कोई नहीं",
+      "switch_network": "नेटवर्क स्विच करें",
+      "switch_wallet": "वॉलेट स्विच करें",
+      "titles": {
+        "connect": "आप कनेक्ट हैं!",
+        "reject": "कनेक्शन रद्द कर दिया गया",
+        "sign": "संदेश साइन किया गया है!",
+        "sign_canceled": "लेन-देन रद्द कर दिया गया है!",
+        "transaction_canceled": "लेन-देन रद्द कर दिया गया है!",
+        "transaction_sent": "लेन-देन भेजा गया!"
+      },
+      "unknown_application": "अज्ञात एप्लिकेशन",
+      "connection_failed": "कनेक्शन विफल",
+      "failed_to_connect_to": "कनेक्ट करने में विफल रहा %{appName}",
+      "go_back": "वापस जाएँ",
+      "requesting_network": "%{num} नेटवर्क का अनुरोध कर रहा है",
+      "requesting_networks": "%{num} नेटवर्क्स का अनुरोध कर रहा है",
+      "unknown_dapp": "अज्ञात डैप",
+      "unknown_url": "अज्ञात URL",
+      "approval_sheet_network": "नेटवर्क",
+      "approval_sheet_networks": "%{length} नेटवर्क्स",
+      "auth": {
+        "signin_title": "लॉग इन करें",
+        "signin_prompt": "क्या आप अपने वॉलेट के साथ %{name} में साईन इन करना चाहते हैं?",
+        "signin_with": "साईन इन करें",
+        "signin_button": "जारी रखें",
+        "signin_notice": "जारी रखने से, आप एक मुफ्त संदेश हस्ताक्षर करेंगे जिसमें साबित होगा कि आपके पास यह वॉलेट है",
+        "error_alert_title": "प्रमाणीकरण विफल रहा",
+        "error_alert_description": "कुछ गलत हो गया। कृपया पुनः प्रयास करें, या हमारी सहायता टीम से संपर्क करें।"
+      },
+      "menu_options": {
+        "disconnect": "डिसकनेक्ट",
+        "connect": "कनेक्ट करें",
+        "switch_wallet": "वॉलेट स्विच करें",
+        "switch_network": "नेटवर्क स्विच करें",
+        "available_networks": "उपलब्ध नेटवर्क"
+      },
+      "errors": {
+        "go_back": "वापस जाएँ",
+        "generic_title": "कनेक्शन विफल",
+        "generic_error": "कुछ गलत हो गया। कृपया पुनः प्रयास करें, या हमारी सहायता टीम से संपर्क करें।",
+        "pairing_timeout": "संबंध बनाने से पहले ही यह सत्र समाप्त हो गया। यह आमतौर पर नेटवर्क त्रुटि के कारण होता है। कृपया पुनः प्रयास करें।",
+        "pairing_unsupported_methods": "डैप ने ऐसे वॉलेट RPC विधियाँ अनुरोध की हैं जो रेनबो द्वारा समर्थित नहीं हैं।",
+        "pairing_unsupported_networks": "दडैप ने नेटवर्क का अनुरोध किया जो रेनबो द्वारा समर्थित नहीं हैं।",
+        "read_only_wallet_on_signing_method": "लगता है आप एक रीड-ओनली वॉलेट का उपयोग कर रहे हैं, जो इस अनुरोध के लिए अनुमत नहीं है।",
+        "namespaces_invalid": "डैप द्वारा अनुरोधित नेमस्पेस में कोई समस्या थी। कृपया पुनः प्रयास करें या रेनबो और / या डैप समर्थन टीम से संपर्क करें।",
+        "request_invalid": "अनुरोध में अमान्य पैरामीटर थे। कृपया पुनः प्रयास करें या रेनबो और/या डैप समर्थन टीमों से संपर्क करें।",
+        "eth_sign": "सुरक्षा चिंता के कारण रेनबो लीगेसी eth_sign का समर्थन नहीं करता है।  \n कृप्या किसी भी प्रश्न होने पर रेनबो और/या डैप समर्थन टीम से संपर्क करें।",
+        "request_unsupported_network": "इस अनुरोध में निर्दिष्ट नेटवर्क को रेनबो द्वारा समर्थित नहीं किया जाता है।",
+        "request_unsupported_methods": "इस अनुरोध में उल्लिखित RPC विधि(एँ) रेनबो द्वारा समर्थित नहीं हैं।",
+        "no_accounts_found": "स्वीकृत नेमस्पेस में कोई खाते नहीं मिले।"
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "यह ऐप संभावित रूप से हानिकारक है",
+          "description": "इस एप्लिकेशन से संदेश या लेन-देन हस्ताक्षर करने से आपकी संपत्ति खोने का परिणाम हो सकता है"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "मैसेज अनुरोध",
+          "transaction_request": "लेन-देन अनुरोध"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "पर्याप्त नहीं %{symbol}",
+            "likely_to_fail": "नाकाम होने की संभावना है",
+            "simulation_unavailable": "सिमुलेशन अनुपलब्ध है",
+            "simulation_result": "सिमुलेशन का परिणाम",
+            "simulating": "सिमुलेट की जा रही है",
+            "proceed_carefully": "सावधानी से आगे बढ़ें",
+            "suspicious_transaction": "संदिग्ध लेन-देन"
+          },
+          "messages": {
+            "no_changes": "कोई परिवर्तन नहीं पाया गया",
+            "need_more_native": "आपको इस लेन-देन के लिए चुकाने के लिए %{network} पर और %{symbol} की आवश्यकता होगी। इस अनुरोध के साथ जारी रखने के लिए नीचे कुछ %{symbol} प्राप्त करें।",
+            "unavailable_personal_sign": "व्यक्तिगत हस्ताक्षरों के लिए सिमुलेशन अभी तक समर्थित नहीं है",
+            "unavailable_zora_network": "ज़ोरा पर सिमुलेशन अभी तक समर्थित नहीं है",
+            "failed_to_simulate": "सिमुलेशन विफल हुआ है, जिससे आपका लेन-देन संभावित रूप से विफल होने की संकेत देता है। यह आप उपयोग कर रहे एप्लिकेशन की समस्या हो सकती है।",
+            "tx_api_error": "हम यह निर्धारित करने में असमर्थ हैं कि आपका लेनदेन सफल होगा या विफल। कृपया सावधानी से आगे बढ़ें।",
+            "warning": "कोई ज्ञात दुर्भावनापूर्ण व्यवहार का पता नहीं चला, लेकिन इस लेन-देन में ऐसी विशेषताएं हैं जो आपके वॉलेट के लिए जोखिम उत्पन्न कर सकती हैं।",
+            "malicious": "इस लेन-देन पर हस्ताक्षर करने से आपके वॉलेट में मौजूद सब कुछ खोने का जोखिम हो सकता है।"
+          },
+          "event_row": {
+            "unlimited": "असीमित",
+            "types": {
+              "send": "भेजें",
+              "receive": "प्राप्त करें",
+              "approve": "मंजूरी दें",
+              "revoke": "रद्द करें"
+            }
+          }
+        },
+        "details_card": {
+          "title": "विवरण",
+          "types": {
+            "chain": "नेटवर्क",
+            "contract": "संविदा",
+            "contract_created": "संविधान बनाया गया",
+            "to": "करने के लिए",
+            "function": "कार्य करें",
+            "source_code": "स्रोत कोड",
+            "nonce": "नॉन्स"
+          },
+          "unknown": "अज्ञात"
+        },
+        "message_card": {
+          "title": "संदेश",
+          "copy": "कॉपी"
+        },
+        "profile_section": {
+          "signing_with": "के साथ साइन करना",
+          "free_to_sign": "स्वतंत्र रूप से साइन कर सकते हैं",
+          "no_native_balance": "कोई %{symbol}नहीं",
+          "on_network": "पर %{network}"
+        },
+        "buttons": {
+          "cancel": "रद्द करें",
+          "confirm": "􀎽 पुष्टि करें",
+          "confirming": "पुष्टि कर रहे हैं",
+          "get_native_token": "प्राप्त करें %{symbol}",
+          "buy_native_token": "खरीदें %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "एक मिनट पहले",
+          "minutes_ago": "मिनट पहले",
+          "hour_ago": "एक घंटा पहले",
+          "hours_ago": "घंटे पहले",
+          "today": "आज",
+          "day_ago": "एक दिन पहले",
+          "days_ago": "दिन पहले",
+          "week_ago": "एक सप्ताह पहले",
+          "weeks_ago": "सप्ताह पहले",
+          "month_ago": "एक महीने पहले",
+          "months_ago": "महीनों पहले"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "कनेक्शन ऑफलाइन है, कृपया अपना इंटरनेट कनेक्शन जांचें",
+      "user_is_online": "कनेक्ट हो गया! आप वापस ऑनलाइन हैं"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "खोजें या वेबसाइट दर्ज करें"
+      },
+      "control_panel": {
+        "connected": "कनेक्टेड",
+        "not_connected": "कनेक्ट नहीं किया गया",
+        "switch_wallet": "वॉलेट स्विच करें",
+        "switch_network": "नेटवर्क स्विच करें",
+        "disconnect": "डिसकनेक्ट",
+        "favorite": "पसंदीदा",
+        "undo_favorite": "पूर्ववत करें",
+        "connect": "कनेक्ट करें",
+        "swap": "अदला-बदली करें",
+        "bridge": "ब्रिज",
+        "more": "अधिक"
+      },
+      "error": {
+        "title": "कुछ गलत हुआ",
+        "default_msg": "पृष्ठ लोड करते समय एक त्रुटि हुई। कृपया पुनः प्रयास करें।"
+      },
+      "no_wc_needed": {
+        "title": "ओह!",
+        "description": "ऐसा लगता है कि आप WalletConnect के माध्यम से इस डीएपी से कनेक्ट करने का प्रयास कर रहे हैं। यह अब रेनबो के इन-ऐप ब्राउज़र के साथ आवश्यक नहीं है। वापस जाएं और \"MetaMask\" चुनें और सब कुछ ठीक से काम करेगा।",
+        "cta": "समझ गया"
+      },
+      "provider_error": {
+        "unsupported_chain": "समर्थित श्रृंखला नहीं",
+        "no_active_session": "श्रृंखला स्विच करने का प्रयास करने से पहले आपको डीएपी से कनेक्ट करने की आवश्यकता है"
+      },
+      "homepage": {
+        "trending": "ट्रेंडिंग",
+        "recents": "हालिया",
+        "favorites": "पसंदीदा"
+      },
+      "search": {
+        "find_apps_and_more": "ऐप्स और अधिक खोजें",
+        "more_results": "अधिक परिणाम",
+        "search": "खोज"
+      },
+      "menus": {
+        "favorite": "पसंदीदा",
+        "home": "होम",
+        "undo_favorite": "पसंदीदा पूर्ववत करें",
+        "remove": "हटाएं",
+        "forward": "आगे",
+        "back": "वापस",
+        "share": "साझा करें",
+        "close_all_tabs": "सभी %{numberOfClosableTabs} टैब बंद करें",
+        "close_both_tabs": "दोनों टैब बंद करें",
+        "close_this_tab": "यह टैब बंद करें",
+        "close_tab": "टैब बंद करें",
+        "new_tab": "नया टैब"
+      }
+    },
+    "trending_tokens": {
+      "all": "सभी",
+      "no_results": {
+        "title": "कोई परिणाम नहीं",
+        "body": "एक बड़े समय सीमा या एक अलग नेटवर्क या वर्ग का ब्राउज़िंग करने का प्रयास करें।"
+      },
+      "and": "और",
+      "and_others": {
+        "one": "और %{count} अन्य",
+        "other": "और %{count} अन्य"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "ट्रेंडिंग",
+          "RAINBOW": "रेनबो",
+          "NEW": "नया",
+          "FARCASTER": "फ़ारकास्टर"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "Sort",
+            "menuOption": "डिफ़ॉल्ट"
+          },
+          "VOLUME": "वॉल्यूम",
+          "MARKET_CAP": "मार्केट कैप",
+          "TOP_GAINERS": "शीर्ष लाभार्थी",
+          "TOP_LOSERS": "शीर्ष हारने वाले"
+        },
+        "time": {
+          "H12": "12 घंटे",
+          "H12_ABBREVIATED": "12h",
+          "H24": "24 घंटे",
+          "H24_ABBREVIATED": "24h",
+          "D7": "1 सप्ताह",
+          "D3": "3 दिन"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "नेटवर्क्स को कस्टम बनाएं",
+        "tap_the": "स्पर्श करें",
+        "button_to_set_up": "सेट अप करने के लिए नीचे बटन"
+      },
+      "drop_here_to_unpin": "अनपिन करने के लिए यहाँ ड्रॉप करें",
+      "edit": "संपादित करें",
+      "network": "नेटवर्क",
+      "networks": "नेटवर्क",
+      "drag_to_rearrange": "पुनः व्यवस्थित करने के लिए खींचें",
+      "show_less": "कम दिखाएँ",
+      "more": "अधिक",
+      "show_more": "अधिक नेटवर्क्स",
+      "all_networks": "सभी नेटवर्क",
+      "search": "खोज"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "पता या ईएनएस",
+        "suggested_users": "सुझाए गए उपयोगकर्ता",
+        "airdrop_lists": "एयरड्रॉप सूची",
+        "max_recipients_reached": "अधिकतम %{maxRecipientCount} प्राप्तकर्ताओं तक पहुँचा"
+      },
+      "image_upload_error": {
+        "title": "क्षमा करें, आपकी छवि अपलोड करने में एक त्रुटि हुई।",
+        "subtitle": "कृपया पुनः प्रयास करें।"
+      },
+      "network_field": {
+        "balance": "शेष राशि: %{balance}",
+        "not_enough_funds": "टोकन लॉन्च करने के लिए पर्याप्त धनराशि नहीं"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "उपलब्ध शेष राशि: %{balance}",
+        "title": "अग्रिम हेतु टोकन खरीदें"
+      },
+      "review": {
+        "token_allocation": "टोकन आवंटन",
+        "your_share": "आपका हिस्सा",
+        "airdropping": "एयरड्रॉप करना",
+        "about": "के बारे में",
+        "total_cost": "कुल लागत",
+        "initial_price": "प्रारंभिक मूल्य",
+        "market_cap": "बाजार की सीमा",
+        "total_supply": "कुल आपूर्ति",
+        "network": "नेटवर्क"
+      },
+      "creating": {
+        "deploying": "%{symbol} तैनात कर रहा है..."
+      },
+      "success": {
+        "title": "%{symbol} लाइव है!",
+        "congrats": "बधाई, आपने %{name} को दुनिया में लॉन्च किया! इसे साझा करके मूड फैलाएं।"
+      },
+      "input_errors": {
+        "too_long": "बहुत लंबा, मित्र।",
+        "invalid_input": "अमान्य इनपुट",
+        "symbol_required": "टिकर आवश्यक है",
+        "name_required": "नाम आवश्यक है",
+        "too_big": "बहुत बड़ा।",
+        "must_be_greater_than_0": "0 से बड़ा होना चाहिए",
+        "amount_is_greater_than_balance": "राशि बैलेंस से अधिक है",
+        "amount_is_greater_than_max_prebuy_amount": "%{maxPrebuyAmount} %{chainNativeAssetSymbol} के अधिकतम पूर्व-खरीद मात्रा से अधिक है",
+        "amount_is_less_than_min_prebuy_amount": "%{minPrebuyAmount} %{chainNativeAssetSymbol} के न्यूनतम पूर्व-खरीद मात्रा से अधिक होना चाहिए",
+        "amount_too_small": "राशि बहुत छोटी है! थोड़ा अधिक प्रयास करें!"
+      },
+      "titles": {
+        "total_supply": "कुल आपूर्ति",
+        "ticker": "टिकर",
+        "name": "नाम",
+        "network": "नेटवर्क",
+        "description": "विवरण",
+        "airdrop": "मित्रों को एयरड्रॉप करें",
+        "required_info": "आवश्यक जानकारी",
+        "about": "के बारे में",
+        "token_allocation": "टोकन आवंटन",
+        "token_allocation_breakdown": "टोकन आवंटन विभाजन",
+        "mcap": "एमसीएपी"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "सिक्के का नाम दर्ज करें",
+        "describe_your_coin": "अपने सिक्के का वर्णन करें"
+      },
+      "buttons": {
+        "hold_to_create": "बनाने के लिए दबाए रखें",
+        "creating": "बना रहा है...",
+        "share_link": "लिंक साझा करें",
+        "token_allocation_info": "अधिक जानकारी",
+        "got_it": "समझ गया",
+        "cancel": "रद्द करें"
+      },
+      "header": {
+        "new_coin": "नया सिक्का",
+        "review": "समीक्षा करें",
+        "creating": "बनाना"
+      },
+      "links": {
+        "x": {
+          "name": "एक्स (ट्विटर)",
+          "placeholder": "उपयोगकर्ता नाम"
+        },
+        "telegram": {
+          "name": "टेलीग्राम",
+          "placeholder": "चैनल"
+        },
+        "farcaster": {
+          "name": "फ़ारकास्टर",
+          "placeholder": "उपयोगकर्ता नाम"
+        },
+        "website": {
+          "name": "वेबसाइट",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "अन्य",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "और जोड़ें"
+      },
+      "discard_and_exit": "त्यागें और बाहर निकलें",
+      "airdrops_sheet": {
+        "claim_button_text": "दावा करें",
+        "empty_state_title": "अभी तक कोई एयरड्रॉप नहीं",
+        "title": "रेनबो सिक्के का दावा करें"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "लोड हो रहा है",
+          "subtitle_has_airdrops": "दावा करने के लिए उपलब्ध",
+          "subtitle_no_airdrops": "अभी तक कोई एयरड्रॉप नहीं",
+          "title": "एयरड्रॉप्स",
+          "title_singular": "एयरड्रॉप"
+        },
+        "launch": {
+          "line_one": "लॉन्च\n",
+          "line_two": "आपका सिक्का"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "द्वारा",
+        "claiming": "दावा कर रहा है",
+        "created_by": "%{name} द्वारा बनाया गया",
+        "gifted_to": "को उपहार दिया गया",
+        "hold_to_claim": "दावे के लिए दबाए रखें",
+        "hold_to_retry": "पुनः प्रयास के लिए दबाए रखें",
+        "successfully_claimed": "सफलतापूर्वक दावा किया गया",
+        "title": "$%{symbol} का दावा करें",
+        "to_claim_on": "%{network} पर दावा करने के लिए",
+        "view_coin": "सिक्का देखें",
+        "you": "तुम"
+      },
+      "errors": {
+        "header": "टोकन लांच करते समय त्रुटि",
+        "contract_interaction_failed": "अनुबंध संवाद विफल रहा",
+        "gas_estimation_failed": "गैस अनुमान विफल",
+        "insufficient_funds": "अपर्याप्त धन",
+        "unknown_error": "अज्ञात त्रुटि",
+        "transaction_failed": "लेन-देन विफल",
+        "wallet_connection_error": "वॉलेट कनेक्शन त्रुटि",
+        "invalid_params": "अमान्य पैरामीटर",
+        "missing_required_param": "आवश्यक पैरामीटर अनुपलब्ध",
+        "unsupported_network": "इस नेटवर्क पर टोकन लॉन्चिंग समर्थित नहीं है"
+      }
+    },
+    "done": "हो गया",
+    "copy": "कॉपी",
+    "paste": "चिपकाएं",
+    "new": "नया",
+    "market_data": {
+      "vol": "वॉल्यूम",
+      "price": "कीमत",
+      "mcap": "एमसीएपी"
+    },
+    "king_of_hill": {
+      "title": "लॉन्चपैड",
+      "launch": "लॉन्च",
+      "current_king": "वर्तमान किंग",
+      "last_winner": "अंतिम विजेता",
+      "no_previous_winner": "पिछला कोई विजेता नहीं",
+      "round_ends_in": "राउंड समाप्त होने में",
+      "how_it_works": "कैसे काम करता है",
+      "starting_next_round": "अगला राउंड शुरू हो रहा है",
+      "left": "बचा हुआ",
+      "king_of_the_hill": "किंग ऑफ़ द हिल",
+      "name": "नाम",
+      "explain_sheet": {
+        "next": "अगला",
+        "got_it": "समझ गया",
+        "steps": {
+          "step_1": {
+            "title": "रेस लाइव है",
+            "subtitle_parts": [
+              "वर्तमान राजा वह टोकन है जो पिछले 30 दिनों में सबसे अधिक बनाया गया था",
+              " खरीद वॉल्यूम ",
+              "आज।"
+            ]
+          },
+          "step_2": {
+            "title": "एक ताज एक दिन में",
+            "subtitle_parts": [
+              "पर",
+              " मध्यरात्रि (12:00 AM UTC), ",
+              "प्रमुख टोकन को दैनिक विजेता घोषित किया जाता है।"
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "पेशगोई",
+        "subtitle": "वास्तविक दुनिया की घटनाओं पर शर्त लगाएं"
+      },
+      "explain_sheet": {
+        "next": "अगला",
+        "get_started": "शुरुआत करें",
+        "title": "पेशगोई",
+        "steps": {
+          "step_1": {
+            "title": "पेशगोई",
+            "subtitle_parts": [
+              "बाज़ार में क्या हो रहा है जानने का एक नया तरीका आज़माएं। पॉलीमार्केट द्वारा संचालित"
+            ]
+          },
+          "step_2": {
+            "title": "लगभग किसी भी चीज़ पर शर्त लगाएं",
+            "subtitle_parts": [
+              "आपको पसंद आने वाला बाज़ार चुनें, अपनी स्थिति रखें और देखें कि यह कहाँ तक पहुँचता है।"
+            ]
+          },
+          "step_3": {
+            "title": "अपने परिणाम का चयन करें",
+            "subtitle_parts": [
+              "प्रत्येक बाज़ार में स्पष्ट विकल्प होते हैं। जिस पर आपका विश्वास हो, उसे चुनें और यह कैसे प्रदर्शन करता है, इसे ट्रैक करें।"
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "पेशगोई"
+      },
+      "new_position": {
+        "title": "शर्त लगाएं",
+        "amount": "राशि",
+        "chance_of_outcome": "परिणाम की संभावना",
+        "to_win": "जीतने के लिए",
+        "spread": "विस्तार",
+        "hold_to_place_bet": "शर्त लगाने के लिए दबाकर रखें",
+        "placing_bet": "शर्त लगाई जा रही है...",
+        "approving_trading": "ट्रेडिंग स्वीकृत की जा रही है...",
+        "converting_collateral": "कोलेटरल रूपांतरित किया जा रहा है...",
+        "confirming_order": "ऑर्डर की पुष्टि हो रही है...",
+        "deposit_funds": "फंड जमा करें",
+        "average_price": "औसत मूल्य",
+        "no_liquidity_title": "कोई तरलता नहीं",
+        "no_liquidity_description": "इस परिणाम के लिए कोई विक्रेता नहीं है।",
+        "insufficient_liquidity_title": "पर्याप्त तरलता नहीं",
+        "insufficient_liquidity_description": "इस ऑर्डर के लिए कम राशि आज़माएँ।",
+        "errors": {
+          "not_enough_liquidity": "पूरी ऑर्डर के लिए पर्याप्त तरलता नहीं है।",
+          "please_lower_amount": "कृपया राशि को कम करें और पुनः प्रयास करें।",
+          "no_liquidity_at_price": "इस मूल्य पर कोई तरलता नहीं है।",
+          "trading_approval_failed_title": "ट्रेडिंग स्वीकृत नहीं हो सकी",
+          "trading_approval_failed_message": "कृपया पुनः प्रयास करें।",
+          "collateral_conversion_failed_title": "कोलेटरल रूपांतरित नहीं हो सका",
+          "collateral_conversion_failed_message": "कृपया पुनः प्रयास करें।"
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "दावे के लिए दबाए रखें",
+        "hold_to_clear": "क्लियर करने के लिए दबाए रखें",
+        "hold_to_cash_out": "नकद निकालने के लिए पकड़ें",
+        "claiming": "दावा किया जा रहा है...",
+        "clearing": "क्लियर कर रहा है...",
+        "cashing_out": "नकद निकाला जा रहा है...",
+        "confirming_order": "ऑर्डर की पुष्टि हो रही है...",
+        "position_value": "स्थिति का मूल्य"
+      },
+      "cash_out": {
+        "title": "बेट कैश आउट",
+        "current_price": "वर्तमान मूल्य",
+        "average_price": "औसत मूल्य",
+        "profit_loss": "लाभ / हानि",
+        "receive": "प्राप्त करें",
+        "spread": "विस्तार",
+        "cash_out": "नकद निकालें",
+        "no_liquidity_title": "कोई तरलता नहीं",
+        "no_liquidity_description": "इस परिणाम के लिए कोई खरीदार नहीं है।",
+        "insufficient_liquidity_title": "पर्याप्त तरलता नहीं",
+        "insufficient_liquidity_description": "कैश आउट करने के लिए कम राशि आज़माएँ।"
+      },
+      "search": {
+        "placeholder": "भविष्यवाणी बाज़ार खोजें",
+        "input_placeholder": "बाज़ार खोजें",
+        "no_results": "कोई परिणाम नहीं मिला"
+      },
+      "event": {
+        "outcomes": "परिणाम",
+        "about": "के बारे में",
+        "show_rules": "नियम दिखाएँ",
+        "rules": "नियम",
+        "end_date": "अंतिम तिथि",
+        "resolution_source": "संकल्प स्रोत",
+        "category": "श्रेणी",
+        "hide_resolved": "समाधान छिपाएँ",
+        "show_resolved": "समाधान दिखाएँ",
+        "open_positions": "खुली स्थितियां",
+        "market_resolved": "बाज़ार का समाधान हो गया",
+        "volume_suffix": "वॉल्यूम",
+        "show_less": "कम दिखाएँ",
+        "show_more": "अधिक दिखाएँ",
+        "resolved": "समाधान हुआ"
+      },
+      "position": {
+        "outcome": "परिणाम",
+        "odds": "आकस्मिक संभावनाएं",
+        "bet": "शर्त लगाएं",
+        "won": "जीता",
+        "to_win": "जीतने के लिए",
+        "claim": "दावा करें",
+        "clear": "हटाएं",
+        "cash_out": "नकद निकालें",
+        "no_open_positions": "कोई खुली स्थिति नहीं",
+        "won_badge": "जीता",
+        "lost_badge": "खो दिया",
+        "learn_more": "भविष्यवाणियों के बारे में अधिक जानें"
+      },
+      "tabs": {
+        "browse": "ब्राउज़ करें",
+        "portfolio": "पोर्टफोलियो"
+      },
+      "market": {
+        "buy_outcome": "खरीदें %{outcome}"
+      },
+      "bet_types": {
+        "winner": "विजेता",
+        "spreads": "प्लावन",
+        "totals": "कुल",
+        "other": "अन्य"
+      },
+      "sports": {
+        "vs": "विरुद्ध",
+        "live": "लाइव",
+        "game_best_of": "गेम %{currentPeriod} - %{bestOf} में सर्वश्रेष्ठ",
+        "final": "अंतिम",
+        "no_games": "आज या कल कोई खेल नहीं"
+      },
+      "outcomes": {
+        "yes": "हां",
+        "yes_badge": "हाँ",
+        "no_badge": "नहीं"
+      },
+      "errors": {
+        "title": "त्रुटि",
+        "failed_to_place_bet": "शर्त लगाने में विफल रहा। कृपया पुनः प्रयास करें।",
+        "failed_to_cash_out": "स्थिति को नकद में बदलने में विफल। कृपया पुनः प्रयास करें।",
+        "failed_to_claim": "स्थिति का दावा करने में विफल। कृपया पुनः प्रयास करें।"
+      },
+      "account": {
+        "hide_lost_bets": "खोई हुई बाजियाँ छुपाएँ",
+        "show_lost_bets": "खोई हुई बाजियाँ दिखाएँ",
+        "lost_bets_dont_clear": "खोई हुई बाजियाँ स्वचालित रूप से नहीं हटती हैं। आप उन्हें नीचे साफ कर सकते हैं।"
+      },
+      "in_review": "समीक्षा में"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "परिचय",
+        "rainbow_token": "Rainbow टोकन",
+        "description_prefix": "नमस्ते कहें ",
+        "description_suffix": " अभी देखें कि आप एयरड्रॉप के लिए पात्र हैं या नहीं।",
+        "check_eligibility": "पात्रता जांचें"
+      },
+      "feature_card": {
+        "subtitle": "$RNBW को नमस्ते कहें, अभी अपनी पात्रता जांचें।"
+      },
+      "claim": {
+        "claim_title": "$RNBW का दावा करें",
+        "available_to_claim": "दावा करने के लिए उपलब्ध",
+        "your_airdrop": "आपका एयरड्रॉप",
+        "your_airdrop_description": "Rainbow इस्तेमाल करने के लिए धन्यवाद। आपका एयरड्रॉप आपकी पिछली गतिविधि के आधार पर गणना किया जाता है।",
+        "claim_failed_title": "रिवार्ड्स का दावा करने में त्रुटि",
+        "claim_failed_message": "कृपया पुनः प्रयास करें।",
+        "claim_later": "बाद में दावा करें",
+        "almost_there": "बस थोड़ा सा..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "एयरड्रॉप का दावा किया गया",
+        "you_claimed": "आपने दावा किया"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "रिवार्ड्स का दावा किया गया",
+        "you_claimed": "आपने दावा किया"
+      },
+      "airdrop": {
+        "no_airdrop": "कोई एयरड्रॉप नहीं",
+        "no_airdrop_description": "इस वॉलेट को एयरड्रॉप नहीं मिला।",
+        "already_claimed": "पहले ही दावा किया गया",
+        "already_claimed_description": "आप पहले ही अपने एयरड्रॉप का दावा कर चुके हैं।"
+      },
+      "airdrop_card": {
+        "your_airdrop": "आपका एयरड्रॉप"
+      },
+      "how_to_earn": {
+        "earn_rewards": "रिवार्ड्स अर्जित करें",
+        "description": "टोकन स्वैप करके $RNBW अर्जित करें। अर्जित करने के और तरीके जल्द आ रहे हैं।"
+      },
+      "loading_labels": {
+        "checking_historical_activity": "ऐतिहासिक गतिविधि जांची जा रही है...",
+        "checking_eligibility": "पात्रता जांची जा रही है...",
+        "claiming_rewards": "रिवार्ड्स का दावा किया जा रहा है...",
+        "submitting_transaction": "लेन-देन सबमिट किया जा रहा है...",
+        "claiming_airdrop": "एयरड्रॉप का दावा किया जा रहा है...",
+        "counting_your_points": "आपके पॉइंट्स गिने जा रहे हैं...",
+        "oh_i_see": "अच्छा, समझ गया..."
+      },
+      "longer_than_usual": "दावा करने में सामान्य से अधिक समय लग रहा है। इसमें एक मिनट तक लग सकता है।"
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "एयरड्रॉप",
+        "rewards": "इनाम"
+      },
+      "shared": {
+        "tier_label": "%{tierName} टियर",
+        "loyalty_progress": "लॉयल्टी प्रगति",
+        "fee_cashback": "फ़ीस कैशबैक"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "अगले टियर के लिए स्टेक करें"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "अनलॉक करने के लिए स्टेक करें"
+      },
+      "staking_card": {
+        "stake": "स्टेक",
+        "enable_staking": "स्टेकिंग सक्षम करें",
+        "buy_rnbw": "RNBW खरीदें",
+        "unstake": "अनस्टेक करें",
+        "available_to_stake": "स्टेक करने के लिए उपलब्ध",
+        "available_to_add": "जोड़ने के लिए उपलब्ध",
+        "minimum_stake_amount_required": "स्टेक करने के लिए आपको कम से कम %{minStakeAmount} RNBW चाहिए"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "जीवनकाल की कमाई",
+        "exit_fee_rewards": "एग्ज़िट फ़ीस रिवॉर्ड्स"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "ब्रेक-ईवन हो गया!",
+        "earned_prefix": "आपने कमाया ",
+        "earned_middle": " पूल से। बस ",
+        "earned_suffix": " और, शुद्ध मुनाफ़े तक पहुंचने के लिए।"
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "स्टेक करने के लिए होल्ड करें",
+        "confirm_button_error": "स्टेक नहीं कर पा रहे हैं",
+        "confirm_button_loading": "स्टेक कर रहे हैं...",
+        "confirm_button_over_balance": "अपर्याप्त RNBW",
+        "confirm_button_zero_amount": "राशि दर्ज करें",
+        "execution_error_title": "स्टेकिंग में त्रुटि",
+        "insufficient_gas": "अपर्याप्त गैस",
+        "quote_error": "स्टेक तैयार नहीं हो पा रहा है",
+        "receive": "रिवॉर्ड्स अपने-आप क्लेम हो जाएंगे",
+        "title": "$RNBW स्टेक करें",
+        "minimum_amount": "न्यूनतम 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "परिचयकरण",
+        "title": "शेयर जमा कर रहा है",
+        "description": "स्टेटस टियर और एक्सक्लूसिव मेंबर लाभ अनलॉक करने के लिए RNBW स्टेक करें।",
+        "fee_cashback": "फ़ीस कैशबैक",
+        "fee_cashback_subtitle": "स्टेक किए गए RNBW के रूप में फ़ीस का 100% तक प्राप्त करें।",
+        "exit_fee_title": "%{exitFeePercentage}% एग्ज़िट फ़ीस",
+        "exit_fee_subtitle": "आप कभी भी अनस्टेक कर सकते हैं। बस %{exitFeePercentage}% एग्ज़िट फ़ीस दें, जो अन्य स्टेकर्स में वितरित की जाती है।",
+        "stay_in_to_earn_more": "और अधिक कमाने के लिए बने रहें",
+        "stay_in_to_earn_more_subtitle": "जब कोई अपना RNBW अनस्टेक करता है, तो एग्ज़िट फ़ीस वापस उन लोगों को मिलती है जो अभी भी पूल में हैं।",
+        "enable_staking": "स्टेकिंग सक्षम करें"
+      },
+      "unstake_sheet": {
+        "exit_fee": "एग्ज़िट फ़ीस",
+        "warning_description": "अनस्टेक करने पर आपकी वर्तमान में स्टेक की गई शेष राशि पर %{exitFeePercentage}% फ़ीस लगेगी।",
+        "unstake_failed_title": "शेयर निष्काशन में विफल",
+        "unstake_failed_message": "आपके RNBW को अनस्टेक करते समय एक त्रुटि हुई। कृपया फिर से कोशिश करें।",
+        "unstake_title": "$%{symbol} अनस्टेक करें",
+        "receive": "प्राप्त करें",
+        "total_return": "कुल रिटर्न",
+        "hold_to_unstake": "अनस्टेक करने के लिए होल्ड करें",
+        "unstaking": "अनस्टेक कर रहे हैं..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "अपने वॉलेट को पुनर्स्थापित करें",
+      "restore": "पुनर्स्थापित करें",
+      "dismiss": "खारिज करें",
+      "cause_passcode_disabled": "ऐसा लगता है कि आपने अपना पासकोड अक्षम कर दिया है।",
+      "cause_switched_devices": "ऐसा लगता है कि आपने डिवाइस बदल दिया है।",
+      "resolution_enable_passcode": "अपना वॉलेट उपयोग करने के लिए, इसे अपने डिवाइस की सेटिंग्स में पुनः सक्षम करें।",
+      "resolution_restore_backup": "अपना वॉलेट उपयोग करने के लिए, बैकअप से पुनर्स्थापित करें या अपना गुप्त पुनर्प्राप्ति वाक्यांश पुनः आयात करें।"
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "रिवार्ड्स अर्जित करना",
+      "this_transaction_will_earn": "यह लेन-देन लगभग "
+    }
+  }
+}

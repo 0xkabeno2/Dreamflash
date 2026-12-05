@@ -1,0 +1,81 @@
+import { Platform } from 'react-native';
+
+import { Easing } from 'react-native-reanimated';
+
+import { buildTestSafeConfig } from '@/components/animations/animationConfigs';
+import { NAVBAR_HEIGHT_WITH_PADDING } from '@/components/navbar/constants';
+import { THICK_BORDER_WIDTH } from '@/styles/constants';
+import { DEVICE_HEIGHT, deviceUtils, NAVIGATION_BAR_HEIGHT } from '@/utils/deviceUtils';
+import { getDefaultKeyboardHeight } from '@/utils/keyboardHeight';
+import safeAreaInsetValues from '@/utils/safeAreaInsetValues';
+
+// /---- 🔒 Constants 🔒 ----/ //
+//
+export const CUSTOM_KEYBOARD_HEIGHT = 209;
+export const SPACE_BETWEEN_SWAP_BUBBLES = 12;
+
+// TODO: Need a more reliable way to get the keyboard height
+export const NATIVE_KEYBOARD_HEIGHT = getDefaultKeyboardHeight();
+
+const TOP_INSET = Math.max(safeAreaInsetValues.top, 20);
+
+export const REVIEW_SHEET_ROW_HEIGHT = 10;
+export const REVIEW_SHEET_ROW_GAP = 24;
+export const REVIEW_SHEET_SPONSORED_GAS_OFFSET = 68;
+export const REVIEW_SHEET_HEIGHT = 412;
+export const SETTINGS_SHEET_HEIGHT = 299;
+export const SETTINGS_SHEET_ROW_GAP = 28;
+export const ACTION_BUTTON_HEIGHT = 45;
+export const GAS_SHEET_HEIGHT = 274;
+export const BOTTOM_ACTION_BAR_HEIGHT = Platform.OS === 'android' ? 48 + 32 + safeAreaInsetValues.bottom : 114;
+export const BASE_INPUT_HEIGHT = 104;
+export const BASE_INPUT_WIDTH = deviceUtils.dimensions.width - 24;
+export const EXPANDED_REVIEW_SECTION = 408;
+export const EXPANDED_INPUT_HEIGHT =
+  DEVICE_HEIGHT -
+  TOP_INSET -
+  NAVBAR_HEIGHT_WITH_PADDING -
+  BASE_INPUT_HEIGHT -
+  SPACE_BETWEEN_SWAP_BUBBLES -
+  Math.max(Platform.OS === 'ios' ? safeAreaInsetValues.bottom : NAVIGATION_BAR_HEIGHT, SPACE_BETWEEN_SWAP_BUBBLES);
+export const INPUT_INNER_WIDTH = BASE_INPUT_WIDTH - THICK_BORDER_WIDTH * 2;
+
+export const SLIDER_HEIGHT = 16;
+export const SLIDER_COLLAPSED_HEIGHT = 10;
+export const SLIDER_WIDTH = deviceUtils.dimensions.width - 40;
+export const INITIAL_SLIDER_POSITION = 0.5;
+export const SCRUBBER_WIDTH = 16;
+
+export const SLIDER_ROUND_THRESHOLD_START = SLIDER_WIDTH * 0.01;
+export const SLIDER_ROUND_THRESHOLD_END = SLIDER_WIDTH * 0.99;
+
+export const ETH_COLOR = '#25292E';
+export const ETH_COLOR_DARK = '#677483';
+export const ETH_COLOR_DARK_ACCENT = '#9CA4AD';
+
+export const LONG_PRESS_DELAY_DURATION = 200;
+export const LONG_PRESS_REPEAT_DURATION = 69;
+
+export const STABLECOIN_MINIMUM_SIGNIFICANT_DECIMALS = 2;
+export const MAXIMUM_SIGNIFICANT_DECIMALS = 6;
+//
+// /---- END constants ----/ //
+
+// /---- ⏱️ Animation configs ⏱️ ----/ //
+//
+export const buttonPressConfig = buildTestSafeConfig({ duration: 160, easing: Easing.bezier(0.25, 0.46, 0.45, 0.94) });
+export const caretConfig = buildTestSafeConfig({ duration: 300, easing: Easing.bezier(0.87, 0, 0.13, 1) });
+export const fadeConfig = buildTestSafeConfig({ duration: 200, easing: Easing.bezier(0.22, 1, 0.36, 1) });
+export const pulsingConfig = buildTestSafeConfig({ duration: 1000, easing: Easing.bezier(0.37, 0, 0.63, 1) });
+export const sliderConfig = buildTestSafeConfig({ damping: 40, mass: 1.25, stiffness: 450 });
+export const slowFadeConfig = buildTestSafeConfig({ duration: 300, easing: Easing.bezier(0.22, 1, 0.36, 1) });
+export const snappySpringConfig = buildTestSafeConfig({ damping: 100, mass: 0.8, stiffness: 275 });
+export const snappierSpringConfig = buildTestSafeConfig({ damping: 42, mass: 0.8, stiffness: 800 });
+export const springConfig = buildTestSafeConfig({ damping: 100, mass: 1.2, stiffness: 750 });
+//
+// /---- END animation configs ----/ //
+
+export const highPriceImpactThreshold = 0.05;
+export const severePriceImpactThreshold = 0.1;
+
+export const slippageStep = 0.5;

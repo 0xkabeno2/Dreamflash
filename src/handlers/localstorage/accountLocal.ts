@@ -1,0 +1,117 @@
+import { getAccountLocal, saveAccountLocal } from './common';
+
+const assetsVersion = '0.3.0';
+
+const ACCOUNT_INFO = 'accountInfo';
+const ASSETS = 'assets';
+const SHOWCASE_TOKENS = 'showcaseTokens';
+const HIDDEN_TOKENS = 'hiddenTokens';
+const TRANSACTIONS = 'transactions';
+const UNIQUE_TOKENS = 'uniquetokens';
+const PINNED_COINS = 'pinnedCoins';
+const HIDDEN_COINS = 'hiddenCoins';
+const WEB_DATA_ENABLED = 'webDataEnabled';
+const ENS_REGISTRATIONS = 'ensRegistrations';
+
+export const accountLocalKeys = [
+  ACCOUNT_INFO,
+  ASSETS,
+  ENS_REGISTRATIONS,
+  SHOWCASE_TOKENS,
+  TRANSACTIONS,
+  UNIQUE_TOKENS,
+  PINNED_COINS,
+  HIDDEN_COINS,
+  WEB_DATA_ENABLED,
+];
+
+/**
+ * @desc get assets
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ * @return {Array}
+ */
+export const getAssets = (accountAddress: any, network: any) => getAccountLocal(ASSETS, accountAddress, network, [], assetsVersion);
+
+/**
+ * @desc get profile info
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ * @return {Object}
+ */
+export const getAccountInfo = (accountAddress: any, network: any) =>
+  // @ts-expect-error ts-migrate(2345) FIXME: Argument of type '{}' is not assignable to paramet... Remove this comment to see the full error message
+  getAccountLocal(ACCOUNT_INFO, accountAddress, network, {});
+
+/**
+ * @desc save profile info
+ * @param  {String}   [address]
+ * @param  {Object}    [profile info]
+ * @param  {String}   [network]
+ */
+export const saveAccountInfo = (profileInfo: any, accountAddress: any, network: any) =>
+  saveAccountLocal(ACCOUNT_INFO, profileInfo, accountAddress, network);
+
+/**
+ * @desc get pinned coins
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ * @return {Array}
+ */
+export const getPinnedCoins = (accountAddress: any, network: any) =>
+  // @ts-expect-error ts-migrate(2322) FIXME: Type 'string' is not assignable to type 'never'.
+  getAccountLocal(PINNED_COINS, accountAddress, network, ['eth']);
+
+/**
+ * @desc save pinned coins
+ * @param  {Array}    [pinned coins]
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ */
+export const savePinnedCoins = (pinnedCoins: any, accountAddress: any, network: any) =>
+  saveAccountLocal(PINNED_COINS, pinnedCoins, accountAddress, network);
+
+/**
+ * @desc get hidden coins
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ * @return {Array}
+ */
+export const getHiddenCoins = (accountAddress: any, network: any) => getAccountLocal(HIDDEN_COINS, accountAddress, network, []);
+
+/**
+ * @desc save hidden coins
+ * @param  {Array}    [hidden coins]
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ */
+export const saveHiddenCoins = (hiddenCoins: any, accountAddress: any, network: any) =>
+  saveAccountLocal(HIDDEN_COINS, hiddenCoins, accountAddress, network);
+
+/**
+ * @desc get showcase tokens
+ * @param  {String}   [address]
+ * @param  {String}   [network]
+ * @return {Afray}
+ */
+export const getShowcaseTokens = (accountAddress: any, network: any) => getAccountLocal(SHOWCASE_TOKENS, accountAddress, network, []);
+
+/**
+ * @desc save showcase tokens
+ * @param  {String}   [address]
+ * @param  {Array}    [Showcase tokens]
+ * @param  {String}   [network]
+ */
+export const saveShowcaseTokens = (showcaseTokens: any, accountAddress: any, network: any) =>
+  saveAccountLocal(SHOWCASE_TOKENS, showcaseTokens, accountAddress, network);
+
+/**
+ * Get hidden tokens
+ */
+export const getHiddenTokens = (accountAddress: string, network: string) => getAccountLocal(HIDDEN_TOKENS, accountAddress, network, []);
+
+/**
+ * Save hidden tokens
+ */
+export const saveHiddenTokens = (hiddenTokens: string[], accountAddress: string, network: string) =>
+  saveAccountLocal(HIDDEN_TOKENS, hiddenTokens, accountAddress, network);

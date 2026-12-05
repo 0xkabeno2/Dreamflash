@@ -1,0 +1,175 @@
+import { useMemo } from 'react';
+
+import { createDerivedStore, createQueryStore } from '@storesjs/stores';
+import { isAddress, type Address } from 'viem';
+
+import { type NativeCurrencyKey } from '@/features/currency/types';
+import { type ChainId } from '@/features/network/types/backendNetworks';
+import { usePlacementsStore } from '@/features/placements/stores/placementsStore';
+import { createDiscoverPlacementRefsStore } from '@/features/placements/surfaces/stores/discoverSurfaceStore';
+import { type PlacementId, type PlacementItem } from '@/features/placements/types';
+import { arePlacementItemsEqual } from '@/features/placements/utils/arePlacementItemsEqual';
+import { mapWithConcurrency } from '@/framework/core/utils/mapWithConcurrency';
+import { time } from '@/framework/core/utils/time';
+import { fetchExternalToken, type FormattedExternalAsset } from '@/resources/assets/externalAssetsQuery';
+import { userAssetsStoreManager } from '@/state/assets/userAssetsStoreManager';
+
+// ============ Types ========================================================== //
+
+export type TokenPlacementItem = PlacementItem & {
+  asset: FormattedExternalAsset;
+};
+
+type TokenRefsParams = {
+  currency: NativeCurrencyKey;
+  tokenRefs: readonly string[];
+};
+
+type TokenAssetsByRef = Record<string, FormattedExternalAsset>;
+
+type TokenRefCacheEntry = {
+  asset: FormattedExternalAsset | null;
+  fetchedAt: number;
+};
+
+type TokenRefFetchResult = {
+  asset: FormattedExternalAsset | null;
+  tokenRef: string;
+};
+
+// ============ Constants ====================================================== //
+
+const EMPTY_ITEMS: TokenPlacementItem[] = [];
+
+const TOKEN_REF_FETCH_CONCURRENCY = 4;
+const TOKEN_REFS_STALE_TIME = time.minutes(2);
+// Keep object identity stable for Object.is store selectors; arrays are compared structurally downstream.
+const EMPTY_TOKEN_ASSETS_BY_REF: TokenAssetsByRef = Object.freeze({});
+const tokenRefCache = new Map<string, TokenRefCacheEntry>();
+
+// ============ Cache Control ================================================== //
+
+/**
+ * Clears the module-level token-ref cache so that the next {@link fetchTokenRefs}
+ * call fetches fresh assets from the network, even if refs are within
+ * {@link TOKEN_REFS_STALE_TIME}. Call this before a forced refresh.
+ */
+export function clearTokenRefCache(): void {
+  tokenRefCache.clear();
+}
+
+// ============ Stores ========================================================= //
+
+export const discoverTokenRefsStore = createDiscoverPlacementRefsStore('rainbow');
+
+export const useTokenRefsStore = createQueryStore<TokenAssetsByRef, TokenRefsParams>({
+  fetcher: fetchTokenRefs,
+  enabled: $ => $(discoverTokenRefsStore, s => s.length > 0),
+  params: {
+    currency: $ => $(userAssetsStoreManager, s => s.currency),
+    tokenRefs: $ => $(discoverTokenRefsStore, s => s),
+  },
+  keepPreviousData: true,
+  staleTime: TOKEN_REFS_STALE_TIME,
+  cacheTime: time.minutes(10),
+});
+
+// ============ Placement ====================================================== //
+
+/** Ordered token content; undefined means its initial request is pending. */
+export function useTokensPlacementItems(placementId: PlacementId): TokenPlacementItem[] | undefined {
+  const useItemsStore = useMemo(
+    () =>
+      createDerivedStore(
+        $ => {
+          const placementItems = $(usePlacementsStore, s => s.getPlacement(placementId)?.items ?? EMPTY_ITEMS);
+          const assets = $(useTokenRefsStore, s => s.getData());
+          const isInitialLoad = $(useTokenRefsStore, s => s.getStatus('isInitialLoad'));
+
+          const items: TokenPlacementItem[] = [];
+
+          for (const item of placementItems) {
+            const asset = assets?.[item.id];
+            if (asset) items.push({ ...item, asset });
+          }
+
+          if (items.length) return items;
+
+          return placementItems.length && isInitialLoad ? undefined : EMPTY_ITEMS;
+        },
+        { equalityFn: arePlacementItemsEqual, lockDependencies: true }
+      ),
+    [placementId]
+  );
+
+  return useItemsStore();
+}
+
+// ============ Fetcher ======================================================== //
+
+async function fetchTokenRefs(
+  { currency, tokenRefs }: TokenRefsParams,
+  abortController: AbortController | null
+): Promise<TokenAssetsByRef> {
+  if (!tokenRefs.length) return EMPTY_TOKEN_ASSETS_BY_REF;
+
+  const now = Date.now();
+  const assetsByRef: TokenAssetsByRef = {};
+  const staleTokenRefs: string[] = [];
+
+  for (const tokenRef of tokenRefs) {
+    const cached = tokenRefCache.get(getTokenRefCacheKey(tokenRef, currency));
+    if (cached && now - cached.fetchedAt < TOKEN_REFS_STALE_TIME) {
+      if (cached.asset) assetsByRef[tokenRef] = cached.asset;
+    } else {
+      staleTokenRefs.push(tokenRef);
+    }
+  }
+
+  const results = await mapWithConcurrency(staleTokenRefs, TOKEN_REF_FETCH_CONCURRENCY, tokenRef =>
+    fetchTokenRef(tokenRef, currency, abortController)
+  );
+  const fetchedAt = Date.now();
+
+  for (const result of results) {
+    if (result.status === 'fulfilled' && result.value) {
+      const { asset, tokenRef } = result.value;
+      tokenRefCache.set(getTokenRefCacheKey(tokenRef, currency), { asset, fetchedAt });
+      if (asset) assetsByRef[tokenRef] = asset;
+    }
+  }
+
+  return Object.keys(assetsByRef).length ? assetsByRef : EMPTY_TOKEN_ASSETS_BY_REF;
+}
+
+async function fetchTokenRef(
+  tokenRef: string,
+  currency: TokenRefsParams['currency'],
+  abortController: AbortController | null
+): Promise<TokenRefFetchResult> {
+  const params = parseTokenRef(tokenRef);
+  if (!params) return { asset: null, tokenRef };
+
+  const asset = await fetchExternalToken({ ...params, abortController, currency });
+  return { asset, tokenRef };
+}
+
+// ============ Utilities ====================================================== //
+
+// CMS authors token refs as colon-delimited `address:chainId`, distinct from the app's
+// underscore-delimited `UniqueId` (`address_chainId`) — they are not interchangeable.
+function parseTokenRef(tokenRef: string): { address: Address; chainId: ChainId } | null {
+  const [address, chainId] = tokenRef.split(':');
+  const numericChainId = Number(chainId);
+
+  if (!address || !isAddress(address) || !Number.isInteger(numericChainId)) return null;
+
+  return {
+    address,
+    chainId: numericChainId as ChainId,
+  };
+}
+
+function getTokenRefCacheKey(tokenRef: string, currency: NativeCurrencyKey): string {
+  return `${currency}:${tokenRef}`;
+}

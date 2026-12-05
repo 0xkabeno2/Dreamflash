@@ -1,0 +1,10 @@
+appId: ${APP_ID}
+---
+- runFlow:
+    file: SetCashAccount.yaml
+    env:
+      VALUE: 'true'
+- runFlow:
+    file: SetCashLinkedCard.yaml
+    env:
+      VALUE: 'true'

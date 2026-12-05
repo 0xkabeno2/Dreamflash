@@ -1,0 +1,296 @@
+# PATCH CONTEXT
+# Align rounded corners with the scaled image in `contain` mode on iOS and
+# Android. Update the clipping when the image changes, and clear old rounding
+# when corner settings change.
+#
+# On iOS:
+# - Add `topContain` for browser screenshots: fit to the view's width,
+#   preserve the image's proportions, and align it to the top.
+# - Remove the default gray loading background. Show a spinner only when
+#   requested, and remove it when disabled.
+# - Defer success and error events until React finishes setting the view's
+#   props, so immediate cache hits and invalid sources still notify the caller.
+# - Skip fades for local images and images ready before the view's first frame.
+#   Honor zero transition durations without starting an animation. Cancel old
+#   fades so they cannot leave a replacement image partly transparent.
+#   Immediate memory-cache hits skip fading. Disk-cache hits also skip it when
+#   ready before the first frame; later arrivals can use the configured fade.
+
+diff --git a/node_modules/@candlefinance/faster-image/android/src/main/java/com/candlefinance/fasterimage/FasterImageViewManager.kt b/node_modules/@candlefinance/faster-image/android/src/main/java/com/candlefinance/fasterimage/FasterImageViewManager.kt
+--- a/node_modules/@candlefinance/faster-image/android/src/main/java/com/candlefinance/fasterimage/FasterImageViewManager.kt
++++ b/node_modules/@candlefinance/faster-image/android/src/main/java/com/candlefinance/fasterimage/FasterImageViewManager.kt
+@@ -15,6 +15,8 @@
+ import android.view.View
+ import android.view.ViewOutlineProvider
+ import android.widget.ImageView.ScaleType
++import kotlin.math.min
++import kotlin.math.roundToInt
+ import androidx.appcompat.widget.AppCompatImageView
+ import coil.annotation.ExperimentalCoilApi
+ import coil.imageLoader
+@@ -102,9 +104,7 @@
+           bottomRight = if (options.hasKey("borderBottomRightRadius")) options.getDouble("borderBottomRightRadius") else 0.0,
+         )
+
+-        if (borderRadii.sum() != 0.0) {
+-          setViewBorderRadius(view, borderRadii)
+-        }
++        setViewBorderRadius(view, borderRadii)
+
+       if (RESIZE_MODE.containsKey(resizeMode)) {
+         view.scaleType = RESIZE_MODE[resizeMode]
+@@ -138,6 +138,7 @@
+           .target(
+             onStart = { placeholder ->
+               view.setImageDrawable(placeholder)
++              view.invalidateOutline()
+             },
+             onSuccess = { result ->
+               val event = Arguments.createMap()
+@@ -160,6 +161,7 @@
+                 grayscaleDrawable.colorFilter = colorFilter
+                 view.setImageDrawable(grayscaleDrawable)
+               }
++              view.invalidateOutline()
+             },
+             onError = { error ->
+                 val event = Arguments.createMap()
+@@ -169,6 +171,7 @@
+                   .getJSModule(RCTEventEmitter::class.java)
+                   .receiveEvent(view.id, "onError", event)
+                 view.setImageDrawable(error ?: failureDrawable)
++                view.invalidateOutline()
+             }
+           )
+           .crossfade(transitionDuration.toInt() ?: 100)
+@@ -186,13 +189,31 @@
+       private fun setViewBorderRadius(view: AppCompatImageView, borderRadii: BorderRadii) {
++        if (borderRadii.sum() == 0.0) {
++          view.clipToOutline = false
++          view.outlineProvider = ViewOutlineProvider.BACKGROUND
++          return
++        }
++
+         view.clipToOutline = true
+         view.outlineProvider = object : ViewOutlineProvider() {
+-          override fun getOutline(view: View, outline: Outline) {
++          override fun getOutline(outlinedView: View, outline: Outline) {
+             val width = view.width
+             val height = view.height
++            val rect = Rect(0, 0, width, height)
++            val drawable = view.drawable
++
++            if (view.scaleType == ScaleType.FIT_CENTER && drawable != null && drawable.intrinsicWidth > 0 && drawable.intrinsicHeight > 0) {
++              val scale = min(width.toFloat() / drawable.intrinsicWidth, height.toFloat() / drawable.intrinsicHeight)
++              val fittedWidth = (drawable.intrinsicWidth * scale).roundToInt()
++              val fittedHeight = (drawable.intrinsicHeight * scale).roundToInt()
++              val left = (width - fittedWidth) / 2
++              val top = (height - fittedHeight) / 2
++              rect.set(left, top, left + fittedWidth, top + fittedHeight)
++            }
++
+             val nonUniformRadiiSum = borderRadii.sum() - borderRadii.uniform
+
+             if (nonUniformRadiiSum == 0.0 || nonUniformRadiiSum == borderRadii.uniform) {
+-              outline.setRoundRect(0, 0, width, height, borderRadii.uniform.toFloat())
++              outline.setRoundRect(rect, borderRadii.uniform.toFloat())
+               return
+             }
+
+@@ -202,8 +223,6 @@
+               borderRadii.bottomRight.toFloat(), borderRadii.bottomRight.toFloat(),
+               borderRadii.bottomLeft.toFloat(), borderRadii.bottomLeft.toFloat(),
+             )
+-
+-            val rect = Rect(0, 0, width, height)
+
+             val path = Path().apply {
+               addRoundRect(
+diff --git a/node_modules/@candlefinance/faster-image/ios/FasterImageViewManager.swift b/node_modules/@candlefinance/faster-image/ios/FasterImageViewManager.swift
+--- a/node_modules/@candlefinance/faster-image/ios/FasterImageViewManager.swift
++++ b/node_modules/@candlefinance/faster-image/ios/FasterImageViewManager.swift
+@@ -64,13 +64,7 @@
+     init() {
+         super.init(frame: .zero)
+         addSubview(lazyImageView)
+-        lazyImageView.translatesAutoresizingMaskIntoConstraints = false
+-        NSLayoutConstraint.activate([
+-            lazyImageView.topAnchor.constraint(equalTo: topAnchor),
+-            lazyImageView.bottomAnchor.constraint(equalTo: bottomAnchor),
+-            lazyImageView.leadingAnchor.constraint(equalTo: leadingAnchor),
+-            lazyImageView.trailingAnchor.constraint(equalTo: trailingAnchor),
+-        ])
++        lazyImageView.placeholderView = nil
+         lazyImageView.pipeline = .shared
+         lazyImageView.priority = .high
+         lazyImageView.onCompletion = { [weak self] result in
+@@ -95,9 +89,7 @@
+     @objc var source: NSDictionary? = nil {
+         didSet {
+             guard let source = source else {
+-                onError?([
+-                    "error": "Expected a valid source but got: \("nil")",
+-                ])
++                sendError("Expected a valid source but got: nil")
+                 return
+             }
+             do {
+@@ -141,20 +133,19 @@
+                     
+                     urlRequest = urlRequestFromOptions
+                 } else {
+-                    onError?([
+-                        "error": "Expected a valid url but got: \(options.url)",
+-                    ])
++                    sendError("Expected a valid url but got: \(options.url)")
+                 }
+             } catch {
+-                onError?([
+-                    "error": error.localizedDescription,
+-                ])
++                sendError(error.localizedDescription)
+             }
+         }
+     }
+
+     private func applyBorderRadii() {
+       let radiiSum = borderRadii.sum()
++
++      lazyImageView.layer.cornerRadius = 0
++      lazyImageView.layer.mask = nil
+
+       if radiiSum != 0.0 {
+         let nonUniformRadiiiSum = radiiSum - borderRadii.uniform
+@@ -207,6 +198,23 @@
+
+     override func layoutSubviews() {
+         super.layoutSubviews()
++
++        var imageBounds = bounds
++        if let image = lazyImageView.imageView.image, resizeMode == "contain" || resizeMode == "topContain" {
++            let scale = resizeMode == "topContain"
++                ? bounds.width / image.size.width
++                : min(bounds.width / image.size.width, bounds.height / image.size.height)
++            let width = image.size.width * scale
++            let height = image.size.height * scale
++            imageBounds = CGRect(
++                x: (bounds.width - width) / 2,
++                y: resizeMode == "topContain" ? 0 : (bounds.height - height) / 2,
++                width: width,
++                height: height
++            )
++        }
++
++        lazyImageView.frame = imageBounds
+         applyBorderRadii()
+     }
+
+@@ -235,11 +243,13 @@
+
+     var showActivityIndicator = false {
+         didSet {
+-            let activity = UIActivityIndicatorView()
+-            if self.activityColor != nil {
+-                activity.color = self.activityColor
+-            }
+-            lazyImageView.placeholderView = activity
++            if showActivityIndicator {
++                let activity = UIActivityIndicatorView()
++                activity.color = activityColor
++                lazyImageView.placeholderView = activity
++            } else if lazyImageView.placeholderView is UIActivityIndicatorView {
++                lazyImageView.placeholderView = nil
++            }
+         }
+     }
+
+@@ -249,6 +259,7 @@
+         didSet {
+             let mode = ResizeMode(rawValue: resizeMode)
+             lazyImageView.imageView.contentMode = mode?.contentMode ?? .scaleAspectFit
++            setNeedsLayout()
+         }
+     }
+
+@@ -359,18 +370,28 @@
+
+ fileprivate extension FasterImageView {
+
++    func sendError(_ message: String) {
++        DispatchQueue.main.async { [weak self] in
++            self?.onError?(["error": message])
++        }
++    }
++
+     func completionHandler(with result: Result<ImageResponse, Error>) {
+         switch result {
+         case .success(let value):
+-            onSuccess?([
++            setNeedsLayout()
++            let event: [String: Any] = [
+                 "width": value.image.size.width,
+                 "height": value.image.size.height,
+                 "source": value.urlResponse?.url?.absoluteString ?? ""
+-            ])
++            ]
++            // A cached image can finish before React installs the event callbacks.
++            DispatchQueue.main.async { [weak self] in
++                self?.onSuccess?(event)
++            }
++
+         case .failure(let error):
+-            onError?([
+-                "error": error.localizedDescription,
+-            ])
++            sendError(error.localizedDescription)
+         }
+     }
+
+diff --git a/node_modules/@candlefinance/faster-image/lib/typescript/index.d.ts b/node_modules/@candlefinance/faster-image/lib/typescript/index.d.ts
+--- a/node_modules/@candlefinance/faster-image/lib/typescript/index.d.ts
++++ b/node_modules/@candlefinance/faster-image/lib/typescript/index.d.ts
+@@ -1,5 +1,5 @@
+ import { ImageStyle, ColorValue } from 'react-native';
+-export type IOSImageResizeMode = 'fill' | 'contain' | 'cover' | 'center' | 'top' | 'bottom' | 'left' | 'right' | 'topLeft' | 'topRight' | 'bottomLeft' | 'bottomRight';
++export type IOSImageResizeMode = 'fill' | 'contain' | 'cover' | 'center' | 'top' | 'topContain' | 'bottom' | 'left' | 'right' | 'topLeft' | 'topRight' | 'bottomLeft' | 'bottomRight';
+ export type AndroidImageResizeMode = 'fill' | 'contain' | 'cover' | 'center' | 'top' | 'bottom';
+ export type ImageOptions = {
+     blurhash?: string;
+diff --git a/node_modules/@candlefinance/faster-image/src/index.tsx b/node_modules/@candlefinance/faster-image/src/index.tsx
+--- a/node_modules/@candlefinance/faster-image/src/index.tsx
++++ b/node_modules/@candlefinance/faster-image/src/index.tsx
+@@ -15,6 +15,7 @@
+   | 'bottom'
+   | 'left'
+   | 'right'
++  | 'topContain'
+   | 'topLeft'
+   | 'topRight'
+   | 'bottomLeft'
+diff --git a/node_modules/@candlefinance/faster-image/ios/NukeUI/LazyImageView.swift b/node_modules/@candlefinance/faster-image/ios/NukeUI/LazyImageView.swift
+--- a/node_modules/@candlefinance/faster-image/ios/NukeUI/LazyImageView.swift
++++ b/node_modules/@candlefinance/faster-image/ios/NukeUI/LazyImageView.swift
+@@ -235,6 +235,9 @@
+
+         imageView.image = nil
+         imageView.isHidden = true
++#if !os(macOS)
++        imageView.layer.removeAnimation(forKey: "opacity")
++#endif
+
+         customImageView?.removeFromSuperview()
+
+@@ -441,7 +444,12 @@
+     }
+ #else
+     private func runFadeInTransition(duration: TimeInterval) {
+-        guard !imageView.isHidden else { return }
++        // Local images and views not yet committed need no load transition.
++        guard duration > 0,
++              !imageView.isHidden,
++              request?.url?.isLocalResource != true,
++              window != nil,
++              layer.presentation() != nil else { return }
+         imageView.alpha = 0
+         UIView.animate(withDuration: duration, delay: 0, options: [.allowUserInteraction]) {
+             self.imageView.alpha = 1

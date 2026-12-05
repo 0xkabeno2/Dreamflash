@@ -1,0 +1,220 @@
+import React from 'react';
+import { Platform } from 'react-native';
+
+import { upperCase, upperFirst } from 'lodash';
+import PropTypes from 'prop-types';
+
+import ContextMenuButton from '@/components/native-context-menu/contextMenu';
+import { Inline } from '@/design-system';
+import { opacity } from '@/design-system/utils/opacity';
+import styled from '@/framework/ui/styled-thing';
+import { showActionSheetWithOptions } from '@/framework/ui/utils/actionsheet';
+import * as i18n from '@/languages';
+import { padding } from '@/styles';
+import magicMemo from '@/utils/magicMemo';
+import { openInBrowser } from '@/utils/openInBrowser';
+
+import { ButtonPressAnimation } from '../animations/ButtonPressAnimation';
+import { Centered, Column } from '../layout';
+import { Text as TextElement } from '../text';
+
+const HairlineSpace = '\u200a';
+
+const PropertyActionsEnum = {
+  openURL: 'openURL',
+  viewTraitOnNftMarketplace: 'viewTraitOnNftMarketplace',
+};
+
+const getViewTraitOnNftMarketplaceAction = marketplaceName => {
+  return {
+    actionKey: PropertyActionsEnum.viewTraitOnNftMarketplace,
+    actionTitle: i18n.t(i18n.l.expanded_state.unique_expanded.view_all_with_property),
+    discoverabilityTitle: marketplaceName,
+    icon: {
+      iconType: 'SYSTEM',
+      iconValue: 'magnifyingglass.circle.fill',
+    },
+  };
+};
+
+const openTraitURLInBrowserAction = {
+  actionKey: PropertyActionsEnum.openURL,
+  get actionTitle() {
+    return i18n.t(i18n.l.expanded_state.unique_expanded.open_in_web_browser);
+  },
+  icon: {
+    iconType: 'SYSTEM',
+    iconValue: 'safari.fill',
+  },
+};
+
+const TagBorderRadius = 16;
+
+const Container = styled(Column)({
+  ...padding.object(8, 10),
+  borderRadius: TagBorderRadius,
+  textAlign: 'left',
+  zIndex: 1,
+});
+
+const OuterBorder = styled(Centered)({
+  borderColor: ({ color, theme: { colors } }) => color || opacity(colors.whiteLabel, 0.15),
+  borderRadius: TagBorderRadius,
+  borderWidth: 2,
+  flex: 0,
+  overflow: 'hidden',
+  zIndex: 2,
+});
+
+const Text = styled(TextElement).attrs(({ color, theme: { colors } }) => ({
+  color: color || colors.whiteLabel,
+  size: 'lmedium',
+  weight: 'semibold',
+}))({
+  lineHeight: 18,
+});
+
+const Title = styled(TextElement).attrs(({ color, theme: { colors } }) => ({
+  color: color || opacity(colors.whiteLabel, 0.5),
+  size: 'tiny',
+  weight: 'heavy',
+}))({
+  lineHeight: 13,
+  marginBottom: 1,
+});
+
+const getNftTraitUrl = (marketplaceId, collectionId, traitTitle, traitValue) => {
+  switch (marketplaceId) {
+    case 'stratos':
+      return `https://stratosnft.io/collection/${collectionId}?attributes=${traitTitle}:${traitValue}`;
+    case 'quixotic':
+      return `https://qx.app/collection/${collectionId}?attributes=${traitTitle}:${traitValue}`;
+    case 'trove':
+      return `https://trove.treasure.lol/collection/${collectionId}?trait%5B%5D=${traitTitle}%3A${traitValue}`;
+    default:
+      return `https://opensea.io/collection/${collectionId}?search[stringTraits][0][name]=${traitTitle}&search[stringTraits][0][values][0]=${traitValue}`;
+  }
+};
+
+const Tag = ({
+  color,
+  disableMenu,
+  slug,
+  text,
+  title,
+  marketplaceId,
+  marketplaceName,
+  originalValue,
+  lowercase,
+  hideNftMarketplaceAction,
+  ...props
+}) => {
+  const isURL = typeof originalValue === 'string' && originalValue.toLowerCase().startsWith('https://');
+
+  const viewTraitOnNftMarketplaceAction = getViewTraitOnNftMarketplaceAction(marketplaceName);
+
+  const handlePressMenuItem = useCallback(
+    ({ nativeEvent: { actionKey } }) => {
+      if (actionKey === PropertyActionsEnum.viewTraitOnNftMarketplace) {
+        const nftTraitUrl = getNftTraitUrl(marketplaceId, slug, title, originalValue);
+        openInBrowser(nftTraitUrl);
+      } else if (actionKey === PropertyActionsEnum.openURL) {
+        openInBrowser(originalValue);
+      }
+    },
+    [marketplaceId, slug, title, originalValue]
+  );
+
+  const onPressAndroid = useCallback(() => {
+    const androidContractActions = [];
+
+    if (!hideNftMarketplaceAction) {
+      androidContractActions.push(viewTraitOnNftMarketplaceAction.actionTitle);
+    }
+
+    if (isURL) {
+      androidContractActions.push(openTraitURLInBrowserAction.actionTitle);
+    }
+
+    showActionSheetWithOptions(
+      {
+        options: androidContractActions,
+        title: '',
+      },
+      idx => {
+        if (androidContractActions[idx] === viewTraitOnNftMarketplaceAction.actionTitle) {
+          const nftTraitUrl = getNftTraitUrl(marketplaceId, slug, title, originalValue);
+          openInBrowser(nftTraitUrl);
+        } else if (androidContractActions[idx] === openTraitURLInBrowserAction.actionTitle) {
+          openInBrowser(originalValue);
+        }
+      }
+    );
+  }, [hideNftMarketplaceAction, isURL, viewTraitOnNftMarketplaceAction.actionTitle, marketplaceId, slug, title, originalValue]);
+
+  const menuConfig = useMemo(() => {
+    const menuItems = [];
+
+    if (!hideNftMarketplaceAction) {
+      menuItems.push(viewTraitOnNftMarketplaceAction);
+    }
+
+    if (isURL) {
+      menuItems.push(openTraitURLInBrowserAction);
+    }
+
+    return {
+      menuItems,
+      menuTitle: '',
+    };
+  }, [hideNftMarketplaceAction, isURL, viewTraitOnNftMarketplaceAction]);
+
+  const textWithUpdatedCase = lowercase ? text : upperFirst(text);
+
+  const ButtonWrapper = ({ children }) =>
+    disableMenu || menuConfig.menuItems.length === 0 ? (
+      children
+    ) : (
+      <ContextMenuButton
+        activeOpacity={0}
+        menuConfig={menuConfig}
+        {...(Platform.OS === 'android' ? { onPress: onPressAndroid } : {})}
+        enableContextMenu
+        onPressMenuItem={handlePressMenuItem}
+        wrapNativeComponent={false}
+      >
+        <ButtonPressAnimation>{children}</ButtonPressAnimation>
+      </ContextMenuButton>
+    );
+
+  return (
+    <ButtonWrapper>
+      <OuterBorder {...props} color={color}>
+        <Container>
+          <Title color={color}>{upperCase(title)}</Title>
+          <Inline wrap={false}>
+            <Text>{textWithUpdatedCase}</Text>
+          </Inline>
+        </Container>
+      </OuterBorder>
+    </ButtonWrapper>
+  );
+};
+
+Tag.propTypes = {
+  color: PropTypes.string.isRequired,
+  slug: PropTypes.string.isRequired,
+  text: PropTypes.string.isRequired,
+  title: PropTypes.string.isRequired,
+};
+
+export default magicMemo(Tag, [
+  'color',
+  'slug',
+  'text',
+  'title',
+  'marketplaceId',
+  'marketplaceName',
+  'originalValue',
+  'hideNftMarketplaceAction',
+]);

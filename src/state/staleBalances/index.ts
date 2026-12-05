@@ -1,0 +1,100 @@
+import { createBaseStore } from '@storesjs/stores';
+
+const TIME_TO_WATCH = 600000;
+
+type StaleBalanceInfo = {
+  address: string;
+  expirationTime?: number;
+  transactionHash: string;
+};
+
+type StaleBalances = {
+  [key: string]: StaleBalanceInfo;
+};
+
+export type StaleBalancesByChainId = {
+  [key: number]: StaleBalances;
+};
+
+export type StaleBalancesState = {
+  addStaleBalance: ({ address, chainId, info }: { address: string; chainId: number; info: StaleBalanceInfo }) => void;
+  clearExpiredData: (address: string) => void;
+  getStaleBalancesQueryParam: (address: string) => string;
+  staleBalances: Record<string, StaleBalancesByChainId>;
+};
+
+export const staleBalancesStore = createBaseStore<StaleBalancesState>(
+  (set, get) => ({
+    addStaleBalance: ({ address, chainId, info }: { address: string; chainId: number; info: StaleBalanceInfo }) => {
+      set(state => {
+        const { staleBalances } = state;
+        const staleBalancesForUser = staleBalances[address] || {};
+        const staleBalancesForChain = staleBalancesForUser[chainId] || {};
+        const newStaleBalancesForChain = {
+          ...staleBalancesForChain,
+          [info.address]: {
+            ...info,
+            expirationTime: info.expirationTime || Date.now() + TIME_TO_WATCH,
+          },
+        };
+        const newStaleBalancesForUser = {
+          ...staleBalancesForUser,
+          [chainId]: newStaleBalancesForChain,
+        };
+        return {
+          staleBalances: {
+            ...staleBalances,
+            [address]: newStaleBalancesForUser,
+          },
+        };
+      });
+    },
+    clearExpiredData: (address: string) => {
+      set(state => {
+        const { staleBalances } = state;
+        const staleBalancesForUser = staleBalances[address] || {};
+        const newStaleBalancesForUser: StaleBalancesByChainId = {
+          ...staleBalancesForUser,
+        };
+        for (const c of Object.keys(staleBalancesForUser)) {
+          const chainId = parseInt(c, 10);
+          const newStaleBalancesForChain = {
+            ...(staleBalancesForUser[chainId] || {}),
+          };
+          for (const staleBalance of Object.values(newStaleBalancesForChain)) {
+            if (typeof staleBalance.expirationTime === 'number' && staleBalance.expirationTime <= Date.now()) {
+              delete newStaleBalancesForChain[staleBalance.address];
+            }
+          }
+          newStaleBalancesForUser[chainId] = newStaleBalancesForChain;
+        }
+        return {
+          staleBalances: {
+            ...staleBalances,
+            [address]: newStaleBalancesForUser,
+          },
+        };
+      });
+    },
+    getStaleBalancesQueryParam: (address: string) => {
+      const tokens = [];
+      const { staleBalances } = get();
+      const staleBalancesForUser = staleBalances[address];
+      for (const c of Object.keys(staleBalancesForUser)) {
+        const chainId = parseInt(c, 10);
+        const staleBalancesForChain = staleBalancesForUser[chainId];
+        for (const staleBalance of Object.values(staleBalancesForChain)) {
+          if (typeof staleBalance.expirationTime === 'number') {
+            tokens.push(`${chainId}.${staleBalance.address}`);
+          }
+        }
+      }
+      return tokens.length > 0 ? '&tokens=' + tokens.join(',') : '';
+    },
+    staleBalances: {},
+  }),
+  {
+    storageKey: 'staleBalances',
+    version: 0,
+  }
+);

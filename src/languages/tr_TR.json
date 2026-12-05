@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "Gizle",
+      "label_24h": "24s",
+      "label_asset": "Varlık",
+      "label_price": "Fiyat",
+      "label_quantity": "Miktar",
+      "label_status": "Durum",
+      "label_total": "Toplam",
+      "low_market_value": "düşük piyasa değeriyle",
+      "no_market_value": "piyasa değeri olmadan",
+      "show": "Göster",
+      "show_all": "Hepsini göster",
+      "show_less": "Daha az göster",
+      "tab_tokens": "Tokenler",
+      "tab_balances_empty_state": "Bakiye",
+      "tab_balances_tooltip": "Ethereum ve Token Bakiyeleri",
+      "tab_claimables": "Talep Edilebilirler",
+      "tab_collectibles": "Koleksiyonlar",
+      "tab_interactions": "Etkileşimler",
+      "tab_interactions_tooltip": "Akıllı Sözleşme Etkileşimleri",
+      "tab_investments": "Havuzlar",
+      "tab_savings": "Tasarruflar",
+      "tab_showcase": "Vitrin",
+      "tab_perps": "Vadeli İşlemler",
+      "tab_polymarket": "Tahminler",
+      "tab_positions": "Pozisyonlar",
+      "tab_rewards": "Ödüller",
+      "tab_transactions": "İşlemler",
+      "tab_transactions_tooltip": "İşlemler ve Token Transferleri",
+      "tab_uniquetokens": "Eşsiz Tokenler",
+      "tab_uniquetokens_tooltip": "Eşsiz Tokenler",
+      "token": "token",
+      "tokens": "tokenler",
+      "tx_failed": "Başarısız",
+      "tx_fee": "Ücret",
+      "tx_from": "Gönderen",
+      "tx_from_lowercase": "gönderen",
+      "tx_hash": "İşlem Hash",
+      "tx_pending": "Beklemede",
+      "tx_received": "Alınan",
+      "tx_self": "Kendi",
+      "tx_sent": "Gönderilen",
+      "tx_timestamp": "Zaman Damgası",
+      "tx_to": "Kime",
+      "tx_to_lowercase": "kime",
+      "unknown_token": "Bilinmeyen Token"
+    },
+    "activity_list": {
+      "title": "Aktivite",
+      "empty_state": {
+        "default_label": "Henüz işlem yok",
+        "recycler_label": "Henüz işlem yok",
+        "testnet_label": "Testnet işlem geçmişiniz şimdi başlıyor!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "veya cüzdanınıza ETH gönderin",
+        "send_from_another_source": "Coinbase'den veya başka bir borsadan gönderin—veya bir arkadaşınızdan isteyin!"
+      },
+      "limit_left_this_week": "Bu hafta kalan $%{remainingLimit}",
+      "limit_left_this_year": "Bu yıl kalan $%{remainingLimit}",
+      "test_eth": {
+        "add_from_faucet": "Musluktan ekleyin",
+        "or_send_test_eth": "veya cüzdanınıza test ETH gönderin",
+        "request_test_eth": "%{testnetName} musluğundan test ETH isteyin",
+        "send_test_eth_from_another_source": "Başka bir %{testnetName} cüzdanından test ETH gönderin - veya bir arkadaşınızdan isteyin!"
+      },
+      "to_get_started_android": "Başlamak için, biraz ETH satın alın",
+      "to_get_started_ios": "Başlamak için, Apple Pay ile biraz ETH satın alın",
+      "weekly_limit_reached": "Haftalık limit ulaşıldı",
+      "yearly_limit_reached": "Yıllık limit ulaşıldı"
+    },
+    "assets": {
+      "unkown_token": "Bilinmeyen Token"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "Aktiviteler",
+        "animals": "Hayvanlar ve Doğa",
+        "flags": "Bayraklar",
+        "food": "Yiyecek ve İçecek",
+        "objects": "Nesneler",
+        "smileys": "Gülücükler ve İnsanlar",
+        "symbols": "Semboller",
+        "travel": "Seyahat & Yerler"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "Yedekleme süreciyle devam etmek için kimlik doğrulamanız gerekiyor",
+        "decrypting_data": "Yanlış şifre! Lütfen tekrar deneyin.",
+        "no_backups_found": "Önceki yedeğinizi bulamadık!",
+        "cant_get_encrypted_data": "Bu sefer yedeğinize erişemedik. Lütfen daha sonra tekrar deneyin.",
+        "missing_pin": "PIN kodunuz işlenirken bir şeyler yanlış gitti. Lütfen daha sonra tekrar deneyin.",
+        "generic": "Yedekleme yapmaya çalışırken hata. Hata kodu: %{errorCodes}",
+        "no_keys_found": "Anahtar bulunamadı. Lütfen tekrar deneyin.",
+        "backup_not_found": "Yedek bulunamadı. Lütfen tekrar deneyin.",
+        "no_account_found": "Yedek dosyaları alınamadı. Giriş yaptığınızdan emin olun.",
+        "damaged_wallet": "Cüzdanı yedekleme başarısız. Anahtar zincir verileri eksik."
+      },
+      "wrong_pin": "Girdiğiniz PIN kodu yanlış ve bir yedekleme yapamıyoruz. Lütfen doğru kodla tekrar deneyin.",
+      "already_backed_up": {
+        "backed_up": "Yedeklendi",
+        "backed_up_manually": "Manuel olarak yedeklendi",
+        "backed_up_message": "Cüzdanınız yedeklendi",
+        "imported": "İçe Aktarıldı",
+        "imported_message": "Cüzdanınız içe aktarıldı"
+      },
+      "wallet_group_title_plural": "Cüzdan Grubu %{walletGroupNumber}",
+      "wallet_group_title_singular": "Cüzdan Grubu",
+      "private_key_plural": "Private Key %{privateKeyNumber}",
+      "private_key_singluar": "Özel Anahtar",
+      "backup_deleted_successfully": "Yedeklemeler Başarıyla Silindi",
+      "cloud": {
+        "no_backups": "Hiçbir yedekleme bulunamadı",
+        "failed_to_fetch_backups": "Yedekler alınamadı",
+        "retry": "Tekrar dene",
+        "refresh": "Yenile",
+        "syncing_cloud_store": "%{cloudPlatformName} ile senkronize ediliyor",
+        "fetching_backups": "%{cloudPlatformName} yedekleri alınıyor",
+        "back_up_to_platform": "%{cloudPlatformName}'ya yedekle",
+        "restore_from_platform": "%{cloudPlatformName}'dan geri yükle",
+        "restoration_in_progress": "Geri yükleme devam ediyor",
+        "how_would_you_like_to_backup": "Cüzdanınızı nasıl yedeklemek istersiniz?",
+        "manage_platform_backups": "%{cloudPlatformName} Yedeklerini Görüntüle",
+        "cloud_platform_backup_settings": "%{cloudPlatformName} Yedekleme Ayarları",
+        "cloud_backup": "Bulut Yedekleme",
+        "backing_up": "Yedekleniyor...",
+        "backup_success": "Başarıyla yedeklendi",
+        "backup_failed": "Yedekleme Başarısız",
+        "manual_backup": "Manuel yedekleme",
+        "back_to_cloud_platform_now": "Şimdi %{cloudPlatform}a Yedekle",
+        "add_wallet_to_cloud_backups": "Bu cüzdanı bulut yedeğinize ekleyin mi?",
+        "enable_cloud_backups": "Bulut Yedeklemelerini Etkinleştir",
+        "mayber_later": "Belki Daha Sonra",
+        "recommended_for_beginners": "Yeni başlayanlar için tavsiye edilir.",
+        "choose_backup": "Geri yüklemek istediğiniz yedeği seçin",
+        "backup_to_cloud_now": "Şimdi %{cloudPlatformName}'a Yedekle",
+        "choose_backup_cloud_description": "Cüzdanınızı güvenli bir şekilde %{cloudPlatform}a yedekleyin, böylece cihazınızı kaybederseniz veya yeni bir cihaz alırsanız geri yükleyebilirsiniz.",
+        "choose_backup_manual_description": "Gizli cümlenizi güvenli bir yere kaydederek cüzdanınızı manuel olarak yedekleyin.",
+        "enable_cloud_backups_description": "Cüzdanlarınızı manuel olarak yedeklemeyi tercih ediyorsanız, bunu aşağıdan yapabilirsiniz.",
+        "latest_backup": "En Son Yedekleme: %{date}",
+        "back_up_all_wallets_to_cloud": "Tüm Cüzdanları %{cloudPlatformName}a Yedekle",
+        "most_recent_backup": "En Son Yedekleme",
+        "out_of_date": "Güncel Değil",
+        "up_to_date": "Güncel",
+        "older_backups": "Daha Eski Yedekler",
+        "no_older_backups": "Daha Eski Yedek Bulunamadı",
+        "older_backups_title": "%{date} tarihinde, %{time} saatinde",
+        "statuses": {
+          "not_enabled": "Etkin Değil",
+          "syncing": "Senkronize ediliyor",
+          "out_of_date": "Güncel Değil",
+          "up_to_date": "Güncel"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "Bu şifre",
+          "not": "değildir",
+          "a_password_youll_remember_part_two": "geri alınamaz. Hatırlayacağınız bir şifre seçtiğinizden emin olun.",
+          "backup_password": "Şifre",
+          "choose_a_password": "Yedeğinizi güvende tutmak için bir şifre oluşturun",
+          "confirm_backup": "Yedeği Onayla",
+          "enter_backup_password": "Yedekleme şifrenizi girin",
+          "to_restore_from_backup": "Bu yedeklemeyi geri yüklemek için, yedekleme yaparken oluşturduğunuz şifreyi girin",
+          "confirm_password": "Şifreyi onaylayın",
+          "confirm_placeholder": "Şifreyi Yeniden Girin",
+          "it_cant_be_recovered": "Geride alınamaz!",
+          "minimum_characters": "Minimum %{minimumLength} karakter",
+          "passwords_dont_match": "Şifreler uyuşmuyor",
+          "strength": {
+            "level1": "Zayıf şifre",
+            "level2": "İyi şifre",
+            "level3": "Harika şifre",
+            "level4": "Güçlü şifre"
+          },
+          "use_a_longer_password": "Daha uzun bir şifre kullanın"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "Ekle %{cloudPlatformName} Yedeğe",
+        "backup_password_placeholder": "Yedekleme Şifresi",
+        "confirm_backup": "Yedeği Onayla",
+        "enter_backup_description": "Bu cüzdanı %{cloudPlatformName} yedeğinize eklemek için, mevcut yedek şifrenizi girin",
+        "enter_backup_password": "Yedek şifresini gir"
+      },
+      "explainers": {
+        "backup": "Bu şifreyi unutmayın! Bu sizin %{cloudPlatformName} şifrenizden farklıdır ve güvenli bir yere kaydetmelisiniz.\n\nGelecekte cüzdanınızı yedeğinden geri yüklemek için buna ihtiyacınız olacak.",
+        "add_to_backups": "Birden fazla yedeklenmesi gereken cüzdanınız var. Güvenlik nedenleriyle şu anda sadece tek bir cüzdan yedekleyebiliyoruz.",
+        "if_lose_cloud": "Bu cihazı kaybederseniz, şifreli cüzdan yedeğinizi %{cloudPlatformName}dan geri alabilirsiniz.",
+        "if_lose_imported": "Bu cihazı kaybederseniz, cüzdanınızı ilk başta içe aktardığınız anahtar ile geri yükleyebilirsiniz.",
+        "if_lose_manual": "Bu cihazı kaybederseniz, kaydettiğiniz gizli ifade ile cüzdanınızı geri yükleyebilirsiniz."
+      },
+      "manual": {
+        "backup_manually": "Manuel Yedekle",
+        "label": "%{typeName}inizi kaydedin",
+        "with_your_label": "%{typeName}iniz",
+        "backup_manually_now": "Bu cüzdanı yedeklemek ister misiniz?",
+        "back_up_now": "Şimdi Yedekle",
+        "already_backed_up": "Zaten yedeklendi",
+        "pkey": {
+          "confirm_save": "􀆅 Anahtarımı kaydettim",
+          "save_them": "Onu kopyalayın ve şifre yöneticinizde veya başka bir güvenli yerde saklayın.",
+          "these_keys": "Bu cüzdanınızın anahtarıdır!",
+          "description": "Bu anahtara sahip olan herkes cüzdanınıza erişebilir! Asla paylaşmamalısınız."
+        },
+        "seed": {
+          "confirm_save": "􀆅 Bu kelimeleri kaydettim",
+          "save_them": "Onları yazın veya şifre yöneticinize kaydedin.",
+          "these_keys": "Bu kelimeler cüzdanınızın anahtarlarıdır!",
+          "description": "Bu kelimeler cüzdanınızın anahtarlarıdır. Onları güvenli bir yerde sakladığınızdan emin olun."
+        },
+        "create_new_secret_phrase": "Yeni Bir Gizli İfade Oluştur"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "Cüzdanınızı yedekleyin",
+        "dont_risk": "Paranızı riske atmayın! Cüzdanınızı yedekleyin ki bu cihazı kaybederseniz geri alabilesiniz.",
+        "not_backed_up": "Yedeklenmemiş"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "Yedekleme Şifresi",
+        "confirm_backup": "Yedeği Onayla",
+        "enter_backup_password": "Yedekleme şifresini girin",
+        "enter_backup_password_description": "Cüzdanınızı geri yüklemek için oluşturduğunuz yedekleme şifresini girin",
+        "error_while_restoring": "Yedekleme geri yüklenirken hata",
+        "incorrect_pin_code": "Yanlış PIN kodu",
+        "incorrect_password": "Yanlış Şifre",
+        "restore_from_cloud_platform": "%{cloudPlatformName}'dan geri yükle"
+      },
+      "secret": {
+        "anyone_who_has_these": "Bu kelimelere sahip olan herkes tüm cüzdanınıza erişebilir!",
+        "biometrically_secured": "Hesabınız, parmak izi veya yüz tanıma gibi biyometrik verilerle güvence altına alınmıştır. Kurtarma cümlenizi görmek için, telefonunuzun ayarlarında biyometriyi açın.",
+        "no_seed_phrase": "Tohum ifadenizi alamadık. Lütfen biyometrik verilerinizi, parmak iziniz veya yüz tanımanız gibi, doğru bir şekilde kullanarak doğruladığınızdan veya PIN kodunuzu doğru girdiğinizden emin olun.",
+        "copy_to_clipboard": "Panoya Kopyala",
+        "for_your_eyes_only": "Sadece gözleriniz için",
+        "private_key_title": "Özel Anahtar",
+        "secret_phrase_title": "Gizli İfade",
+        "show_recovery": "Kurtarmayı Göster %{typeName}",
+        "view_private_key": "Özel anahtarı görüntüle",
+        "view_secret_phrase": "Gizli ifadeyi görüntüle",
+        "you_need_to_authenticate": "Kurtarmanıza erişmek için doğrulama yapmanız gerekiyor %{typeName}"
+      },
+      "warning": {
+        "before_you_proceed": "Devam etmeden önce",
+        "title": "Sizin %{typeName}'inizi görüntüleyin",
+        "never_share": "%{typeName} 'inizi asla paylaşmayın ya da uygulamalara veya web sitelerine girmeyin.",
+        "access": "%{typeName} 'ye sahip olan herkes tüm cüzdanınıza erişebilir.",
+        "hide": "%{typeName} 'yi görüntülerken kimsenin ekranınızı göremediğinden emin olun.",
+        "support": "Rainbow Destek sizden asla %{typeName} 'nizi istemeyecektir.",
+        "button": "􀎽 %{typeName} 'yi göster"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "Bluetooth kapalı",
+        "message": "Lütfen bu özelliği kullanabilmek için Bluetooth'u açın",
+        "open_settings": "Ayarları Aç",
+        "cancel": "İptal"
+      },
+      "permissions_alert": {
+        "title": "Bluetooth İzinleri",
+        "message": "Lütfen bu özelliği kullanabilmek için ayarlarınızdan Bluetooth izinlerini etkinleştirin",
+        "open_settings": "Ayarları Aç",
+        "cancel": "İptal"
+      }
+    },
+    "button": {
+      "add": "Ekle",
+      "add_cash": "Nakit Ekle",
+      "add_to_list": "Listeye Ekle",
+      "all": "Tümü",
+      "attempt_cancellation": "İptal Etme Girişimi",
+      "buy_eth": "Ethereum Satın Al",
+      "cancel": "İptal",
+      "close": "Kapat",
+      "confirm": "Onayla",
+      "confirm_exchange": {
+        "deposit": "Yatırmak için Basılı Tutun",
+        "enter_amount": "Bir Miktar Girin",
+        "fetching_quote": "Teklif Alınıyor",
+        "insufficient_eth": "Yetersiz ETH",
+        "insufficient_bnb": "Yetersiz BNB",
+        "insufficient_funds": "Yetersiz Bakiye",
+        "insufficient_liquidity": "􀅵 Yetersiz Likidite",
+        "fee_on_transfer": "􀅵 Transfer Token Üzerinden Ücret",
+        "no_route_found": "􀅵 Rota Bulunamadı",
+        "insufficient_matic": "Yetersiz MATIC",
+        "insufficient_token": "Yetersiz %{tokenName}",
+        "invalid_fee": "Geçersiz Ücret",
+        "invalid_fee_lowercase": "Geçersiz ücret",
+        "loading": "Yükleniyor...",
+        "no_quote_available": "􀅵 Teklif Yok",
+        "review": "İncele",
+        "submitting": "Gönderiliyor",
+        "swap": "Değiştirmek için Tut",
+        "bridge": "Köprülemek İçin Tut",
+        "swap_anyway": "Her Şeye Rağmen Değiştir",
+        "symbol_balance_too_low": "%{symbol} bakiye çok düşük",
+        "view_details": "Detayları Gör",
+        "withdraw": "Çekmek için Tut"
+      },
+      "connect": "Bağlan",
+      "connect_walletconnect": "WalletConnect Kullan",
+      "continue": "Devam Et",
+      "delete": "Sil",
+      "dismiss": "İptal Et",
+      "disconnect_account": "Çıkış Yap",
+      "donate": "ETH Bağışla",
+      "done": "Tamamlandı",
+      "edit": "Düzenle",
+      "exchange": "Değiştir",
+      "exchange_again": "Tekrar Değiştir",
+      "exchange_search_placeholder": "Tokenları ara",
+      "exchange_search_placeholder_network": "%{network}üzerinde tokenları ara",
+      "favorites": "Favoriler",
+      "go_back": "Geri Dön",
+      "go_back_lowercase": "geri dön",
+      "got_it": "Anladım",
+      "hide": "Gizle",
+      "hold_to_authorize": {
+        "authorizing": "Yetkilendirme",
+        "confirming_on_ledger": "Ledger'da Onaylanıyor",
+        "hold_keyword": "Tut",
+        "tap_keyword": "Dokun",
+        "hold_to_claim": "Talep Etmek İçin Basılı Tutun",
+        "claiming": "Talep Ediliyor..."
+      },
+      "hold_to_send": "Göndermek için Tut",
+      "import": "İçe Aktar",
+      "learn_more": "Daha fazla bilgi edin",
+      "less": "Daha az",
+      "loading": "Yükleniyor",
+      "more": "Daha fazla",
+      "my_qr_code": "Benim QR Kodum",
+      "next": "Sonraki",
+      "no_thanks": "Hayır, teşekkür ederim",
+      "notify_me": "Bildirim al",
+      "offline": "Çevrimdışı",
+      "ok": "Tamam",
+      "okay": "Tamam",
+      "paste": "Yapıştır",
+      "paste_address": "Yapıştır",
+      "paste_seed_phrase": "Yapıştır",
+      "pin": "Raptiye",
+      "proceed": "Devam Et",
+      "proceed_anyway": "Yine de Devam Et",
+      "receive": "Al",
+      "remove": "Kaldır",
+      "save": "Kaydet",
+      "skip": "Atla",
+      "send": "Gönder",
+      "send_another": "Başka Birini Gönder",
+      "share": "Paylaş",
+      "swap": "Değiştir",
+      "try_again": "Tekrar dene",
+      "unhide": "Gizlemeyi Kaldır",
+      "unpin": "Kaldır",
+      "view": "Görüntüle",
+      "hidden": "Gizli",
+      "claim": "Talep Et"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "ENS profilinizi oluşturun",
+        "body": "Cüzdan adresinizi tamamen sizin tarafınızdan sahip olunan bir profil ile değiştirin."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "Bir .eth adı kaydet"
+      },
+      "eth": {
+        "today": "bugün"
+      },
+      "gas": {
+        "average": "Ortalama",
+        "gwei": "Gwei",
+        "high": "Yüksek",
+        "loading": "Yükleniyor…",
+        "low": "Düşük",
+        "network_fees": "Ağ ücretleri",
+        "surging": "Artan",
+        "very_low": "Çok düşük"
+      },
+      "learn": {
+        "learn": "Öğren",
+        "cards": {
+          "get_started": {
+            "title": "Rainbow ile Başlamak",
+            "description": "Rainbow'a hoş geldiniz! Burada olduğunuz için çok mutluyuz. Rainbow'un temelleri ve yeni Web3 ve Ethereum yolculuğunuzda size yardımcı olmak için bu rehberi oluşturduk."
+          },
+          "backups": {
+            "title": "Yedeklemelerin Önemi",
+            "description": "Cüzdanınızı güvende tutmak, korumak ve yedeklemek cüzdan sahipliğinin olmazsa olmazlarındandır. Burada cüzdanınızı neden yedeklemeniz gerektiği ve hangi yöntemlerle yedekleme yapabileceğiniz konusunda konuşacağız."
+          },
+          "crypto_and_wallets": {
+            "title": "Kripto ve Cüzdanlar",
+            "description": "Gerçekten basit bir düzeyde, bir cüzdan sadece kişisel ve benzersiz bir kriptografik anahtardır (aşağıda gösterildiği gibi). Rainbow gibi cüzdan uygulamaları, teknik becerilere veya bilgiye sahip olmanız gerekmeden kriptografik anahtarları oluşturmanıza, saklamanıza ve yönetmenize izin veren kullanıcı arayüzleridir."
+          },
+          "protect_wallet": {
+            "title": "Cüzdanınızı Koruyun",
+            "description": "Rainbow gibi bir Ethereum cüzdanına sahip olmanın en iyi kısımlarından biri, paranızın tam kontrolüne sahip olmanızdır. Wells Fargo'dan bir banka hesabı veya Coinbase gibi bir kripto borsası aksine, varlıklarınızı sizin adınıza tutmuyoruz."
+          },
+          "connect_to_dapp": {
+            "title": "Bir Web Sitesine veya Uygulamaya Bağlan",
+            "description": "Artık bir Ethereum cüzdanınız var, onu kullanarak belirli web sitelerine giriş yapabilirsiniz. Her etkileşimde bulunduğunuz web sitesi için yeni hesaplar ve şifreler oluşturmak yerine, sadece cüzdanınızı bağlayacaksınız."
+          },
+          "avoid_scams": {
+            "title": "Kripto Dolandırıcılıklarından Kaçının",
+            "description": "Rainbow'da hedeflerimizden biri, Ethereum'un yeni dünyasını keşfetmeyi eğlenceli, dostça ve güvenli hale getirmektir. Hiçbiri bunlar değil mi bilir misiniz? Dolandırıcılıklar. Onlar kaba ve kimse onları sevmez. Onlardan kaçınmanıza yardımcı olmak istiyoruz, bu yüzden bunu tam olarak yapmanıza yardımcı olacak bu kısa rehberi yazdık!"
+          },
+          "understanding_web3": {
+            "title": "Web3'ü Anlamak",
+            "description": "İnternet, yaratıldığı günden beri evrim geçiriyor ve birçok dönemden geçti. Web1, 1990'larda başladı ve insanların internete bağlandığı, orada bulunanları okuduğu ama kendileri yayımlama veya katkıda bulunmadığı bir dönemdi."
+          },
+          "manage_connections": {
+            "title": "Bağlantıları ve Ağları Yönet",
+            "description": "Cüzdanınızı bağladığınız web sitelerinin veya uygulamaların çoğu, belirli bir ağı kullanmanızı gerektirir. Şu anda, çoğu web sitesi ana Ethereum ağını kullanır ve cüzdanınıza yeni bağlantılar genellikle bu ağa varsayılan olarak bağlanır."
+          },
+          "supported_networks": {
+            "title": "Desteklenen Ağlar",
+            "description": "Son zamanlara kadar, Rainbow ve birçok diğer blockchain projeleri sadece Ethereum ile uyumlu olmuştur - dünyanın kamusal merkezsiz defteri. Ethereum son derece güvenlidir ve oldukça güvenilir, ancak her zaman hız ve verimlilik için ideal olmayabilir."
+          },
+          "collect_nfts": {
+            "title": "OpenSea'de NFT Topla",
+            "description": "NFT'ler, sahip olunabilen ve alınıp satılabilen dijital koleksiyon öğeleridir. \"NFT\" kısaltması, dijital ticaret kartlarından dijital sanata kadar herhangi bir formda olabilen non-fungible token anlamına gelir. Fiziksel öğeler için otantiklik sertifikaları gibi hareket eden NFT'ler bile vardır."
+          }
+        },
+        "categories": {
+          "essentials": "Temel Bilgiler",
+          "staying_safe": "Güvende Kalma",
+          "beginners_guides": "Başlangıç Rehberleri",
+          "blockchains_and_fees": "Bloklançlar ve Ücretler",
+          "what_is_web3": "Web3 nedir?",
+          "apps_and_connections": "Uygulamalar ve Bağlantılar",
+          "navigating_your_wallet": "Cüzdanınızı Kullanma"
+        }
+      },
+      "ledger": {
+        "title": "Donanım Cüzdanı Eşleştirme",
+        "body": "Ledger Nano X'inizi Rainbow ile Bluetooth üzerinden bağlayın."
+      },
+      "receive": {
+        "receive_assets": "Varlıklar al",
+        "copy_address": "Adresi Kopyala",
+        "description": "Ayrıca yukarıdaki\nadresinizi kopyalamak için uzun basabilirsiniz."
+      }
+    },
+    "check_identifier": {
+      "title": "Kimlik Doğrulama Gerekiyor",
+      "description": "Cihaz değiştirmiş veya Rainbow'u yeniden yüklemiş olabilirsiniz. Lütfen kimlik doğrulaması yapın, böylece anahtar zincirinizi sağlıklı bir durumda olduğunu doğrulayabiliriz.",
+      "action": "Kimlik Doğrula",
+      "dismiss": "İptal Et",
+      "error_alert": {
+        "title": "Anahtar Zinciri Doğrulama Hatası",
+        "message": "Anahtar zinciri verilerinizi doğrularken bir hata ile karşılaştık. Lütfen tekrar deneyin. Sorun devam ederse, lütfen destek ile iletişime geçin.",
+        "contact_support": "Desteğe Ulaşın",
+        "cancel": "İptal"
+      },
+      "failure_alert": {
+        "title": "Geçersiz Anahtar Zinciri Verisi",
+        "message": "Anahtar zinciri verilerinizin bütünlüğünü doğrulamak mümkün olmadı. Lütfen cüzdanınızı geri yükleyin ve tekrar deneyin. Sorun devam ederse, lütfen destek ile iletişime geçin.",
+        "action": "Devam Et"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "Gaz Ücretini Tahmin Ediyor...",
+        "gas_error": "Gaz Hatası",
+        "quote_error": "Teklif Hatası",
+        "no_route_found": "Rota bulunamadı",
+        "fetching_quote": "Teklif Alınıyor...",
+        "merkl_claimable": "%{dappName} Kasası",
+        "merkl_claimable_description": "%{assetSymbols} Stratejisi",
+        "select_a_network": "Bir Ağ Seçin",
+        "select_a_token": "Bir Jeton Seçin",
+        "amount_to_claim_on_network": "%{network} üzerinde talep için %{amount}",
+        "claim": "Talep Et",
+        "claiming": "Talep Etme",
+        "claim_in_progress": "Talep İşlemde...",
+        "claimed": "Talep Edildi!",
+        "claiming_failed": "Talep Başarısız",
+        "insufficient_funds": "Yetersiz Bakiye",
+        "hold_to_claim": "Talep Etmek İçin Basılı Tutun",
+        "creator_lp_fees": "Yaratıcı LP Ücretleri",
+        "rainbow_token_launcher": "Rainbow Jeton Başlatıcısı",
+        "claim_amount": "%{amount} Talep Et",
+        "done": "Tamamlandı",
+        "try_again": "Tekrar Deneyin",
+        "tokens_on_the_way": "Tokenlar yolda!",
+        "a_token": "bir jeton",
+        "a_network": "bir ağ",
+        "swap_failed": "Takas Başarısız",
+        "receive": "Al",
+        "on": "açık",
+        "reset": "Sıfırla"
+      }
+    },
+    "cloud": {
+      "backup_success": "Cüzdanınız başarıyla yedeklendi!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "Kişiler",
+      "input_placeholder": "İsim",
+      "my_wallets": "Cüzdanlarım",
+      "options": {
+        "add": "Kişi Ekle",
+        "cancel": "İptal",
+        "delete": "Kişiyi Sil",
+        "edit": "Kişiyi Düzenle",
+        "view": "Profili Görüntüle"
+      },
+      "send_header": "Gönder",
+      "suggestions": "Öneriler",
+      "to_header": "Kime",
+      "watching": "İzliyor"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "Uh oh! Bu URL'yi tanıyamadık!",
+      "tried_to_use_android": "Android paketini kullanmaya çalıştı",
+      "tried_to_use_ios": "iOS paketini kullanmaya çalıştı"
+    },
+    "developer_settings": {
+      "alert": "Uyarı",
+      "analyze_env_variables": "ENV Değişkenlerini Analiz Et",
+      "analyze_react_query": "React Sorgusunu Analiz Et",
+      "analyze_user_assets_query": "Kullanıcı Varlıklarını Sorgula",
+      "applied": "UYGULANDI",
+      "backups_deleted_successfully": "Yedeklemeler Başarıyla Silindi",
+      "clear_async_storage": "AsyncStorage'ı Temizle",
+      "clear_pending_txs": "Beklemedeki İşlemleri Temizle",
+      "clear_image_cache": "Resim Önbelleğini Temizle",
+      "clear_image_metadata_cache": "Resim Metaveri Önbelleğini Temizle",
+      "clear_local_storage": "Yerel Depolamayı Temizle",
+      "clear_mmkv_storage": "MMKV Depolamayı Temizle",
+      "clear_react_query_cache": "React Sorgusu Önbelleğini Temizle",
+      "connect_to_anvil": "Anvil'e Bağlan",
+      "copy_fcm_token": "FCM Jetonunu Kopyala",
+      "copy_log_lines": "Günlük Satırlarını Kopyala",
+      "copy_signing_wallet_address": "İmza Cüzdanı Adresini Kopyala",
+      "disconnect_to_anvil": "Anvil'den Bağlantıyı Kes",
+      "crash_app_render_error": "Uygulamayı Çöker (Render Hatası)",
+      "enable_testnets": "Testnetleri Etkinleştir",
+      "installing_update": "Güncelleme Yükleniyor",
+      "navigation_entry_point": "Navigasyon Giriş Noktası",
+      "no_update": "Güncelleme Yok",
+      "not_applied": "UYGULANMADI",
+      "notifications_debug": "Bildirimler Hata Ayıklama",
+      "remove_all_backups": "Tüm Yedekleri Kaldır",
+      "keychain": {
+        "menu_title": "Anahtar Zincirini Sıfırla",
+        "delete_wallets": "Tüm Cüzdanları Sil",
+        "alert_title": "Dikkat!",
+        "alert_body": "🚨🚨🚨 \nBu, tüm cüzdan privat anahtarları ve verilerinizi kalıcı olarak silecektir, lütfen devam etmeden önce her şeyin yedeğini aldığınızdan emin olun!! \n🚨🚨🚨"
+      },
+      "restart_app": "Uygulamayı Yeniden Başlat",
+      "reset_experimental_config": "Deneysel Yapılandırmayı Sıfırla",
+      "status": "Durum",
+      "sync_codepush": "CodePush'u Senkronize Et",
+      "simulate_device_transfer": "Cihaz Transferini Simüle Et",
+      "headers": {
+        "normie_settings": "Normie Ayarları",
+        "rainbow_developer_settings": "Rainbow Geliştirici Ayarları",
+        "feature_flags": "Özellik Bayrakları",
+        "delegation_settings": "Delegasyon Ayarları"
+      },
+      "delegation_settings": {
+        "clear_store": "Delegasyon Deposunu Temizle",
+        "simulate_disable_smart_wallet": "Akıllı Cüzdanı Devre Dışı Bırakmayı Simüle Et",
+        "simulate_disable_single_network": "Tek Ağı Devre Dışı Bırakmayı Simüle Et",
+        "simulate_disable_third_party": "Üçüncü Tarafı Devre Dışı Bırakmayı Simüle Et",
+        "simulate_alert_vulnerability": "Güvenlik Açığı Uyarısını Simüle Et",
+        "simulate_alert_bug": "Uyarı Hatasını Simüle Et",
+        "simulate_alert_unrecognized": "Tanınmayan Uyarıyı Simüle Et",
+        "simulate_alert_unspecified": "Belirtilmemiş Uyarıyı Simüle Et"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "Tüm üst DeFi tokenları bir arada",
+        "today_suffix": "bugün",
+        "trading_at_prefix": "Burada Alınıp Satılıyor"
+      },
+      "search": {
+        "search_ethereum": "Ethereum'un hepsini ara",
+        "search_ethereum_short": "Ethereum'u ara",
+        "search": "Ara",
+        "discover": "Keşfet"
+      },
+      "strategies": {
+        "strategies_title": "Stratejiler",
+        "yearn_finance_description": "yearn.finance'den akıllı getiri stratejileri"
+      },
+      "title_discover": "Keşfet",
+      "title_search": "Ara",
+      "top_movers": {
+        "disabled_testnets": "Üst taşınanlar Testnetlerde devre dışı bırakıldı",
+        "top_movers_title": "En Çok Taşınanlar"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "Yıllık ücretler",
+          "pool_size": "Havuz büyüklüğü",
+          "profit_30_days": "30g kar",
+          "volume_24_hours": "24s hacim"
+        },
+        "disabled_testnets": "Havuzlar Testnetlerde devre dışı",
+        "error_loading_uniswap": "Uniswap havuz verilerini yüklerken bir hata oluştu",
+        "show_more": "Daha fazla göster",
+        "title_pools": "Uniswap Havuzları"
+      },
+      "op_rewards": {
+        "card_subtitle": "Her Optimizm'e köprü kurduğunuzda veya değiştirdiğinizde OP token'lar kazanın.",
+        "card_title": "$OP Ödülleri",
+        "button_title": "􀐚 Kazançlarımı Görüntüle"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "Hata!",
+      "restart_rainbow": "Rainbow'u Yeniden Başlat",
+      "something_went_wrong": "Bir şeyler ters gitti.",
+      "wallets_are_safe": "Endişelenme, cüzdanlarınız güvende! İşi geri almak için uygulamayı yeniden başlatın."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "%{minutes}m'de sona eriyor",
+        "from_divider": "gönderen",
+        "to_divider": "kime",
+        "token": "Jeton",
+        "view_on": "%{blockExplorerName}'da Görüntüle",
+        "view_on_etherscan": "Etherscan'da Görüntüle",
+        "copy_contract_address": "Kontrat Adresini Kopyala"
+      },
+      "all_networks": "Tüm Ağlar",
+      "filter_by_network": "Ağa Göre Filtrele",
+      "my_tokens": "Tokenlarım",
+      "flip": "Çevir",
+      "max": "Maks",
+      "movers": {
+        "loser": "Kaybeden",
+        "mover": "Taşıyan"
+      },
+      "long_wait": {
+        "prefix": "Uzun Bekleme",
+        "time": "Takas etmek için %{estimatedWaitTime} 'a kadar"
+      },
+      "no_results": {
+        "description": "Bazı token'ların başarılı bir takas gerçekleştirebilmek için yeterli likiditeye sahip değil.",
+        "description_l2": "Bazı tokenlerin başarılı bir takas gerçekleştirebilmek için yeterli seviye 2 likiditesi yok.",
+        "description_no_assets": "Bir %{action}içinde herhangi bir tokeniniz yok.",
+        "nothing_found": "Hiçbir şey bulunamadı",
+        "nothing_here": "Burada bir şey yok!",
+        "nothing_to_send": "Gönderilecek bir şey yok"
+      },
+      "quote_errors": {
+        "501": "Alıntı bulunamadı",
+        "no_quote_available": "Alıntı bulunamadı",
+        "502": "Yetersiz likidite",
+        "insufficient_liquidity": "Yetersiz likidite",
+        "503": "Transfer Tokeni Üzerinden Ücret",
+        "fee_on_transfer": "Transfer Tokeni Üzerinden Ücret",
+        "504": "Rota bulunamadı",
+        "no_route_found": "Rota bulunamadı"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "Uzun bekleme",
+          "description": "Yaklaşık %{time}",
+          "description_prefix": "Yaklaşık."
+        },
+        "unknown_price": {
+          "title": "Piyasa Değeri Bilinmiyor",
+          "description": "Devam etmeye karar verirseniz, belirtilen tutarlardan memnun olduğunuzdan emin olun."
+        },
+        "losing_prefix": "Kaybetme",
+        "small_market": "Küçük Pazar",
+        "small_market_try_smaller_amount": "Küçük piyasa — daha küçük bir miktar deneyin",
+        "you_are_losing": "%{priceImpact} kaybediyorsun",
+        "you_are_losing_prefix": "Kaybediyorsunuz",
+        "label": "Olası kayıp"
+      },
+      "source": {
+        "rainbow": "Oto",
+        "0x": "0x",
+        "1inch": "1 inç"
+      },
+      "settings": "Ayarlar",
+      "use_defaults": "Öntanımlıları Kullan",
+      "done": "Tamamlandı",
+      "losing": "Kaybediyorum",
+      "high": "Yüksek",
+      "slippage_tolerance": "Maks Kayma",
+      "source_picker": "Takasları Yoluyla Yönlendir",
+      "swapping_for_prefix": "Takas Ediliyor",
+      "view_details": "Detayları Gör",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 Köprü",
+        "crosschainMatchSection": "􀤆 Diğer ağlarda",
+        "favoriteTokenSection": "􀋃 Favoriler",
+        "lowLiquidityTokenSection": "􀇿 Düşük Likidite",
+        "unverifiedTokenSection": "􀇿 Doğrulanmamış",
+        "verifiedTokenSection": "􀇻 Doğrulandı",
+        "unswappableTokenSection": "􀘰 Ticaret rotası yok"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "Hakkında %{assetName}",
+        "balance": "Bakiye",
+        "get_asset": "Al %{assetSymbol}",
+        "market_cap": "Piyasa değeri",
+        "l2_disclaimer": "Bu %{symbol} %{network} ağı üzerinde",
+        "l2_disclaimer_send": "%{network} ağı üzerinde gönderme yapıyorum",
+        "l2_disclaimer_dapp": "Bu uygulama %{network} ağı üzerinde",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "Anasayfa",
+          "website": "Web sitesi",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X (Twitter)",
+          "farcaster": "Farcaster",
+          "other": "Diğer",
+          "search_on_twitter": "X'te Ara"
+        },
+        "uniswap_liquidity": "Uniswap likiditesi",
+        "value": "Değer",
+        "volume_24_hours": "24s hacim",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "Değer aşağıda",
+          "due_to_low_liquidity": "düşük likidite nedeniyle"
+        },
+        "menu": {
+          "view_on": "%{blockExplorerName}'da Görüntüle",
+          "share": "Paylaş",
+          "copy_contract_address": "Kontrat Adresini Kopyala",
+          "pin": "Raptiye",
+          "unpin": "Kaldır",
+          "hide": "Gizle",
+          "unhide": "Gizlemeyi Kaldır"
+        },
+        "no_data_available": "Veri Yok"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "Piyasa İstatistikleri",
+          "circulating_supply": "Dolaşımdaki Arz",
+          "max_supply": "Maksimum Arz",
+          "fully_diluted_valuation": "Tam Sular Altında Değer",
+          "created_by": "Oluşturan",
+          "market_cap": "Piyasa Değeri",
+          "created": "Oluşturuldu",
+          "volume_24_hours": "24s hacim",
+          "rank": "Sıralama"
+        },
+        "buy": {
+          "title": "Satın Al",
+          "pay_with": "İle satın al",
+          "available_balance": "Mevcut Bakiye",
+          "open_swaps": "Açık Swaplar",
+          "low_balance": "Düşük Bakiye"
+        },
+        "claim": {
+          "claim_button": "Airdrop Talep Et",
+          "created_by": "%{creator} tarafından oluşturuldu",
+          "title": "Talep Et"
+        },
+        "about": {
+          "title": "Hakkında",
+          "created_by": "Oluşturan kişi",
+          "protocol": "Protokol",
+          "created_via": "Aracılığıyla oluşturuldu",
+          "what_is": "%{assetName} nedir?"
+        },
+        "details": {
+          "title": "Detaylar",
+          "what_is": "%{assetName} nedir?"
+        },
+        "history": {
+          "title": "Geçmiş",
+          "tabs": {
+            "all": "Tümü",
+            "buys": "Alımlar",
+            "sells": "Satışlar"
+          },
+          "more": "Daha fazla",
+          "less": "Daha az",
+          "bought": "Satın alındı",
+          "sold": "Satıldı",
+          "received": "Alınan",
+          "sent": "Gönderilen",
+          "unknown": "Bilinmeyen"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "KAPAT",
+            "h": "H",
+            "l": "L",
+            "o": "AÇ",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "Hiçbiri"
+        },
+        "all_time": "Tüm Zamanlar",
+        "date": {
+          "months": {
+            "month_00": "Oca",
+            "month_01": "Şub",
+            "month_02": "Mar",
+            "month_03": "Nis",
+            "month_04": "May",
+            "month_05": "Haz",
+            "month_06": "Tem",
+            "month_07": "Ağu",
+            "month_08": "Eyl",
+            "month_09": "Eki",
+            "month_10": "Kas",
+            "month_11": "Ara"
+          }
+        },
+        "no_chart_data": "Grafik Verisi Yok",
+        "no_price_data": "Fiyat Verisi Yok",
+        "past_timespan": "Geçmiş %{formattedTimespan}",
+        "today": "Geçen Gün",
+        "token_pool": "%{tokenName} Havuz"
+      },
+      "contact_profile": {
+        "name": "İsim"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "Yıllık ücretler",
+        "fees_earned": "Kazanılan ücretler",
+        "half": "Yarı",
+        "pool_makeup": "Havuz yapısı",
+        "pool_shares": "Havuz payları",
+        "pool_size": "Havuz büyüklüğü",
+        "pool_volume_24h": "24 saatlik havuz hacmi",
+        "total_value": "Toplam değer",
+        "underlying_tokens": "Altındaki tokenler"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "Satılık",
+        "last_sale": "Son satış fiyatı"
+      },
+      "swap": {
+        "swap": "Değiştir",
+        "bridge": "Köprü",
+        "losing": "Kaybediyorum",
+        "on": "Açık",
+        "off": "Kapalı",
+        "price_impact": "Fiyat etkisi",
+        "price_row_per_token": "her",
+        "slippage_message": "Bu küçük bir piyasa, bu yüzden kötü bir fiyat alıyorsunuz. Daha küçük bir işlem deneyin!",
+        "swapping_via": "Takas yoluyla",
+        "unicorn_one": "o tek boynuzlu at biri",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "%{blockExplorerName}'da Görüntüle",
+        "network_switcher": "%{network} ağı üzerinde takas yapılıyor",
+        "settling_time": "Tahmini yerleşme süresi",
+        "swap_max_alert": {
+          "title": "Emin misin?",
+          "message": "Cüzdanınızdaki tüm %{inputCurrencyAddress} ile takas yapmak üzeresiniz. Geri %{inputCurrencyAddress}ile takas yapmak isterseniz, ücreti karşılayamayabilirsiniz.\n\nBakiyeyi biraz %{inputCurrencyAddress}bırakmak için otomatik ayarlamayı ister misiniz?",
+          "no_thanks": "Hayır, teşekkür ederim",
+          "auto_adjust": "Otomatik ayarlama"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "Yetersiz %{symbol}",
+          "message": "Maksimum miktarı değiştirmek için gereken ücreti karşılamak için yetersiz %{symbol} sahibisiniz."
+        }
+      },
+      "swap_details": {
+        "reward": "Ödül",
+        "exchange_rate": "Döviz kuru",
+        "rainbow_fee": "Dahil Rainbow ücreti",
+        "refuel": "Ekstra ağ tokenleri",
+        "review": "İncele",
+        "show_details": "Daha fazla detay",
+        "hide_details": "Detayları gizle",
+        "price_impact": "Değerdeki fark",
+        "minimum_received": "Minimum alınan",
+        "maximum_sold": "Maksimum satılan",
+        "token_contract": "%{token} sözleşme",
+        "number_of_exchanges": "%{number} Borsalar",
+        "number_of_steps": "%{number} Adımlar",
+        "input_exchange_rate": "1 %{inputSymbol} için %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} için %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "Oto",
+        "degen_mode": "Degen Modu",
+        "degen_mode_description": "İnceleme adımını atlayarak daha hızlı takas yapın",
+        "maximum_sold": "Azami Satılan",
+        "minimum_received": "Asgari Alınan",
+        "preferred_network": "Tercih Edilen Ağ",
+        "rainbow_fee": "Dahil Olan Rainbow Ücreti",
+        "smart_wallet_activation_fee": "Tahmini Akıllı Cüzdan Ücreti",
+        "settings": "Ayarlar"
+      },
+      "token_index": {
+        "get_token": "Al %{assetSymbol}",
+        "makeup_of_token": "1 %{assetSymbol}oluşum",
+        "underlying_tokens": "Altındaki tokenler"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "Fotoğraf kütüphanesine erişim engellendi",
+          "failed_to_save_image": "Resmi kaydetme başarısız oldu",
+          "image_download_permission": "Resim İndirme İzni",
+          "nft_image": "NFT resmi",
+          "your_permission_is_required": "Resimleri cihazınıza kaydetmek için izniniz gerekiyor"
+        }
+      },
+      "unique_expanded": {
+        "about": "Hakkında %{assetFamilyName}",
+        "attributes": "Özellikler",
+        "collection_website": "Koleksiyon Websitesi",
+        "configuration": "Konfigürasyon",
+        "copy": "Kopyala",
+        "copy_token_id": "Token ID'sini Kopyala",
+        "description": "Açıklama",
+        "discord": "Discord",
+        "edit": "Düzenle",
+        "expires_in": "Süresi doluyor",
+        "expires_on": "Süresi dolacak",
+        "floor_price": "Taban fiyat",
+        "for_sale": "Satılık",
+        "in_showcase": "Vitrinde",
+        "last_sale_price": "Son satış fiyatı",
+        "manager": "Yönetici",
+        "open_in_web_browser": "Web Tarayıcısında Aç",
+        "owner": "Sahip",
+        "profile_info": "Profil Bilgisi",
+        "properties": "Özellikler",
+        "registrant": "Kayıt Sahibi",
+        "resolver": "Çözümleyici",
+        "save_to_photos": "Fotoğraflara Kaydet",
+        "sell_for_x": "%{price} 'ye sat",
+        "set_primary_name": "ENS adım olarak ayarla",
+        "share_token_info": "%{uniqueTokenName} Bilgiyi Paylaş",
+        "showcase": "Vitrin",
+        "toast_added_to_showcase": "Vitrine eklendi",
+        "toast_removed_from_showcase": "Vitrinden çıkarıldı",
+        "refreshing": "Meta veriler yenileniyor...",
+        "reported": "Spam olarak bildirildi",
+        "twitter": "X (Twitter)",
+        "view_all_with_property": "Tümünü Özelliği ile Görüntüle",
+        "view_collection": "Koleksiyonu Görüntüle",
+        "view_on_marketplace": "Marketplace'de Görüntüle...",
+        "view_on_block_explorer": "%{blockExplorerName}'da Görüntüle",
+        "view_on_marketplace_name": "%{marketplaceName}'da Görüntüle",
+        "view_on_platform": "%{platform}üzerinde görüntüle",
+        "view_on_web": "Web'de Görüntüle",
+        "refresh": "Metaveriyi Yenile",
+        "report": "Spam olarak bildir",
+        "hide": "Gizle",
+        "unhide": "Gizlemeyi Kaldır"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "Hazinenin Anahtarını Buldunuz! Smolverse NFT'niz olduğu için özel bir simge kazandınız!",
+      "smol_title": "Kazandınız\nRainbow 􀆄 SMOL",
+      "optimism_description": "Optimism'deki NFT'leri kutlamak için Rainbow ve Optimism sizler gibi Optimistic Explorer'lar için sınırlı sayıda bir Uygulama Simgesi çıkardı!",
+      "optimism_title": "Kazandınız\nRainbow 􀆄 Optimism",
+      "zora_description": "Sihirli düşünceler için özel olarak hazırlanmış bir Rainbow Zorb simgesi.",
+      "zora_title": "Kazandınız\nRainbow 􀆄 Zora",
+      "finiliar_description": "Hava durumu nasıl olursa olsun, gaz fiyatı hakkında sizi güncel tutan özel bir Rainbow Fini simgesi.",
+      "finiliar_title": "Kazandınız\nRainbow Fini",
+      "golddoge_description": "Kabosu'nun 17. doğum gününü kutlamak için sınırlı sayıdaki altın Rainbow uygulama simgesi.",
+      "golddoge_title": "Kazandınız\nRainbow 􀆄 DOGE",
+      "raindoge_description": "Kabosu'nun 17. doğum gününü kutlamak için sınırlı sayıdaki Rainbow uygulama simgesi.",
+      "raindoge_title": "Kazandınız\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "Özgürlük destekçileri için özel bir Rainbow Pooly simgesi.",
+      "pooly_title": "Kazandınız\nRainbow Pooly",
+      "zorb_description": "Özel bir Rainbow Zorb: Sevdiğiniz her şeyin %100'ü, daha hızlı ve daha verimli.",
+      "zorb_title": "Kazandınız\nRainbow Zorb Enerjisi!",
+      "poolboy_description": "Blockchain yazı için özel olarak hazırlanmış bir Rainbow x Poolsuite simgesi.",
+      "poolboy_title": "Kazandınız\nRainbow Poolboy!",
+      "adworld_description": "Bir Rainbow Dünya Vatandaşı olarak artık özel bir\nAdWorld x Rainbow Uygulama Simgesi kilidini açabilirsiniz.",
+      "adworld_title": "Rainbow Dünyasına Hoş Geldiniz!",
+      "farcaster_description": "Farcaster'ın sade minimalizminden esinlenerek yapılmış en sıkıcı uygulama simgemiz.",
+      "farcaster_title": "Kazandınız\nRainbowcast",
+      "redacted_description": "Gerçek Gdupi meraklıları için stupi'ye özel bir Rainbow simgesi.",
+      "redacted_title": "Redacted Rainbow'un kilidini açtınız",
+      "baggy_description": "Sokaklardan zincire, bu küçük çanta Rainbow havasının taşınabilir dozunu taşır. Renklerin tadına bak ve farkı hisset.",
+      "baggy_title": "Kazandınız\n Rainbow Baggy",
+      "chonks_description": "Rainbow saçınızda rüzgarı hayal edin, 101 boyunca Chonky hissederek araba kullanıyorsunuz.",
+      "chonks_title": "En Chonky Simgeyi\n Açtınız",
+      "mog_description": "Renklerde kolay kozmik dünya hakimiyeti.",
+      "mog_title": "Kazandınız\n Rainbow Mogs",
+      "rnbw_description": "420oz saf inançtan dövülmüş, Rainbow simgesinin parıldayan bir evrimi.",
+      "rnbw_title": "Kazandınız\n Altın $RNBW",
+      "button": "Simgeyi Yakala"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "%{fromNetwork} için, Rainbow %{outputToken} almak istediğiniz miktar üzerinden swapları hazırlayamaz. \n\n Bunun yerine swap etmek istediğiniz %{inputToken} miktarını girmeyi deneyin.",
+        "title": "%{inputToken} Yerine girin",
+        "title_crosschain": "%{fromNetwork} %{inputToken} yerine girin",
+        "text_crosschain": "Rainbow, istediğiniz %{outputToken} miktarına dayalı takaslar hazırlayamaz. \n\n Bunun yerine takas etmek istediğiniz %{inputToken} miktarını girin.",
+        "text_bridge": "Rainbow, %{toNetwork} hedefinde almak istediğiniz %{outputToken} miktarına dayalı bir köprü hazırlayamaz. \n\n Bunun yerine köprülemek istediğiniz %{fromNetwork} %{inputToken} miktarını girin.",
+        "title_empty": "Bir Token Seçin"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} , %{networks}üzerinde bulunur. Şebekeler arasında %{tokenSymbol} taşımak için Hop gibi bir Köprü kullanın.",
+        "title_plural": "%{length} Ağlarda Mevcut",
+        "title_singular": "%{network} Ağı Üzerinde Mevcut"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName}, Ethereum'un üzerinde çalışan bir Layer 2 ağıdır. Daha ucuz ve daha hızlı işlemleri mümkün kılar ve aynı zamanda Ethereum'un temel güvenliğinden faydalanır.",
+        "title": "%{chainName} nedir?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum, Ethereum'in üzerinde çalışan bir Katman 2 ağıdır, daha ucuz ve daha hızlı işlemleri mümkün kılar ve yine de Ethereum'un altındaki güvenlikten faydalanır.\n\nBirçok işlemi bir \"roll up\" şeklinde bir araya getirir ve bunları kalıcı olarak Ethereum'da yaşamak üzere gönderir.",
+        "title": "Arbitrum nedir?"
+      },
+      "add_to_backups": {
+        "title": "%{walletName} Yedekleniyor"
+      },
+      "backup": {
+        "title": "Önemli"
+      },
+      "base_fee": {
+        "text_falling": "\n\nÜcretler şu anda düşüyor!",
+        "text_prefix": "Temel ücret, Ethereum ağı tarafından belirlenir ve ağın ne kadar meşgul olduğuna bağlı olarak değişir.",
+        "text_rising": "\n\nÜcretler şu anda artıyor! Bir işleminizin sıkışıp kalmaması için daha yüksek bir maksimum temel ücret kullanmak en iyisidir.",
+        "text_stable": "\n\nAğ trafiği şu anda stabil. İyi eğlenceler!",
+        "text_surging": "\n\nÜcretler şu anda olağandışı bir şekilde yüksek! İşleminiz acil değilse, ücretlerin düşmesini beklemek en iyisidir.",
+        "title": "Geçerli temel ücret"
+      },
+      "failed_walletconnect": {
+        "text": "Ah, bir şeyler yanlış gitti! Site bir bağlantı kesintisi yaşıyor olabilir. Lütfen daha sonra tekrar deneyin veya daha fazla ayrıntı için sitenin ekibiyle iletişime geçin.",
+        "title": "Bağlantı başarısız oldu"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "Dapp, Rainbow tarafından desteklenmeyen cüzdan imzalama (RPC) yöntemlerini istedi.",
+        "title": "Bağlantı başarısız oldu"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "Dapp, Rainbow tarafından desteklenmeyen ağları istedi.",
+        "title": "Bağlantı başarısız oldu"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "Bu istekte belirtilen ağ, Rainbow tarafından desteklenmiyor.",
+        "title": "İşlem başarısız oldu"
+      },
+      "floor_price": {
+        "text": "Bir koleksiyonun taban fiyatı, bir koleksiyonda şu anda satışta olan tüm ürünler arasındaki en düşük isteme fiyatıdır.",
+        "title": "Koleksiyon taban fiyatı"
+      },
+      "gas": {
+        "text": "Bu, %{networkName} blockchain'in işlemi güvenle doğrulamak için kullandığı \"gaz ücreti\"dir.\n\nBu ücret, işleminizin karmaşıklığına ve ağın ne kadar meşgul olduğuna bağlı olarak değişir!",
+        "title": "%{networkName} ağ ücreti"
+      },
+      "smart_wallet_activation": {
+        "text": "Bu işlem, %{networkName} üzerinde tek seferlik bir Akıllı Cüzdan etkinleştirmesi içerir. Bu, cüzdanınızı toplu işlemleri ve diğer akıllı hesap özelliklerini destekleyecek şekilde yükseltir.\n\nEtkinleştirme ücreti, bu takas için ağ ücretine dahildir.",
+        "title": "Akıllı Cüzdan etkinleştirme"
+      },
+      "max_base_fee": {
+        "text": "Bu, bu işlem için ödemeye istekli olduğunuz maksimum taban ücrettir.\n\nDaha yüksek bir maksimum taban ücreti belirlenmesi, ücretlerin yükselmesi durumunda işleminizin takılıp kalmamasını sağlar.",
+        "title": "Mak. taban ücreti"
+      },
+      "miner_tip": {
+        "text": "Madenci bahşişi, işleminizi ağda doğrulayan madenciye doğrudan gider.\n\nDaha yüksek bir bahşiş, işleminizin daha hızlı onaylanmasını daha olası kılar.",
+        "title": "Madenci bahşişi"
+      },
+      "apechain": {
+        "text": "ApeChain, Arbitrum Orbit ve Ethereum'un üzerinde çalışan bir Katman 3 ağıdır. Bu ağ, ApeCoin'in faydasını önemli ölçüde artırarak $APE ile yönlendirilen güçlü ve dinamik bir ekonomi oluşturmaktadır.",
+        "title": "ApeChain nedir?"
+      },
+      "avalanche": {
+        "text": "Avalanche, Ethereum ile uyumlu olan ve yanında çalışan ayrı bir ağ olan bir sidechain'dir.\n\nDaha ucuz ve daha hızlı işlemlere izin verir, ancak Layer 2 ağlarının aksine, Avalanche kendi güvenlik ve uzlaşma mekanizmalarına sahiptir ve bunlar Ethereum'dan farklıdır.",
+        "title": "Avalanche nedir?"
+      },
+      "base": {
+        "text": "Base, Ethereum'in üzerinde çalışan Layer 2 bir ağdır, daha ucuz ve daha hızlı işlemleri mümkün kılar ve hala Ethereum'un temel güvenliğinden faydalanır.\n\nBu, bir \"roll up\" içerisinde birçok işlemi birleştirir ve bu işlemleri kalıcı olarak Ethereum'da yaşamak üzere gönderir.",
+        "title": "Ne Base'dir?"
+      },
+      "blast": {
+        "text": "Blast, Ethereum üzerinde çalışan bir Layer 2 ağıdır ve daha ucuz ve hızlı işlemleri mümkün kılar ve aynı zamanda Ethereum'un temel güvenliğinden faydalanır.\n\nBirçok işlemi \"roll up\" içinde toplayarak kalıcı olarak Ethereum üzerinde yaşamalarına izin verir.",
+        "title": "Blast Nedir?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC), ticaret platformu Binance için blockchain'dir. \n\nBSC, daha ucuz ve daha hızlı işlemlere izin verir, ancak Layer 2 ağından farklı olarak, kendi güvenlik ve mutabakat mekanizmaları bulunmaktadır.",
+        "title": "Binance Akıllı Zincir nedir?"
+      },
+      "degen": {
+        "text": "Degen Chain, Arbitrum ve Ethereum'un üzerinde çalışan bir Katman 3 ağıdır.",
+        "title": "Degen Chain Nedir?"
+      },
+      "gravity": {
+        "text": "Gravity, Galxe tarafından geliştirilen yüksek performanslı bir Katman 1 blok zinciridir, saniyede bir gigagasın üzerinde işlem hacmi ve saniyenin altında kesinlik sağlar.\n\nAptosBFT konsensus motoru ve paralel EVM çalışma zamanı kullanır, yeniden stake etme teknolojisi ile Hisse Kanıtı güvenliğini korur.",
+        "title": "Gravity nedir?"
+      },
+      "gnosis": {
+        "text": "Gnosis Zinciri, topluluk tarafından sahip olunan ve dünya çapında farklı doğrulayıcılar tarafından işletilen bir Ethereum yan zinciridir.\n\nDayanıklılık ve güvenilir tarafsızlık üzerine odaklanarak, daha ucuz ve hızlı işlemler sunar, aynı zamanda kendi güvenlik ve konsensus mekanizmalarını sürdürür.",
+        "title": "Gnosis nedir?"
+      },
+      "ink": {
+        "text": "Ink, OP Stack üzerinde kurulu, Ethereum'u ölçeklendirmek için tasarlanmış, hızlı blok zamanları ve düşük işlem ücretleri sunan bir Katman 2 ağıdır.\n\nKraken tarafından serbest bırakılmış ve Süper Zincirin bir parçası olarak, Ink, merkezi olmayan finans (DeFi) uygulamaları için performans ve erişilebilirliği artırmayı hedefler.",
+        "title": "Ink nedir?"
+      },
+      "linea": {
+        "text": "Linea, ConsenSys tarafından geliştirilen güvenli ve düşük maliyetli, Ethereum eşdeğeri Katman 2 blok zinciridir.\n\nGüvenlik ve merkeziyetsizlikten ödün vermeden daha hızlı ve uygun maliyetli işlemler yapılmasını sağlar, bir sonraki milyar kullanıcıyı web3'e getirmeyi hedefler.",
+        "title": "Linea nedir?"
+      },
+      "opmainnet": {
+        "text": "Optimizm, Ethereum'un üzerinde çalışan ve hala Ethereum'un altında yatan güvenlikten faydalanırken daha ucuz ve hızlı işlemleri mümkün kılan bir Katman 2 ağıdır.\n\nBir sürü işlemi, onları kalıcı olarak Ethereum'a göndermeden önce bir \\\"roll up\\\" içinde birleştirir.",
+        "title": "Optimizm nedir?"
+      },
+      "polygon": {
+        "text": "Polygon bir yan zincirdir, Ethereum ile uyumlu olan ve onun yanında çalışan ayrı bir ağdır.\n\nDaha ucuz ve hızlı işlemlere izin verir, ancak Layer 2 ağlarının aksine, Polygon'un Ethereum'dan farklı olan kendi güvenlik ve mutabakat mekanizmaları vardır.",
+        "title": "Polygon nedir?"
+      },
+      "scroll": {
+        "text": "Scroll, Ethereum üzerine kurulu, ölçeklenebilirlik ve işlem verimliliğini artırmayı amaçlayan bir Katman 2 çözümüdür.\n\nİşlemleri demetlemek için roll-up teknolojisini kullanır ve bunlar Ethereum'a gönderilir, böylece güvenlik altyapısından yararlanılır.",
+        "title": "Scroll nedir?"
+      },
+      "sanko": {
+        "text": "Sanko, Arbitrum ve Ethereum üzerinde çalışan, NFT'ler ve oyunlara odaklanan bir Katman 3 ağıdır.\n\nDurum doğrulaması için AnyTrust Veri Kullanılabilirliği ve sahtekarlık kanıtları kullanır, bu da Ethereum'un güvenliğinden yararlanırken daha hızlı ve ucuz işlemlere izin verir. Sanko, DMT adlı bir yerel tokena sahiptir ve durum köklerini önermek ve zorlamak için beyaz listeli doğrulayıcılar kullanır.",
+        "title": "Sanko nedir?"
+      },
+      "zksync": {
+        "text": "ZKsync, gelişmiş sıfır bilgi kriptografik kanıtlar kullanarak Ethereum'u ölçeklemek için tasarlanmış bir Katman 2 protokolüdür.\n\nMerkeziyetsizliği ve güvenliği korurken Ethereum'un verimini artırır, böylece daha hızlı ve ucuz işlemleri mümkün kılar.",
+        "title": "Zksync nedir?"
+      },
+      "zora": {
+        "text": "Zora, Ethereum'un üzerinde çalışan Layer 2 bir ağdır, daha ucuz ve daha hızlı işlemleri mümkün kılar ve hala Ethereum'un temel güvenliğinden faydalanır.\n\nBu, bir \"roll up\" içerisinde birçok işlemi birleştirir ve bu işlemleri kalıcı olarak Ethereum'da yaşamak üzere gönderir.",
+        "title": "Zora nedir?"
+      },
+      "read_more": "Daha Fazla Oku",
+      "learn_more": "Daha Fazla Öğren",
+      "sending_to_contract": {
+        "text": "Girdiğiniz adres bir akıllı kontrat içindir.\n\nNadir durumlar dışında, bunu yapmamanız gerekir. Varlıklarınızı kaybedebilir veya yanlış yere gidebilirler.\n\nAdresi tekrar kontrol edin, alıcıyla doğrulayın veya önce destek ile iletişime geçin.",
+        "title": "Aceleye gerek yok!"
+      },
+      "verified": {
+        "text": "Onaylı rozetli tokenler, en az 3 başka dış token listelerinde belirmiş demektir.\n\nHer zaman kendi araştırmanızı yapın ve güvendiğiniz bir token ile etkileşimde olduğunuzdan emin olun.",
+        "title": "Onaylanmış Tokenler"
+      },
+      "unverified": {
+        "fragment1": "Rainbow, mümkün olduğunca çok tokeni ortaya çıkarır, ancak herkes bir token oluşturabilir veya sahte bir sözleşme ile bir projeyi temsil ettiğini iddia edebilir. \n\n Lütfen ",
+        "fragment2": "token sözleşmesini",
+        "fragment3": " inceleyin ve yalnızca güvendiğiniz tokenlerle iletişim kurduğunuzdan emin olmak için her zaman araştırma yapın.",
+        "title": "%{symbol} Doğrulanmamıştır",
+        "go_back": "geri dön"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "%{networkName} ile takas yapmak için %{networkName} 'de başka tokenlere ihtiyacınız olacak. %{tokenName}. \n\n Tokenleri %{networkName} 'e Hop gibi bir köprü kullanarak kolayca taşıyabilirsiniz. Hâlâ merak ediyor musunuz? ",
+        "fragment2": "Daha fazla oku",
+        "fragment3": " köprüler hakkında.",
+        "title": "%{networkName}Üzerinde Token Yok"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "Borsalar, bu işlemi tamamlamak için istediğiniz tokenlerin yeterli miktarda olmadığı durumu. \n\n Hâlâ merak ediyor musunuz? ",
+        "fragment2": "Daha fazla oku",
+        "fragment3": " AMM'ler ve token likiditesi hakkında.",
+        "title": "Yetersiz Likidite"
+      },
+      "fee_on_transfer": {
+        "fragment1": "Bu değiş tokuş, %{tokenName} sözleşmesi ek ücretler eklediği için Rainbow'da başarısız olacak.  \n\n Oku ",
+        "fragment2": "rehberimiz",
+        "fragment3": " bu token'ı değiştirmek için yardım alın!",
+        "title": "Transfer Tokeni Üzerinden Ücret"
+      },
+      "no_route_found": {
+        "fragment1": "Bu takas için bir rota bulamadık. ",
+        "fragment2": "Bu takas için bir rota olmayabilir veya miktar çok küçük olabilir.",
+        "title": "Rota Bulunamadı"
+      },
+      "no_quote": {
+        "title": "Alıntı bulunamadı",
+        "text": "Bu takas için alıntı bulamadık. Bu, değiştirilecek yeterli likiditenin olmaması veya tokenın nasıl uygulandığıyla ilgili problemlerden dolayı olabilir."
+      },
+      "cross_chain_swap": {
+        "title": "Köprü Gecikmelerini Bekleyin",
+        "text": "Bu takasın tamamlanması beklenenden daha uzun sürebilir. \n\n Zincirler arası takaslar, fonların hedef ağa köprü kurmasını gerektirir ve köprüler bazen fonları transfer etmek için beklenenden daha uzun sürebilir. Fonlarınız bu süre zarfında güvende kalacaktır."
+      },
+      "go_to_hop_with_icon": {
+        "text": "Hop Köprüsü'ne Git 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "Rainbow, swaplardan %{feePercentage} ücret alır. Bu, size en iyi Ethereum deneyimini sağlama konusunda bize yardımcı olur."
+      },
+      "swap_routing": {
+        "text": "Varsayılan olarak, Rainbow swapınız için mümkün olan en ucuz yolu seçer. 0x'i veya 1inch'i özellikle kullanmayı tercih ederseniz, bunu da yapabilirsiniz.",
+        "title": "Swap Yönlendirme",
+        "still_curious": {
+          "fragment1": "Hala merak mı ediyorsunuz? ",
+          "fragment2": "Daha fazla oku",
+          "fragment3": " swap yönlendirmeye yaklaşımımız hakkında."
+        }
+      },
+      "slippage": {
+        "text": "Kayma, işleminizi göndermeniz ve onaylanması arasındaki süre boyunca bir swapın fiyatının değişmesi durumunda meydana gelir. \n\nDaha yüksek bir kayma toleransı ayarlama, swapınızın başarılı olma olasılığını artırır, ancak daha kötü bir fiyat almanıza neden olabilir.",
+        "title": "Kayma",
+        "still_curious": {
+          "fragment1": "Hâlâ merak mı ediyorsun? ",
+          "fragment2": "Daha fazla oku",
+          "fragment3": " kayma hakkında ve nasıl etkilediği swaps hakkında."
+        }
+      },
+      "swap_refuel": {
+        "title": "Hayır %{networkName} %{gasToken} tespit edilmedi",
+        "text": "%{networkName} 'yi %{networkName} %{gasToken}olmadan kullanamazsınız. Cüzdanınızdaki yaklaşık 3$ ETH ile bunu sorunsuz bir şekilde bu köprü ile gruplayabiliriz.",
+        "button": "%{networkName} %{gasToken}eklenecek 3$"
+      },
+      "swap_refuel_deduct": {
+        "title": "Hayır %{networkName} %{gasToken} tespit edilmedi",
+        "text": "%{networkName} 'yi, %{networkName} %{gasToken}olmadan kullanamazsınız . Bu köprü ile sorunsuz bir şekilde birleştirebiliriz, bu değişimden yaklaşık 3$ ETH çıkarırız.",
+        "button": "Ayarlama ekleyin ve %{gasToken}'a 3$"
+      },
+      "swap_refuel_notice": {
+        "title": "Hayır %{networkName} %{gasToken} tespit edilmedi",
+        "text": "%{networkName} yi %{networkName} %{gasToken}olmadan kullanamazsınız . Bu işlemi gerçekleştirirseniz, %{networkName} jetonlarınızı değiştiremez, köprülemez veya cüzdanınıza %{networkName} %{gasToken} eklenmedikçe aktaramazsınız.",
+        "button": "Yine de Devam Et"
+      },
+      "ens_primary_name": {
+        "title": "ENS adımı ayarlamak ne anlama geliyor?",
+        "text": "İnsanlar size bir şey göndermek istediklerinde tam Ethereum adresiniz yerine .eth adınızı dApp'lere yazabilecek ve dApp'ler .eth adınızı ve profilinizi kullanarak sizin hakkınızda bilgi gösterebilecek. Bu aynı zamanda ENS adınızı \"birincil\" olarak ayarlamak olarak bilinir."
+      },
+      "ens_on_chain_data_warning": {
+        "title": "Dikkat!",
+        "text": "Burada sağladığınız veriler Ethereum blok zincirinde saklanacak - yani herkes tarafından görülebilir ve erişilebilir olacak. Yayınlamaktan rahatsız olduğunuz hiçbir veriyi paylaşmayın."
+      },
+      "ens_manager": {
+        "title": ".eth yöneticisi nedir?",
+        "text": "Bir .eth adının yöneticisi, kayıtlarını ayarlayabilir ve güncelleyebilir, o adın alt alan adlarını oluşturabilir veya yapılandırmasını yönetebilir. Yönetici, .eth adının sahibi tarafından ayarlanır ve ENS adının kontrolcüsü olarak da bilinir."
+      },
+      "ens_owner": {
+        "title": ".eth adı sahibi nedir?",
+        "text": ".eth ismine sahip kişi, bu isim üzerinde tam ve nihai kontrole sahiptir. İsterlerse ismin sahipliğini başka birine devredip, onların isim yönetimini (kayıt ayarları vb.) yapmalarını sağlayabilirler. İsim sahibi, aynı zamanda bir ENS isminin kaydedeni olarak da bilinir."
+      },
+      "ens_resolver": {
+        "title": "Bir .eth çözücü nedir?",
+        "text": "Çözücü, isimden kaynağa (örn. kripto para adresleri, içerik hashleri vb.) eşleme yapan bir sözleşmedir. Kayıt defterinin çözücü alanı tarafından işaret edilirler."
+      },
+      "ens_configuration": {
+        "title": "Bu seçenekler ne anlama geliyor?",
+        "text": "Bir ENS ismini başka birine gönderip yeni ENS isim sahibi yaptığınızda, önceden yapılandırma yapmak ve ileride bir işlemden tasarruf etmelerini sağlamak isteyebilirsiniz. Rainbow, şu anda isim için ayarlanmış tüm profil bilgilerini silmenize, ENS ismini alıcının adresini işaret edecek şekilde yapılandırmanıza ve alıcı adresini ismin yöneticisi yapmanıza olanak tanır."
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "Paketi doğrulama başarısız! Bu bir dolandırıcılık olabilir. Kurulum engellendi.",
+      "error": "HATA",
+      "fedora": "Fedora",
+      "this_will_override_bundle": "Bu, paketinizi geçersiz kılacak. Dikkatli olun. Bir Rainbow çalışanı mısınız?",
+      "wait": "bekle"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "İsim, ENS veya adres",
+        "short_placeholder": "ENS veya adres"
+      }
+    },
+    "gas": {
+      "gas_settings": "Gaz Ayarları",
+      "card": {
+        "falling": "Düşen",
+        "rising": "Yükseliyor",
+        "stable": "Sabit",
+        "surging": "Artan"
+      },
+      "speeds": {
+        "slow": "Yavaş",
+        "normal": "Normal",
+        "fast": "Hızlı",
+        "urgent": "Acil",
+        "custom": "Özel"
+      },
+      "unable_to_determine_selected_gas": "Seçilen gazı belirlemek mümkün değil",
+      "network_fee": "Tahmini Ağ Ücreti",
+      "current_base_fee": "Geçerli temel ücret",
+      "max_base_fee": "Mak. taban ücreti",
+      "miner_tip": "Madenci bahşişi",
+      "gas_price": "Gas Fiyatı",
+      "max_transaction_fee": "Maksimum işlem ücreti",
+      "warning_separator": "·",
+      "lower_than_suggested": "Düşük · takılabilir",
+      "higher_than_suggested": "Yüksek · fazla ödeme",
+      "likely_to_fail": "Düşük · başarısız olması muhtemel",
+      "max_base_fee_too_low_error": "Düşük · başarısız olması muhtemel",
+      "tip_too_low_error": "Düşük · başarısız olması muhtemel",
+      "alert_message_higher_miner_tip_needed": "Sorunları önlemek için daha yüksek bir madenci bahşişi ayarlamak önerilir.",
+      "alert_message_higher_max_base_fee_needed": "Daha yüksek bir max taban ücreti belirlemenizi öneririz, aksi takdirde sorunlarla karşılaşabilirsiniz.",
+      "alert_message_lower": "Girdiğiniz miktarı kontrol edin - muhtemelen gerektiğinden daha fazla ödeme yapıyorsunuz!",
+      "alert_title_higher_max_base_fee_needed": "Düşük max taban ücreti - işlem takılabilir!",
+      "alert_title_higher_miner_tip_needed": "Düşük madenci bahşişi - işlem takılabilir!",
+      "alert_title_lower_max_base_fee_needed": "Yüksek max taban ücreti!",
+      "alert_title_lower_miner_tip_needed": "Yüksek madenci bahşişi!",
+      "proceed_anyway": "Yine de Devam Et",
+      "edit_max_bass_fee": "Max Taban Ücretini Düzenle",
+      "edit_miner_tip": "Madenci Bahşişini Düzenle"
+    },
+    "homepage": {
+      "back": "Rainbow.me'ye geri dön",
+      "coming_soon": "Yakında.",
+      "connect_ledger": {
+        "button": "Ledger'i Bağla",
+        "description": "Ledger cüzdanınızı bağlayın ve işlem yapın. ",
+        "link_text": "Ledger donanım cüzdanı",
+        "link_title": "Ledger donanım cüzdanı satın al"
+      },
+      "connect_metamask": {
+        "button": "MetaMask'e Bağlan",
+        "description": "Şuna bağlanın ",
+        "link_text": "MetaMask tarayıcı cüzdanı",
+        "link_title": "MetaMask tarayıcı cüzdanı"
+      },
+      "connect_trezor": {
+        "button": "Trezor'a Bağlan",
+        "description": "Ledger cüzdanınızı bağlayın ve işlem yapın. ",
+        "link_text": "Trezor donanım cüzdanı",
+        "link_title": "Trezor donanım cüzdanı satın al"
+      },
+      "connect_trustwallet": {
+        "button": "Trust Cüzdan'a Bağlan",
+        "description_part_one": "Kullan ",
+        "description_part_three": " uygulamasını bağlamak için.",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "dapp tarayıcısı",
+        "link_text_wallet": "Trust Cüzdan",
+        "link_title_browser": "Trust DApp Tarayıcısını Keşfedin",
+        "link_title_wallet": "Trust Cüzdan'ı Keşfedin"
+      },
+      "connect_walletconnect": {
+        "button": "WalletConnect Kullan",
+        "button_mobile": "WalletConnect ile Bağlanın",
+        "description": "Mobil cüzdanınızı bağlamak için bir QR kodu tarayın ",
+        "description_mobile": "WalletConnect'i destekleyen herhangi bir cüzdana bağlanın ",
+        "link_text": "WalletConnect kullanarak",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "WalletConnect Kullan",
+        "link_title_mobile": "WalletConnect ile Bağlanın"
+      },
+      "reassurance": {
+        "access_link": "Fonlarınıza erişim yok",
+        "assessment": "Güvenlik değerlendirmemizin sonuçları",
+        "security": "Fonlarınızın güvende olması için inanılmaz derecede çok çalışıyoruz. Bu araç asla özel anahtarlarınıza dokunmaz, bu da saldırı yüzeyini büyük ölçüde azaltır. Programlamayı biliyorsanız, kodlarımızı GitHub'da kontrol edebilirsiniz.",
+        "security_title": "Manager ne kadar güvende?",
+        "source": "Kaynak kodumuzu görüntüleyin",
+        "text_mobile": "Ether ve Ethereum tabanlı token'lerinizi görüntülemek, göndermek ve değiştirmek için Balance Manager'ı erişmek için Ethereum Cüzdanı kullanmanız gerekiyor.",
+        "tracking_link": "Sizi takip etmiyoruz",
+        "work": "Bu, cüzdanınızdaki fonları yönetmenize yardımcı olacak bir web tabanlı araçtır. Bunu, Uygulama Programlama Arayüzü (API) üzerinden cüzdanınıza bağlanarak yapar. İşte Balance Manager'ı nasıl tasarladığımıza dair bazı önemli noktalar:",
+        "work_title": "Manager nasıl çalışır?"
+      },
+      "discover_web3": "Web3'ü Keşfedin"
+    },
+    "image_picker": {
+      "cancel": "İptal",
+      "confirm": "Kütüphane erişimini etkinleştir",
+      "message": "Bu, Rainbow'un kütüphanenizden fotoğraflarınızı kullanmasına izin verir.",
+      "title": "Rainbow, fotoğraflarınıza erişmek istiyor."
+    },
+    "input": {
+      "asset_amount": "Miktar",
+      "donation_address": "Denge Yöneticisi Adresi",
+      "email": "E-posta",
+      "email_placeholder": "senin@email.com",
+      "input_placeholder": "Buraya yazın",
+      "input_text": "Giriş",
+      "password": "Şifre",
+      "password_placeholder": "••••••••••",
+      "private_key": "Özel Anahtar",
+      "recipient_address": "Alıcı Adresi"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "🌈 Rainbow'daki koleksiyonlarımı kontrol edin %{showcaseUrl}",
+        "check_out_this_wallet": "Bu cüzdanın 🌈 Rainbow'daki koleksiyonlarını kontrol edin %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "Yedekleniyor...",
+      "creating_wallet": "Cüzdan oluşturuluyor...",
+      "importing_wallet": "İçe aktarıyor...",
+      "restoring": "Geri yüklüyor..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "Panoya kopyalamak için tıklayın",
+      "coming_soon": "Çok yakında...",
+      "exchange_not_available": "Yeni KYC gereksinimleri nedeniyle Shapeshift'i artık desteklemiyoruz. Farklı takas sağlayıcıları için destek üzerinde çalışıyoruz.",
+      "failed_ledger_connection": "Ledger'a bağlanılamadı, lütfen cihazınızı kontrol edin",
+      "failed_request": "Başarısız istek, lütfen yenileyin",
+      "failed_trezor_connection": "Trezor'a bağlanılamadı, lütfen cihazınızı kontrol edin",
+      "failed_trezor_popup_blocked": "Trezor'unuzu kullanmak için Balance'da açılır pencerelere izin verin",
+      "learn_more": "Daha fazla bilgi edin",
+      "no_interactions": "Bu hesap için hiçbir etkileşim bulunamadı",
+      "no_transactions": "Bu hesap için hiçbir işlem bulunamadı",
+      "no_unique_tokens": "Bu hesap için benzersiz jeton bulunamadı",
+      "opensea_footer": " bir benzersiz (veya 'non-fungible') jetonlar için bir pazardır. İnsanlar pazarda ticaret yapar ve bu onlara değer verir. Jetonlarınızı para almak için rehin verebilirsiniz. Tüm bunlar Ethereum üzerinde çalışır. ",
+      "opensea_header": "Bu kaputun altında nasıl çalışır?",
+      "page_not_found": "404 Sayfa Bulunamadı",
+      "please_connect_ledger": "Lütfen Ledger'ı bağlayın ve kilidini açın, ardından Ethereum'u seçin",
+      "please_connect_trezor": "Lütfen Trezor'unuzu bağlayın ve talimatları izleyin",
+      "power_by": "Tarafından Desteklenmektedir",
+      "walletconnect_not_unlocked": "Lütfen WalletConnect kullanarak bağlanın",
+      "web3_not_available": "Lütfen MetaMask Chrome eklentisini yükleyin",
+      "web3_not_unlocked": "Lütfen MetaMask cüzdanınızın kilidini açın",
+      "web3_unknown_network": "Bilinmeyen ağ, lütfen başka birine geçin"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "Naneler",
+        "no_data_found": "Veri bulunamadı.",
+        "card": {
+          "x_ago": "%{timeElapsed} önce",
+          "one_mint_past_hour": "1 saat önce nane",
+          "x_mints_past_hour": "%{numMints} naneler geçen saat",
+          "x_mints": "%{numMints} naneler",
+          "mint": "Nane",
+          "free": "ÜCRETSİZ"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "Tüm Naneleri Gör",
+        "mints": "Naneler",
+        "collection_cell": {
+          "free": "ÜCRETSİZ"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "Öne Çıkan Nane",
+        "one_mint": "1 nane",
+        "x_mints": "%{numMints} naneler",
+        "x_past_hour": "%{numMints} geçen saat"
+      },
+      "filter": {
+        "all": "Tümü",
+        "free": "Ücretsiz",
+        "paid": "Ücretli"
+      }
+    },
+    "modal": {
+      "approve_tx": "İşlemi onayla %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "Görünüşe göre iCloud sürücüsü cihazınızda etkin değil.\n\n Etkinleştirmenin nasıl yapıldığını görmek ister misiniz?",
+            "label": "iCloud Etkin Değil",
+            "no_thanks": "Hayır, teşekkür ederim",
+            "show_me": "Evet, Göster"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "Cüzdanınızı yedekleyin",
+            "cloud_platform": "%{cloudPlatformName}'a yedekleyin",
+            "manual": "Manuel olarak yedekle"
+          },
+          "description": "Cüzdanınızı kaybetmeyin! Şifrelenmiş bir kopyasını %{cloudPlatformName}'e kaydedin",
+          "title": "Cüzdanınızı nasıl yedeklemek istersiniz?"
+        },
+        "existing": {
+          "button": {
+            "later": "Belki sonra",
+            "now": "Şimdi yedekle"
+          },
+          "description": "Henüz yedeklenmemiş cüzdanlarınız var. Bu cihazı kaybederseniz diye yedekleyin.",
+          "title": "Yedeklemek ister misiniz?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "Yedekle %{cloudPlatformName}",
+            "no_thanks": "Hayır, teşekkür ederim"
+          },
+          "description": "Cüzdanınızı kaybetmeyin! Şifrelenmiş bir kopyasını %{cloudPlatformName}'e kaydedin.",
+          "title": "Yedeklemek ister misiniz?"
+        }
+      },
+      "confirm_tx": "%{walletName}'den işlemi onaylayın",
+      "default_wallet": " Cüzdan",
+      "deposit_dropdown_label": "Benimkiyle takas et",
+      "deposit_input_label": "Öde",
+      "donate_title": "%{walletName} 'den Bakiye Yöneticisine gönder",
+      "exchange_fee": "Takas Ücreti",
+      "exchange_max": "Maksimum Değişim",
+      "exchange_title": "%{walletName}Değiştiren",
+      "external_link_warning": {
+        "go_back": "geri dön",
+        "visit_external_link": "Dış bağlantıyı ziyaret et?",
+        "you_are_attempting_to_visit": "Rainbow ile bağlantısı olmayan bir bağlantıyı ziyaret etmeye çalışıyorsunuz."
+      },
+      "gas_average": "Ortalama",
+      "gas_fast": "Hızlı",
+      "gas_fee": "Ücret",
+      "gas_slow": "Yavaş",
+      "helper_max": "Maks",
+      "helper_min": "Min",
+      "helper_price": "Fiyat",
+      "helper_rate": "Oran",
+      "helper_value": "Değer",
+      "invalid_address": "Geçersiz Adres",
+      "new": "Yeni",
+      "previous_short": "Önceki",
+      "receive_title": "%{walletName}alacak",
+      "send_max": "Maksimum Gönderim",
+      "send_title": "%{walletName}Gönderen",
+      "tx_confirm_amount": "Miktar",
+      "tx_confirm_fee": "İşlem Ücreti",
+      "tx_confirm_recipient": "Alıcı",
+      "tx_confirm_sender": "Gönderen",
+      "tx_fee": "İşlem Ücreti",
+      "tx_hash": "İşlem Hash",
+      "tx_verify": "İşleminizi burada doğrulayın",
+      "withdrawal_dropdown_label": "İçin",
+      "withdrawal_input_label": "Al"
+    },
+    "minting": {
+      "hold_to_mint": "Basınca Basarak Üret",
+      "minting": "Basılıyor...",
+      "minted": "Basılmış",
+      "mint_unavailable": "Üretim Mevcut Değil",
+      "mint_on_mintdotfun": "􀮶 mintdotfun'da üretin",
+      "error_minting": "Basım Hatası",
+      "mint_price": "Üretim Fiyatı",
+      "free": "Ücretsiz",
+      "by": "Tarafından",
+      "unknown": "bilinmeyen",
+      "max": "Maks",
+      "nft_count": "%{number} NFT",
+      "description": "Açıklama",
+      "total_minted": "Toplam Üretilen",
+      "first_event": "İlk Olay",
+      "last_event": "Son Olay",
+      "max_supply": "Maksimum Arz",
+      "contract": "Sözleşme",
+      "network": "Ağ",
+      "could_not_find_collection": "Koleksiyon bulunamadı",
+      "unable_to_find_check_again": "Bu koleksiyon bulunamadı, adresi ve ağı doğrulayın veya daha sonra tekrar deneyin",
+      "mintdotfun_unsupported_network": "Mint.fun bu ağı desteklemiyor"
+    },
+    "nfts": {
+      "selling": "Satış",
+      "sort": {
+        "ABC": "Abc",
+        "abc": "Abc",
+        "MOST_RECENT": "Son",
+        "most_recent": "En Yeni",
+        "FLOOR_PRICE": "Taban Fiyatı",
+        "floor_price": "Taban Fiyatı",
+        "order": {
+          "asc": "Artan düzende",
+          "desc": "Azalan düzende"
+        }
+      },
+      "empty": "Koleksiyonlar",
+      "collect_now": "Şimdi Koleksiyon Yap",
+      "will_appear_here": "Koleksiyonlarınız Burada Görünecek"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 Teklif",
+          "plural": "%{numOffers} Teklifler"
+        },
+        "button": "Tüm Teklifleri Gör",
+        "expired": "Süresi Doldu"
+      },
+      "sheet": {
+        "title": "Teklifler",
+        "total": "Toplam",
+        "above_floor": "tabanın üzerinde",
+        "below_floor": "tabanın altında",
+        "no_offers_found": "Teklif bulunamadı"
+      },
+      "sort_menu": {
+        "highest": "En Yüksek",
+        "from_floor": "Tabandan",
+        "recent": "Son"
+      },
+      "single_offer_sheet": {
+        "title": "Teklif",
+        "expires_in": "%{timeLeft}içinde sona eriyor",
+        "floor_price": "Taban Fiyatı",
+        "marketplace": "Pazar Yeri",
+        "marketplace_fees": "%{marketplace} Ücretler",
+        "creator_royalties": "Yaratıcı Telif Hakkı",
+        "receive": "Al",
+        "proceeds": "Gelirler",
+        "view_offer": "Teklifi Görüntüle",
+        "offer_expired": "Teklif Süresi Doldu",
+        "expired": "Süresi Doldu",
+        "hold_to_sell": "Satmak için Tut",
+        "selling": "Satış",
+        "error": {
+          "title": "NFT satarken hata",
+          "message": "Lütfen yardım için Rainbow destek hattına başvurun."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "Hesap işlemleri alınırken hata oluştu",
+        "failed_get_gas_prices": "Ethereum Gaz fiyatları alınırken hata oluştu",
+        "failed_get_tx_fee": "İşlem ücreti tahmini alınırken hata oluştu",
+        "failed_scanning_qr_code": "QR kodu taranırken hata oluştu, lütfen tekrar deneyin",
+        "generic_error": "Bir şeyler yanlış gitti, lütfen tekrar deneyin",
+        "insufficient_balance": "Bu hesapta yetersiz bakiye",
+        "insufficient_for_fees": "İşlem ücretlerini karşılamak için yetersiz bakiye",
+        "invalid_address": "Adres geçersiz, lütfen tekrar kontrol edin",
+        "invalid_address_scanned": "Geçersiz Adres Tara, lütfen tekrar deneyin",
+        "invalid_private_key_scanned": "Geçersiz Özel Anahtar Tara, lütfen tekrar deneyin",
+        "no_accounts_found": "Hiç Ethereum Hesabı Bulunamadı"
+      },
+      "info": {
+        "address_copied_to_clipboard": "Adres panoya kopyalandı"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "Aktivite",
+        "trades_count": "%{count} İŞLEM",
+        "no_previous_trades": "Önceki İşlem Yok"
+      },
+      "common": {
+        "not_available": "N/A",
+        "current_price": "Mevcut Fiyat",
+        "title": "Vadeli İşlemler",
+        "error_submitting_order": "Sipariş gönderilirken hata oluştu",
+        "submitting": "Gönderiliyor...",
+        "more": "Daha fazla",
+        "error": "Hata",
+        "cancel": "İptal",
+        "close": "Kapat",
+        "add": "Ekle",
+        "liq_price": "likit. fiyatı",
+        "liq": "likit"
+      },
+      "add_to_position": {
+        "title": "Pozisyona Ekle",
+        "new_total": "Yeni Toplam"
+      },
+      "feature_card": {
+        "title": "Vadeli İşlemler",
+        "subtitle": "Yüksek risk, yüksek ödüllü ticaret"
+      },
+      "actions": {
+        "fund_wallet": "Cüzdanı Fonla",
+        "new_position": "Yeni Pozisyon",
+        "close_position": "Pozisyonu Kapat",
+        "open_position": "Pozisyonu Aç"
+      },
+      "account": {
+        "available_balance": "Mevcut Bakiye"
+      },
+      "markets": {
+        "title": "Piyasalar",
+        "view_all": "Hepsini Gör",
+        "up_to": "KADAR",
+        "already_open": "Zaten Açık"
+      },
+      "deposit": {
+        "title": "Depozit",
+        "no_balance": "Bakiye Yok",
+        "receive": "Al",
+        "slider_label": "Yatırılıyor",
+        "zero_amount_error": "Yatırılacak tutarı girin",
+        "confirm_button_text": "Yatırmak için Basılı Tutun",
+        "confirm_button_loading_text": "Yatırılıyor...",
+        "confirm_button_zero_text": "Miktar Girin",
+        "confirm_button_over_balance_text": "Yetersiz Bakiye",
+        "confirm_button_error_text": "Teklif Hatası",
+        "quote_error": "􀇿 Alıntı bulunamadı",
+        "insufficient_balance": "􀫲 Yetersiz Bakiye",
+        "insufficient_gas": "Yetersiz Gaz",
+        "gas_sponsored": "Ücretsiz",
+        "invalid_route_recipient_error": "Köprü rotası hesabınızı hedeflemiyor. Lütfen tekrar deneyin.",
+        "missing_recipient_error": "Eksik alıcı adresi",
+        "no_wallet_connected": "Bağlı cüzdan yok",
+        "unknown_execution_error": "Yatırma işlemi işlenirken bilinmeyen bir hata oluştu"
+      },
+      "withdraw": {
+        "title": "Çekme",
+        "slider_label": "Çekiliyor",
+        "confirm_button_text": "Çekmek için Tut",
+        "confirm_button_loading_text": "Çekiliyor...",
+        "available_balance_suffix": " Mevcut",
+        "confirm_button_zero_text": "Miktar Girin",
+        "confirm_button_over_balance_text": "Yetersiz Bakiye",
+        "info_card_title_prefix": "Çekiliyor ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "Ek ağlar yakında geliyor. Çekimler şu anda $1.00 Hyperliquid ücreti içermektedir."
+      },
+      "position_side": {
+        "long": "Uzun",
+        "short": "Kısa"
+      },
+      "positions": {
+        "entry": "GİRİŞ",
+        "mark_price": "FİYAT İŞARETİ",
+        "mark_price_full": "Fiyat İşareti",
+        "open_positions": "Açık Pozisyonlar",
+        "no_open_positions": "Açık Pozisyon Yok",
+        "position_value": "Pozisyon Değeri",
+        "entry_price": "Giriş Fiyatı",
+        "funding": "Fonlama",
+        "liquidation_price": "Tasfiye Fiyatı",
+        "total": "Toplam",
+        "learn_more_about_perps": "Perps hakkında daha fazla bilgi edinin",
+        "open": "Aç",
+        "close": "Kapat"
+      },
+      "new_position": {
+        "hold_to_long": "Uzun Tut",
+        "hold_to_short": "Kısa Tut",
+        "liquidated_at": "Tasfiye edildiği fiyat",
+        "from_current_price": "mevcut fiyattan",
+        "details": "Detaylar",
+        "funding_rate": "Fonlama Oranı",
+        "max_slippage": "Maks Kayma",
+        "no_liquidation_risk": "Tasfiye Riski Yok",
+        "trading_without_leverage": "Kaldıraçsız ticaret"
+      },
+      "inputs": {
+        "amount": "Miktar",
+        "available": "Mevcut",
+        "max": "Maks",
+        "maximum_amount_is": "Maksimum miktar",
+        "minimum": "Asgari",
+        "minimum_amount_is": "Asgari miktar",
+        "no_balance": "Bakiye Yok"
+      },
+      "about": {
+        "title": "Hakkında",
+        "read_more": "Daha fazla oku",
+        "volume_24h": "24s hacim",
+        "open_interest": "Açık Pozisyon",
+        "funding": "Fonlama"
+      },
+      "history": {
+        "title": "Geçmiş",
+        "no_trades": "İşlem Yok",
+        "trade_execution": {
+          "take_profit_executed": "Kar Al Gerçekleştirildi",
+          "stop_loss_executed": "Zararı Durdur Gerçekleştirildi",
+          "long_opened": "Uzun Açıldı",
+          "short_opened": "Kısa Açıldı",
+          "long_closed": "Uzun Kapandı",
+          "short_closed": "Kısa Kapandı",
+          "long_liquidated": "Uzun Tasfiye Edildi",
+          "short_liquidated": "Kısa Tasfiye Edildi"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "Piyasa",
+        "entry_price": "Giriş fiyatı",
+        "close_price": "Kapanış fiyatı",
+        "date": "Tarih",
+        "profit": "Kar",
+        "loss": "Zarar",
+        "outcome": {
+          "liquidated": "Tasfiye edildi",
+          "opened": "Açıldı",
+          "lost": "Kaybedildi",
+          "earned": "Kazanıldı"
+        }
+      },
+      "trigger_orders": {
+        "title": "Tetik Emirleri",
+        "take_profit": "Kar Al",
+        "stop_loss": "Zararı Durdur",
+        "sell": "Sat",
+        "cancel_failed": "Emir iptal edilemedi",
+        "add_stop_loss": "Zararı Durdur Ekle",
+        "add_take_profit": "Kar Al Ekle",
+        "price": "Fiyat",
+        "projected_profit": "Tahmini Kar",
+        "projected_loss": "Tahmini Zarar",
+        "add": "Ekle",
+        "adding": "Ekleniyor...",
+        "above": "üzerinde",
+        "below": "altında",
+        "must_be": "Olmalı",
+        "failed_to_create": "Tetik emri oluşturulamadı",
+        "gain": "Kazanç",
+        "loss": "Zarar"
+      },
+      "search": {
+        "search_markets": "Piyasaları ara",
+        "markets_count": "%{count} PİYASA",
+        "choose_a_market": "PİYASA SEÇİN",
+        "no_markets_found": "Pazar bulunamadı"
+      },
+      "close_position": {
+        "estimated_loss": "Tahmini Zarar",
+        "estimated_profit": "Tahmini Kar",
+        "minimum_amount_is": "Asgari miktar",
+        "closing": "Kapanıyor...",
+        "hold_to_close": "Kapatmak için Basılı Tut"
+      },
+      "explain_sheet": {
+        "next": "Sonraki",
+        "got_it": "Anladım",
+        "title": "Vadeli İşlemler",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "Sürekli Vadeli İşlemler"
+            ],
+            "subtitle_parts": [
+              "Fiyat hareketleri üzerine bahis yapın. Pozisyonları istediğiniz zaman açın ve kapatın, son kullanma tarihi olmadan.\nHyperliquid tarafından desteklenmektedir."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "Git",
+              "Uzun",
+              "veya",
+              "Kısa"
+            ],
+            "subtitle_parts": [
+              "Fiyatın yükseleceğini düşündüğünüzde uzun gidin. Düşeceğini düşündüğünüzde kısa gidin. Yönü doğru tahmin ettiğinizde kar edin."
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "Kaldıraçlı İşlem"
+            ],
+            "subtitle_parts": [
+              "Kaldıraç riski artırır. Doğru olduğunuzda büyük kazançlar. Yanıldığınızda daha hızlı kayıplar ve tasfiye olur."
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "Hacme Göre",
+        "by_change": "Değişime Göre",
+        "by_price": "Fiyata Göre"
+      },
+      "leverage": "Kaldıraç",
+      "up_to": "Kadarcık"
+    },
+    "points": {
+      "points": {
+        "try_again": "Tekrar Deneyin"
+      }
+    },
+    "pools": {
+      "deposit": "Depozit",
+      "pools_title": "Havuzlar",
+      "withdraw": "Çekme"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "Profili düzenle",
+        "unwatch_ens": "İzlemeyi bırak %{ensName}",
+        "unwatch_ens_title": "%{ensName}'un izlemeyi bırakmak istediğinize emin misiniz?",
+        "watch": "İzle",
+        "watching": "İzliyor"
+      },
+      "banner": {
+        "register_name": "ENS Profilinizi Oluşturun",
+        "and_create_ens_profile": "Mevcut .eth isimlerinde arama yapın"
+      },
+      "select_ens_name": "ENS İsimlerim",
+      "confirm": {
+        "confirm_registration": "Kaydı Onayla",
+        "confirm_updates": "Güncelleştirmeleri Onayla",
+        "duration_plural": "%{content} yıl",
+        "duration_singular": "1 yıl",
+        "estimated_fees": "Tahmini ağ ücretleri",
+        "estimated_total": "Tahmini toplam",
+        "estimated_total_eth": "ETH cinsinden tahmini toplam",
+        "extend_by": "Uzatıldı",
+        "extend_registration": "Kaydı Uzat",
+        "hold_to_begin": "Başlamak İçin Tut",
+        "hold_to_confirm": "Onaylamak için Tut",
+        "hold_to_extend": "Uzatmak için Tut",
+        "hold_to_register": "Kayıt İçin Tut",
+        "insufficient_bnb": "Yetersiz BNB",
+        "insufficient_eth": "Yetersiz ETH",
+        "last_step": "Bir son adım",
+        "last_step_description": "Adınızı kaydetmek ve profilinizi yapılandırmak için aşağıyı onaylayın",
+        "new_expiration_date": "Yeni son kullanma tarihi",
+        "registration_cost": "Kayıt maliyeti",
+        "registration_details": "Kayıt Detayları",
+        "registration_duration": "İçin ad kaydet",
+        "requesting_register": "Kayıt Talebi",
+        "reserving_name": "Adınızı Ayırtmak",
+        "set_ens_name": "Birincil ENS adım olarak ayarla",
+        "set_name_registration": "Birincil Ad olarak ayarla",
+        "speed_up": "Hızlan",
+        "suggestion": "Şimdi daha fazla yıl satın alarak ücretlerden tasarruf edin",
+        "transaction_pending": "İşlem bekleniyor",
+        "transaction_pending_description": "Bu işlem blockchain'de onaylandığında otomatik olarak bir sonraki adıma geçersiniz",
+        "wait_one_minute": "Bir dakika bekleyin",
+        "wait_one_minute_description": "Bu bekleme süresi, başka bir kişinin bu adı sizden önce kayıt etmesini önler"
+      },
+      "create": {
+        "add_cover": "Kapak Ekle",
+        "back": "􀆉 Geri",
+        "bio": "Biyografi",
+        "bio_placeholder": "Profilinize bir biyografi ekleyin",
+        "btc": "Bitcoin",
+        "cancel": "İptal",
+        "choose_nft": "Bir NFT seçin",
+        "content": "İçerik",
+        "content_placeholder": "Bir içerik hash'i ekleyin",
+        "discord": "Discord",
+        "doge": "Dogecoin",
+        "email": "E-posta",
+        "invalid_email": "Geçersiz e-posta",
+        "email_placeholder": "E-postanızı ekleyin",
+        "invalid_username": "Geçersiz %{app} kullanıcı adı",
+        "eth": "Ethereum",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "Geçersiz %{coin} adres",
+        "invalid_content_hash": "Geçersiz içerik hashi",
+        "keywords": "Anahtar kelimeler",
+        "keywords_placeholder": "Anahtar kelimeler ekleyin",
+        "label": "Profilinizi oluşturun",
+        "ltc": "Litecoin",
+        "name": "İsim",
+        "name_placeholder": "Bir görünen ad ekleyin",
+        "notice": "Duyuru",
+        "notice_placeholder": "Bir duyuru ekleyin",
+        "pronouns": "Zamirler",
+        "pronouns_placeholder": "Zamirler ekleyin",
+        "reddit": "Reddit",
+        "remove": "Kaldır",
+        "review": "İncele",
+        "skip": "Atla",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X (Twitter)",
+        "upload_photo": "Bir Fotoğraf Yükleyin",
+        "uploading": "Yükleniyor",
+        "username_placeholder": "kullanıcı adı",
+        "wallet_placeholder": "Bir %{coin} adresi ekle",
+        "website": "Web sitesi",
+        "invalid_website": "Geçersiz URL",
+        "website_placeholder": "Web sitenizi ekleyin"
+      },
+      "details": {
+        "add_to_contacts": "Kişilere Ekle",
+        "copy_address": "Adresi Kopyala",
+        "open_wallet": "Cüzdanı Aç",
+        "remove_from_contacts": "Kişilerden Kaldır",
+        "share": "Paylaş",
+        "view_on_etherscan": "Etherscan'da Görüntüle"
+      },
+      "edit": {
+        "label": "Profilinizi düzenleyin"
+      },
+      "intro": {
+        "choose_another_name": "Başka bir ENS adı seçin",
+        "create_your": "Oluşturunuz",
+        "ens_profile": "ENS Profili",
+        "find_your_name": "Adınızı bulun",
+        "my_ens_names": "ENS İsimlerim",
+        "portable_identity_info": {
+          "description": "ENS adınızı ve profilinizi web siteleri arasında taşıyın. Artık daha fazla kayıt olmaya gerek yok.",
+          "title": "Taşınabilir dijital kimlik"
+        },
+        "search_new_ens": "Yeni Bir İsim Bul",
+        "search_new_name": "Yeni bir ENS ismi ara",
+        "stored_on_blockchain_info": {
+          "description": "Profiliniz doğrudan Ethereum üzerinde saklanıyor ve sizin tarafınızdan sahip olunuyor.",
+          "title": "Ethereum'da Saklandı"
+        },
+        "edit_name": "Düzenle %{name}",
+        "use_existing_name": "Mevcut bir ENS ismi kullanın",
+        "use_name": "Kullan %{name}",
+        "wallet_address_info": {
+          "description": "Zor hatırlanır cüzdan adreslerinin yerine ENS isimlerine gönderin.",
+          "title": "Daha iyi bir cüzdan adresi"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "İptal",
+        "alert_confirm": "Yine de Devam Et",
+        "alert_message": "`Kayıt sürecini durdurmak üzeresin.\n  Yeniden başlaman gerekecek, bu da ek bir işlem göndermen gerektiği anlamına geliyor.`",
+        "alert_title": "Emin misin?",
+        "finish": "Bitir",
+        "in_progress": "Devam ediyor"
+      },
+      "profile_avatar": {
+        "choose_from_library": "Kütüphaneden Seçin",
+        "create_profile": "Profil Oluştur",
+        "edit_profile": "Profili Düzenle",
+        "pick_emoji": "Bir Emoji Seçin",
+        "shuffle_emoji": "Emojiyi Karıştır",
+        "remove_photo": "Fotoğrafı Kaldır",
+        "view_profile": "Profili Görüntüle"
+      },
+      "search": {
+        "header": "Adınızı bulun",
+        "description": "Kullanılabilir ENS isimlerini ara",
+        "available": "🥳 Kullanılabilir",
+        "taken": "😭 Alınmış",
+        "registered_on": "Bu isim son olarak %{content}tarihinde kaydedildi",
+        "price": "%{content} / Yıl",
+        "expiration": "Bitiş %{content}",
+        "3_char_min": "En az 3 karakter",
+        "already_registering_name": "Bu ismi zaten kaydediyorsunuz",
+        "estimated_total_cost_1": "Tahmini toplam maliyeti",
+        "estimated_total_cost_2": "mevcut ağ ücretleri ile",
+        "loading_fees": "Ağ ücretleri yükleniyor…",
+        "clear": "􀅉 Temizle",
+        "continue": "Devam Et 􀆊",
+        "finish": "Bitir 􀆊",
+        "and_create_ens_profile": "Mevcut .eth isimlerinde arama yapın",
+        "register_name": "ENS Profilinizi Oluşturun"
+      },
+      "search_validation": {
+        "invalid_domain": "Bu geçersiz bir alan adı",
+        "tld_not_supported": "Bu TLD desteklenmiyor",
+        "subdomains_not_supported": "Alt alan adları desteklenmiyor",
+        "invalid_length": "Adınızın en az 3 karakter olması gerekiyor",
+        "invalid_special_characters": "Adınız özel karakterler içeremez"
+      },
+      "records": {
+        "since": "Beridir"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "Yapılandır",
+          "permissions_not_enabled": "Etkinleştir"
+        },
+        "secondary_button": "Şimdi Değil",
+        "info_row_1": {
+          "title": "Tüm cüzdan aktiviteniz için",
+          "description": "Cüzdanlarınızda veya izlediğiniz cüzdanlarda olan aktiviteler hakkında bildirim alın."
+        },
+        "info_row_2": {
+          "title": "Yıldırım hızında",
+          "description": "Bir işlem blockchain üzerinde onaylandığı anı bilin."
+        },
+        "info_row_3": {
+          "title": "Özelleştirilebilir",
+          "description": "Gönderimler, alımlar, satışlar, basım işlemleri, değișimler ve daha fazlası. İstediğinizi seçin."
+        },
+        "header": "Bildirimler",
+        "subheader": "TANITIM"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "Rainbow'dan memnun musunuz? 🥰",
+        "leave_a_review": "App Store'da bir inceleme bırakın!",
+        "no": "Hayır",
+        "yes": "Evet"
+      }
+    },
+    "poaps": {
+      "title": "Bir POAP buldunuz!",
+      "view_on_poap": "POAP'ı görüntüle 􀮶",
+      "mint_poap": "􀑒 POAP Bas",
+      "minting": "Basılıyor...",
+      "minted": "POAP Basıldı!",
+      "error": "Basım Hatası",
+      "error_messages": {
+        "limit_exceeded": "Bu POAP tamamen basıldı!",
+        "event_expired": "Bu POAP basımı süresi dolmuş!",
+        "unknown": "Bilinmeyen Hata"
+      }
+    },
+    "rewards": {
+      "total_earnings": "Toplam Kazanç",
+      "you_earned": "Kazandınız ",
+      "pending_earnings": "Bekleyen Kazanç",
+      "next_airdrop": "Sonraki Hava Para",
+      "last_airdrop": "Son Hava Para",
+      "my_stats": "İstatistiklerim",
+      "swapped": "Takas Edildi",
+      "bridged": "Köprü Kuruldu",
+      "position": "Pozisyon",
+      "leaderboard": "Lider Tablosu",
+      "leaderboard_data_refresh_notice": "Gün boyunca periyodik olarak güncellenir. Yakın zamandaki aktiviteniz yansıtılmamışsa yakında tekrar kontrol edin.",
+      "program_paused": "􀊗 Duraklatıldı",
+      "program_paused_description": "Yarışma şu anda duraklatıldı ve yakında tekrar başlayacak. Güncellemeler için daha sonra tekrar kontrol edin.",
+      "program_finished": "􀜪 Sonlandı",
+      "program_finished_description": "İlk yarışma sona erdi. Final lider tablosu ve bonus ödülleri aşağıda gösterilmiştir.",
+      "days_left": "%{days} gün kaldı",
+      "data_powered_by": "Veriler şunun tarafından sağlanmaktadır",
+      "current_value": "Güncel Değer",
+      "rewards_claimed": "Haftalık Ödüller Talep Edildi",
+      "refreshes_next_week": "Gelecek hafta yenilenir",
+      "all_rewards_claimed": "Bu hafta tüm ödüller talep edildi",
+      "rainbow_users_claimed": "Rainbow kullanıcıları %{amount} talep etti",
+      "refreshes_in_with_days": "%{days} gün %{hours} saat içinde yenilenir",
+      "refreshes_in_without_days": "%{hours} saat içinde yenilenir",
+      "percent": "%{percent}% ödül",
+      "error_title": "Bir şeyler yanlış gitti",
+      "error_text": "Lütfen internet bağlantınızı kontrol edin ve daha sonra tekrar deneyin.",
+      "ended_title": "Program sona erdi",
+      "ended_text": "Sizin için ne hazırladığımızı görmek için bekleyin!",
+      "info": {
+        "title": "Swap ve köprüleme yaparak OP kazanın",
+        "description": "Optimism üzerinde takas yaparak veya köprü üzerinden nakit para iadesi alın. Ödüller aylık olarak dağıtılır."
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "Her Hafta Havaalanları",
+          "text": "Optimizm'de takas yapın veya Optimizm'e köprü kurun ve OP ödülleri kazanın. Her haftanın sonunda, kazandığınız ödüller cüzdanınıza havale edilecektir."
+        },
+        "amount_distributed": {
+          "title": "Her Hafta 67,850 OP",
+          "text": "Her hafta 67,850 OP ödül dağıtılacak. Haftalık ödüller bittiğinde, ödüller geçici olarak durdurulacak ve sonraki hafta devam edecek."
+        },
+        "bridge": {
+          "title": "Köprü Oluşturma Üzerinden %0.125 Kazanın",
+          "text": "Ödüller canlıyken, doğrulanmış tokenları Optimism'e köprü kurarak yaklaşık olarak %0.125 geri kazanabilirsiniz.\n\nİstatistikler gün boyunca periyodik olarak güncellenir. Eğer son yaptığınız köprü kurma işlemi burada gözükmüyorsa yakında tekrar kontrol edin."
+        },
+        "swap": {
+          "title": "Takaslarda %0.425 Kazanın",
+          "text": "Ödüller canlıyken, doğrulanmış tokenları Optimism'de takas yaparak yaklaşık olarak %0.425 geri kazanabilirsiniz.\n\nİstatistikler gün boyunca periyodik olarak güncellenir. Eğer son yaptığınız takas işlemi burada gözükmüyorsa yakında tekrar kontrol edin."
+        },
+        "position": {
+          "title": "Liderlik Tablosu Pozisyonu",
+          "text": "Takas yaparak ve köprü kurarak daha fazla OP kazandıkça, liderlik tablosunda daha yukarı çıkarsınız. Eğer yarışma sonunda ilk 100'deyseniz, en fazla 8,000 OP'ye kadar bonus ödüller alacaksınız."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "Tam Aralık",
+        "out_of_range": "Aralık Dışında",
+        "in_range": "Aralık İçinde"
+      },
+      "lp_allocation": {
+        "other": "Diğer"
+      },
+      "open_dapp": "Açık 􀮶",
+      "deposits": "Mevduatlar",
+      "borrows": "Borçlar",
+      "stakes": "Bahis Yapıldı",
+      "rewards": "Ödüller",
+      "pools": "Havuzlar"
+    },
+    "profile": {
+      "title": "Aktivite"
+    },
+    "savings": {
+      "deposit": "Mevduat",
+      "deposit_from_wallet": "Cüzdandan Mevduat Yapın",
+      "earned_lifetime_interest": "Kazandı %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100-Yıl",
+        "10_year": "10-Yıl",
+        "20_year": "20-Yıl",
+        "50_year": "50-Yıl",
+        "5_year": "5-Yıl",
+        "est": "Tah.",
+        "label": "Kazançlar",
+        "monthly": "Aylık",
+        "yearly": "Yıllık"
+      },
+      "get_prefix": "Al",
+      "label": "Tasarruflar",
+      "on_your_dollars_suffix": "dolarlarınız üzerinde",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "Dai gibi dijital dolarlarla tasarruf etmek",
+      "with_digital_dollars_line_2": "sizlere daha çok kazandırır",
+      "withdraw": "Çek",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "E-posta adresini kopyala",
+      "email_error": {
+        "description": "Geri bildirim e-posta adresimizi elle kopyalamak ister misiniz?",
+        "title": "E-posta istemcisi başlatılırken hata"
+      },
+      "no_thanks": "Hayır, teşekkür ederim"
+    },
+    "settings": {
+      "backup": "Cüzdanlar ve Yedekleme",
+      "delete_backups": "Tüm %{cloudPlatform} Yedeklerini Sil",
+      "confirm_delete_backups": "Onayla ve Yedekleri Sil",
+      "manage_backups": "%{cloudPlatformOrEmail} Yedeklerini Yönet",
+      "confirm_delete_backups_description": "%{cloudPlatform} cüzdan yedeklerinizi silmek istediğinizden emin misiniz?",
+      "google_account_used": "Yedekler için kullanılan Google hesabı",
+      "backup_switch_google_account": "Google Hesabı Değiştir",
+      "backup_sign_out": "Oturumu Kapat",
+      "backup_sign_in": "Oturumu Aç",
+      "backup_loading": "Yükleniyor...",
+      "backup_google_account": "Google Hesabı",
+      "currency": {
+        "title": "Para Birimi",
+        "ETH": {
+          "label": "Ethereum",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "Amerikan Doları",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "Euro",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "İngiliz Sterlini",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "Avustralya Doları",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "Çin Yuanı",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "Güney Kore Wonu",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "Japon Yeni",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "Rus Rublesi",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "Hint Rupisi",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "Türk Lirası",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "Kanada Doları",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "Yeni Zelanda Doları",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "Güney Afrika Randı",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "Uygulama İkonu",
+      "developer": "Geliştirici Ayarları",
+      "done": "Tamamlandı",
+      "feedback_and_reports": "Geri Bildirim & Hata Raporları",
+      "follow_us_on_twitter": "Bizi X'te takip edin",
+      "hey_friend_message": "👋️ Hey dostum! Rainbow'u indirmelisin, benim en sevdiğim Ethereum cüzdanı 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "Ayarlar",
+      "language": "Dil",
+      "learn": "Ethereum Hakkında Bilgi Edinin",
+      "network": "Ağ",
+      "notifications": "Bildirimler",
+      "notifications_section": {
+        "my_wallets": "Cüzdanlarım",
+        "points": "Noktalar",
+        "watched_wallets": "İzlenen Cüzdanlar",
+        "allow_notifications": "Bildirimlere İzin Ver",
+        "sent": "Gönderilen",
+        "received": "Alınan",
+        "purchased": "Satın Alındı",
+        "sold": "Satıldı",
+        "minted": "Basılmış",
+        "swapped": "Takas Edildi",
+        "approvals": "Onaylandı",
+        "other": "Sözleşmeler ve Daha Fazlası",
+        "all": "Tümü",
+        "off": "Kapalı",
+        "plus_n_more": "+ %{n} daha fazla",
+        "no_permissions": "Görünüşe göre bildirim izinleriniz devre dışı. Rainbow'dan bildirim almak için lütfen Ayarlar'dan etkinleştirin.",
+        "no_watched_wallets": "Herhangi bir cüzdanı izlemiyorsunuz.",
+        "no_owned_wallets": "Rainbow'da herhangi bir cüzdanınız yok. Bir cüzdan oluşturun veya gizli ifadenizle bir tane içe aktarın.",
+        "open_system_settings": "Ayarları Aç",
+        "unsupported_network": "Bildirimler şu anda yalnızca Ethereum Mainnet işlemleri için geçerlidir.",
+        "change_network": "Ağınızı Değiştirin",
+        "no_first_time_permissions": "Lütfen Rainbow'un size bildirimler göndermesine izin verin.",
+        "first_time_allow_notifications": "Bildirimlere İzin Ver",
+        "error_alert_title": "Abonelik Başarısız",
+        "error_alert_content": "Lütfen daha sonra tekrar deneyin.",
+        "offline_alert_content": "Görünüşe göre internet bağlantınız yok.\n\nLütfen daha sonra tekrar deneyin.",
+        "no_settings_for_address_title": "Bu cüzdan için ayar yok",
+        "no_settings_for_address_content": "Bu cüzdan için ayar yok.\nLütfen uygulamayı yeniden başlatmayı veya daha sonra tekrar denemeyi deneyin."
+      },
+      "privacy": "Gizlilik",
+      "privacy_section": {
+        "public_showcase": "Halka Açık Sergi",
+        "when_public": "Herkese açık olduğunda, NFT Vitrininiz Rainbow profilinizde görünür olacak!",
+        "when_public_prefix": "Herkese açık olduğunda, NFT Vitrininiz Rainbow web profilinizde görünür olacak! Profilinizi buradan görüntüleyebilirsiniz",
+        "view_profile": "Profilinizi görüntüleyin",
+        "analytics_toggle": "Analitik",
+        "analytics_toggle_description": "Kullanım verilerinin analizine izin vererek Rainbow'un ürünlerini ve hizmetlerini geliştirmesine yardımcı olun. Toplanan veriler sizinle veya hesabınızla ilişkilendirilmez."
+      },
+      "restore": "Orijinal dağıtıma geri yükleyin",
+      "review": "Rainbow'ı inceleyin",
+      "share_rainbow": "Rainbow'ı paylaşın",
+      "theme": "Tema",
+      "theme_section": {
+        "system": "Sistem",
+        "dark": "Karanlık",
+        "light": "Aydınlık"
+      },
+      "icon_change": {
+        "title": "Simge değişikliğini onayla",
+        "warning": "Simgeyi değiştirmek Rainbow'un yeniden başlamasına neden olabilir.",
+        "confirm": "Onayla",
+        "cancel": "İptal"
+      },
+      "support": {
+        "title": "Destek ve Geri Bildirim",
+        "entry": {
+          "contact_support": "Desteğe Ulaşın",
+          "contact_support_description": "Sorunlar, sorular veya acil endişeler için kişiselleştirilmiş e-posta desteği",
+          "get_started": "Başlayın",
+          "category_picker_description": "Hangi konuda yardıma ihtiyacınız var?",
+          "share_feedback": "Geri Bildirim Paylaş",
+          "share_feedback_description": "Bize fikirlerinizi e-postayla gönderin veya sadece merhaba deyin",
+          "faqs_and_guides": "SSS ve Kılavuzlar"
+        },
+        "category": {
+          "getting_started": {
+            "name": "Başlarken",
+            "description": "Kurulum, temel bilgiler, ağlar"
+          },
+          "backup_recovery": {
+            "name": "Yedekleme ve Kurtarma",
+            "description": "Geri yükleme, yedek oluşturma"
+          },
+          "tokens_transactions": {
+            "name": "Tokenlar ve İşlemler",
+            "description": "Eksik tokenlar, bakiyeler"
+          },
+          "bridge_swap": {
+            "name": "Köprü ve Takas",
+            "description": "Zincirler arası, takas sorunları"
+          },
+          "rewards": {
+            "name": "Ödüller",
+            "description": "Ödüller, airdrop'lar, lansmanlar"
+          },
+          "security": {
+            "name": "Güvenlik Endişeleri",
+            "description": "Ele geçirilmiş cüzdan, kayıp kurtarma ifadesi"
+          },
+          "partnership": {
+            "name": "Ortaklık Talebi",
+            "description": "İş, entegrasyonlar"
+          },
+          "other": {
+            "name": "Başka Bir Şey",
+            "description": "Diğer sorular"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "Üzgünüz, bu e-postayla zaten kaydoldunuz",
+      "generic_error": "Hata oluştu",
+      "sending": "Gönderiliyor...",
+      "successful": "E-postanızı kontrol edin",
+      "too_many_signup_request": "Çok fazla kayıt talebi oldu, lütfen daha sonra tekrar deneyin"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "Değiştirmek için Tut",
+        "hold_to_bridge": "Köprülemek İçin Tut",
+        "earning_rewards": "Ödül Kazanma",
+        "save": "Kaydet",
+        "enter_amount": "Miktar Girin",
+        "review": "İncele",
+        "fetching_prices": "Alınıyor",
+        "swapping": "Takas Yapılıyor",
+        "select_token": "Token Seçin",
+        "insufficient_funds": "Yetersiz Bakiye",
+        "insufficient": "Yetersiz",
+        "quote_error": "Teklif Hatası"
+      },
+      "aggregators": {
+        "rainbow": "Rainbow"
+      },
+      "bridging": "Köprüleme",
+      "swapping": "Takas Yapılıyor",
+      "max": "Maks",
+      "select": "Seç",
+      "token_to_get": "Alınacak Token",
+      "token_to_swap": "Takas Edilecek Token",
+      "no_balance": "Bakiye Yok",
+      "find_a_token_to_buy": "Satın Almak İçin Bir Token Bulun",
+      "search_your_tokens": "Tokenlarınızı Arayın",
+      "error_executing_swap": "Takas Yürütme Hatası",
+      "sponsorship_unavailable": "Ücretsiz takaslar bu ağda geçici olarak kullanılamıyor. Lütfen ağ ücretleriyle tekrar deneyin.",
+      "tokens_input": {
+        "tokens": "Tokenler",
+        "sort": "Sırala",
+        "available": "mevcut",
+        "token_balance": "Token Bakiyesi",
+        "networks": "Ağlar",
+        "filter_by_network": "Ağa Göre Filtrele",
+        "switch_networks": "Ağları Değiştir",
+        "nothing_found_description": "Bazı tokenlar başarılı bir %{action}gerçekleştirmek için yeterli likiditeye sahip değil.",
+        "nothing_found_description_l2": "Bazı tokenlar başarılı bir %{action} gerçekleştirmek için yeterli katman 2 likiditesine sahip değil.",
+        "output_quotes_disabled": "Çıktı alıntıları devre dışı"
+      },
+      "choose_token": "Token Seçin",
+      "gas": {
+        "custom": "Özel",
+        "edit_price": "Gaz Fiyatını Düzenle",
+        "enter_price": "Gaz Fiyatını Girin",
+        "estimated_fee": "Tahmini ücret",
+        "fast": "Hızlı",
+        "network_fee": "Ağ Ücreti",
+        "normal": "Normal",
+        "slow": "Yavaş",
+        "gas_sponsored": "Ücretsiz"
+      },
+      "loading": "Yükleniyor...",
+      "modal_types": {
+        "bridge": "Köprü",
+        "confirm": "Onayla",
+        "deposit": "Mevduat",
+        "receive": "Al",
+        "swap": "Değiştir",
+        "get_symbol_with": "%{symbol} elde etmek için",
+        "withdraw": "Çek",
+        "withdraw_symbol": "%{symbol}çek"
+      },
+      "unknown": "Bilinmeyen",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "Emin misin?",
+          "this_transaction_will_cost_you_more": "Bu işlem, değişim yapmış olduğunuz değerden daha çok maliyet oluşturacak, devam etmek istediğinizden emin misiniz?"
+        },
+        "edit_price": "Gaz Fiyatını Düzenle",
+        "invalid_price": {
+          "message": "Geçerli bir miktar girmeniz gerekiyor",
+          "title": "Geçersiz Gaz Fiyatı"
+        },
+        "too_high": {
+          "message": "Girdiğiniz miktarı kontrol edin - muhtemelen gerektiğinden daha fazla ödeme yapıyorsunuz!",
+          "title": "Yüksek gaz fiyatı!"
+        },
+        "too_low": {
+          "message": "Daha yüksek bir gaz fiyatı ayarlamanın sorunlardan kaçınmak için tavsiye edilir.",
+          "title": "Düşük gaz fiyatı–işlem sıkışabilir!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "Hiçbir şey bulunamadı",
+      "section_header": {
+        "recent": "Son",
+        "popular": "Rainbow'da Popüler",
+        "favorites": "Favoriler",
+        "bridge": "Köprü",
+        "verified": "Doğrulanmış",
+        "unverified": "Doğrulanmamış",
+        "on_other_networks": "Diğer Ağlarda"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "Kişilere Ekle",
+        "cancel": "☠️ İptal",
+        "close": "Kapat",
+        "speedUp": "🚀 Hızlandır",
+        "trySwapAgain": "Takası Tekrar Dene",
+        "viewContact": "Kişiyi Görüntüle"
+      },
+      "pending_title": "Beklemede",
+      "dropped_title": "Düşürüldü",
+      "type": {
+        "savings": "Tasarruflar",
+        "cancelled": "İşlem İptal Edildi",
+        "burn": {
+          "pending": "Yanıyor",
+          "confirmed": "Yandı",
+          "failed": "Yanma Başarısız"
+        },
+        "cancel": {
+          "pending": "İptal Ediliyor",
+          "confirmed": "İptal Edildi",
+          "failed": "İptal Başarısız"
+        },
+        "speed_up": {
+          "pending": "Hızlandırılıyor",
+          "confirmed": "Hızlandırıldı",
+          "failed": "Hızlandırma Başarısız"
+        },
+        "send": {
+          "pending": "Gönderiliyor",
+          "confirmed": "Gönderilen",
+          "failed": "Gönderme Başarısız"
+        },
+        "receive": {
+          "pending": "Alınıyor",
+          "confirmed": "Alınan",
+          "failed": "Alma Başarısız"
+        },
+        "withdraw": {
+          "pending": "Çekiliyor",
+          "confirmed": "Çekildi",
+          "failed": "Çekme Başarısız"
+        },
+        "deposit": {
+          "pending": "Yatırılıyor",
+          "confirmed": "Yatırıldı",
+          "failed": "Yatırma Başarısız"
+        },
+        "mint": {
+          "pending": "Basılıyor",
+          "confirmed": "Basılmış",
+          "failed": "Basma Başarısız"
+        },
+        "approve": {
+          "pending": "Onaylanıyor",
+          "confirmed": "Onaylandı",
+          "failed": "Onaylama Başarısız"
+        },
+        "contract_interaction": {
+          "pending": "Etkileşim Bekliyor",
+          "confirmed": "Etkileşimde Bulunuldu",
+          "failed": "Etkileşim Başarısız"
+        },
+        "launch": {
+          "pending": "Başlatılıyor",
+          "confirmed": "Başlatıldı",
+          "failed": "Başlatma Başarısız"
+        },
+        "swap": {
+          "pending": "Takas Yapılıyor",
+          "confirmed": "Takas Edildi",
+          "failed": "Takas Başarısız"
+        },
+        "borrow": {
+          "pending": "Borçlanma",
+          "confirmed": "Borçlandı",
+          "failed": "Borçlanma Başarısız"
+        },
+        "claim": {
+          "pending": "Talep Etme",
+          "confirmed": "Talep Edildi",
+          "failed": "Talep Başarısız"
+        },
+        "deployment": {
+          "pending": "Kurulum",
+          "confirmed": "Kuruldu",
+          "failed": "Kurulum Başarısız"
+        },
+        "repay": {
+          "pending": "Ödeme",
+          "confirmed": "Ödendi",
+          "failed": "Ödeme Başarısız"
+        },
+        "stake": {
+          "pending": "Bahis",
+          "confirmed": "Bahis Yapıldı",
+          "failed": "Bahis Başarısız"
+        },
+        "unstake": {
+          "pending": "Bahisi Çekme",
+          "confirmed": "Bahisi Çekildi",
+          "failed": "Bahisi Çekme Başarısız"
+        },
+        "purchase": {
+          "pending": "Satın Alma",
+          "confirmed": "Satın Alındı",
+          "failed": "Satın Alma Başarısız"
+        },
+        "revoke": {
+          "pending": "İptal Ediliyor",
+          "confirmed": "İptal Edildi",
+          "failed": "İptal Başarısız"
+        },
+        "delegate": {
+          "pending": "Yetki Devrediliyor",
+          "confirmed": "Onaylandı",
+          "failed": "Yetki Devri Başarısız"
+        },
+        "revoke_delegation": {
+          "pending": "İptal Ediliyor",
+          "confirmed": "İptal Edildi",
+          "failed": "İptal Başarısız"
+        },
+        "sale": {
+          "pending": "Satış",
+          "confirmed": "Satıldı",
+          "failed": "Satış Başarısız"
+        },
+        "bridge": {
+          "pending": "Köprüleme",
+          "confirmed": "Köprü Kuruldu",
+          "failed": "Köprü Başarısız"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "Hava Atıldı",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "Sarma",
+          "confirmed": "Sarılmış",
+          "failed": "Sarma Başarısız"
+        },
+        "unwrap": {
+          "pending": "Çözülme",
+          "confirmed": "Çözüldü",
+          "failed": "Açılama Hatası"
+        },
+        "bid": {
+          "pending": "Teklif Veriliyor",
+          "confirmed": "Teklif",
+          "failed": "Teklif Hatası"
+        }
+      },
+      "approvals": {
+        "no_allowance": "İzin Yok",
+        "unlimited": "Sınırsız"
+      },
+      "no_value": "Değer Yok",
+      "savings": "Tasarruflar",
+      "signed": "İmzalandı",
+      "contract_interaction": "Sözleşme Etkileşimi",
+      "delegate_description": "Cüzdan Yetki Devri",
+      "revoke_delegation_description": "Cüzdan Yetki Devri",
+      "deposited_with_token": "Yatırılan %{name}",
+      "withdrew_with_token": "Çekilen %{name}"
+    },
+    "transaction_details": {
+      "from": "Gönderen",
+      "to": "Kime",
+      "value": "Değer",
+      "hash": "Tx Hash",
+      "you": "Siz",
+      "network_fee": "Ağ Ücreti",
+      "hash_copied": "􀁣 İşlem hashi kopyalandı",
+      "address_copied": "􀁣 Adres kopyalandı",
+      "smart_account": "Akıllı Hesap",
+      "try_again": "􀅉 Tekrar deneyin",
+      "context_menu": {
+        "copy_address": "Adresi Kopyala",
+        "send": "Gönder",
+        "add_contact": "Kişilere Ekle",
+        "edit_contact": "Kişiyi Düzenle"
+      },
+      "actions_menu": {
+        "speed_up": "Hızlan",
+        "cancel": "İptal",
+        "remove": "Kaldır"
+      }
+    },
+    "time": {
+      "today_caps": "Bugün",
+      "today": "bugün",
+      "yesterday_caps": "Dün",
+      "yesterday": "dün",
+      "this_month_caps": "Bu Ay",
+      "days": {
+        "long": {
+          "plural": "günler",
+          "singular": "gün"
+        },
+        "micro": "g",
+        "short": {
+          "plural": "günler",
+          "singular": "gün"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "saatler",
+          "singular": "saat"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "saat",
+          "singular": "saat"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "milisaniyeler",
+          "singular": "milisaniye"
+        },
+        "micro": "ms",
+        "short": {
+          "plural": "ms",
+          "singular": "ms"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "dakikalar",
+          "singular": "dakika"
+        },
+        "micro": "d",
+        "short": {
+          "plural": "dk",
+          "singular": "dk"
+        }
+      },
+      "now": "Şimdi",
+      "seconds": {
+        "long": {
+          "plural": "saniyeler",
+          "singular": "saniye"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "s",
+          "singular": "s"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "\"%{copiedText}\" kopyalandı",
+      "invalid_paste": "Bunu buraya yapıştıramazsınız"
+    },
+    "tokens_tab": {
+      "unknown_token": "Bilinmeyen Token"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "Nano X'inizi eşleştirin",
+      "connect_your_ledger": "Ledger Nano X'inizi Bluetooth üzerinden Rainbow'a bağlayın. Eğer ilk kez yapıyorsanız, Rainbow Bluetooth erişimi için izin isteyecektir.",
+      "learn_more_about_ledger": "Ledger hakkında daha fazla bilgi edinin",
+      "pair_a_new_ledger": "Yeni bir Ledger eşleştirin",
+      "looking_for_devices": "Cihaz arıyor",
+      "confirm_on_device": "Cihazda onayla",
+      "transaction_rejected": "İşlem reddedildi",
+      "please_try_again": "Devam etmek isterseniz lütfen tekrar deneyin",
+      "connected_and_ready": "Ledger'ınız bağlandı, lütfen cihazınızdaki işlemi gözden geçirin ve onaylayın.",
+      "make_sure_bluetooth_enabled": "Bluetooth'un açık olduğundan ve Ledger Nano X'inizin kilidinin açık olduğundan emin olun.",
+      "device_connected": "Cihaz bağlandı",
+      "almost_done": "Neredeyse bitti. Bitirmeden önce Ledger cihazınızda kör imzalamayı etkinleştirmeniz gerekiyor.",
+      "enable_blind_signing": "Kör imzalamayı etkinleştir",
+      "blind_signing_enabled": "Kör imzalama etkinleştirildi",
+      "blind_signing_description": "Kör imzalama, cihazınızın bir akıllı sözleşme işlemlerini onaylamasını sağlar.",
+      "learn_more": "Daha Fazla Öğren",
+      "finish_importing": "İçe aktarmayı bitir",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "Ledger'da, ETH uygulamasını açın",
+          "description": "Cihazınızı bağlayın ve kilidini açın ve Ethereum (ETH) uygulamasını açın."
+        },
+        "step_2": {
+          "title": "Ayarlar'a gidin",
+          "description": "Ayarlar'a gitmek için sağ düğmeye basın. Ardından Ledger cihazınızın Kör İmzalama'yı gösterdiğini onaylamak için her iki düğmeye basın."
+        },
+        "step_3": {
+          "title": "Kör imzalamayı etkinleştir",
+          "description": "İşlemler için kör imzalamayı etkinleştirmek için her iki düğmeye basın. Cihaz Etkinleştirildi'yi gösteriyorsa, başlamak için hazırsınız."
+        }
+      },
+      "unlock_ledger": "Ledger'ı Kilitleme",
+      "open_eth_app": "ETH uygulamasını açın",
+      "open_eth_app_description": "İşlemle devam etmek için Ledger'daki Ethereum uygulaması açık olmalıdır.",
+      "enter_passcode": "Ledger'inizi kilidini açmak için şifrenizi girin. Kilit açıldıktan sonra, her iki düğmeye birden basarak Ethereum uygulamasını açın.",
+      "errors": {
+        "off_or_locked": "Cihazınızın kilidinin açık olduğundan emin olun",
+        "no_eth_app": "Cihazınızdaki Eth Uygulamasını açın",
+        "unknown": "Bilinmeyen Hata, bu sayfayı kapatıp yeniden açın"
+      },
+      "pairing_error_alert": {
+        "title": "Bağlantıda Hata",
+        "body": "Lütfen tekrar deneyin, sorunlar devam ederse uygulamayı kapatın ve tekrar deneyin"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "Başka bir cüzdan ekle",
+        "cancel": "İptal",
+        "copy_contract_address": "Kontrat Adresini Kopyala",
+        "delete": "Cüzdanı Sil",
+        "delete_confirm": "Bu cüzdanı silmek istediğinizden emin misiniz?",
+        "edit": "Cüzdanı Düzenle",
+        "hide": "Gizle",
+        "create_wallet_group": "Cüzdan Grubu Oluştur",
+        "create_wallet_group_placeholder": "Cüzdan Grubu %{numWalletGroups}",
+        "import_wallet": "Cüzdan Ekle",
+        "input": "İşlem Girişi",
+        "notifications": {
+          "action_title": "Bildirim Ayarları",
+          "alert_title": "Bu cüzdan için ayar yok",
+          "alert_message": "Bu cüzdan için ayar yok.\nLütfen uygulamayı yeniden başlatmayı deneyin veya daha sonra tekrar deneyin."
+        },
+        "pair_hardware_wallet": "Bir Ledger Nano X eşleştir",
+        "paste": "Yapıştır",
+        "pin": "Raptiye",
+        "reject": "Reddet",
+        "remove": "Cüzdanı Kaldır",
+        "remove_confirm": "Bu cüzdanı kaldırmak istediğinizden emin misiniz?",
+        "send": "Gönder",
+        "to": "Kime",
+        "unhide": "Gizlemeyi Kaldır",
+        "unpin": "Kaldır",
+        "value": "Değer",
+        "view_on": "%{blockExplorerName}'da Görüntüle"
+      },
+      "add_cash": {
+        "card_notice": "Çoğu banka kartıyla çalışır",
+        "interstitial": {
+          "other_amount": "Diğer miktar"
+        },
+        "need_help_button_email_subject": "destek",
+        "need_help_button_label": "Destek Al",
+        "on_the_way_line_1": "%{currencySymbol} ının yolda olduğunu",
+        "on_the_way_line_2": "ve kısa süre sonra gelecek",
+        "purchase_failed_order_id": "Sipariş ID: %{orderId}",
+        "purchase_failed_subtitle": "Ücretlendirilmediniz.",
+        "purchase_failed_support_subject": "Satın Alma Başarısız",
+        "purchase_failed_support_subject_with_order_id": "Satın Alma Başarısız - Sipariş %{orderId}",
+        "purchase_failed_title": "Üzgünüz, satın almanız başarısız oldu.",
+        "purchasing_dai_requires_eth_message": "DAI satın almadan önce cüzdanınızda biraz ETH olmalı!",
+        "purchasing_dai_requires_eth_title": "Herhangi bir ETH'niz yok!",
+        "running_checks": "Kontroller çalışıyor...",
+        "success_message": "Burada 🥳",
+        "watching_mode_confirm_message": "Açık olan cüzdanınız sadece okuma modundadır, bu yüzden içindekileri kontrol edemezsiniz. %{truncatedAddress}'ye nakit eklemek istediğinizden emin misiniz?",
+        "watching_mode_confirm_title": "İzleme Modundasınız"
+      },
+      "add_cash_v2": {
+        "sheet_title": "Kripto satın almak için bir ödeme seçeneği seçin",
+        "fees_title": "Ücretler",
+        "instant_title": "Anlık",
+        "method_title": "Yöntem",
+        "methods_title": "Yöntem",
+        "network_title": "Ağ",
+        "networks_title": "Ağlar",
+        "generic_error": {
+          "title": "Bir şeyler yanlış gitti",
+          "message": "Ekibimize bildirildi ve en kısa sürede üzerinde çalışılacak.",
+          "button": "Tamam"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "Üzgünüz, kimlik doğrulaması başarısız oldu",
+          "message": "Güvenliğiniz için, Ratio ile kripto para satın almadan önce kimlik doğrulamalısınız."
+        },
+        "support_emails": {
+          "help": "Kripto Para Satın Almada Yardıma İhtiyacım Var %{provider}",
+          "account_recovery": "Kripto Para Satın Alma İçin Hesap Kurtarma"
+        },
+        "sheet_empty_state": {
+          "title": "Tercih ettiğiniz sağlayıcıyı bulamıyor musunuz?",
+          "description": "Daha fazla seçenek için yakında tekrar kontrol edin"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "Satın alma başarılı!",
+            "text": "Bu varlığı henüz tam olarak desteklemiyoruz, ancak üzerinde çalışıyoruz! Kısa süre içinde cüzdanınızda görünmelidir."
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "İçe Aktarmayı Tamamla",
+        "looks_like_imported_public_address": "\nGörünüşe göre bu cüzdanı sadece halka açık adresini kullanarak içe aktardınız. İçindekileri kontrol etmek için öncelikle özel anahtarı veya gizli ifadeyi içe aktarmanız gerekecek.",
+        "nevermind": "Boşver",
+        "this_wallet_in_watching_mode": "Bu cüzdan şu anda \"İzleme\" modunda!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "Görünüşe göre cüzdanınızda bu varlık yok...",
+        "invalid_ethereum_url": "Geçersiz ethereum url",
+        "ooops": "Hoppala!",
+        "this_action_not_supported": "Bu eylem şu anda desteklenmiyor :("
+      },
+      "assets": {
+        "no_price": "Küçük Bakiyeler"
+      },
+      "authenticate": {
+        "please": "Lütfen kimlik doğrulaması yapın"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} cüzdan",
+        "wallet_count_gt_one": "%{numAccounts} cüzdanlar",
+        "and_more_wallets": "Ve %{moreWalletCount} daha fazla cüzdan",
+        "create_new_wallet": "Yeni Bir Cüzdan Oluştur",
+        "create_new_wallet_description": "Bu Gizli İfade ile yeni bir cüzdan oluşturun",
+        "backed_up": "Yedeklendi",
+        "backed_up_manually": "Manuel olarak yedeklendi",
+        "imported": "İçeri Aktarıldı",
+        "cloud_backup_title": "Bulut Yedekleme",
+        "not_backed_up": "Yedeklenmemiş",
+        "not_backed_up_to_cloud_message": "Bu %{backupType} son yedeğinizde değil. Cihazınızı kaybederseniz veya yeni bir tane alırsanız geri yükleyebilmeniz için şimdi %{cloudPlatform}'a yedekleyin.",
+        "not_backed_up_message": "Bu %{backupType} yedeklenmemiş. Cihazınızı kaybederseniz veya yeni bir tane alırsanız geri yükleyebilmeniz için şimdi yedekleyin.",
+        "backed_up_message": "Bu %{backupType}'yi kendiniz saklamayı tercih ettiniz. Güvenli bir konumda sakladığınızdan emin olun.",
+        "backed_up_to_cloud_message": "Tüm cüzdanlarınız %{cloudPlatform}'a yedeklendi. Cihazınızı kaybederseniz veya yeni bir tane alırsanız, aşağıda listelenen cüzdanları geri yükleyebilirsiniz.",
+        "cloud_backup_out_of_date_description": "Bazı cüzdanlarınız son yedeğinizde değil. Cihazınızı kaybederseniz veya yeni bir tane alırsanız geri yükleyebilmeniz için şimdi %{cloudPlatform}'a yedekleyin.",
+        "cloud_backup_description": "Cüzdanlarınızı güvenli bir şekilde %{cloudPlatform}'a yedekleyin, böylece cihazınızı kaybederseniz veya yeni bir tane alırsanız geri yükleyebilirsiniz.",
+        "cloud_backup_link": "Daha fazla bilgi edinin…",
+        "view_secret_phrase": "Gizli İfadeyi Görüntüle",
+        "view_private_key": "Özel Anahtarı Görüntüle",
+        "copy_wallet_address": "Adresi Kopyala",
+        "edit_smart_wallet": "Akıllı Cüzdanı Düzenle"
+      },
+      "delegations": {
+        "active": "Aktif",
+        "not_active": "Aktif değil",
+        "smart_wallet": "Akıllı Cüzdan",
+        "smart_wallet_description": "Akıllı cüzdanlar daha hızlı, daha ucuz ve daha güvenilir bir cüzdan deneyimi sağlar.",
+        "activated_networks": "Etkinleştirilen Ağlar",
+        "other_smart_accounts": "Diğer Akıllı Hesaplar",
+        "delegated_to": "%{name} adlı kişiye devredildi",
+        "delegated_to_another_wallet": "Başka bir cüzdana devredildi",
+        "enable_smart_wallet": "Akıllı Cüzdanı Etkinleştir",
+        "disable_smart_wallet": "Akıllı Cüzdanı Devre Dışı Bırak",
+        "enabled_description": "Daha hızlı işlemleri ve daha düşük ağ maliyetlerini kaçıracaksınız",
+        "disabled_description": "Güncellemeler bir sonraki takasınızda geçerli olacak",
+        "will_delegate_callout": "Akıllı cüzdan etkinleştirmesi içerir",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "Akıllı Cüzdanı Devre Dışı Bırak",
+          "disable_smart_wallet_subtitle": "Bu, tüm etkin yetki devrilerini iptal edecek ve Akıllı Cüzdan özelliklerini devre dışı bırakacaktır.",
+          "disable_smart_wallet_button": "Devre Dışı Bırakmak İçin Basılı Tutun",
+          "disable_single_network_title": "%{network} üzerinde devre dışı bırak",
+          "disable_single_network_subtitle": "Bu, bu ağ için Akıllı Cüzdan yetki devrini kaldıracaktır.",
+          "disable_single_network_button": "Devre Dışı Bırakmak İçin Basılı Tutun",
+          "disable_third_party_title": "Hesabı Devre Dışı Bırak",
+          "disable_third_party_subtitle": "Cüzdanınız farklı bir Akıllı Cüzdan'a devredildi. Rainbow'u kullanmak için devre dışı bırakın.",
+          "disable_third_party_button": "Devre Dışı Bırakmak İçin Basılı Tutun",
+          "alert_vulnerability_title": "Akıllı Cüzdan Güvenliği",
+          "alert_vulnerability_subtitle": "Akıllı Cüzdan sözleşmenizde bir güvenlik açığı tespit edildi. Varlıklarınızı korumak için önlem olarak iptal edin.",
+          "alert_vulnerability_button": "İptal Etmek İçin Basılı Tutun",
+          "alert_bug_title": "Akıllı Cüzdan Sorunu",
+          "alert_bug_subtitle": "Akıllı Cüzdan sözleşmenizle ilgili bir sorun tespit edildi. Cüzdan deneyiminizi iyileştirmek için iptal edin.",
+          "alert_bug_button": "İptal Etmek İçin Basılı Tutun",
+          "alert_unrecognized_title": "Riskli Yetki Devri",
+          "alert_unrecognized_subtitle": "Tanınmayan ve riskli bir yetki devri sözleşmesi tespit edildi. Cüzdanınızı güvene almak için iptal edin.",
+          "alert_unrecognized_button": "İptal Etmek İçin Basılı Tutun",
+          "alert_unspecified_title": "Yetki Devri Sorunu",
+          "alert_unspecified_subtitle": "Cüzdanınız şu anda riskli bir akıllı sözleşmeye devredilmiş durumda. Cüzdanınızı güvene almak için iptal edin.",
+          "alert_unspecified_button": "İptal Etmek İçin Basılı Tutun",
+          "revoking": "İptal Ediliyor...",
+          "done": "Tamamlandı",
+          "next": "Sonraki",
+          "try_again": "Tekrar Deneyin",
+          "gas_fee": "%{chainName} üzerinde iptal etmek için"
+        }
+      },
+      "balance_title": "Bakiye",
+      "buy": "Satın Al",
+      "change_wallet": {
+        "loading_balance": "Bakiye Yükleniyor...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "İzliyor",
+        "ledger": "Ledger",
+        "delegated": "Devredildi",
+        "alt_delegation": "Alt Yetki Devri",
+        "not_delegated": "Devredilmedi",
+        "disabled": "Devre Dışı",
+        "wallets": "Cüzdanlar",
+        "all_wallets": "Tüm Cüzdanlar",
+        "total_balance": "Toplam Bakiye",
+        "edit_hint_tooltip": {
+          "title": "Cüzdanlarınızı Özelleştirin",
+          "subtitle": {
+            "prefix": "Dokunun",
+            "action": "Düzenle",
+            "suffix": "yukarıdaki düğmeye ayarlayın"
+          }
+        },
+        "address_menu": {
+          "edit": "Cüzdanı Düzenle",
+          "copy": "Adresi Kopyala",
+          "settings": "Cüzdan Ayarları",
+          "notifications": "Bildirim Ayarları",
+          "remove": "Cüzdanı Kaldır"
+        }
+      },
+      "connected_apps": "Bağlı Uygulamalar",
+      "copy": "Kopyala",
+      "copy_address": "Adresi Kopyala",
+      "diagnostics": {
+        "authenticate_with_pin": "PIN ile Kimlik Doğrula",
+        "restore": {
+          "address": "Adres",
+          "created_at": "Oluşturulma tarihi",
+          "heads_up_title": "Dikkat!",
+          "key": "Anahtar",
+          "label": "Etiket",
+          "restore": "Geri Yükle",
+          "secret": "Gizli",
+          "this_action_will_completely_replace": "Bu eylem bu cüzdanı tamamen değiştirecek. Emin misiniz?",
+          "type": "Tür",
+          "yes_i_understand": "Evet, anladım"
+        },
+        "secret": {
+          "copy_secret": "Sırrı Kopyala",
+          "okay_i_understand": "Tamam, anlıyorum",
+          "reminder_title": "Hatırlatma",
+          "these_words_are_for_your_eyes_only": "Bu kelimeler sadece sizin gözleriniz içindir. Gizli ifadeniz tüm cüzdanınıza erişim sağlar. \n\n       Bunu kullanırken çok dikkatli olun."
+        },
+        "uuid": "UUID'niz",
+        "uuid_copied": "􀁣 UUID kopyalandı",
+        "uuid_description": "Bu tanımlayıcı, uygulama hatasını ve çökme raporlarınızı bulmamızı sağlar.",
+        "loading": "Yükleniyor...",
+        "app_state_diagnostics_title": "Uygulama Durumu",
+        "app_state_diagnostics_description": "Uygulamanın durumunun bir anlık görüntüsünü almanıza ve bu görüntüyü destek ekibimizle paylaşmanıza olanak tanır.",
+        "wallet_diagnostics_title": "Cüzdan",
+        "sheet_title": "Teşhis",
+        "pin_auth_title": "PIN Doğrulama",
+        "you_need_to_authenticate_with_your_pin": "Cüzdan sırlarına erişmek için PIN'inizle doğrulama yapmanız gerekiyor",
+        "share_application_state": "Uygulama durum dökümünü paylaş",
+        "wallet_details_title": "Cüzdan detayları",
+        "wallet_details_description": "Aşağıda, Rainbow'a eklenen tüm cüzdanların detayları bulunmaktadır."
+      },
+      "error_displaying_address": "Adres gösterme hatası",
+      "feedback": {
+        "cancel": "Hayır, teşekkür ederim",
+        "choice": "Geri bildirim e-posta adresimizi manuel olarak panonuza kopyalamak ister misiniz?",
+        "copy_email_address": "E-posta adresini kopyala",
+        "email_subject": "📱 Rainbow Beta Geribildirim",
+        "error": "E-posta istemcisi başlatılırken hata",
+        "send": "Geribildirim Gönder"
+      },
+      "import_failed_invalid_private_key": "Geçersiz bir özel anahtar nedeniyle içe aktarma başarısız oldu. Lütfen tekrar deneyin.",
+      "intro": {
+        "create_wallet": "Bir Cüzdan Oluştur",
+        "instructions": "Lütfen cüzdanınızda kaybetmeyi göze alabileceğinizden daha fazlasını saklamayın.",
+        "warning": "Bu bir alfa yazılımıdır.",
+        "welcome": "Rainbow'a Hoş Geldiniz"
+      },
+      "invalid_address_title": "Geçersiz adres",
+      "invalid_address_message": "Büyük/küçük harf kullanımını tekrar kontrol edip yeniden deneyin.",
+      "invalid_ens_name": "Bu geçerli bir ENS adı değil",
+      "invalid_unstoppable_name": "Bu geçerli bir Unstoppable adı değil",
+      "label": "Cüzdanlar",
+      "loading": {
+        "error": "Cüzdanın yüklenmesi sırasında bir hata oluştu. Lütfen uygulamayı kapatıp tekrar deneyin.",
+        "message": "Yükleniyor"
+      },
+      "message_signing": {
+        "failed_signing": "Mesaj imzalanamadı",
+        "message": "Mesaj",
+        "request": "Mesaj İmzalama İsteği",
+        "sign": "Mesajı İmzala"
+      },
+      "my_account_address": "Hesap adresim:",
+      "network_title": "Ağ",
+      "new": {
+        "choose_wallet_group": {
+          "title": "Cüzdan Grubu Seçin",
+          "description": "Yeni bir cüzdan oluşturmak için istediğiniz cüzdan grubunu seçin veya yeni bir tane oluşturun."
+        },
+        "new_wallet_group": {
+          "title": "Yeni Cüzdan Grubu",
+          "description": "Yeni bir cüzdan grubu oluşturun"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "Daha önce %{cloudPlatform}'a yedeklediyseniz, geri yüklemek için buraya dokunun.",
+              "description_with_latest_backup_date": "Son yedekleme %{fromNow} tarihinde %{time} saatinde",
+              "title": "%{platform}'dan geri yükle",
+              "no_backups": "Hiçbir yedekleme bulunamadı",
+              "no_google_backups": "Google Drive'da herhangi bir yedekleme bulamadık. Doğru hesabı ile oturum açtığınızdan emin olun."
+            },
+            "create_new": {
+              "description": "Tohum ifadelerinizden birinde yeni bir cüzdan oluşturun",
+              "title": "Yeni bir cüzdan oluştur"
+            },
+            "hardware_wallet": {
+              "description": "Bluetooth donanım cüzdanınızdan hesaplar ekleyin",
+              "title": "Donanım cüzdanınızı bağlayın"
+            },
+            "seed": {
+              "description": "Rainbow, MetaMask veya başka bir cüzdandan Gizli İfadenizi kullanın",
+              "title": "Bir Gizli İfade veya Özel Anahtar İçe Aktarın"
+            },
+            "watch": {
+              "description": "Bir ENS adını veya bir halka açık adresi izle",
+              "title": "Bir cüzdanı izle"
+            }
+          },
+          "first_wallet": {
+            "description": "Kendi cüzdanınızı içe aktarın veya başkasınınkini izleyin",
+            "title": "İlk cüzdanınızı ekleyin"
+          },
+          "additional_wallet": {
+            "description": "Yeni bir cüzdan oluşturun veya mevcut olanı ekleyin",
+            "title": "Başka bir cüzdan ekle"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "Yapıştır",
+          "continue": "Devam Et",
+          "import": {
+            "title": "Bir cüzdanı geri yükleyin",
+            "description": "Rainbow ya da başka bir kripto cüzdanından kurtarma ifadesi veya özel anahtar ile geri yükle",
+            "placeholder": "Bir kurtarma ifadesi veya özel anahtar girin",
+            "button": "İçe Aktar"
+          },
+          "watch": {
+            "title": "Bir adres izle",
+            "placeholder": "Bir Ethereum adresi veya ENS adı girin",
+            "button": "İzle"
+          },
+          "watch_or_import": {
+            "title": "Bir cüzdan ekleyin",
+            "placeholder": "Bir gizli ifade, özel anahtar, Ethereum adresi veya ENS adı girin"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "Görünüşe göre bu cüzdanı zaten içe aktardınız!",
+          "oops": "Hata!"
+        },
+        "already_have_wallet": "Zaten bir tane var",
+        "create_wallet": "Cüzdan Oluştur",
+        "enter_seeds_placeholder": "Gizli ifade, özel anahtar, Ethereum adresi veya ENS adı",
+        "get_new_wallet": "Yeni bir cüzdan alın",
+        "import_wallet": "Cüzdanı İçe Aktar",
+        "name_wallet": "Cüzdanınıza bir isim verin",
+        "terms": "Devam ederek, Rainbow’un ",
+        "terms_link": "Kullanım Şartları"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "PIN numaranızı seçin",
+        "confirm_your_pin": "PIN numaranızı onaylayın",
+        "still_blocked": "Hala engelli",
+        "too_many_tries": "Çok fazla deneme!",
+        "type_your_pin": "PIN numaranızı girin",
+        "you_need_to_wait_minutes_plural": "Tekrar denemeden önce %{minutesCount} dakika beklemeniz gerekiyor",
+        "you_still_need_to_wait": "Hala denemeden önce ~ %{timeAmount} %{unitName} beklemeniz gerekiyor"
+      },
+      "push_notifications": {
+        "please_enable_body": "Görünüşe göre WalletConnect kullanıyorsunuz. WalletConnect'ten gelen işlem istekleri hakkında bildirim almak için lütfen bildirimleri etkinleştirin.",
+        "please_enable_title": "Rainbow sana bildirimler göndermek istiyor"
+      },
+      "qr": {
+        "camera_access_needed": "Tarama yapmak için kamera erişimi gereklidir!",
+        "enable_camera_access": "Kamera erişimini etkinleştir",
+        "error_mounting_camera": "Kamera montajında hata",
+        "find_a_code": "Taramak için bir kod bul",
+        "qr_1_app_connected": "1 Bağlı Uygulama",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} Bağlı Uygulamalar",
+        "scan_to_connect": "Bağlanmak için Tarayın",
+        "scan_to_pay_or_connect": "Tarama yaparak ödeme yapın veya bağlanın",
+        "simulator_mode": "Simülatör Modu",
+        "sorry_could_not_be_recognized": "Üzgünüz, bu QR kodu tanınmadı.",
+        "unrecognized_qr_code_title": "Tanınmayan QR Kodu"
+      },
+      "settings": {
+        "copy_address": "Adresi kopyala",
+        "copy_address_capitalized": "Adresi Kopyala",
+        "copy_seed_phrase": "Gizli İfadeyi Kopyala",
+        "hide_seed_phrase": "Gizli İfadeyi Gizle",
+        "show_seed_phrase": "Gizli İfadeyi Göster"
+      },
+      "something_went_wrong_importing": "İçe aktarırken bir hata oluştu. Lütfen tekrar deneyin!",
+      "sorry_cannot_add_ens": "Üzgünüz, bu ENS adını şu anda ekleyemiyoruz. Lütfen daha sonra tekrar deneyin!",
+      "sorry_cannot_add_unstoppable": "Üzgünüz, bu Durdurulamaz ismi şu anda ekleyemiyoruz. Lütfen daha sonra tekrar deneyin!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "İşlem verileri alınırken bir sorun oluştu. Lütfen tekrar deneyin...",
+        "unable_to_speed_up": "İşlemi hızlandırma başarısız"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "Kimlik Doğrulama Başarısız",
+          "cancelled_transaction": "İptal edilen işlemi WalletConnect'e gönderme başarısız oldu",
+          "connection_expired": "Bağlantı Süresi Doldu",
+          "failed_sign_message": "Mesaj imzalanamadı",
+          "failed_transaction": "İşlem gönderme başarısız oldu",
+          "failed_transaction_status": "Başarısız işlem durumunun gönderilmesi başarısız oldu",
+          "invalid_transaction": "Geçersiz işlem",
+          "please_go_back_and_reconnect": "Lütfen dapp'a geri dönün ve cüzdanınıza yeniden bağlayın",
+          "transaction_status": "İşlem durumunun gönderilmesi başarısız oldu"
+        },
+        "speed_up": {
+          "speed_up_title": "İşlemi hızlandır",
+          "cancel_tx_title": "İşlemi iptal et",
+          "speed_up_text": "Bu, bekleyen işleminizi iptal etmeye çalışacak. Başka bir işlem yayınlamanız gerekiyor!",
+          "cancel_tx_text": "Bu, bekleyen işleminizi yerine getirerek hızlandıracaktır. Orijinal işleminizin ilk olarak onaylanma ihtimali hala var!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "Profil bilgilerini temizle",
+          "point_name_to_recipient": "Bu ismi alıcının cüzdan adresine yönlendir",
+          "transfer_control": "Kontrolü alıcıya transfer et",
+          "has_a_wallet_that_supports": "Gönderdiğim adres %{networkName}destekliyor",
+          "im_not_sending_to_an_exchange": "Bir borsaya göndermiyorum"
+        },
+        "errors": {
+          "unpredictable_gas": "Oh hayır! Gaz limitini tahmin edemedik. Lütfen tekrar deneyin.",
+          "insufficient_funds": "Oh hayır! Gaz fiyatı değişti ve bu işlem için artık yeterli paranız yok. Lütfen daha düşük bir miktarla tekrar deneyin.",
+          "generic": "Oh hayır! İşlemi gönderirken bir problem oldu. Lütfen tekrar deneyin."
+        },
+        "complete_check": "Kontrolleri tamamla",
+        "ens_configuration_options": "ENS yapılandırma seçenekleri",
+        "confirm": "İşlemi onayla",
+        "max": "Maks",
+        "placeholder_title": "Yer tutucu",
+        "request": "İşlem İsteği",
+        "send": "İşlem Gönder",
+        "sending_title": "Gönderiliyor",
+        "you_own_this_wallet": "Bu cüzdan sizin",
+        "first_time_send": "İlk kez gönderme",
+        "previous_send": "%{number} önceki gönderim",
+        "previous_sends": "%{number} önceki göndermeler"
+      },
+      "wallet_connect": {
+        "error": "WalletConnect ile başlatırken hata",
+        "failed_to_disconnect": "Tüm WalletConnect oturumlarını kapatma başarısız oldu",
+        "failed_to_send_request_status": "İstek durumunu WalletConnect'e gönderme başarısız oldu.",
+        "missing_fcm": "WalletConnect'i başlatma başarısız oldu: push bildirim belirteci eksik. Lütfen tekrar deneyin.",
+        "walletconnect_session_has_expired_while_trying_to_send": "İstek durumunu göndermeye çalışırken WalletConnect oturumu sona erdi. Lütfen yeniden bağlanın."
+      },
+      "wallet_title": "Cüzdan"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "E-posta adresini kopyala",
+        "no_thanks": "Hayır, teşekkür ederim",
+        "message": "Destek e-posta adresimizi manuel olarak panonuza kopyalamak ister misiniz?",
+        "title": "E-posta istemcisi başlatılırken hata",
+        "subject": "Gökkuşağı Destek"
+      },
+      "wallet_alert": {
+        "message_support": "Mesaj Destek",
+        "close": "Kapat",
+        "learn_more": "Daha Fazla Öğren",
+        "message": "Yardım için, lütfen destek ekibimize ulaşın! \nSize yakında geri döneceğiz!",
+        "title": "Bir hata oluştu"
+      }
+    },
+    "walletconnect": {
+      "connecting": "Bağlanıyor",
+      "loading": "Yükleniyor",
+      "wants_to_connect": "Cüzdanınıza bağlanmak istiyor",
+      "wants_to_connect_to_network": "%{network} ağına bağlanmak istiyor",
+      "available_networks": "Kullanılabilir Ağlar",
+      "change_network": "Ağı Değiştir",
+      "connected_apps": "Bağlı uygulamalar",
+      "no_connected_apps": "Henüz Bağlı Uygulamalar Yok 😢",
+      "disconnect": "Bağlantıyı Kes",
+      "go_back_to_your_browser": "Tarayıcınıza geri dönün",
+      "paste_uri": {
+        "button": "Oturum URI'sini yapıştır",
+        "message": "WalletConnect URI'yi aşağıya yapıştırın",
+        "title": "Yeni WalletConnect Oturumu"
+      },
+      "none": "Hiçbiri",
+      "switch_network": "Ağı Değiştir",
+      "switch_wallet": "Cüzdanı Değiştir",
+      "titles": {
+        "connect": "Bağlandınız!",
+        "reject": "Bağlantı iptal edildi",
+        "sign": "Mesaj imzalandı!",
+        "sign_canceled": "İşlem iptal edildi!",
+        "transaction_canceled": "İşlem iptal edildi!",
+        "transaction_sent": "İşlem gönderildi!"
+      },
+      "unknown_application": "Bilinmeyen Uygulama",
+      "connection_failed": "Bağlantı başarısız oldu",
+      "failed_to_connect_to": "%{appName}ile bağlantı başarısız",
+      "go_back": "geri dön",
+      "requesting_network": "%{num} ağı talep ediliyor",
+      "requesting_networks": "%{num} ağlar talep ediliyor",
+      "unknown_dapp": "Bilinmeyen Dapp",
+      "unknown_url": "Bilinmeyen URL",
+      "approval_sheet_network": "Ağ",
+      "approval_sheet_networks": "%{length} Ağlar",
+      "auth": {
+        "signin_title": "Oturum Aç",
+        "signin_prompt": "Cüzdanınızla %{name} oturum açmak istiyor musunuz?",
+        "signin_with": "ile oturum aç",
+        "signin_button": "Devam Et",
+        "signin_notice": "Devam ederek, bu cüzdana sahip olduğunuzu kanıtlayan ücretsiz bir mesaj imzalayacaksınız",
+        "error_alert_title": "Kimlik doğrulama başarısız",
+        "error_alert_description": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin veya destek ekibimize başvurun."
+      },
+      "menu_options": {
+        "disconnect": "Bağlantıyı Kes",
+        "connect": "Bağlan",
+        "switch_wallet": "Cüzdanı Değiştir",
+        "switch_network": "Ağı Değiştir",
+        "available_networks": "Kullanılabilir Ağlar"
+      },
+      "errors": {
+        "go_back": "geri dön",
+        "generic_title": "Bağlantı başarısız oldu",
+        "generic_error": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin veya destek ekibimize başvurun.",
+        "pairing_timeout": "Bağlantı kurulmadan önce bu oturumun süresi doldu. Bu genellikle bir ağ hatası nedeniyle olur. Lütfen tekrar deneyin.",
+        "pairing_unsupported_methods": "Dapp, Rainbow tarafından desteklenmeyen cüzdan RPC yöntemlerini istedi.",
+        "pairing_unsupported_networks": "Dapp, Rainbow tarafından desteklenmeyen ağları istedi.",
+        "read_only_wallet_on_signing_method": "Bu istek için izin verilmeyen bir salt okunur cüzdan kullandığınız görünüyor.",
+        "namespaces_invalid": "Dapp tarafından istenen isim alanları ile ilgili bir sorun oluştu. Lütfen tekrar deneyin veya Rainbow ve/veya dapp destek ekipleriyle iletişime geçin.",
+        "request_invalid": "İstekte geçersiz parametreler bulunuyordu. Lütfen tekrar deneyin veya Rainbow ve/veya dapp destek ekipleri ile iletişime geçin.",
+        "eth_sign": "Güvenlik endişeleri nedeniyle Rainbow, eski eth_sign'ı desteklememektedir.  \n Herhangi bir sorunuz varsa lütfen Rainbow ve/veya dapp destek ekipleriyle iletişime geçin.",
+        "request_unsupported_network": "Bu istekte belirtilen ağ, Rainbow tarafından desteklenmiyor.",
+        "request_unsupported_methods": "Bu istekte belirtilen RPC yöntemi(ler) Rainbow tarafından desteklenmiyor.",
+        "no_accounts_found": "Onaylanmış ad alanlarında hiç hesap bulunamadı."
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "Bu uygulama muhtemelen kötücül",
+          "description": "Bu uygulamadan mesaj veya işlem imzalamak varlıklarınızı kaybetmenize neden olabilir"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "Mesaj İsteği",
+          "transaction_request": "İşlem İsteği"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "Yeterli Değil %{symbol}",
+            "likely_to_fail": "Muhtemelen Başarısız",
+            "simulation_unavailable": "Simülasyon Müsait Değil",
+            "simulation_result": "Simüle Edilmiş Sonuç",
+            "simulating": "Simülasyon Yapılıyor",
+            "proceed_carefully": "Dikkatli İlerleyin",
+            "suspicious_transaction": "Şüpheli İşlem"
+          },
+          "messages": {
+            "no_changes": "Değişiklik Algılanmadı",
+            "need_more_native": "Bu işlemi ödeyebilmek için %{network} da daha fazla %{symbol} 'a ihtiyacınız olacak. Bu isteği sürdürmek için aşağıdaki %{symbol} satın alın.",
+            "unavailable_personal_sign": "Kişisel imzaların simülasyonu henüz desteklenmiyor",
+            "unavailable_zora_network": "Zora üzerinde simülasyon henüz desteklenmiyor",
+            "failed_to_simulate": "Simülasyon başarısız oldu, bu da işleminizin başarısız olma ihtimalinin yüksek olduğunu gösteriyor. Bu, kullandığınız uygulama ile ilgili bir sorun olabilir.",
+            "tx_api_error": "İşleminizin başarılı olup olmayacağını belirleyemiyoruz. Dikkatle devam edin.",
+            "warning": "Herhangi bir kötü niyetli davranış tespit edilmemiş olsa da, bu işlemin cüzdanınıza risk oluşturabilecek özellikleri bulunmaktadır.",
+            "malicious": "Bu işlemi imzalamak, cüzdanınızdaki her şeye erişimi kaybetmenize neden olabilir."
+          },
+          "event_row": {
+            "unlimited": "Sınırsız",
+            "types": {
+              "send": "Gönder",
+              "receive": "Al",
+              "approve": "Onayla",
+              "revoke": "İptal Etme"
+            }
+          }
+        },
+        "details_card": {
+          "title": "Detaylar",
+          "types": {
+            "chain": "Ağ",
+            "contract": "Sözleşme",
+            "contract_created": "Sözleşme Oluşturuldu",
+            "to": "Kime",
+            "function": "Fonksiyon",
+            "source_code": "Kaynak Kodu",
+            "nonce": "Nonce"
+          },
+          "unknown": "Bilinmeyen"
+        },
+        "message_card": {
+          "title": "Mesaj",
+          "copy": "Kopyala"
+        },
+        "profile_section": {
+          "signing_with": "İle İmzalama",
+          "free_to_sign": "Ücretsiz İmzalanabilir",
+          "no_native_balance": "Yok %{symbol}",
+          "on_network": "%{network}üzerinde"
+        },
+        "buttons": {
+          "cancel": "İptal",
+          "confirm": "􀎽 İşlem Gönder",
+          "confirming": "Onaylanıyor",
+          "get_native_token": "Alın %{symbol}",
+          "buy_native_token": "Satın Alın %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "bir dakika önce",
+          "minutes_ago": "dakikalar önce",
+          "hour_ago": "bir saat önce",
+          "hours_ago": "saatler önce",
+          "today": "Bugün",
+          "day_ago": "bir gün önce",
+          "days_ago": "{0} gün önce",
+          "week_ago": "bir hafta önce",
+          "weeks_ago": "{0} hafta önce",
+          "month_ago": "bir ay önce",
+          "months_ago": "{0} ay önce"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "Bağlantı çevrimdışı, lütfen internet bağlantınızı kontrol edin",
+      "user_is_online": "Bağlandı! Tekrar çevrimiçisiniz"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "Ara veya web sitesini gir"
+      },
+      "control_panel": {
+        "connected": "Bağlı",
+        "not_connected": "Bağlı değil",
+        "switch_wallet": "Cüzdanı Değiştir",
+        "switch_network": "Ağı Değiştir",
+        "disconnect": "Bağlantıyı Kes",
+        "favorite": "Favori",
+        "undo_favorite": "Geri Al",
+        "connect": "Bağlan",
+        "swap": "Değiştir",
+        "bridge": "Köprü",
+        "more": "Daha fazla"
+      },
+      "error": {
+        "title": "Bir şeyler yanlış gitti",
+        "default_msg": "Sayfa yüklenirken bir hata oluştu. Lütfen tekrar deneyin."
+      },
+      "no_wc_needed": {
+        "title": "Hoppala!",
+        "description": "Görünüşe göre bu dapp'a WalletConnect aracılığıyla bağlanmaya çalışıyorsunuz. Rainbow'un uygulama içi tarayıcısıyla bu artık gerekli değil. Geri dönüp \"MetaMask\"'ı seçin ve her şey yolunda çalışmalıdır.",
+        "cta": "Anladım"
+      },
+      "provider_error": {
+        "unsupported_chain": "Desteklenmeyen Zincir",
+        "no_active_session": "Zincirleri değiştirmeye çalışmadan önce dapp'a bağlanmanız gerekiyor"
+      },
+      "homepage": {
+        "trending": "Gündemde",
+        "recents": "Son",
+        "favorites": "Favoriler"
+      },
+      "search": {
+        "find_apps_and_more": "Uygulamalar ve daha fazlasını bulun",
+        "more_results": "Daha Fazla Sonuç",
+        "search": "Ara"
+      },
+      "menus": {
+        "favorite": "Favori",
+        "home": "Anasayfa",
+        "undo_favorite": "Geri Al Favori",
+        "remove": "Kaldır",
+        "forward": "İleri",
+        "back": "Geri",
+        "share": "Paylaş",
+        "close_all_tabs": "Tüm %{numberOfClosableTabs} Sekmeleri Kapat",
+        "close_both_tabs": "Her İki Sekmeyi Kapat",
+        "close_this_tab": "Bu Sekmeyi Kapat",
+        "close_tab": "Sekmeyi Kapat",
+        "new_tab": "Yeni Sekme"
+      }
+    },
+    "trending_tokens": {
+      "all": "Tümü",
+      "no_results": {
+        "title": "Sonuç bulunamadı",
+        "body": "Daha geniş bir zaman dilimi veya farklı bir ağ ya da kategori taramayı deneyin."
+      },
+      "and": "ve",
+      "and_others": {
+        "one": "ve %{count} diğer",
+        "other": "ve %{count} diğerleri"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "Gündemde",
+          "RAINBOW": "Rainbow",
+          "NEW": "Yeni",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "Sırala",
+            "menuOption": "Varsayılan"
+          },
+          "VOLUME": "Hacim",
+          "MARKET_CAP": "Piyasa Değeri",
+          "TOP_GAINERS": "En Çok Kazananlar",
+          "TOP_LOSERS": "En Çok Kaybedenler"
+        },
+        "time": {
+          "H12": "12 Saat",
+          "H12_ABBREVIATED": "12s",
+          "H24": "24 Saat",
+          "H24_ABBREVIATED": "24s",
+          "D7": "1 Hafta",
+          "D3": "3 Gün"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "Ağları Özelleştir",
+        "tap_the": "Dokunun",
+        "button_to_set_up": "altındaki düğmeye ayarlayın"
+      },
+      "drop_here_to_unpin": "Sabitlemeyi Kaldırmak İçin Buraya Bırakın",
+      "edit": "Düzenle",
+      "network": "Ağ",
+      "networks": "Ağlar",
+      "drag_to_rearrange": "Sürükle ve Yeniden Düzenle",
+      "show_less": "Daha Az Göster",
+      "more": "Daha fazla",
+      "show_more": "Daha Fazla Ağ",
+      "all_networks": "Tüm Ağlar",
+      "search": "Ara"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "Adres veya ENS",
+        "suggested_users": "ÖNERİLEN KULLANICILAR",
+        "airdrop_lists": "AIRDROP LİSTELERİ",
+        "max_recipients_reached": "Maksimum %{maxRecipientCount} alıcıya ulaşıldı"
+      },
+      "image_upload_error": {
+        "title": "Üzgünüz, resminizi yüklerken bir hata oluştu.",
+        "subtitle": "Lütfen tekrar deneyin."
+      },
+      "network_field": {
+        "balance": "Bakiye: %{balance}",
+        "not_enough_funds": "Token başlatmak için yeterli fon yok"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "Mevcut Bakiye: %{balance}",
+        "title": "Daha fazla token ön satın al."
+      },
+      "review": {
+        "token_allocation": "Token tahsisi",
+        "your_share": "Payınız",
+        "airdropping": "Havale",
+        "about": "Hakkında",
+        "total_cost": "Toplam maliyet",
+        "initial_price": "Başlangıç fiyatı",
+        "market_cap": "Piyasa değeri",
+        "total_supply": "Toplam arz",
+        "network": "Ağ"
+      },
+      "creating": {
+        "deploying": "%{symbol} dağıtılıyor..."
+      },
+      "success": {
+        "title": "%{symbol} yayınlandı!",
+        "congrats": "Tebrikler, %{name}'i dünyaya tanıttınız! Yaymak için arkadaşlarınızla paylaşın."
+      },
+      "input_errors": {
+        "too_long": "Çok uzun, dostum.",
+        "invalid_input": "Geçersiz giriş",
+        "symbol_required": "Ticker zorunludur",
+        "name_required": "Ad zorunludur",
+        "too_big": "Çok büyük.",
+        "must_be_greater_than_0": "0'dan büyük olmalı",
+        "amount_is_greater_than_balance": "Miktar bakiyeden fazla",
+        "amount_is_greater_than_max_prebuy_amount": "%{maxPrebuyAmount} %{chainNativeAssetSymbol} maksimum ön satın alma miktarını aşıyor",
+        "amount_is_less_than_min_prebuy_amount": "En az %{minPrebuyAmount} %{chainNativeAssetSymbol} alt satın alma miktarını aşmalıdır",
+        "amount_too_small": "Miktar çok küçük! Biraz daha deneyin!"
+      },
+      "titles": {
+        "total_supply": "Toplam arz",
+        "ticker": "Ticker",
+        "name": "İsim",
+        "network": "Ağ",
+        "description": "Açıklama",
+        "airdrop": "Arkadaşlara airdrop yap",
+        "required_info": "GEREKLİ BİLGİLER",
+        "about": "HAKKINDA",
+        "token_allocation": "TOKEN TAHSİSİ",
+        "token_allocation_breakdown": "Token Tahsisi Dağılımı",
+        "mcap": "MCAP"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "Coin ismi girin",
+        "describe_your_coin": "Coininizi tanımlayın"
+      },
+      "buttons": {
+        "hold_to_create": "Oluşturmak İçin Basılı Tutun",
+        "creating": "Oluşturuluyor...",
+        "share_link": "Linki Paylaş",
+        "token_allocation_info": "Daha Fazla Bilgi",
+        "got_it": "Anladım",
+        "cancel": "İptal"
+      },
+      "header": {
+        "new_coin": "Yeni Coin",
+        "review": "İncele",
+        "creating": "Oluşturuluyor"
+      },
+      "links": {
+        "x": {
+          "name": "X (Twitter)",
+          "placeholder": "Kullanıcı adı"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "Kanal"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "Kullanıcı adı"
+        },
+        "website": {
+          "name": "Web sitesi",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "Diğer",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "Daha Fazla Ekle"
+      },
+      "discard_and_exit": "Vazgeç & Çık",
+      "airdrops_sheet": {
+        "claim_button_text": "Talep Et",
+        "empty_state_title": "Henüz Airdrop Yok",
+        "title": "Rainbow Coin Talep Et"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "YÜKLENİYOR",
+          "subtitle_has_airdrops": "TALEP EDİLEBİLİR",
+          "subtitle_no_airdrops": "HENÜZ AIRDROP YOK",
+          "title": "Airdroplar",
+          "title_singular": "Airdrop"
+        },
+        "launch": {
+          "line_one": "Başlat\n",
+          "line_two": "Coininiz"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "tarafından",
+        "claiming": "Talep Etme",
+        "created_by": "%{name} tarafından oluşturuldu",
+        "gifted_to": "Hediye edildi",
+        "hold_to_claim": "Talep Etmek İçin Basılı Tutun",
+        "hold_to_retry": "Tekrar Denemek İçin Basılı Tutun",
+        "successfully_claimed": "Başarıyla Talep Edildi",
+        "title": "%{symbol}'yi Talep Edin",
+        "to_claim_on": "%{network}'de talep etmek için",
+        "view_coin": "Coin Görüntüleme",
+        "you": "Siz"
+      },
+      "errors": {
+        "header": "Token başlatılırken hata",
+        "contract_interaction_failed": "Sözleşme etkileşimi başarısız oldu",
+        "gas_estimation_failed": "Gas tahmini başarısız oldu",
+        "insufficient_funds": "Yetersiz bakiye",
+        "unknown_error": "Bilinmeyen hata",
+        "transaction_failed": "İşlem başarısız oldu",
+        "wallet_connection_error": "Cüzdan bağlantı hatası",
+        "invalid_params": "Geçersiz parametreler",
+        "missing_required_param": "Gerekli parametreler eksik",
+        "unsupported_network": "Bu ağda token lansmanı desteklenmiyor"
+      }
+    },
+    "done": "Tamamlandı",
+    "copy": "Kopyala",
+    "paste": "Yapıştır",
+    "new": "Yeni",
+    "market_data": {
+      "vol": "HACİM",
+      "price": "FİYAT",
+      "mcap": "MCAP"
+    },
+    "king_of_hill": {
+      "title": "Başlatma Platformu",
+      "launch": "Başlat",
+      "current_king": "ŞU ANKİ KRAL",
+      "last_winner": "Son kazanan",
+      "no_previous_winner": "Önceki kazanan yok",
+      "round_ends_in": "Turun bitmesine",
+      "how_it_works": "Nasıl çalışır",
+      "starting_next_round": "Sonraki tur başlıyor",
+      "left": "KALDI",
+      "king_of_the_hill": "Tepe Kralı",
+      "name": "İsim",
+      "explain_sheet": {
+        "next": "Sonraki",
+        "got_it": "Anladım",
+        "steps": {
+          "step_1": {
+            "title": "Yarış başladı",
+            "subtitle_parts": [
+              "Mevcut kral, son 30 gün içinde en çok oluşturulan tokendir.",
+              " alım hacmine ",
+              "bugün."
+            ]
+          },
+          "step_2": {
+            "title": "Günde bir taç",
+            "subtitle_parts": [
+              "Saat",
+              " gece yarısı (12:00 AM UTC), ",
+              "lider jeton günlük kazanan ilan edilir."
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "Tahminler",
+        "subtitle": "Gerçek dünya olaylarına bahis yapın"
+      },
+      "explain_sheet": {
+        "next": "Sonraki",
+        "get_started": "Başlayın",
+        "title": "Tahminler",
+        "steps": {
+          "step_1": {
+            "title": "Tahminler",
+            "subtitle_parts": [
+              "Piyasalarda neler olduğunu takip etmenin yeni bir yolunu deneyin. Polymarket tarafından desteklenmektedir"
+            ]
+          },
+          "step_2": {
+            "title": "Neredeyse Her Şeye Bahis",
+            "subtitle_parts": [
+              "Sevdiğiniz bir pazarı seçin, konumunuzu belirleyin ve nasıl ilerlediğini görün."
+            ]
+          },
+          "step_3": {
+            "title": "Sonucunuzu Seçin",
+            "subtitle_parts": [
+              "Her piyasada net seçenekler mevcuttur. İnandığınız seçeneği seçin ve nasıl performans gösterdiğini takip edin."
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "Tahminler"
+      },
+      "new_position": {
+        "title": "Bahis Yap",
+        "amount": "Miktar",
+        "chance_of_outcome": "Sonuç Şansı",
+        "to_win": "Kazanmak İçin",
+        "spread": "Spread",
+        "hold_to_place_bet": "Bahis Yapmak İçin Basılı Tutun",
+        "placing_bet": "Bahis Yapılıyor...",
+        "approving_trading": "Ticaret Onaylanıyor...",
+        "converting_collateral": "Teminat Dönüştürülüyor...",
+        "confirming_order": "Sipariş Onaylanıyor...",
+        "deposit_funds": "Fon Yatırma",
+        "average_price": "Ortalama Fiyat",
+        "no_liquidity_title": "Likidite Yok",
+        "no_liquidity_description": "Bu sonuç için satıcı yok.",
+        "insufficient_liquidity_title": "Yeterli Likidite Yok",
+        "insufficient_liquidity_description": "Bu emir için daha küçük bir miktar deneyin.",
+        "errors": {
+          "not_enough_liquidity": "Tam sipariş vermek için yeterli likidite yok.",
+          "please_lower_amount": "Lütfen miktarı azaltın ve tekrar deneyin.",
+          "no_liquidity_at_price": "Bu fiyatta likidite yok.",
+          "trading_approval_failed_title": "Ticaret Onaylanamadı",
+          "trading_approval_failed_message": "Lütfen tekrar deneyin.",
+          "collateral_conversion_failed_title": "Teminat Dönüştürülemedi",
+          "collateral_conversion_failed_message": "Lütfen tekrar deneyin."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "Talep Etmek İçin Basılı Tutun",
+        "hold_to_clear": "Temizlemek İçin Basılı Tutun",
+        "hold_to_cash_out": "Nakit Çıkışı İçin Basılı Tutun",
+        "claiming": "Talep Ediliyor...",
+        "clearing": "Temizleniyor...",
+        "cashing_out": "Nakit Çıkışı Yapılıyor...",
+        "confirming_order": "Sipariş Onaylanıyor...",
+        "position_value": "Pozisyon Değeri"
+      },
+      "cash_out": {
+        "title": "Bahisten Nakit Çıkışı",
+        "current_price": "Mevcut Fiyat",
+        "average_price": "Ortalama Fiyat",
+        "profit_loss": "Kâr / Zarar",
+        "receive": "Al",
+        "spread": "Spread",
+        "cash_out": "Nakit Çıkışı",
+        "no_liquidity_title": "Likidite Yok",
+        "no_liquidity_description": "Bu sonuç için alıcı yok.",
+        "insufficient_liquidity_title": "Yeterli Likidite Yok",
+        "insufficient_liquidity_description": "Nakit çıkış yapmak için daha küçük bir miktar deneyin."
+      },
+      "search": {
+        "placeholder": "Tahmin Pazarlarını Ara",
+        "input_placeholder": "Piyasaları ara",
+        "no_results": "Sonuç bulunamadı"
+      },
+      "event": {
+        "outcomes": "Sonuçlar",
+        "about": "Hakkında",
+        "show_rules": "Kuralları Göster",
+        "rules": "Kurallar",
+        "end_date": "Bitiş Tarihi",
+        "resolution_source": "Çözüm Kaynağı",
+        "category": "Kategori",
+        "hide_resolved": "Çözümlenmişi Gizle",
+        "show_resolved": "Çözümlenmişi Göster",
+        "open_positions": "Açık Pozisyonlar",
+        "market_resolved": "PAZAR ÇÖZÜLDÜ",
+        "volume_suffix": "HACİM",
+        "show_less": "Daha Az Göster",
+        "show_more": "Daha Fazla Göster",
+        "resolved": "Çözüldü"
+      },
+      "position": {
+        "outcome": "Sonuç",
+        "odds": "Katsayılar",
+        "bet": "Bahis",
+        "won": "Kazandı",
+        "to_win": "Kazanmak İçin",
+        "claim": "Talep Et",
+        "clear": "Temizle",
+        "cash_out": "Nakit Çıkışı",
+        "no_open_positions": "Açık Pozisyon Yok",
+        "won_badge": "KAZANDI",
+        "lost_badge": "KAYBETTİ",
+        "learn_more": "Tahminler Hakkında Daha Fazla Bilgi Edinin"
+      },
+      "tabs": {
+        "browse": "Göz At",
+        "portfolio": "Portföy"
+      },
+      "market": {
+        "buy_outcome": "%{outcome} Satın Alın"
+      },
+      "bet_types": {
+        "winner": "Kazanan",
+        "spreads": "Spreadler",
+        "totals": "Toplamlar",
+        "other": "Diğer"
+      },
+      "sports": {
+        "vs": "vs",
+        "live": "Canlı",
+        "game_best_of": "Oyun %{currentPeriod} - %{bestOf} En İyi",
+        "final": "Final",
+        "no_games": "Bugün veya yarın oyun yok"
+      },
+      "outcomes": {
+        "yes": "Evet",
+        "yes_badge": "EVET",
+        "no_badge": "HAYIR"
+      },
+      "errors": {
+        "title": "Hata",
+        "failed_to_place_bet": "Bahis yapılamadı. Lütfen tekrar deneyin.",
+        "failed_to_cash_out": "Pozisyondan nakit çıkışı yapılamadı. Lütfen tekrar deneyin.",
+        "failed_to_claim": "Pozisyon talep edilemedi. Lütfen tekrar deneyin."
+      },
+      "account": {
+        "hide_lost_bets": "Kaybedilen Bahisleri Gizle",
+        "show_lost_bets": "Kaybedilen Bahisleri Göster",
+        "lost_bets_dont_clear": "Kaybedilen bahisler otomatik olarak kaldırılmaz. Aşağıda temizleyebilirsiniz."
+      },
+      "in_review": "İncelemede"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "Tanışın",
+        "rainbow_token": "Rainbow Token",
+        "description_prefix": "Şununla tanışın: ",
+        "description_suffix": " Airdrop için uygun olup olmadığınızı şimdi kontrol edin.",
+        "check_eligibility": "Uygunluğu Kontrol Et"
+      },
+      "feature_card": {
+        "subtitle": "$RNBW ile tanışın, uygunluğunuzu şimdi kontrol edin."
+      },
+      "claim": {
+        "claim_title": "$RNBW Talep Et",
+        "available_to_claim": "Talep Edilebilir",
+        "your_airdrop": "Airdrop'unuz",
+        "your_airdrop_description": "Rainbow kullandığınız için teşekkürler. Airdrop'unuz önceki etkinliğinize göre hesaplanır.",
+        "claim_failed_title": "Ödüller Talep Edilirken Hata",
+        "claim_failed_message": "Lütfen tekrar deneyin.",
+        "claim_later": "Daha Sonra Talep Et",
+        "almost_there": "Neredeyse oldu..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "Airdrop Talep Edildi",
+        "you_claimed": "Talep ettiniz"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "Ödüller Talep Edildi",
+        "you_claimed": "Talep ettiniz"
+      },
+      "airdrop": {
+        "no_airdrop": "Airdrop Yok",
+        "no_airdrop_description": "Bu cüzdan bir airdrop almadı.",
+        "already_claimed": "Zaten Talep Edildi",
+        "already_claimed_description": "Airdrop'unuzu zaten talep ettiniz."
+      },
+      "airdrop_card": {
+        "your_airdrop": "Airdrop'unuz"
+      },
+      "how_to_earn": {
+        "earn_rewards": "Ödül Kazanın",
+        "description": "Token takası yaparak $RNBW kazanın. Yakında daha fazla kazanma yolu geliyor."
+      },
+      "loading_labels": {
+        "checking_historical_activity": "Geçmiş Etkinlik Kontrol Ediliyor...",
+        "checking_eligibility": "Uygunluk Kontrol Ediliyor...",
+        "claiming_rewards": "Ödüller Talep Ediliyor...",
+        "submitting_transaction": "İşlem Gönderiliyor...",
+        "claiming_airdrop": "Airdrop Talep Ediliyor...",
+        "counting_your_points": "Puanlarınız Sayılıyor...",
+        "oh_i_see": "Anlıyorum..."
+      },
+      "longer_than_usual": "Talep etme işlemi normalden uzun sürüyor. Bir dakikaya kadar sürebilir."
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "Airdrop",
+        "rewards": "Ödüller"
+      },
+      "shared": {
+        "tier_label": "%{tierName} Seviyesi",
+        "loyalty_progress": "Sadakat İlerlemesi",
+        "fee_cashback": "Ücret Geri Ödemesi"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "Bir sonraki seviyeye geçmek için stake et"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "Kilidi açmak için stake et"
+      },
+      "staking_card": {
+        "stake": "Stake et",
+        "enable_staking": "Staking'i Etkinleştir",
+        "buy_rnbw": "RNBW Satın Al",
+        "unstake": "Stake'i Çöz",
+        "available_to_stake": "stake edilebilir",
+        "available_to_add": "eklemek için kullanılabilir",
+        "minimum_stake_amount_required": "Stake etmek için en az %{minStakeAmount} RNBW gerekir"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "Ömür Boyu Kazançlar",
+        "exit_fee_rewards": "Çıkış Ücreti Ödülleri"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "Başabaş noktasına ulaşıldı!",
+        "earned_prefix": "Kazandınız ",
+        "earned_middle": " havuzdan. Sadece ",
+        "earned_suffix": " daha kaldı, net kâra ulaşmak için."
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "Stake Etmek İçin Basılı Tutun",
+        "confirm_button_error": "Stake edilemiyor",
+        "confirm_button_loading": "Stake ediliyor...",
+        "confirm_button_over_balance": "Yetersiz RNBW",
+        "confirm_button_zero_amount": "Miktar girin",
+        "execution_error_title": "Stake Hatası",
+        "insufficient_gas": "Yetersiz gas",
+        "quote_error": "Stake hazırlanamıyor",
+        "receive": "Ödüller otomatik olarak talep edilecek",
+        "title": "$RNBW Stake Et",
+        "minimum_amount": "Minimum 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "TANITIM",
+        "title": "Bahis",
+        "description": "Statü seviyelerinin ve özel üye avantajlarının kilidini açmak için RNBW stake edin.",
+        "fee_cashback": "Ücret Geri Ödemesi",
+        "fee_cashback_subtitle": "Ücretlerin %100’üne kadarını stake edilmiş RNBW olarak alın.",
+        "exit_fee_title": "%{exitFeePercentage}% Çıkış Ücreti",
+        "exit_fee_subtitle": "İstediğiniz zaman unstake edebilirsiniz. Diğer staker’lara dağıtılan %{exitFeePercentage}% çıkış ücretini ödemeniz yeterli.",
+        "stay_in_to_earn_more": "Daha fazla kazanmak için havuzda kalın",
+        "stay_in_to_earn_more_subtitle": "Birisi RNBW’sini unstake ettiğinde, çıkış ücretleri havuzda kalmaya devam edenlere geri gider.",
+        "enable_staking": "Staking'i Etkinleştir"
+      },
+      "unstake_sheet": {
+        "exit_fee": "Çıkış Ücreti",
+        "warning_description": "Unstake etmek, şu anda stake edilmiş bakiyenizden %{exitFeePercentage}% ücret alır.",
+        "unstake_failed_title": "Bahisi Çekme Başarısız",
+        "unstake_failed_message": "RNBW'nizin stake'ini çözerken bir hata oluştu. Lütfen tekrar deneyin.",
+        "unstake_title": "$%{symbol} Stake'ini Çöz",
+        "receive": "Al",
+        "total_return": "Toplam Getiri",
+        "hold_to_unstake": "Stake'i Çözmek İçin Basılı Tutun",
+        "unstaking": "Stake çözülüyor..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "Cüzdanınızı geri yükleyin",
+      "restore": "Geri Yükle",
+      "dismiss": "İptal Et",
+      "cause_passcode_disabled": "Görünüşe göre şifrenizi devre dışı bırakmış olabilirsiniz.",
+      "cause_switched_devices": "Görünüşe göre cihaz değiştirmiş olabilirsiniz.",
+      "resolution_enable_passcode": "Cüzdanınızı kullanmak için cihaz ayarlarında yeniden etkinleştirin.",
+      "resolution_restore_backup": "Cüzdanınızı kullanmak için yedekten geri yükleyin veya gizli kurtarma cümlenizi yeniden aktarın."
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "Ödül Kazanma",
+      "this_transaction_will_earn": "Bu işlem yaklaşık olarak şunu kazandıracak: "
+    }
+  }
+}

@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "ซ่อน",
+      "label_24h": "24h",
+      "label_asset": "สินทรัพย์",
+      "label_price": "ราคา",
+      "label_quantity": "ปริมาณ",
+      "label_status": "สถานะ",
+      "label_total": "ทั้งหมด",
+      "low_market_value": "ที่มีมูลค่าตลาดต่ำ",
+      "no_market_value": "ไม่มีมูลค่าตลาด",
+      "show": "แสดง",
+      "show_all": "แสดงทั้งหมด",
+      "show_less": "แสดงน้อยลง",
+      "tab_tokens": "โทเคน",
+      "tab_balances_empty_state": "ยอดคงเหลือ",
+      "tab_balances_tooltip": "Ethereum และยอดคงเหลือ Token",
+      "tab_claimables": "รายการที่ต้องเคลม",
+      "tab_collectibles": "สะสม",
+      "tab_interactions": "การต่อสู้",
+      "tab_interactions_tooltip": "การโต้ตอบของสัญญาอัจฉริยะ",
+      "tab_investments": "สระน้ำ",
+      "tab_savings": "เงินออม",
+      "tab_showcase": "โชว์เคส",
+      "tab_perps": "Perps",
+      "tab_polymarket": "การพยากรณ์",
+      "tab_positions": "ตำแหน่ง",
+      "tab_rewards": "รางวัล",
+      "tab_transactions": "การทำธุรกรรม",
+      "tab_transactions_tooltip": "การทำธุรกรรมและการโอนโทเค็น",
+      "tab_uniquetokens": "โทเค็นที่ไม่ซ้ำกัน",
+      "tab_uniquetokens_tooltip": "โทเค็นที่ไม่ซ้ำกัน",
+      "token": "โทเค็น",
+      "tokens": "โทเค็น",
+      "tx_failed": "ล้มเหลว",
+      "tx_fee": "ค่าธรรมเนียม",
+      "tx_from": "จาก",
+      "tx_from_lowercase": "จาก",
+      "tx_hash": "รหัสการทำธุรกรรม",
+      "tx_pending": "รอดำเนินการ",
+      "tx_received": "ได้รับ",
+      "tx_self": "ตัวเอง",
+      "tx_sent": "ส่ง",
+      "tx_timestamp": "ตราเวลา",
+      "tx_to": "ถึง",
+      "tx_to_lowercase": "ถึง",
+      "unknown_token": "โทเคนที่ไม่รู้จัก"
+    },
+    "activity_list": {
+      "title": "กิจกรรม",
+      "empty_state": {
+        "default_label": "ยังไม่มีการทำธุรกรรม",
+        "recycler_label": "ยังไม่มีการทำธุรกรรม",
+        "testnet_label": "ประวัติการทำธุรกรรมทดสอบของคุณเริ่มต้นที่นี่!"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "หรือส่ง ETH ไปยังกระเป๋าเงินของคุณ",
+        "send_from_another_source": "ส่งจาก Coinbase หรือแลกเปลี่ยนอื่น ๆ —หรือขอจากเพื่อน!"
+      },
+      "limit_left_this_week": "$%{remainingLimit} ที่เหลือในสัปดาห์นี้",
+      "limit_left_this_year": "$%{remainingLimit} ที่เหลือในปีนี้",
+      "test_eth": {
+        "add_from_faucet": "เพิ่มจากฟอสเซ็ท",
+        "or_send_test_eth": "หรือส่ง ETH ทดสอบไปยังกระเป๋าเงินของคุณ",
+        "request_test_eth": "ขอทดสอบ ETH ผ่าน %{testnetName} faucet",
+        "send_test_eth_from_another_source": "ส่งทดสอบ ETH จาก %{testnetName} wallet อื่น หรือขอความช่วยเหลือจากเพื่อน!"
+      },
+      "to_get_started_android": "เริ่มต้นด้วยการซื้อ ETH บางส่วน",
+      "to_get_started_ios": "เริ่มต้นด้วยการซื้อ ETH ด้วย Apple Pay",
+      "weekly_limit_reached": "ถึงขีดจำกัดสัปดาห์แล้ว",
+      "yearly_limit_reached": "ถึงขีดจำกัดประจำปีแล้ว"
+    },
+    "assets": {
+      "unkown_token": "โทเคนที่ไม่รู้จัก"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "กิจกรรม",
+        "animals": "สัตว์ & ธรรมชาติ",
+        "flags": "ธง",
+        "food": "อาหาร & ดื่ม",
+        "objects": "วัตถุ",
+        "smileys": "สัญลักษณ์ความสุข & คน",
+        "symbols": "สัญลักษณ์",
+        "travel": "การเดินทางและสถานที่"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "คุณต้องรับรองความถูกต้องเพื่อดำเนินการสำรองข้อมูล",
+        "decrypting_data": "รหัสผ่านไม่ถูกต้อง! โปรดลองอีกครั้ง.",
+        "no_backups_found": "เราไม่พบการสำรองข้อมูลก่อนหน้าของคุณ!",
+        "cant_get_encrypted_data": "เราไม่สามารถเข้าถึงการสำรองข้อมูลของคุณในเวลานี้ โปรดลองอีกครั้งในภายหลัง.",
+        "missing_pin": "มีบางอย่างผิดพลาดในระหว่างการประมวลผลรหัส PIN ของคุณ โปรดลองอีกครั้งในภายหลัง.",
+        "generic": "ข้อผิดพลาดในการพยายามสำรองข้อมูล รหัสข้อผิดพลาด: %{errorCodes}",
+        "no_keys_found": "ไม่พบกุญแจ โปรดลองอีกครั้ง",
+        "backup_not_found": "ไม่พบการสำรองข้อมูล โปรดลองอีกครั้ง",
+        "no_account_found": "ไม่สามารถเรียกคืนไฟล์สำรองข้อมูลได้ ตรวจสอบให้แน่ใจว่าคุณได้เข้าสู่ระบบแล้ว",
+        "damaged_wallet": "ไม่สามารถสำรองกระเป๋าเงินได้ ข้อมูลพวงกุญแจหายไป"
+      },
+      "wrong_pin": "รหัส PIN ที่คุณป้อนไม่ถูกต้องและเราไม่สามารถสำรองข้อมูลได้ โปรดลองใหม่ด้วยรหัสที่ถูกต้อง",
+      "already_backed_up": {
+        "backed_up": "สำรองข้อมูลแล้ว",
+        "backed_up_manually": "สำรองข้อมูลด้วยตนเอง",
+        "backed_up_message": "กระเป๋าเงินของคุณสำรองข้อมูลแล้ว",
+        "imported": "นำเข้าแล้ว",
+        "imported_message": "กระเป๋าเงินของคุณถูกนำเข้า"
+      },
+      "wallet_group_title_plural": "กลุ่ม Wallet %{walletGroupNumber}",
+      "wallet_group_title_singular": "กลุ่ม Wallet",
+      "private_key_plural": "กุญแจส่วนตัว %{privateKeyNumber}",
+      "private_key_singluar": "กุญแจส่วนตัว",
+      "backup_deleted_successfully": "ลบการสำรองข้อมูลเรียบร้อยแล้ว",
+      "cloud": {
+        "no_backups": "ไม่พบการสำรองข้อมูล",
+        "failed_to_fetch_backups": "การดึงการสำรองข้อมูลล้มเหลว",
+        "retry": "ลองใหม่",
+        "refresh": "รีเฟรช",
+        "syncing_cloud_store": "กำลังซิงค์กับ %{cloudPlatformName}",
+        "fetching_backups": "กำลังดึงข้อมูลสำรองจาก %{cloudPlatformName}",
+        "back_up_to_platform": "สำรองข้อมูลไปยัง %{cloudPlatformName}",
+        "restore_from_platform": "กู้คืนจาก %{cloudPlatformName}",
+        "restoration_in_progress": "กำลังดำเนินการคืนค่า",
+        "how_would_you_like_to_backup": "คุณต้องการสำรองข้อมูลกระเป๋าเงินของคุณอย่างไร?",
+        "manage_platform_backups": "ดูการสำรองข้อมูล %{cloudPlatformName}",
+        "cloud_platform_backup_settings": "การตั้งค่าการสำรองข้อมูล %{cloudPlatformName}",
+        "cloud_backup": "สำรองข้อมูลบนคลาวด์",
+        "backing_up": "กำลังสำรองข้อมูล...",
+        "backup_success": "สำรองข้อมูลเรียบร้อยแล้ว",
+        "backup_failed": "การสำรองข้อมูลล้มเหลว",
+        "manual_backup": "สำรองข้อมูลด้วยตนเอง",
+        "back_to_cloud_platform_now": "สำรองข้อมูลไปยัง %{cloudPlatform} ตอนนี้",
+        "add_wallet_to_cloud_backups": "เพิ่มกระเป๋าเงินนี้ในข้อมูลสำรองบนคลาวด์ของคุณหรือไม่?",
+        "enable_cloud_backups": "เปิดใช้งานการสำรองข้อมูลบนคลาวด์",
+        "mayber_later": "อาจหลัง",
+        "recommended_for_beginners": "แนะนำสำหรับผู้เริ่มต้น",
+        "choose_backup": "เลือกการสำรองข้อมูลที่คุณต้องการคืนค่า",
+        "backup_to_cloud_now": "สำรองข้อมูลไปยัง %{cloudPlatformName} ตอนนี้",
+        "choose_backup_cloud_description": "สำรองข้อมูลกระเป๋าสตางค์ของคุณไปยัง %{cloudPlatform} อย่างปลอดภัยเพื่อให้คุณสามารถคืนค่าได้หากคุณสูญเสียอุปกรณ์หรือได้อุปกรณ์ใหม่",
+        "choose_backup_manual_description": "สำรองข้อมูลกระเป๋าสตางค์ของคุณด้วยตนเองโดยการบันทึกวลีลับของคุณในที่ปลอดภัย",
+        "enable_cloud_backups_description": "หากคุณต้องการสำรองข้อมูลกระเป๋าสตางค์ของคุณด้วยตนเอง คุณสามารถทำได้ที่ด้านล่าง",
+        "latest_backup": "การสำรองข้อมูลล่าสุด: %{date}",
+        "back_up_all_wallets_to_cloud": "สำรองข้อมูลกระเป๋าสตางค์ทั้งหมดไปยัง %{cloudPlatformName}",
+        "most_recent_backup": "การสำรองข้อมูลล่าสุด",
+        "out_of_date": "หมดอายุ",
+        "up_to_date": "ทันสมัยอยู่เสมอ",
+        "older_backups": "การสำรองข้อมูลเก่า",
+        "no_older_backups": "ไม่มีการสำรองข้อมูลเก่า",
+        "older_backups_title": "%{date} ที่ %{time}",
+        "statuses": {
+          "not_enabled": "ไม่เปิดใช้งาน",
+          "syncing": "กำลังซิงค์",
+          "out_of_date": "หมดอายุ",
+          "up_to_date": "ทันสมัยอยู่เสมอ"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "รหัสผ่านนี้",
+          "not": "ไม่สามารถกู้คืนได้",
+          "a_password_youll_remember_part_two": "ตรวจสอบให้แน่ใจว่าคุณเลือกรหัสผ่านที่คุณจะจำได้",
+          "backup_password": "รหัสผ่าน",
+          "choose_a_password": "สร้างรหัสผ่านเพื่อรักษาความปลอดภัยของข้อมูลสำรองของคุณ",
+          "confirm_backup": "ยืนยันการสำรองข้อมูล",
+          "enter_backup_password": "ป้อนรหัสผ่านสำรองข้อมูลของคุณ",
+          "to_restore_from_backup": "เพื่อคืนค่าไฟล์สำรองนี้ ป้อนรหัสผ่านที่คุณสร้างขึ้นเมื่อคุณสำรองข้อมูล",
+          "confirm_password": "ยืนยันรหัสผ่าน",
+          "confirm_placeholder": "ป้อนรหัสผ่านใหม่",
+          "it_cant_be_recovered": "ไม่สามารถกู้คืนได้!",
+          "minimum_characters": "ต่ำกว่า %{minimumLength} ตัวอักษร",
+          "passwords_dont_match": "รหัสผ่านไม่ตรงกัน",
+          "strength": {
+            "level1": "รหัสผ่านอ่อน",
+            "level2": "รหัสผ่านดี",
+            "level3": "รหัสผ่านที่ดีมาก",
+            "level4": "รหัสผ่านที่แข็งแกร่ง"
+          },
+          "use_a_longer_password": "ใช้รหัสผ่านที่ยาวขึ้น"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "เพิ่มเข้าไปใน %{cloudPlatformName} การสำรองข้อมูล",
+        "backup_password_placeholder": "รหัสผ่านสำรอง",
+        "confirm_backup": "ยืนยันการสำรอง",
+        "enter_backup_description": "หากต้องการเพิ่มกระเป๋าเงินนี้ไปยังการสำรองข้อมูล %{cloudPlatformName} ของคุณ กรุณาป้อนรหัสผ่านสำรองข้อมูลที่มีอยู่",
+        "enter_backup_password": "ป้อนรหัสผ่านสำรองข้อมูล"
+      },
+      "explainers": {
+        "backup": "อย่าลืมรหัสผ่านนี้! มันแตกต่างจากรหัสผ่าน %{cloudPlatformName} ของคุณ และคุณควรบันทึกไว้ในสถานที่ที่ปลอดภัย\n\nคุณจะต้องใช้มันในการกู้คืนกระเป๋าสตางค์ของคุณจากการสำรองข้อมูลในอนาคต",
+        "add_to_backups": "คุณมีมากกว่าหนึ่งกระเป๋าสตางค์ที่จำเป็นต้องสำรองข้อมูล ด้วยเหตุผลด้านความปลอดภัย เราสามารถสำรองข้อมูลได้เพียงหนึ่งกระเป๋าสตางค์ในแต่ละครั้งเท่านั้น",
+        "if_lose_cloud": "หากคุณทำอุปกรณ์นี้หาย คุณสามารถกู้คืนกระเป๋าสตางค์ที่ถูกเข้ารหัสจากการสำรองข้อมูลใน %{cloudPlatformName}",
+        "if_lose_imported": "หากคุณทำอุปกรณ์นี้หาย คุณสามารถกู้คืนกระเป๋าสตางค์ด้วยคีย์ที่คุณนำเข้าเดิม",
+        "if_lose_manual": "หากคุณทำอุปกรณ์นี้หาย คุณสามารถกู้คืนกระเป๋าสตางค์ด้วยวลีลับที่คุณบันทึกไว้"
+      },
+      "manual": {
+        "backup_manually": "สำรองข้อมูลด้วยตนเอง",
+        "label": "บันทึก %{typeName} ของคุณ",
+        "with_your_label": "%{typeName} ของคุณ",
+        "backup_manually_now": "คุณต้องการสำรองข้อมูลกระเป๋าสตางค์นี้หรือไม่?",
+        "back_up_now": "สำรองข้อมูลทันที",
+        "already_backed_up": "ได้สำรองข้อมูลแล้ว",
+        "pkey": {
+          "confirm_save": "􀆅 ฉันได้บันทึกกุญแจของฉันแล้ว",
+          "save_them": "คัดลอกมันและบันทึกไว้ในตัวจัดการรหัสผ่านของคุณหรือในที่เก็บที่ปลอดภัยอื่น",
+          "these_keys": "นี่คือคีย์สำหรับกระเป๋าสตางค์ของคุณ!",
+          "description": "ใครที่มีคีย์นี้สามารถเข้าถึงกระเป๋าสตางค์ของคุณทั้งหมด! คุณไม่ควรแบ่งปันมันให้ใคร"
+        },
+        "seed": {
+          "confirm_save": "􀆅 ฉันได้บันทึกคำเหล่านี้",
+          "save_them": "เขียนลงในบันทึกหรือบันทึกไว้ในโปรแกรมจัดการรหัสผ่านของคุณ",
+          "these_keys": "คำเหล่านี้คือกุญแจสำหรับกระเป๋าเงินของคุณ!",
+          "description": "คำเหล่านี้เป็นคีย์สำหรับกระเป๋าสตางค์ของคุณ ตรวจสอบให้แน่ใจว่าคุณบันทึกไว้ในที่ปลอดภัย"
+        },
+        "create_new_secret_phrase": "สร้างวลีลับใหม่"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "สำรองข้อมูลกระเป๋าเงินของคุณ",
+        "dont_risk": "อย่าเสี่ยงด้วยเงินของคุณ! ทำการสำรองกระเป๋าเงินของคุณให้สามารถกู้คืนได้หากคุณทำอุปกรณ์นี้หาย",
+        "not_backed_up": "ยังไม่ได้สำรองข้อมูล"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "รหัสผ่านสำรอง",
+        "confirm_backup": "ยืนยันการสำรอง",
+        "enter_backup_password": "กรอกรหัสผ่านสำรอง",
+        "enter_backup_password_description": "เพื่อกู้คืนกระเป๋าเงินของคุณให้ป้อนรหัสผ่านสำรองที่คุณสร้าง",
+        "error_while_restoring": "เกิดข้อผิดพลาดในการกู้คืนข้อมูลสำรอง",
+        "incorrect_pin_code": "รหัส PIN ไม่ถูกต้อง",
+        "incorrect_password": "รหัสผ่านไม่ถูกต้อง",
+        "restore_from_cloud_platform": "กู้คืนจาก %{cloudPlatformName}"
+      },
+      "secret": {
+        "anyone_who_has_these": "ใครที่มีคำเหล่านี้สามารถเข้าถึงกระเป๋าเงินของคุณทั้งหมด!",
+        "biometrically_secured": "บัญชีของคุณได้รับการปกป้องด้วยข้อมูลชีวมิตร เช่น ลายนิ้วมือหรือการระบุตัวตนด้วยใบหน้า หากต้องการดูข้อความสำหรับการกู้คืน ให้เปิดใช้งาน biometrics ในการตั้งค่าโทรศัพท์ของคุณ",
+        "no_seed_phrase": "เราไม่สามารถดึงข้อความต้นฉบับของคุณได้ โปรดตรวจสอบว่าคุณได้รับการรับรองความถูกต้องโดยใช้ข้อมูลชีวมิตร เช่น ลายนิ้วมือหรือการระบุตัวตนด้วยใบหน้า หรือใส่รหัส PIN ของคุณอย่างถูกต้อง",
+        "copy_to_clipboard": "คัดลอกไปที่คลิปบอร์ด",
+        "for_your_eyes_only": "สำหรับสายตาคุณเท่านั้น",
+        "private_key_title": "กุญแจส่วนตัว",
+        "secret_phrase_title": "ข้อความลับ",
+        "show_recovery": "แสดงการกู้คืน %{typeName}",
+        "view_private_key": "ดูกุญแจส่วนตัว",
+        "view_secret_phrase": "ดูข้อความลับ",
+        "you_need_to_authenticate": "คุณต้องรับรองความถูกต้องเพื่อเข้าถึงการกู้คืน %{typeName}ของคุณ"
+      },
+      "warning": {
+        "before_you_proceed": "ก่อนที่คุณจะดำเนินการต่อ",
+        "title": "ดู %{typeName} ของคุณ",
+        "never_share": "อย่าแชร์ %{typeName} ของคุณหรือกรอกมันลงในแอพหรือเว็บไซต์ใดๆ",
+        "access": "ใครที่มี %{typeName} ของคุณสามารถเข้าถึงกระเป๋าสตางค์ของคุณทั้งหมด",
+        "hide": "ตรวจสอบให้แน่ใจว่าไม่มีใครสามารถดูเห็นหน้าจอของคุณเมื่อมอง %{typeName} ของคุณ",
+        "support": "ทีมงาน Rainbow จะไม่ขอขอ %{typeName} ของคุณ",
+        "button": "􀎽 แสดง %{typeName}"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "Bluetooth ถูกปิด",
+        "message": "กรุณาเปิดใช้งาน Bluetooth เพื่อใช้คุณสมบัตินี้",
+        "open_settings": "เปิดการตั้งค่า",
+        "cancel": "ยกเลิก"
+      },
+      "permissions_alert": {
+        "title": "สิทธิ์การใช้งาน Bluetooth",
+        "message": "กรุณาเปิดใช้งานสิทธิ์การใช้งาน Bluetooth ในการตั้งค่าของคุณเพื่อใช้คุณสมบัตินี้",
+        "open_settings": "เปิดการตั้งค่า",
+        "cancel": "ยกเลิก"
+      }
+    },
+    "button": {
+      "add": "เพิ่ม",
+      "add_cash": "เพิ่มเงินสด",
+      "add_to_list": "เพิ่มลงในรายการ",
+      "all": "ทั้งหมด",
+      "attempt_cancellation": "พยายามยกเลิก",
+      "buy_eth": "ซื้อ Ethereum",
+      "cancel": "ยกเลิก",
+      "close": "ปิด",
+      "confirm": "ยืนยัน",
+      "confirm_exchange": {
+        "deposit": "กดและยังฝาก",
+        "enter_amount": "กรอกจำนวนเงิน",
+        "fetching_quote": "กำลังเรียกใช้คำพูด",
+        "insufficient_eth": "ETH ไม่เพียงพอ",
+        "insufficient_bnb": "BNB ไม่เพียงพอ",
+        "insufficient_funds": "เงินทุนไม่เพียงพอ",
+        "insufficient_liquidity": "􀅵 ลิควิดดิตไม่เพียงพอ",
+        "fee_on_transfer": "􀅵 ค่าธรรมเนียมในการโอน Token",
+        "no_route_found": "􀅵 ไม่พบเส้นทาง",
+        "insufficient_matic": "MATIC ไม่เพียงพอ",
+        "insufficient_token": "%{tokenName}ไม่เพียงพอ",
+        "invalid_fee": "ค่าธรรมเนียมไม่ถูกต้อง",
+        "invalid_fee_lowercase": "ค่าธรรมเนียมไม่ถูกต้อง",
+        "loading": "กำลังโหลด...",
+        "no_quote_available": "􀅵 ไม่มีคำพูดที่สามารถใช้ได้",
+        "review": "รีวิว",
+        "submitting": "ส่ง",
+        "swap": "กดแลกเปลี่ยน",
+        "bridge": "กดที่สะพาน",
+        "swap_anyway": "แลกเปลี่ยนท anyway",
+        "symbol_balance_too_low": "%{symbol} ยอดคงเหลือสูงเกินไป",
+        "view_details": "ดูรายละเอียด",
+        "withdraw": "กดเพื่อถอน"
+      },
+      "connect": "เชื่อมต่อ",
+      "connect_walletconnect": "ใช้ WalletConnect",
+      "continue": "ดำเนินการต่อ",
+      "delete": "ลบ",
+      "dismiss": "ยกเลิก",
+      "disconnect_account": "ออกจากระบบ",
+      "donate": "บริจาค ETH",
+      "done": "เสร็จสิ้น",
+      "edit": "แก้ไข",
+      "exchange": "แลกเปลี่ยน",
+      "exchange_again": "แลกเปลี่ยนอีกครั้ง",
+      "exchange_search_placeholder": "ค้นหาโทเค็น",
+      "exchange_search_placeholder_network": "ค้นหาโทเค็นบน %{network}",
+      "favorites": "รายการโปรด",
+      "go_back": "ย้อนกลับ",
+      "go_back_lowercase": "กลับ",
+      "got_it": "รับทราบ",
+      "hide": "ซ่อน",
+      "hold_to_authorize": {
+        "authorizing": "กำลังอนุมัติ",
+        "confirming_on_ledger": "กำลังยืนยันบน Ledger",
+        "hold_keyword": "ทน",
+        "tap_keyword": "แตะ",
+        "hold_to_claim": "กดค้างเพื่อรับแบบอัตโนมัติ",
+        "claiming": "กำลังเรียกร้อง..."
+      },
+      "hold_to_send": "ทนเพื่อส่ง",
+      "import": "นำเข้า",
+      "learn_more": "เรียนรู้เพิ่มเติม",
+      "less": "น้อยลง",
+      "loading": "กำลังโหลด",
+      "more": "เพิ่มเติม",
+      "my_qr_code": "รหัส QR ของฉัน",
+      "next": "ถัดไป",
+      "no_thanks": "ไม่ ขอบคุณ",
+      "notify_me": "รับการแจ้งเตือน",
+      "offline": "ออฟไลน์",
+      "ok": "ตกลง",
+      "okay": "ตกลง",
+      "paste": "วาง",
+      "paste_address": "วาง",
+      "paste_seed_phrase": "วาง",
+      "pin": "ปักหมุด",
+      "proceed": "ดำเนินการต่อ",
+      "proceed_anyway": "ดำเนินการต่อ ไม่ว่าอย่างไร",
+      "receive": "รับ",
+      "remove": "ลบ",
+      "save": "บันทึก",
+      "skip": "ข้าม",
+      "send": "ส่ง",
+      "send_another": "ส่งอีกหนึ่ง",
+      "share": "แบ่งปัน",
+      "swap": "สลับ",
+      "try_again": "ลองอีกครั้ง",
+      "unhide": "เลือกไม่ซ่อน",
+      "unpin": "ยกเลิกการยึด",
+      "view": "ดู",
+      "hidden": "ซ่อน",
+      "claim": "เคลม"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "สร้างโปรไฟล์ ENS ของคุณ",
+        "body": "แทนที่ที่อยู่กระเป๋าเงินของคุณด้วยโปรไฟล์ที่คุณเป็นเจ้าของอย่างเต็มที่."
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": "ลงทะเบียนชื่อ .eth"
+      },
+      "eth": {
+        "today": "วันนี้"
+      },
+      "gas": {
+        "average": "เฉลี่ย",
+        "gwei": "Gwei",
+        "high": "สูง",
+        "loading": "กำลังโหลด…",
+        "low": "ต่ำ",
+        "network_fees": "ค่าธรรมเนียมเครือข่าย",
+        "surging": "กระแส",
+        "very_low": "ต่ำมาก"
+      },
+      "learn": {
+        "learn": "เรียนรู้",
+        "cards": {
+          "get_started": {
+            "title": "เริ่มต้นกับ Rainbow",
+            "description": "ยินดีต้อนรับสู่ Rainbow! เรายินดีที่คุณมาที่นี่ เราสร้างคู่มือนี้เพื่อช่วยให้คุณเข้าใจพื้นฐานของ Rainbow และเริ่มต้นการเดินทางของคุณใน Web3 และ Ethereum"
+          },
+          "backups": {
+            "title": "ความสำคัญของการสำรองข้อมูล",
+            "description": "การเก็บเงินในกระเป๋าสตางค์ให้ปลอดภัย มั่นคง และมีการสำรองข้อมูลเป็นสิ่งสำคัญสำหรับการครอบครองกระเป๋าสตางค์ ในที่นี้เราจะพูดคุยเกี่ยวกับเหตุผลที่ควรสำรองข้อมูลกระเป๋าสตางค์และวิธีการสำรองข้อมูลที่ต่างๆ"
+          },
+          "crypto_and_wallets": {
+            "title": "เคริโอและกระเป๋าสตางค์",
+            "description": "ในระดับง่ายๆ กระเป๋าสตางค์เป็นเพียงกุญแจลับส่วนบุคคลและไม่ซ้ำใคร (ดังที่แสดงด้านล่าง) แอปลิเคชันกระเป๋าสตางค์เช่น Rainbow เป็นส่วนต่อประสานผู้ใช้ที่ช่วยให้คุณสร้าง จัดเก็บ และจัดการกุญแจลับโดยไม่จำเป็นต้องมีทักษะเทคนิคหรือความรู้"
+          },
+          "protect_wallet": {
+            "title": "ปกป้องกระเป๋าเงินของคุณ",
+            "description": "หนึ่งในส่วนที่ดีที่สุดของการมีกระเป๋า Ethereum อย่าง Rainbow คือ คุณสามารถควบคุมเงินของคุณได้เต็มที่ ไม่เหมือนกับบัญชีธนาคารจาก Wells Fargo หรือแพลตฟอร์มแลกเปลี่ยนคริปโตอย่าง Coinbase, เราไม่เก็บทรัพย์สินของคุณแทนคุณ"
+          },
+          "connect_to_dapp": {
+            "title": "เชื่อมต่อกับเว็บไซต์หรือแอพ",
+            "description": "ตอนนี้ที่คุณมีกระเป๋า Ethereum, คุณสามารถเข้าสู่ระบบบางเว็บไซต์โดยใช้มัน แทนการที่ต้องสร้างบัญชีและรหัสผ่านใหม่สำหรับทุกเว็บไซต์ที่คุณต้องทำงานด้วย, คุณจะเชื่อมต่อกระเป๋าของคุณแทน"
+          },
+          "avoid_scams": {
+            "title": "หลีกเลี่ยงสแกมคริปโต",
+            "description": "ที่นี่ที่ Rainbow, หนึ่งในเป้าหมายของเราคือช่วยให้การสำรวจโลกใหม่ของ Ethereum สนุก, เป็นมิตร, และปลอดภัย คุณรู้อะไรที่ไม่ใช่กินใดหนึ่งในสิ่งเหล่านั้นหรือไม่? สแกม พวกมันร้ายกาจ, และไม่มีใครชอบพวกมัน เราต้องการช่วยคุณหลีกเลี่ยงพวกมัน, ดังนั้นเราเขียนหนังสือแนะนำสั้น ๆ นี้เพื่อช่วยคุณทำได้แน่นอน!"
+          },
+          "understanding_web3": {
+            "title": "เข้าใจเกี่ยวกับ Web3",
+            "description": "อินเทอร์เน็ตมีการพัฒนาอย่างต่อเนื่องตั้งแต่ตอนที่ถูกสร้างขึ้น, และมีการผ่านช่วงเวลาหลายๆ ยุค Web1 เริ่มจาก 1990s, และมันเป็นช่วงเวลาที่มีการระบุด้วยการที่ผู้คนเชื่อมต่ออินเทอร์เน็ตและอ่านสิ่งที่มีอยู่, แต่ไม่ได้ตีพิมพ์หรือเข้าร่วมเอง"
+          },
+          "manage_connections": {
+            "title": "จัดการการเชื่อมต่อและเครือข่าย",
+            "description": "หลายเว็บไซต์หรือแอพพลิเคชันที่คุณเชื่อมต่อกับกระเป๋าสตางค์ของคุณจำเป็นต้องใช้เครือข่ายที่เฉพาะเจาะจง ปัจจุบันเว็บไซต์มากมายใช้เครือข่าย Ethereum หลักและการเชื่อมต่อใหม่ๆกับกระเป๋าสตางค์ของคุณเริ่มต้นโดยริยัยการเชื่อมต่อเครือข่ายด้านบน"
+          },
+          "supported_networks": {
+            "title": "เครือข่ายที่รองรับ",
+            "description": "จนถึงเวลาไม่นานนี้ Rainbow และโปรเจ็กต์บล็อกเชนอื่นๆ หลายๆอย่างเคยเข้ากันได้กับ Ethereum—บัญชีแบบสาธารณะที่ถูก descentralized ของโลก Ethereum มีความปลอดภัยมากและมั่นคงสูง แต่มันไม่ได้เหมาะอย่างดีสำหรับความเร็วและประสิทธิภาพเสมอ"
+          },
+          "collect_nfts": {
+            "title": "รวบรวม NFTs บน OpenSea",
+            "description": "NFTs เป็นสิ่งสะสมดิจิทัลที่สามารถเป็นของขวัญและแลกเปลี่ยน \"NFT\" ย่อมาจาก non-fungible token และพวกมันสามารถมาในรูปแบบของอะไรก็ได้จากการ์ดการเทรดดิจิทัลถึงศิลปะดิจิทัล เรายังมี NFTs ที่ทำเป็นใบรับรองความถูกต้องสำหรับรายการทางกายภาพ"
+          }
+        },
+        "categories": {
+          "essentials": "สิ่งจำเป็น",
+          "staying_safe": "รักษาความปลอดภัย",
+          "beginners_guides": "คู่มือสำหรับผู้เริ่มต้น",
+          "blockchains_and_fees": "บล็อคเชนและค่าธรรมเนียม",
+          "what_is_web3": "Web3 คืออะไร?",
+          "apps_and_connections": "แอปและการเชื่อมต่อ",
+          "navigating_your_wallet": "การนำทางกระเป๋าของคุณ"
+        }
+      },
+      "ledger": {
+        "title": "จับคู่กระเป๋าเงินฮาร์ดแวร์",
+        "body": "เชื่อมต่อ Ledger Nano X ของคุณกับ Rainbow ผ่าน Bluetooth."
+      },
+      "receive": {
+        "receive_assets": "รับสินทรัพย์",
+        "copy_address": "คัดลอกที่อยู่",
+        "description": "คุณยังสามารถกดค้างที่อยู่\nข้างต้นเพื่อคัดลอก"
+      }
+    },
+    "check_identifier": {
+      "title": "ต้องการการตรวจสอบตัวตน",
+      "description": "ดูเหมือนว่าคุณอาจเปลี่ยนอุปกรณ์หรือทำการติดตั้ง Rainbow ใหม่ กรุณาตรวจสอบตัวตนเพื่อให้เราสามารถตรวจสอบข้อมูลใน keychain ของคุณยังคงอยู่ในสถานะที่ดี",
+      "action": "ตรวจสอบตัวตน",
+      "dismiss": "ยกเลิก",
+      "error_alert": {
+        "title": "ข้อผิดพลาดในการตรวจสอบ keychain",
+        "message": "เราพบข้อผิดพลาดขณะตรวจสอบข้อมูล keychain ของคุณ กรุณาลองอีกครั้ง หากปัญหายังมีอยู่ กรุณาติดต่อฝ่ายสนับสนุน",
+        "contact_support": "ติดต่อฝ่ายสนับสนุน",
+        "cancel": "ยกเลิก"
+      },
+      "failure_alert": {
+        "title": "ข้อมูล keychain ไม่ถูกต้อง",
+        "message": "เราไม่สามารถตรวจสอบความสมบูรณ์ของข้อมูล keychain ของคุณ กรุณากู้คืนวอลเล็ตของคุณและลองใหม่อีกครั้ง หากปัญหายังคงมีอยู่ กรุณาติดต่อฝ่ายสนับสนุน",
+        "action": "ดำเนินการต่อ"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "ประเมินค่าธรรมเนียมแก๊ส...",
+        "gas_error": "ข้อผิดพลาดของแก๊ส",
+        "quote_error": "ข้อผิดพลาดของราคาที่เสนอ",
+        "no_route_found": "ไม่พบเส้นทาง",
+        "fetching_quote": "กำลังดึงข้อมูลราคาเสนอ...",
+        "merkl_claimable": "%{dappName} Vault",
+        "merkl_claimable_description": "%{assetSymbols} กลยุทธ์",
+        "select_a_network": "เลือกเครือข่าย",
+        "select_a_token": "เลือกโทเค็น",
+        "amount_to_claim_on_network": "%{amount} ที่ต้องเคลมบน %{network}",
+        "claim": "เคลม",
+        "claiming": "กำลังเรียกร้อง",
+        "claim_in_progress": "กำลังเคลม...",
+        "claimed": "เคลมแล้ว!",
+        "claiming_failed": "การเรียกร้องล้มเหลว",
+        "insufficient_funds": "เงินทุนไม่เพียงพอ",
+        "hold_to_claim": "กดค้างเพื่อรับแบบอัตโนมัติ",
+        "creator_lp_fees": "ค่าธรรมเนียมผู้สร้าง LP",
+        "rainbow_token_launcher": "Rainbow Token Launcher",
+        "claim_amount": "เคลม %{amount}",
+        "done": "เสร็จสิ้น",
+        "try_again": "ลองใหม่",
+        "tokens_on_the_way": "โทเคนกำลังมาถึง!",
+        "a_token": "โทเค็นหนึ่ง",
+        "a_network": "เครือข่ายหนึ่ง",
+        "swap_failed": "แลกเปลี่ยนล้มเหลว",
+        "receive": "รับ",
+        "on": "เปิด",
+        "reset": "ตั้งค่าใหม่"
+      }
+    },
+    "cloud": {
+      "backup_success": "กระเป๋าเงินของคุณได้รับการสำรองข้อมูลเรียบร้อยแล้ว!"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "รายชื่อติดต่อ",
+      "input_placeholder": "ชื่อ",
+      "my_wallets": "กระเป๋าเงินของฉัน",
+      "options": {
+        "add": "เพิ่มรายชื่อติดต่อ",
+        "cancel": "ยกเลิก",
+        "delete": "ลบรายชื่อติดต่อ",
+        "edit": "แก้ไขรายชื่อติดต่อ",
+        "view": "ดูโปรไฟล์"
+      },
+      "send_header": "ส่ง",
+      "suggestions": "ข้อเสนอแนะ",
+      "to_header": "ต่อ",
+      "watching": "กำลังดู"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "ยู้หือ! เราไม่สามารถรู้จัก URL นี้ได้!",
+      "tried_to_use_android": "พยายามใช้ Android bundle",
+      "tried_to_use_ios": "พยายามใช้ iOS bundle"
+    },
+    "developer_settings": {
+      "alert": "เตือน",
+      "analyze_env_variables": "วิเคราะห์ตัวแปร ENV",
+      "analyze_react_query": "วิเคราะห์ React Query",
+      "analyze_user_assets_query": "วิเคราะห์ Query ผู้ใช้งานสินทรัพย์",
+      "applied": "ที่ปรับใช้แล้ว",
+      "backups_deleted_successfully": "ลบการสำรองข้อมูลเรียบร้อยแล้ว",
+      "clear_async_storage": "ล้างข้อมูล AsyncStorage",
+      "clear_pending_txs": "ล้างธุรกรรมที่รอดำเนินการ",
+      "clear_image_cache": "ล้างแคชภาพ",
+      "clear_image_metadata_cache": "ล้างแคชข้อมูลภาพ",
+      "clear_local_storage": "ล้างพื้นที่เก็บข้อมูลท้องถิ่น",
+      "clear_mmkv_storage": "ล้างพื้นที่เก็บข้อมูล MMKV",
+      "clear_react_query_cache": "ล้างแคช React Query",
+      "connect_to_anvil": "เชื่อมต่อกับ Anvil",
+      "copy_fcm_token": "คัดลอก FCM Token",
+      "copy_log_lines": "คัดลอกบรรทัดบันทึก",
+      "copy_signing_wallet_address": "คัดลอกที่อยู่กระเป๋าเงินในการลงนาม",
+      "disconnect_to_anvil": "ยกเลิกการเชื่อมต่อจาก Anvil",
+      "crash_app_render_error": "แอปล้มเหลว (Render Error)",
+      "enable_testnets": "เปิดใช้งาน Testnets",
+      "installing_update": "กำลังติดตั้งอัปเดต",
+      "navigation_entry_point": "จุดเริ่มต้นการนำทาง",
+      "no_update": "ไม่มีการอัปเดต",
+      "not_applied": "ไม่ถูกนำไปใช้",
+      "notifications_debug": "การดีบักการแจ้งเตือน",
+      "remove_all_backups": "ลบข้อมูลสำรองทั้งหมด",
+      "keychain": {
+        "menu_title": "รีเซ็ต Keychain",
+        "delete_wallets": "ลบกระเป๋าสตางค์",
+        "alert_title": "ระวัง!",
+        "alert_body": "🚨🚨🚨 \nขั้นตอนนี้จะลบคีย์ส่วนตัวและข้อมูลของกระเป๋าเงินของคุณอย่างถาวร กรุณาตรวจสอบว่าคุณได้สำรองข้อมูลทั้งหมดก่อนที่จะดำเนินการต่อ!! \n🚨🚨🚨"
+      },
+      "restart_app": "เริ่มแอปใหม่",
+      "reset_experimental_config": "ตั้งค่าคอนฟิกการทดลองใหม่",
+      "status": "สถานะ",
+      "sync_codepush": "ซิงค์ CodePush",
+      "simulate_device_transfer": "จำลองการโอนถ่ายอุปกรณ์",
+      "headers": {
+        "normie_settings": "การตั้งค่าสำหรับผู้ใช้ทั่วไป",
+        "rainbow_developer_settings": "การตั้งค่าของผู้พัฒนา Rainbow",
+        "feature_flags": "แฟล็กคุณสมบัติ",
+        "delegation_settings": "การตั้งค่าการมอบสิทธิ์"
+      },
+      "delegation_settings": {
+        "clear_store": "ล้างที่เก็บข้อมูลการมอบสิทธิ์",
+        "simulate_disable_smart_wallet": "จำลองการปิดใช้งาน Smart Wallet",
+        "simulate_disable_single_network": "จำลองการปิดใช้งานเครือข่ายเดียว",
+        "simulate_disable_third_party": "จำลองการปิดใช้งานบุคคลที่สาม",
+        "simulate_alert_vulnerability": "จำลองการแจ้งเตือนช่องโหว่",
+        "simulate_alert_bug": "จำลองการแจ้งเตือนข้อบกพร่อง",
+        "simulate_alert_unrecognized": "จำลองการแจ้งเตือนที่ไม่รู้จัก",
+        "simulate_alert_unspecified": "จำลองการแจ้งเตือนที่ไม่ได้ระบุ"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "ท็อกเค็น DeFi ยอดนิยมทั้งหมดในหนึ่ง",
+        "today_suffix": "วันนี้",
+        "trading_at_prefix": "การซื้อขายที่"
+      },
+      "search": {
+        "search_ethereum": "ค้นหาเอเธอเรียมทั้งหมด",
+        "search_ethereum_short": "ค้นหาเอเธอเรียม",
+        "search": "ค้นหา",
+        "discover": "ค้นพบ"
+      },
+      "strategies": {
+        "strategies_title": "กลยุทธ์",
+        "yearn_finance_description": "กลยุทธ์ผลตอบแทนสมาร์ทจาก yearn.finance"
+      },
+      "title_discover": "ค้นพบ",
+      "title_search": "ค้นหา",
+      "top_movers": {
+        "disabled_testnets": "มูลค่าเคลื่อนไหวสูงสุดถูกปิดใช้งานบน Testnets",
+        "top_movers_title": "มูลค่าเคลื่อนไหวสูงสุด"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "ค่าธรรมเนียมรายปี",
+          "pool_size": "ขนาดของสระ",
+          "profit_30_days": "กำไร 30 วัน",
+          "volume_24_hours": "ปริมาณ 24 ชั่วโมง"
+        },
+        "disabled_testnets": "ปิดใช้งานสระใน Testnets",
+        "error_loading_uniswap": "มีข้อผิดพลาดในการโหลดข้อมูลสระ Uniswap",
+        "show_more": "แสดงเพิ่มเติม",
+        "title_pools": "สระ Uniswap"
+      },
+      "op_rewards": {
+        "card_subtitle": "รับโทเค็น OP ทุกครั้งที่คุณเชื่อมหรือแลกค่าใน Optimism.",
+        "card_title": "$OP รางวัล",
+        "button_title": "􀐚 ดูรายได้ของฉัน"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "โอ๊ะ!",
+      "restart_rainbow": "เริ่มต้น Rainbow ใหม่",
+      "something_went_wrong": "มีบางอย่างผิดพลาด.",
+      "wallets_are_safe": "ไม่ต้องกังวล, วอลเล็ตของคุณปลอดภัย! เพียงเริ่มต้นแอปใหม่เพื่อกลับสู่การทำธุรกิจ."
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "หมดอายุใน %{minutes}นาที",
+        "from_divider": "จาก",
+        "to_divider": "ไปยัง",
+        "token": "โทเค็น",
+        "view_on": "ดูบน %{blockExplorerName}",
+        "view_on_etherscan": "ดูบน Etherscan",
+        "copy_contract_address": "คัดลอกที่อยู่สัญญา"
+      },
+      "all_networks": "ทุกเครือข่าย",
+      "filter_by_network": "กรองตามเครือข่าย",
+      "my_tokens": "โทเคนของฉัน",
+      "flip": "พลิก",
+      "max": "สูงสุด",
+      "movers": {
+        "loser": "ผู้แพ้",
+        "mover": "ผู้ย้าย"
+      },
+      "long_wait": {
+        "prefix": "รอนาน",
+        "time": "สูงสุดถึง %{estimatedWaitTime} เพื่อแลกเปลี่ยน"
+      },
+      "no_results": {
+        "description": "คุณสมบัติบางรายไม่มีสภาพคล่องที่เพียงพอในการทำการแลกเปลี่ยนที่สำเร็จ.",
+        "description_l2": "บางโทเค็นไม่มีความชุ่ยของชั้น 2 พอที่จะทำการแลกเปลี่ยนที่สำเร็จ",
+        "description_no_assets": "คุณไม่มีโทเค็นใดๆสำหรับ %{action}.",
+        "nothing_found": "ไม่พบอะไร",
+        "nothing_here": "ไม่มีอะไรที่นี่!",
+        "nothing_to_send": "ไม่มีอะไรให้ส่ง"
+      },
+      "quote_errors": {
+        "501": "ไม่มีใบเสนอราคา",
+        "no_quote_available": "ไม่มีใบเสนอราคา",
+        "502": "มีความเหลวน้อยเกินไป",
+        "insufficient_liquidity": "มีความเหลวน้อยเกินไป",
+        "503": "ค่าธรรมเนียมเมื่อโอนโทเคน",
+        "fee_on_transfer": "ค่าธรรมเนียมเมื่อโอนโทเคน",
+        "504": "ไม่พบเส้นทาง",
+        "no_route_found": "ไม่พบเส้นทาง"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "รอนาน",
+          "description": "ประมาณ %{time}",
+          "description_prefix": "ประมาณ"
+        },
+        "unknown_price": {
+          "title": "ไม่ทราบมูลค่าตลาด",
+          "description": "หากคุณตัดสินใจดำเนินการต่อ โปรดแน่ใจว่าคุณพอใจกับจำนวนที่ได้รับการเสนอราคา},{"
+        },
+        "losing_prefix": "กำลังสูญเสีย",
+        "small_market": "ตลาดเล็ก",
+        "small_market_try_smaller_amount": "ตลาดเล็ก - ลองปริมาณที่น้อยกว่า",
+        "you_are_losing": "คุณสูญเสีย %{priceImpact}",
+        "you_are_losing_prefix": "คุณกำลังสูญเสีย",
+        "label": "เสี่ยงที่จะสูญเสีย"
+      },
+      "source": {
+        "rainbow": "อัตโนมัติ",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "ตั้งค่า",
+      "use_defaults": "ใช้ค่าเริ่มต้น",
+      "done": "เสร็จสมบูรณ์",
+      "losing": "ขาดทุน",
+      "high": "สูง",
+      "slippage_tolerance": "สลิปเปจสูงสุด",
+      "source_picker": "เส้นทางการแลกเปลี่ยนผ่านทาง",
+      "swapping_for_prefix": "การแลกเปลี่ยนสำหรับ",
+      "view_details": "ดูรายละเอียด",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 สะพาน",
+        "crosschainMatchSection": "􀤆 บนเครือข่ายอื่นๆ",
+        "favoriteTokenSection": "􀋃 รายการโปรด",
+        "lowLiquidityTokenSection": "􀇿 ความเหลวที่ต่ำ",
+        "unverifiedTokenSection": "􀇿 ที่ไม่ได้รับการตรวจสอบ",
+        "verifiedTokenSection": "􀇻 ได้รับการตรวจสอบ",
+        "unswappableTokenSection": "􀘰 ไม่มีเส้นทางการค้า"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "เกี่ยวกับ %{assetName}",
+        "balance": "ยอดเงิน",
+        "get_asset": "ได้รับ %{assetSymbol}",
+        "market_cap": "มูลค่าตามราคาตลาด",
+        "l2_disclaimer": "%{symbol} นี้อยู่บนเครือข่าย %{network}",
+        "l2_disclaimer_send": "กำลังส่งในเครือข่าย %{network}",
+        "l2_disclaimer_dapp": "แอปนี้บนเครือข่าย %{network}",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "หน้าแรก",
+          "website": "เว็บไซต์",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "X (ทวิตเตอร์)",
+          "farcaster": "ฟาร์คาสเตอร์",
+          "other": "อื่น ๆ",
+          "search_on_twitter": "ค้นหาบน X"
+        },
+        "uniswap_liquidity": "ความสภาพ Uniswap",
+        "value": "ค่า",
+        "volume_24_hours": "ปริมาณภายใน 24 ชั่วโมง",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "ค่าต่ำกว่า",
+          "due_to_low_liquidity": "เนื่องจากความเหลวที่ต่ำ"
+        },
+        "menu": {
+          "view_on": "ดูบน %{blockExplorerName}",
+          "share": "แบ่งปัน",
+          "copy_contract_address": "คัดลอกที่อยู่สัญญา",
+          "pin": "ปักหมุด",
+          "unpin": "ยกเลิกการยึด",
+          "hide": "ซ่อน",
+          "unhide": "เลือกไม่ซ่อน"
+        },
+        "no_data_available": "ไม่มีข้อมูลที่ใช้ได้"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "สถิติตลาด",
+          "circulating_supply": "อุปทานหมุนเวียน",
+          "max_supply": "ปริมาณสูงสุด",
+          "fully_diluted_valuation": "ประเมินค่าตลาดแบบเต็มรูปแบบ",
+          "created_by": "สร้างโดย",
+          "market_cap": "มูลค่าตามตลาด",
+          "created": "สร้าง",
+          "volume_24_hours": "ปริมาณ 24 ชั่วโมง",
+          "rank": "อันดับ"
+        },
+        "buy": {
+          "title": "ซื้อ",
+          "pay_with": "ซื้อด้วย",
+          "available_balance": "ยอดคงเหลือที่มี",
+          "open_swaps": "เปิดแลกเปลี่ยน",
+          "low_balance": "ยอดเงินต่ำ"
+        },
+        "claim": {
+          "claim_button": "ขอรับ Airdrop",
+          "created_by": "สร้างโดย %{creator}",
+          "title": "เคลม"
+        },
+        "about": {
+          "title": "เกี่ยวกับ",
+          "created_by": "ผู้สร้าง",
+          "protocol": "โปรโตคอล",
+          "created_via": "สร้างผ่าน",
+          "what_is": "%{assetName} คืออะไร?"
+        },
+        "details": {
+          "title": "รายละเอียด",
+          "what_is": "%{assetName} คืออะไร?"
+        },
+        "history": {
+          "title": "ประวัติ",
+          "tabs": {
+            "all": "ทั้งหมด",
+            "buys": "การซื้อ",
+            "sells": "ขาย"
+          },
+          "more": "เพิ่มเติม",
+          "less": "น้อยลง",
+          "bought": "ซื้อแล้ว",
+          "sold": "ขายแล้ว",
+          "received": "ได้รับ",
+          "sent": "ส่ง",
+          "unknown": "ไม่ทราบ"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "ปิด",
+            "h": "H",
+            "l": "ใหญ่",
+            "o": "เปิด",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "ไม่มี"
+        },
+        "all_time": "ตลอดเวลา",
+        "date": {
+          "months": {
+            "month_00": "ม.ค.",
+            "month_01": "ก.พ.",
+            "month_02": "มี.ค.",
+            "month_03": "เม.ย.",
+            "month_04": "พ.ค.",
+            "month_05": "มิ.ย.",
+            "month_06": "ก.ค.",
+            "month_07": "ส.ค.",
+            "month_08": "ก.ย.",
+            "month_09": "ต.ค.",
+            "month_10": "พ.ย.",
+            "month_11": "ธ.ค."
+          }
+        },
+        "no_chart_data": "ไม่มีข้อมูลกราฟ",
+        "no_price_data": "ไม่มีข้อมูลราคา",
+        "past_timespan": "อดีต %{formattedTimespan}",
+        "today": "วันที่ผ่านมา",
+        "token_pool": "%{tokenName} สระ"
+      },
+      "contact_profile": {
+        "name": "ชื่อ"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "ค่าธรรมเนียมรายปี",
+        "fees_earned": "ค่าธรรมเนียมที่ได้รับ",
+        "half": "ครึ่งหนึ่ง",
+        "pool_makeup": "คุณสมบัติของสระ",
+        "pool_shares": "หุ้นสระ",
+        "pool_size": "ขนาดสระ",
+        "pool_volume_24h": "ปริมาณสระ 24 ชั่วโมง",
+        "total_value": "ค่าทั้งหมด",
+        "underlying_tokens": "โทเค็นภายใต้"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "สำหรับการขาย",
+        "last_sale": "ราคาการขายล่าสุด"
+      },
+      "swap": {
+        "swap": "แลกเปลี่ยน",
+        "bridge": "สะพาน",
+        "losing": "ขาดทุน",
+        "on": "เปิด",
+        "off": "ปิด",
+        "price_impact": "ผลกระทบของราคา",
+        "price_row_per_token": "ต่อ",
+        "slippage_message": "นี้เป็นตลาดขนาดเล็ก, ดังนั้นคุณกำลังได้รับราคาที่ไม่ดี ลองเทรดขนาดเล็กลงดู!",
+        "swapping_via": "แลกเปลี่ยนผ่าน",
+        "unicorn_one": "สักตัวที่มีรูปยูนิคอร์น",
+        "uniswap_v2": "Uniswap v2",
+        "view_on": "ดูบน %{blockExplorerName}",
+        "network_switcher": "การแลกเปลี่ยนที่เครือข่าย %{network}",
+        "settling_time": "เวลาที่คาดว่าจะตั้งค่า",
+        "swap_max_alert": {
+          "title": "คุณแน่ใจหรือไม่?",
+          "message": "คุณกำลังจะแลกเปลี่ยนทั้งหมด %{inputCurrencyAddress} ที่มีอยู่ในกระเป๋าของคุณ ถ้าคุณต้องการแลกเปลี่ยนกลับเป็น %{inputCurrencyAddress}, คุณอาจจะไม่สามารถรับผิดชอบค่าธรรมเนียมได้\n\nคุณต้องการปรับแต่งยอดดุลโดยอัตโนมัติเพื่อทิ้งบางส่วน %{inputCurrencyAddress}ไว้หรือไม่?",
+          "no_thanks": "ไม่เป็นไร",
+          "auto_adjust": "ปรับแต่งอัตโนมัติ"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "%{symbol}ไม่เพียงพอ",
+          "message": "คุณมี %{symbol} ไม่เพียงพอที่จะครอบคลุมค่าธรรมเนียมในการแลกเปลี่ยนจำนวนสูงสุด"
+        }
+      },
+      "swap_details": {
+        "reward": "รางวัล",
+        "exchange_rate": "อัตราแลกเปลี่ยน",
+        "rainbow_fee": "ค่าธรรมเนียม Rainbow ที่รวมแล้ว",
+        "refuel": "โทเค็นเครือข่ายเพิ่มเติม",
+        "review": "รีวิว",
+        "show_details": "รายละเอียดเพิ่มเติม",
+        "hide_details": "ซ่อนรายละเอียด",
+        "price_impact": "ความต่างในมูลค่า",
+        "minimum_received": "ขั้นต่ำที่ได้รับ",
+        "maximum_sold": "ขายสูงสุด",
+        "token_contract": "%{token} สัญญา",
+        "number_of_exchanges": "%{number} การแลกเปลี่ยน",
+        "number_of_steps": "%{number} ขั้นตอน",
+        "input_exchange_rate": "1 %{inputSymbol} สำหรับ %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} สำหรับ %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "อัตโนมัติ",
+        "degen_mode": "Degenโหมด",
+        "degen_mode_description": "ข้ามขั้นตอนการตรวจสอบเพื่อการสลับที่เร็วขึ้น",
+        "maximum_sold": "ขายสูงสุด",
+        "minimum_received": "รับต่ำสุด",
+        "preferred_network": "เครือข่ายที่คุณต้องการ",
+        "rainbow_fee": "รวมค่าธรรมเนียม Rainbow",
+        "smart_wallet_activation_fee": "ค่าธรรมเนียม Smart Wallet โดยประมาณ",
+        "settings": "ตั้งค่า"
+      },
+      "token_index": {
+        "get_token": "รับ %{assetSymbol}",
+        "makeup_of_token": "ส่วนประกอบของ 1 %{assetSymbol}",
+        "underlying_tokens": "โทเค็นเบื้องหลัง"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "ไม่ได้รับสิทธิ์เข้าถึงไลบรารีรูปภาพ",
+          "failed_to_save_image": "การบันทึกรูปภาพล้มเหลว",
+          "image_download_permission": "สิทธิ์ในการดาวน์โหลดรูปภาพ",
+          "nft_image": "รูปภาพ NFT",
+          "your_permission_is_required": "การอนุญาตของคุณจำเป็นสำหรับการบันทึกรูปภาพไปยังอุปกรณ์ของคุณ"
+        }
+      },
+      "unique_expanded": {
+        "about": "เกี่ยวกับ %{assetFamilyName}",
+        "attributes": "คุณสมบัติ",
+        "collection_website": "เว็บไซต์คอลเลกชัน",
+        "configuration": "การกำหนดค่า",
+        "copy": "คัดลอก",
+        "copy_token_id": "คัดลอก ID ของโทเค็น",
+        "description": "คำอธิบาย",
+        "discord": "ดิสคอร์ด",
+        "edit": "แก้ไข",
+        "expires_in": "หมดอายุใน",
+        "expires_on": "หมดอายุเมื่อ",
+        "floor_price": "ราคาพื้น",
+        "for_sale": "มีไว้ขาย",
+        "in_showcase": "ในแสดงรายการ",
+        "last_sale_price": "ราคาขายล่าสุด",
+        "manager": "ผู้จัดการ",
+        "open_in_web_browser": "เปิดในเว็บเบราว์เซอร์",
+        "owner": "เจ้าของ",
+        "profile_info": "ข้อมูลโปรไฟล์",
+        "properties": "คุณสมบัติ",
+        "registrant": "ผู้จดทะเบียน",
+        "resolver": "ตัวแก้ไข",
+        "save_to_photos": "บันทึกไปยังรูปภาพ",
+        "sell_for_x": "ขายในราคา %{price}",
+        "set_primary_name": "ตั้งเป็นชื่อ ENS ของฉัน",
+        "share_token_info": "แบ่งปัน %{uniqueTokenName} ข้อมูล",
+        "showcase": "โชว์เคส",
+        "toast_added_to_showcase": "เพิ่มเข้าโชว์เคส",
+        "toast_removed_from_showcase": "ลบออกจากโชว์เคส",
+        "refreshing": "กำลังรีเฟรชข้อมูลเมทาดาทา...",
+        "reported": "รายงานเป็นสแปม",
+        "twitter": "X (ทวิตเตอร์)",
+        "view_all_with_property": "ดูทั้งหมดด้วยคุณสมบัติ",
+        "view_collection": "ดูคอลเลกชัน",
+        "view_on_marketplace": "ดูบน Marketplace...",
+        "view_on_block_explorer": "ดูบน %{blockExplorerName}",
+        "view_on_marketplace_name": "ดูบน %{marketplaceName}",
+        "view_on_platform": "ดูบน %{platform}",
+        "view_on_web": "ดูบนเว็บ",
+        "refresh": "รีเฟรช Metadata",
+        "report": "รายงานเป็นสแปม",
+        "hide": "ซ่อน",
+        "unhide": "เปิดซ่อน"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "คุณพบสมบัติ! เนื่องจากคุณถือ Smolverse NFT คุณจึงได้ปลดล็อกไอคอนที่กำหนดเอง!",
+      "smol_title": "คุณได้ปลดล็อก\nRainbow 􀆄 SMOL",
+      "optimism_description": "เพื่อเฉลิมฉลอง NFTs บน Optimism, Rainbow และ Optimism ได้ร่วมมือกันเปิดตัวไอคอนแอปฉบับลิมิเต็ดสำหรับนักสำรวจที่ดีเช่นคุณ!",
+      "optimism_title": "คุณได้ปลดล็อก\nRainbow 􀆄 Optimism",
+      "zora_description": "ไอคอน Rainbow Zorb ฉบับพิเศษที่สร้างขึ้นมาเพื่อการไตร่ตรองที่มหัศจรรย์",
+      "zora_title": "คุณได้ปลดล็อก\nRainbow 􀆄 Zora",
+      "finiliar_description": "ไอคอน Rainbow Fini ฉบับพิเศษที่ให้คุณติดตามราคาน้ำมัน ไม่ว่าฝนหรือแดด",
+      "finiliar_title": "คุณได้ปลดล็อก\nRainbow Fini",
+      "golddoge_description": "ไอคอนแอปรุ้งฉบับลิมิเต็ดในโอกาสฉลองวันเกิดปีที่ 17 ของ Kabosu",
+      "golddoge_title": "คุณได้ปลดล็อก\nRainbow 􀆄 DOGE",
+      "raindoge_description": "ไอคอนแอปรุ้งฉบับลิมิเต็ดในโอกาสฉลองวันเกิดปีที่ 17 ของ Kabosu",
+      "raindoge_title": "คุณได้ปลดล็อก\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "ไอคอน Rainbow Pooly ฉบับพิเศษสำหรับผู้สนับสนุนเสรีภาพ",
+      "pooly_title": "คุณได้ปลดล็อก\nRainbow Pooly",
+      "zorb_description": "Rainbow Zorb ฉบับพิเศษ: 100% ที่คุณรักได้รวดเร็วและมีประสิทธิภาพมากขึ้น",
+      "zorb_title": "คุณได้ปลดล็อก\nRainbow Zorb Energy!",
+      "poolboy_description": "ไอคอน Rainbow x Poolsuite ฉบับพิเศษสำหรับซัมเมอร์บนออนไชน์",
+      "poolboy_title": "คุณได้ปลดล็อก\nRainbow Poolboy!",
+      "adworld_description": "ในฐานะพลเมือง Rainbow World คุณสามารถปลดล็อกไอคอนแอป AdWorld x Rainbow ฉบับพิเศษได้แล้ว",
+      "adworld_title": "ยินดีต้อนรับสู่ Rainbow World!",
+      "farcaster_description": "ไอคอนแอปที่น่าเบื่อที่สุดของเรา แรงบันดาลใจจากความเรียบง่ายที่ไร้บทบาทของ Farcaster",
+      "farcaster_title": "คุณได้ปลดล็อก\nRainbowcast",
+      "redacted_description": "ไอคอน Rainbow พิเศษสำหรับผู้ที่ชื่นชอบ Gdupi แท้ๆ",
+      "redacted_title": "คุณได้ปลดล็อก\nRedacted Rainbow",
+      "baggy_description": "จากท้องถนนสู่บล็อกเชน กระเป๋าใบนี้เก็บความรู้สึกแบบ Rainbow พกพาไว้ได้ สัมผัสกับสีสันแล้วรู้สึกถึงความต่าง",
+      "baggy_title": "คุณได้ปลดล็อก \n กระเป๋า Rainbow",
+      "chonks_description": "ลองจินตนาการถึงลมที่อยู่ในเส้นผมของคุณ Rainbow ขับรถไปบนสาย 101 และรู้สึก Chonky.",
+      "chonks_title": "คุณได้ปลดล็อก\nไอคอนที่ Chonky ที่สุด",
+      "mog_description": "การครอบงําจักรวาลอย่างไร้ขีดจํากัดในสีสันอันตระการตา",
+      "mog_title": "คุณได้ปลดล็อก\nRainbow Mogs",
+      "rnbw_description": "วิวัฒนาการที่ส่องประกายของไอคอน Rainbow หลอมขึ้นจากความเชื่อบริสุทธิ์ 420oz",
+      "rnbw_title": "คุณได้ปลดล็อก\n Golden $RNBW",
+      "button": "ปลดล็อคไอคอน"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "สำหรับ %{fromNetwork}, Rainbow ไม่สามารถเตรียมการสลับตามจำนวน %{outputToken} ที่คุณต้องการรับ \n\n ลองป้อนปริมาณ %{inputToken} ที่คุณต้องการสลับแทน",
+        "title": "ป้อน %{inputToken} แทน",
+        "title_crosschain": "ป้อน %{fromNetwork} %{inputToken} แทน",
+        "text_crosschain": "Rainbow ไม่สามารถเตรียมการแลกเปลี่ยนตามจำนวนของ %{outputToken} ที่คุณต้องการรับได้ \n\n ลองป้อนจำนวนของ %{inputToken} ที่คุณต้องการแลกเปลี่ยนแทน",
+        "text_bridge": "Rainbow ไม่สามารถเตรียมสะพานตามจำนวนของ %{outputToken} ที่คุณต้องการรับที่ปลายทาง %{toNetwork} \n\n ลองป้อนจำนวนของ %{fromNetwork} %{inputToken} ที่คุณต้องการสร้างสะพานแทน",
+        "title_empty": "เลือกโทเค็น"
+      },
+      "available_networks": {
+        "text": "%{tokenSymbol} สามารถใช้งานได้บน %{networks}. เพื่อย้าย %{tokenSymbol} ระหว่างเครือข่าย ใช้สะพานเช่น Hop",
+        "title_plural": "สามารถใช้ได้บน %{length} เครือข่าย",
+        "title_singular": "สามารถใช้ได้บนเครือข่าย %{network}"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName} เป็น Layer 2 ที่ทำงานบน Ethereum ทำให้ธุรกรรมถูกและเร็วขึ้น ยังได้รับประโยชน์จากความปลอดภัยหลักของ Ethereum",
+        "title": "%{chainName} คืออะไร?"
+      },
+      "arbitrum": {
+        "text": "Arbitrum เป็นเครือข่ายชั้นที่ 2 ที่ทำงานบน Ethereum ทำให้การทำธุรกรรมถูกลงและเร็วขึ้นในขณะที่ยังได้รับประโยชน์จากความปลอดภัยที่รองรับ Ethereum\n\nมันผนึกธุรกรรมหลายๆ รายการเข้าด้วยกันในรูปแบบ \"roll up\" ก่อนจะส่งให้อยู่ถาวรบน Ethereum",
+        "title": "Arbitrum คืออะไร?"
+      },
+      "add_to_backups": {
+        "title": "กำลังสำรองข้อมูล %{walletName}"
+      },
+      "backup": {
+        "title": "สำคัญ"
+      },
+      "base_fee": {
+        "text_falling": "\n\nค่าธรรมเนียมลดลงในขณะนี้!",
+        "text_prefix": "ค่าธรรมเนียมพื้นฐานถูกกำหนดโดยเครือข่าย Ethereum และจะเปลี่ยนแปลงขึ้นอยู่กับว่าเครือข่ายนั้นยุ่งยากเพียงใด",
+        "text_rising": "\n\nค่าธรรมเนียมกำลังเพิ่มขึ้นในตอนนี้! คุณควรใช้ค่าธรรมเนียมฐานสูงสุดที่สูงขึ้นเพื่อหลีกเลี่ยงการที่ธุรกรรมจะติดขัด.",
+        "text_stable": "\n\nเครือข่ายกำลังทำงานได้เสถียรในตอนนี้ ขอให้สนุก!",
+        "text_surging": "\n\nค่าธรรมเนียมกำลังสูงอย่างไม่ปกติในตอนนี้! หากธุรกรรมของคุณไม่ถึงกับเร่งด่วน ควรรอค่าธรรมเนียมลดลงก่อน.",
+        "title": "ค่าธรรมเนียมฐานปัจจุบัน"
+      },
+      "failed_walletconnect": {
+        "text": "อุ๊ย, บางอย่างผิดพลาด! อาจมีปัญหาการเชื่อมต่อกับเว็บไซต์ กรุณาลองใหม่ในภายหลังหรือติดต่อทีมงานของเว็บไซต์เพื่อขอรายละเอียดเพิ่มเติม.",
+        "title": "การเชื่อมต่อล้มเหลว"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "แอปพลิเคชั่นนี้เรียกใช้วิธีการที่เซ็นสมุดเงิน (RPC) ซึ่ง Rainbow ไม่รองรับ.",
+        "title": "การเชื่อมต่อล้มเหลว"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "แอปพลิเคชั่นที่ร้องขอไม่รองรับเครือข่าย (s) โดย Rainbow.",
+        "title": "การเชื่อมต่อล้มเหลว"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "Rainbow ไม่รองรับเครือข่ายที่ระบุไว้ในคำขอนี้.",
+        "title": "การจัดการล้มเหลว"
+      },
+      "floor_price": {
+        "text": "ราคาพื้นของคอลเลกชั่นคือราคาขอขายต่ำสุดในรายการที่กำลังจำหน่ายในคอลเลกชั่น",
+        "title": "ราคาพื้นคอลเลกชั่น"
+      },
+      "gas": {
+        "text": "นี่คือ \"ค่าใช้จ่ายของแก๊ส\" ที่บล็อกเชน %{networkName} ใช้ในการตรวจสอบธุรกรรมของคุณอย่างปลอดภัย\n\nค่าธรรมเนียมนี้จะเปลี่ยนแปลงขึ้นอยู่กับความซับซ้อนของธุรกรรมของคุณและความยุ่งยากของเครือข่าย!",
+        "title": "ค่าใช้จ่ายของเครือข่าย %{networkName}"
+      },
+      "smart_wallet_activation": {
+        "text": "ธุรกรรมนี้มีการเปิดใช้งาน Smart Wallet แบบครั้งเดียวบน %{networkName} ซึ่งจะอัปเกรดกระเป๋าเงินของคุณให้รองรับธุรกรรมแบบแบตช์และฟีเจอร์อื่นๆ ของบัญชีอัจฉริยะ\n\nค่าธรรมเนียมการเปิดใช้งานรวมอยู่ในค่าธรรมเนียมเครือข่ายสำหรับการสว็อปนี้",
+        "title": "การเปิดใช้งาน Smart Wallet"
+      },
+      "max_base_fee": {
+        "text": "นี่คือค่าฐานสูงสุดที่คุณยินดีจ่ายในธุรกรรมนี้\n\nการตั้งค่าฐานสูงสุดที่สูงขึ้นจะป้องกันไม่ให้ธุรกรรมของคุณติดถ้าค่าธรรมเนียมเพิ่มขึ้น.",
+        "title": "ค่าธรรมเนียมฐานสูงสุด"
+      },
+      "miner_tip": {
+        "text": "ค่าทิปของเหมืองไปโดยตรงถึงเหมืองที่ยืนยันธุรกรรมของคุณในเครือข่าย\n\nทิปที่สูงขึ้นทำให้ธุรกรรมของคุณมีโอกาสยืนยันได้เร็วขึ้น.",
+        "title": "ทิปของเหมือง"
+      },
+      "apechain": {
+        "text": "ApeChain เป็นเครือข่าย Layer 3 ที่ทำงานบน Arbitrum Orbit และ Ethereum\n\nมันเสริมสร้างการใช้ ApeCoin อย่างมีนัยสำคัญ ส่งเสริมเศรษฐกิจที่แข็งแกร่งและมีพลังซึ่งขับเคลื่อนโดย $APE",
+        "title": "ApeChain คืออะไร?"
+      },
+      "avalanche": {
+        "text": "Avalanche เป็น sidechain, เครือข่ายที่แตกต่างกันที่ทำงานข้างกับ Ethereum และสามารถเข้ากันได้\n\nช่วยให้การทำธุรกรรมถูกและเร็วขึ้น แต่ไม่เหมือนกับเครือข่าย Layer 2, Avalanche มีระบบความปลอดภัยและการสร้างความเห็นชอบที่ต่างจาก Ethereum",
+        "title": "Avalanche คืออะไร?"
+      },
+      "base": {
+        "text": "Base เป็นเครือข่าย Layer 2 ที่ทำงานบน Ethereum ทำให้การทำธุรกรรมถูกและเร็วขึ้นในขณะที่ยังได้รับประโยชน์จากความปลอดภัยสำคัญของ Ethereum\n\nมันรวมการทำธุรกรรมหลายๆ รายการใน \"roll up\" ก่อนส่งลงไปอยู่ถาวรบน Ethereum.",
+        "title": "Base คืออะไร?"
+      },
+      "blast": {
+        "text": "Blast คือเครือข่าย Layer 2 ที่ทำงานบน Ethereum นำเสนอธุรกรรมที่ราคาถูกและเร็วขึ้นในขณะที่ยังได้รับประโยชน์จากความปลอดภัยหลักของ Ethereum\n\nมันรวมธุรกรรมจำนวนมากเข้าด้วยกันใน \"roll up\" ก่อนที่จะส่งลงไปที่ Ethereum อย่างถาวร",
+        "title": "Blast คืออะไร?"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain (BSC) คือ blockchain สำหรับแพลตฟอร์มการซื้อขาย Binance \n\nBSC อนุญาตให้ทำธุรกรรมที่ถูกและเร็วขึ้น แต่ไม่เหมือนกับเครือข่าย Layer 2, มันมีระบบความปลอดภัยและกลไกความสมานฉันท์ของตัวเองที่แตกต่างจาก Ethereum.",
+        "title": "Binance Smart Chain คืออะไร?"
+      },
+      "degen": {
+        "text": "Degen Chain เป็นเครือข่าย Layer 3 ที่ทำงานบน Arbitrum และ Ethereum",
+        "title": "Degen Chain คืออะไร?"
+      },
+      "gravity": {
+        "text": "Gravity เป็นบล็อกเชนเลเยอร์ 1 ที่มีประสิทธิภาพสูง สร้างโดย Galxe บรรลุการส่งผ่านความเร็วมากกว่า 1 กิกะแก๊สต่อวินาทีและความแน่นอนระดับเศษเสี้ยววินาที\n\nใช้เครื่องยนต์ความสอดคล้อง AptosBFT แบบสายพานและรันไทม์ EVM แบบขนาน รักษาความปลอดภัย Proof-of-Stake ด้วยเทคโนโลยีการรีสเตค",
+        "title": "Gravity คืออะไร?"
+      },
+      "gnosis": {
+        "text": "Gnosis Chain เป็นซิสต์เชนของ Ethereum ที่ชุมชนเป็นเจ้าของและดำเนินการโดยชุดวาลิเดเตอร์หลากหลายทั่วโลก\n\nมันมุ่งเน้นไปที่ความยืดหยุ่นและความเป็นกลางที่เชื่อถือได้ เสนอธุรกรรมที่ถูกกว่าและรวดเร็วกว่าขณะที่รักษาความปลอดภัยและกลไกความสอดคล้องของตัวเอง",
+        "title": "Gnosis คืออะไร?"
+      },
+      "ink": {
+        "text": "Ink เป็นเครือข่ายเลเยอร์ 2 ที่สร้างขึ้นบน OP Stack ออกแบบมาเพื่อเพิ่มขนาด Ethereum โดยให้เวลาบล็อกต่ำกว่าเศษวินาทีและค่าธรรมเนียมการทำธุรกรรมต่ำ\n\nเปิดตัวโดย Kraken และเป็นส่วนหนึ่งของ Superchain เป้าหมายของ Ink คือการเพิ่มประสิทธิภาพและการเข้าถึงสำหรับการเงินกระจายศูนย์ (DeFi)",
+        "title": "Ink คืออะไร?"
+      },
+      "linea": {
+        "text": "Linea เป็นบล็อกเชนเลเยอร์ 2 ที่ปลอดภัยและมีต้นทุนต่ำเทียบเท่า Ethereum พัฒนาโดย ConsenSys\n\nมันช่วยให้ธุรกรรมรวดเร็วและต้นทุนต่ำโดยไม่สูญเสียความปลอดภัยและการกระจายศูนย์ มีเป้าหมายที่จะดึงดูดผู้ใช้ใหม่หนึ่งพันล้านคนสู่ web3",
+        "title": "Linea คืออะไร?"
+      },
+      "opmainnet": {
+        "text": "Optimism เป็นเครือข่ายชั้นที่ 2 ที่ทำงานบน Ethereum ทำให้การทำธุรกรรมถูกต้นและเร็วขึ้นในขณะที่ยังได้รับประโยชน์จากการรักษาความปลอดภัยทางด้านล่างของ Ethereum\n\nมันรวมการทำธุรกรรมเยอะๆเข้าด้วยกันในรูปแบบ \"roll up\" ก่อนที่จะส่งลงไปให้อยู่ใน Ethereum อย่างถาวร",
+        "title": "Optimism คืออะไร?"
+      },
+      "polygon": {
+        "text": "Polygon คือ sidechain, เครือข่ายที่แตกต่างที่ทำงานควบคู่กับ Ethereum และเข้ากันได้กับมัน\n\nมันอนุญาตให้ทำธุรกรรมที่ถูกและเร็วขึ้น แต่ไม่เหมือนกับเครือข่าย Layer 2, Polygon มีระบบความปลอดภัยและกลไกความสมานฉันท์ของตัวเองที่แตกต่างจาก Ethereum.",
+        "title": "Polygon คืออะไร?"
+      },
+      "scroll": {
+        "text": "Scroll เป็นโซลูชันเลเยอร์ 2 ที่สร้างขึ้นบน Ethereum มุ่งหวังเพื่อเพิ่มกำลังขยายและประสิทธิภาพการทำธุรกรรม\n\nมันใช้เทคโนโลยีการรวมตัวเพื่อบันเดิลธุรกรรมที่ถูกส่งไปยัง Ethereum โดยได้รับประโยชน์จากโครงสร้างความปลอดภัยของมัน",
+        "title": "Scroll คืออะไร?"
+      },
+      "sanko": {
+        "text": "Sanko เป็นเครือข่ายเลเยอร์ 3 ที่ทำงานบน Arbitrum และ Ethereum โดยมุ่งเน้นที่ NFTs และเกม\n\nใช้ AnyTrust Data Availability และระบบพิสูจน์การโกงเพื่อตรวจสอบสถานะ ทำให้สามารถทำธุรกรรมได้เร็วขึ้นและถูกลงในขณะที่คงความปลอดภัยของ Ethereum Sanko มีโทเค็นเนทีฟชื่อ DMT และใช้วาลิเดเตอร์ที่มีการอนุญาตในไวท์ลิสต์สำหรับการเสนอและท้าทายรากฐานสถานะ",
+        "title": "Sanko คืออะไร?"
+      },
+      "zksync": {
+        "text": "ZKsync เป็นโปรโตคอลเลเยอร์ 2 ที่ออกแบบมาเพื่อขยาย Ethereum โดยใช้การพิสูจน์การเข้ารหัสแบบศูนย์ความรู้ขั้นสูง\n\nมันช่วยเพิ่ม throughput ของ Ethereum ในขณะที่รักษาการกระจายอำนาจและความปลอดภัย ทำให้สามารถทำธุรกรรมได้เร็วขึ้นและถูกลง",
+        "title": "Zksync คืออะไร?"
+      },
+      "zora": {
+        "text": "Zora คือเครือข่าย Layer 2 ที่ทำงานบน Ethereum ทำให้การทำธุรกรรมถูกและเร็วขึ้นในขณะที่ยังได้รับประโยชน์จากความปลอดภัยสำคัญของ Ethereum\n\nมันรวมการทำธุรกรรมหลายๆ รายการใน \"roll up\" ก่อนส่งลงไปอยู่ถาวรบน Ethereum.",
+        "title": "Zora คืออะไร?"
+      },
+      "read_more": "อ่านเพิ่มเติม",
+      "learn_more": "เรียนรู้เพิ่มเติม",
+      "sending_to_contract": {
+        "text": "ที่อยู่ที่คุณป้อนใช้สำหรับสัญญาอัจฉริยะ\n\nยกเว้นสถานการณ์ที่หาเรื่องอันน้อย คุณอาจจะไม่ควรทำสิ่งนี้ คุณอาจจะสูญเสียสินทรัพย์ของคุณหรือพวกเขาอาจไปยังสถานที่ที่ผิด\n\nตรวจสอบที่อยู่อีกครั้ง ตรวจสอบด้วยผู้รับ หรือติดต่อฝ่ายสนับสนุนก่อน.",
+        "title": "รอโมเมนต์นะ!"
+      },
+      "verified": {
+        "text": "โทเค็นที่มีแบดจ์ที่ตรวจสอบหมายความว่าพวกเขาได้ปรากฏอยู่ในรายการโทเค็นภายนอกอื่น ๆ อย่างน้อย 3 รายการ\n\nต้องการทำการวิจัยของคุณเองเสมอเพื่อให้แน่ใจว่าคุณกำลังโต้ตอบกับโทเค็นที่คุณไว้วางใจ.",
+        "title": "โทเค็นที่ได้รับการตรวจสอบ"
+      },
+      "unverified": {
+        "fragment1": "Rainbow พยายามนำ Token มากๆขึ้นมาเท่าที่จะเป็นไปได้ แต่มีคนสามารถสร้าง Token หรืออ้างว่าเป็นโครงการด้วยสัญญาปลอม \n\n กรุณาตรวจสอบ ",
+        "fragment2": "สัญญาของ Token",
+        "fragment3": " แล้วทำการศึกษาเพิ่มเติมเพื่อตรวจสอบว่าคุณไว้วางใจบน Token ที่คุณเลือกที่จะทำธุรกรรม",
+        "title": "%{symbol} ยังไม่ผ่านการตรวจสอบ",
+        "go_back": "ย้อนกลับ"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "คุณจะต้องได้โทเค็นอื่น ๆ จาก %{networkName} เพื่อแลกเปลี่ยนที่ %{networkName} %{tokenName} \n\n หากต้องการส่งโทเค็นไปยัง %{networkName} สามารถทำได้อย่างง่ายดายด้วยบริดจ์เช่น Hop ยังสงสัยอยู่หรือไม่? ",
+        "fragment2": "อ่านเพิ่มเติม",
+        "fragment3": " เกี่ยวกับบริดจ์.",
+        "title": "ไม่มีโทเค็นที่ %{networkName}"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "แลกเปลี่ยนไม่มีโทเค็นที่คุณขอพอที่จะทำธุรกรรมนี้เสร็จสิ้น \n\n ยังสงสัยอยู่หรือไม่? ",
+        "fragment2": "อ่านเพิ่มเติม",
+        "fragment3": " เกี่ยวกับ AMMs และความชุ่ยของโทเคน",
+        "title": "ความชุ่ยไม่เพียงพอ"
+      },
+      "fee_on_transfer": {
+        "fragment1": "การสลับนี้จะล้มเหลวใน Rainbow เนื่องจากสัญญา %{tokenName} เพิ่มค่าธรรมเนียมเพิ่มเติม \n\n อ่าน ",
+        "fragment2": "คู่มือของเรา",
+        "fragment3": " สำหรับความช่วยเหลือในการสลับโทเคนนี้!",
+        "title": "ค่าธรรมเนียมเมื่อโอนโทเคน"
+      },
+      "no_route_found": {
+        "fragment1": "เราไม่สามารถหาเส้นทางสำหรับการแลกเปลี่ยนนี้ ",
+        "fragment2": "อาจไม่มีเส้นทางสำหรับการแลกเปลี่ยนนี้หรือจำนวนอาจน้อยเกินไป",
+        "title": "ไม่พบเส้นทาง"
+      },
+      "no_quote": {
+        "title": "ไม่มีใบเสนอราคา",
+        "text": "เราไม่สามารถหาใบเสนอราคาสำหรับการแลกเปลี่ยนนี้ นี่อาจเป็นเพราะไม่มีความชุ่ยเพียงพอในการแลกเปลี่ยนหรือปัญหาในวิธีการทำงานของโทเคน"
+      },
+      "cross_chain_swap": {
+        "title": "คาดว่าการข้ามเครือข่ายจะล่าช้า",
+        "text": "การแลกเปลี่ยนนี้อาจใช้เวลานานกว่าที่คาดการณ์ \n\n การแลกเปลี่ยนข้ามเครือข่ายต้องการการทำสะพานเงินไปยังเครือข่ายปลายทาง และบางครั้งการทำสะพานอาจใช้เวลานานกว่าที่คาดการณ์ งินของคุณจะสงัดอยู่ในขณะนี้"
+      },
+      "go_to_hop_with_icon": {
+        "text": "ไปที่ Hop Bridge 􀮶"
+      },
+      "rainbow_fee": {
+        "text": "รุ้งสีชมพูไม่เก็บค่าธรรมเนียม %{feePercentage} จากการแลกเปลี่ยน. กลไกนี้เป็นส่วนหนึ่งที่ทำให้เราสามารถให้คุณได้ประสบการณ์ Ethereum ที่ดีที่สุด"
+      },
+      "swap_routing": {
+        "text": "ระบบของ Rainbow ยังถูกกำหนดให้เลือกเส้นทางที่ถูกที่สุดสำหรับการแลกเปลี่ยนของคุณโดยค่าเริ่มต้น ซึ่งถ้าคุณต้องการเลือกใช้ 0x หรือ 1inch เป็นพิเศษคุณก็ทำได้",
+        "title": "การจัดเส้นทางการแลกเปลี่ยน",
+        "still_curious": {
+          "fragment1": "ยังอยากรู้เพิ่มเติมหรือ? ",
+          "fragment2": "อ่านเพิ่มเติม",
+          "fragment3": " เกี่ยวกับวิธีปฏิบัติการจัดเส้นทางการแลกเปลี่ยนของเรา."
+        }
+      },
+      "slippage": {
+        "text": "การสลับเป็นเมื่อราคาของการสลับเปลี่ยนแปลงระหว่างที่คุณส่งธุรกรรมและการยืนยันของมัน \n\nการตั้งค่าความคล่องตัวสูงขึ้นจะเพิ่มโอกาสที่การสลับของคุณจะสำเร็จ แต่อาจทำให้คุณได้รับราคาที่ไม่ดี",
+        "title": "การสูญเสีย",
+        "still_curious": {
+          "fragment1": "ยังอยากรู้อีกหรือไม่? ",
+          "fragment2": "อ่านเพิ่มเติม",
+          "fragment3": " เกี่ยวกับการสูญเสียและวิธีที่มันมีผลต่อการสลับ."
+        }
+      },
+      "swap_refuel": {
+        "title": "ไม่มี %{networkName} %{gasToken} ที่ตรวจพบ",
+        "text": "คุณจะไม่สามารถใช้งาน %{networkName} ได้ หากไม่มี %{networkName} %{gasToken}. พวกเราสามารถรวมมันได้ราดๆ กับสะพานนี้โดยใช้เงินประมาณ $3 ของ ETH จากกระเป๋าสตางค์ของคุณ.",
+        "button": "เพิ่ม $3 ของ %{networkName} %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "ไม่พบ %{networkName} %{gasToken}",
+        "text": "คุณจะไม่สามารถใช้ %{networkName} ได้หากไม่มี %{networkName} %{gasToken}. เราสามารถผสมมันกับสะพานนี้โดยใช้ประมาณ $3 ของ ETH ที่ถูกหักออกจากการแลกนี้.",
+        "button": "ปรับและเพิ่ม $3 ของ %{gasToken}"
+      },
+      "swap_refuel_notice": {
+        "title": "ไม่พบ %{networkName} %{gasToken}",
+        "text": "คุณจะไม่สามารถใช้ %{networkName} หากไม่มี %{networkName} %{gasToken}. หากคุณดำเนินการแลกนี้ คุณจะไม่สามารถทำการแลก, สะพาน หรือ โอนโทเค็นของคุณ %{networkName} ได้หากไม่เพิ่ม %{networkName} %{gasToken} เข้าวอลเล็ตของคุณ.",
+        "button": "ดำเนินการต่อ"
+      },
+      "ens_primary_name": {
+        "title": "การตั้งชื่อ ENS ของฉันมีความหมายว่าอย่างไร?",
+        "text": "ผู้คนจะสามารถพิมพ์ชื่อ .eth ของคุณในแอปพลิเคชันโดยไม่ต้องใช้ที่อยู่ Ethereum เต็มรูปแบบเมื่อพวกเขาต้องการส่งบางสิ่งให้คุณ และแอปพลิเคชันสามารถใช้ชื่อ .eth และโปรไฟล์ของคุณเพื่อแสดงข้อมูลเกี่ยวกับคุณได้ นี่ถือเป็นการตั้งชื่อ ENS ของคุณเป็น \"ตัวเอก\""
+      },
+      "ens_on_chain_data_warning": {
+        "title": "คำเตือน!",
+        "text": "ข้อมูลที่คุณให้ไว้ที่นี่จะถูกจัดเก็บในเครือข่าย Ethereum ดังนั้นทุกคนสามารถเข้าถึงและดูได้ อย่าแบ่งปันข้อมูลใดๆ ที่คุณไม่สบายใจจะเผยแพร่ต่อสาธารณะ"
+      },
+      "ens_manager": {
+        "title": "ผู้จัดการ .eth คืออะไร?",
+        "text": "ผู้จัดการชื่อ .eth สามารถตั้งค่าและอัพเดทบันทึกข้อมูล สร้างซับโดเมนของชื่อนั้น หรือจัดการการตั้งค่าได้ ผู้จัดการถูกตั้งโดยเจ้าของชื่อ .eth และยังรู้จักในนามของผู้ควบคุมชื่อ ENS"
+      },
+      "ens_owner": {
+        "title": "เจ้าของชื่อ .eth คืออะไร?",
+        "text": "เจ้าของชื่อ .eth มีการควบคุมเต็มที่และสิ้นสุดกับชื่อนั้น พวกเขาสามารถโอนการเป็นเจ้าของชื่อและอนุญาตให้ผู้อื่นจัดการชื่อแทนพวกเขาได้หากต้องการ (ตั้งค่าบันทึก ฯลฯ) เจ้าของยังเรียกว่าผู้ลงทะเบียนชื่อ ENS"
+      },
+      "ens_resolver": {
+        "title": "ตัวแก้ปัญหาชื่อ .eth คืออะไร?",
+        "text": "ตัวแก้ปัญหาเป็นสัญญาที่แปลงจากชื่อไปยังทรัพยากร (เช่น ที่อยู่สกุลเงินดิจิทัล, เนื้อหาแฮช ฯลฯ) ตัวแก้ปัญหาเหล่านี้ชี้โดยฟิลด์ตัวแก้ปัญหาของทะเบียน"
+      },
+      "ens_configuration": {
+        "title": "ตัวเลือกเหล่านี้หมายความว่าอย่างไร?",
+        "text": "เมื่อส่งชื่อ ENS ให้กับผู้อื่นและทำให้พวกเขาเป็นเจ้าของชื่อ ENS ใหม่ คุณอาจต้องการกำหนดค่าให้พวกเขาล่วงหน้าและประหยัดธุรกรรมในภายหน้า Rainbow ช่วยให้คุณล้างข้อมูลโปรไฟล์ที่ตั้งไว้สำหรับชื่อ ปรับชื่อ ENS ให้ชี้ไปยังที่อยู่ผู้รับ และทำให้ที่อยู่ผู้รับเป็นผู้จัดการของชื่อ"
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "ไม่สามารถตรวจสอบชุดโปรแกรม! นี่อาจเป็นการหลอกลวง การติดตั้งถูกบล็อก.",
+      "error": "ข้อผิดพลาด",
+      "fedora": "เฟดอรา",
+      "this_will_override_bundle": "สิ่งนี้จะแทนที่กองหมายของคุณ ระวัง คุณเป็นพนักงานของ Rainbow หรือไม่?",
+      "wait": "รอ"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "ชื่อ, ENS, หรือที่อยู่",
+        "short_placeholder": "ENS หรือที่อยู่"
+      }
+    },
+    "gas": {
+      "gas_settings": "การตั้งค่าแก๊ส",
+      "card": {
+        "falling": "ลดลง",
+        "rising": "เพิ่มขึ้น",
+        "stable": "คงที่",
+        "surging": "กระแส"
+      },
+      "speeds": {
+        "slow": "ช้า",
+        "normal": "ปกติ",
+        "fast": "เร็ว",
+        "urgent": "ด่วน",
+        "custom": "กำหนดเอง"
+      },
+      "unable_to_determine_selected_gas": "ไม่สามารถระบุก๊าซที่เลือกได้",
+      "network_fee": "ค่าธรรมเนียมเครือข่าย (ประเมิน)",
+      "current_base_fee": "ค่าฐานปัจจุบัน",
+      "max_base_fee": "ค่าฐานสูงสุด",
+      "miner_tip": "ค่าเทิปของนักขุด",
+      "gas_price": "ราคาก๊าซ",
+      "max_transaction_fee": "ค่าธรรมเนียมการทำธุรกรรมสูงสุด",
+      "warning_separator": "·",
+      "lower_than_suggested": "ต่ำ · อาจติดขัด",
+      "higher_than_suggested": "สูง · จ่ายเกิน",
+      "likely_to_fail": "ต่ำ · มีโอกาสล้มเหลว",
+      "max_base_fee_too_low_error": "ต่ำ · มีโอกาสล้มเหลว",
+      "tip_too_low_error": "ต่ำ · มีโอกาสล้มเหลว",
+      "alert_message_higher_miner_tip_needed": "แนะนำให้ตั้งค่าค่าธรรมเนียมทิปคนขุดที่สูงขึ้นเพื่อหลีกเลี่ยงปัญหา",
+      "alert_message_higher_max_base_fee_needed": "แนะนำให้ตั้งค่าฐานค่าธรรมเนียมสูงขึ้นเพื่อหลีกเลี่ยงปัญหา",
+      "alert_message_lower": "ตรวจสอบให้แน่ใจว่าคุณได้ป้อนจำนวนที่ถูกต้อง - คุณอาจจะจ่ายเงินมากกว่าจำเป็น!",
+      "alert_title_higher_max_base_fee_needed": "ฐานค่าธรรมเนียมสูงสุดต่ำ - ธุรกรรมอาจติดขัด!",
+      "alert_title_higher_miner_tip_needed": "เคล็ดคุณภาพขุดเหมืองต่ำ - ธุรกรรมอาจติดขัด!",
+      "alert_title_lower_max_base_fee_needed": "ฐานค่าธรรมเนียมสูงสุดสูง!",
+      "alert_title_lower_miner_tip_needed": "เคล็ดคุณภาพขุดเหมืองสูง!",
+      "proceed_anyway": "ดำเนินการต่อ",
+      "edit_max_bass_fee": "แก้ไขฐานค่าธรรมเนียมสูงสุด",
+      "edit_miner_tip": "แก้ไขเคล็ดคุณภาพขุดเหมือง"
+    },
+    "homepage": {
+      "back": "กลับไปที่ rainbow.me",
+      "coming_soon": "เร็วๆ นี้.",
+      "connect_ledger": {
+        "button": "เชื่อมต่อกับ Ledger",
+        "description": "เชื่อมต่อและลงชื่อด้วย ",
+        "link_text": "กระเป๋าสตางค์ฮาร์ดแวร์ Ledger",
+        "link_title": "ซื้อ Ledger hardware wallet"
+      },
+      "connect_metamask": {
+        "button": "เชื่อมต่อกับ MetaMask",
+        "description": "เชื่อมต่อกับ ",
+        "link_text": "กระเป๋าสตางค์บนเบราว์เซอร์ MetaMask",
+        "link_title": "กระเป๋าสตางค์บนเว็บ MetaMask"
+      },
+      "connect_trezor": {
+        "button": "เชื่อมต่อกับ Trezor",
+        "description": "เชื่อมต่อและลงชื่อด้วย ",
+        "link_text": "Trezor hardware wallet",
+        "link_title": "ซื้อ Trezor hardware wallet"
+      },
+      "connect_trustwallet": {
+        "button": "เชื่อมต่อกับ Trust Wallet",
+        "description_part_one": "ใช้ ",
+        "description_part_three": " แอพพลิเคชันเพื่อเชื่อมต่อ.",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "dapp browser",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "ค้นพบ Trust DApp Browser",
+        "link_title_wallet": "ค้นพบ Trust Wallet"
+      },
+      "connect_walletconnect": {
+        "button": "ใช้ WalletConnect",
+        "button_mobile": "เชื่อมต่อกับ WalletConnect",
+        "description": "สแกนรหัส QR เพื่อเชื่อมต่อกับวอลเล็ตมือถือของคุณ ",
+        "description_mobile": "เชื่อมต่อกับวอลเล็ตที่สนับสนุน ",
+        "link_text": "โดยใช้ WalletConnect",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "ใช้ WalletConnect",
+        "link_title_mobile": "เชื่อมต่อด้วย WalletConnect"
+      },
+      "reassurance": {
+        "access_link": "ไม่สามารถเข้าถึงเงินของคุณ",
+        "assessment": "ผลการประเมินความปลอดภัยของเรา",
+        "security": "เราทำงานหนักเพื่อให้แน่ใจว่าเงินของคุณปลอดภัย โปรแกรมนี้ไม่สัมผัสไปยังคีย์ส่วนตัวของคุณ ทำให้การโจมตีมีพื้นที่ลดลง ถ้าคุณคุ้นเคยกับการเขียนโปรแกรม คุณสามารถดูโค้ดของเราบน GitHub.",
+        "security_title": "Manager มีความปลอดภัยแค่ไหน?",
+        "source": "ดูโค้ดที่มาของเรา",
+        "text_mobile": "คุณจำเป็นต้องใช้ Ethereum Wallet เพื่อเข้าถึง Balance Manager เพื่อดู ส่ง และแลกเปลี่ยน Ether และโทเค็นที่มีฐานบน Ethereum ของคุณ.",
+        "tracking_link": "เราไม่ติดตามคุณ",
+        "work": "นี่เป็นเครื่องมือบนเว็บที่ช่วยคุณจัดการเงินในกระเป๋าเงินของคุณ โดยทำงานผ่าน Application Programming Interface (API) ของกระเป๋าเงินของคุณ ที่นี่คือข้อเสนอจำเป็นเกี่ยวกับวิธีการที่เราออกแบบ Balance Manager:",
+        "work_title": "Manager ทำงานอย่างไร?"
+      },
+      "discover_web3": "ค้นพบ Web3"
+    },
+    "image_picker": {
+      "cancel": "ยกเลิก",
+      "confirm": "เปิดใช้งานการเข้าถึงไลบรารี",
+      "message": "นี้ช่วยให้ Rainbow ใช้ภาพของคุณจากไลบรารี",
+      "title": "Rainbow ต้องการเข้าถึงรูปภาพของคุณ"
+    },
+    "input": {
+      "asset_amount": "จำนวน",
+      "donation_address": "ที่อยู่ Balance Manager",
+      "email": "อีเมล",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "พิมพ์ที่นี่",
+      "input_text": "ข้อมูลอินพุต",
+      "password": "รหัสผ่าน",
+      "password_placeholder": "••••••••••",
+      "private_key": "กุญแจส่วนตัว",
+      "recipient_address": "ที่อยู่ผู้รับ"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "ดูสะสมฉันบน 🌈 Rainbow ที่ %{showcaseUrl}",
+        "check_out_this_wallet": "ดูสะสมของกระเป๋าเงินนี้บน 🌈 Rainbow ที่ %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "กำลังสำรองข้อมูล...",
+      "creating_wallet": "สร้างกระเป๋าเงิน...",
+      "importing_wallet": "นำเข้า...",
+      "restoring": "กำลังเรียกคืน..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "คลิกเพื่อคัดลอกไปยังคลิปบอร์ด",
+      "coming_soon": "เร็วๆ นี้...",
+      "exchange_not_available": "เราไม่สนับสนุน Shapeshift อีกต่อไปเนื่องจากความต้องการ KYC ใหม่ของพวกเขา เรากำลังทำงานเพื่อสนับสนุนผู้ให้บริการแลกเปลี่ยนต่างๆ",
+      "failed_ledger_connection": "การเชื่อมต่อกับ Ledger ล้มเหลว โปรดตรวจสอบอุปกรณ์ของคุณ",
+      "failed_request": "การร้องขอล้มเหลว โปรดรีเฟรช",
+      "failed_trezor_connection": "การเชื่อมต่อกับ Trezor ล้มเหลว โปรดตรวจสอบอุปกรณ์ของคุณ",
+      "failed_trezor_popup_blocked": "โปรดอนุญาตป๊อปอัปบน Balance เพื่อใช้ Trezor ของคุณ",
+      "learn_more": "เรียนรู้เพิ่มเติม",
+      "no_interactions": "ไม่พบการโต้ตอบสำหรับบัญชีนี้",
+      "no_transactions": "ไม่พบการทำธุรกรรมสำหรับบัญชีนี้",
+      "no_unique_tokens": "ไม่พบโทเค็นที่ไม่ซ้ำกันสำหรับบัญชีนี้",
+      "opensea_footer": " เป็นตลาดสำหรับโทเค็นที่ไม่ซ้ำกัน (หรือ 'non-fungible') คนๆ ค้าขายในตลาดและทำให้พวกเขามีค่า คุณสามารถจำนำโทเค็นของคุณเพื่อรับเงิน ทุกสิ่งนี้ทำงานบน Ethereum. ",
+      "opensea_header": "สิ่งนี้ทำงานอย่างไรที่ด้านใต้ฝาปิด?",
+      "page_not_found": "404 ไม่พบหน้านี้",
+      "please_connect_ledger": "โปรดเชื่อมต่อและปลดล็อก Ledger แล้วเลือก Ethereum",
+      "please_connect_trezor": "โปรดเชื่อมต่อ Trezor ของคุณและปฏิบัติตามคำแนะนำ",
+      "power_by": "สนับสนุนโดย",
+      "walletconnect_not_unlocked": "โปรดเชื่อมต่อโดยใช้ WalletConnect",
+      "web3_not_available": "โปรดติดตั้งส่วนขยาย Chrome ของ MetaMask",
+      "web3_not_unlocked": "โปรดปลดล็อคสกระเป๋าเงิน MetaMask ของคุณ",
+      "web3_unknown_network": "เครือข่ายที่ไม่รู้จัก, โปรดสลับไปยังอีกหนึ่ง"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "การสร้าง",
+        "no_data_found": "ไม่พบข้อมูล.",
+        "card": {
+          "x_ago": "%{timeElapsed} ที่แล้ว",
+          "one_mint_past_hour": "สร้าง 1 ครั้งในชั่วโมงที่ผ่านมา",
+          "x_mints_past_hour": "%{numMints} การสร้างในชั่วโมงที่ผ่านมา",
+          "x_mints": "%{numMints} การสร้าง",
+          "mint": "สร้าง",
+          "free": "ฟรี"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "ดูมินต์ทั้งหมด",
+        "mints": "การสร้าง",
+        "collection_cell": {
+          "free": "ฟรี"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "มินต์ที่โดดเด่น",
+        "one_mint": "1 มินต์",
+        "x_mints": "%{numMints} การสร้าง",
+        "x_past_hour": "%{numMints} ชั่วโมงที่ผ่านมา"
+      },
+      "filter": {
+        "all": "ทั้งหมด",
+        "free": "ฟรี",
+        "paid": "จ่ายเงิน"
+      }
+    },
+    "modal": {
+      "approve_tx": "อนุมัติธุรกรรมบน %{walletType}",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "ดูเหมือนว่า iCloud drive ไม่ได้เปิดการใช้งานบนอุปกรณ์ของคุณ\n\n คุณต้องการดูวิธีเปิดใช้งานไหม?",
+            "label": "iCloud ไม่ได้เปิดใช้งาน",
+            "no_thanks": "ไม่ใช่ขอบคุณ",
+            "show_me": "ใช่ โชว์ให้ฉันดู"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "สำรองข้อมูลกระเป๋าเงินของคุณ",
+            "cloud_platform": "สำรองข้อมูลถึง %{cloudPlatformName}",
+            "manual": "สำรองข้อมูลด้วยตนเอง"
+          },
+          "description": "อย่าทำหายกระเป๋าเงินของคุณ! บันทึกสำเนาที่ถูกเข้ารหัสลับไปยัง %{cloudPlatformName}",
+          "title": "คุณต้องการสำรองข้อมูลกระเป๋าเงินของคุณอย่างไร?"
+        },
+        "existing": {
+          "button": {
+            "later": "อาจทำในภายหลัง",
+            "now": "สำรองข้อมูลเดี๋ยวนี้"
+          },
+          "description": "คุณมีกระเป๋าเงินที่ยังไม่ได้สำรองข้อมูลในระบบ สำรองข้อมูลกระเป๋าเงินเพื่อความปลอดภัยหากคุณทำอุปกรณ์นี้หาย",
+          "title": "คุณต้องการสำรองข้อมูลหรือไม่?"
+        },
+        "imported": {
+          "button": {
+            "back_up": "สำรองข้อมูลถึง %{cloudPlatformName}",
+            "no_thanks": "ไม่ ขอบคุณ"
+          },
+          "description": "อย่าทำหายกระเป๋าเงินของคุณ! บันทึกสำเนาที่ถูกเข้ารหัสลับไปยัง %{cloudPlatformName}.",
+          "title": "คุณต้องการสำรองข้อมูลหรือไม่?"
+        }
+      },
+      "confirm_tx": "ยืนยันการทำธุรกรรมจาก %{walletName}",
+      "default_wallet": " กระเป๋าเงิน",
+      "deposit_dropdown_label": "แลกเปลี่ยนของฉัน",
+      "deposit_input_label": "จ่าย",
+      "donate_title": "ส่งจาก %{walletName} ไปยังจัดการยอดคงเหลือ",
+      "exchange_fee": "ค่าธรรมเนียมการแลกเปลี่ยน",
+      "exchange_max": "แลกเปลี่ยนสูงสุด",
+      "exchange_title": "แลกเปลี่ยนจาก %{walletName}",
+      "external_link_warning": {
+        "go_back": "กลับไป",
+        "visit_external_link": "เยี่ยมชมลิ้งค์ภายนอก?",
+        "you_are_attempting_to_visit": "คุณกำลังพยายามเยี่ยมชมลิ้งค์ที่ไม่ได้เกี่ยวข้องกับ Rainbow."
+      },
+      "gas_average": "เฉลี่ย",
+      "gas_fast": "เร็ว",
+      "gas_fee": "ค่าธรรมเนียม",
+      "gas_slow": "ช้า",
+      "helper_max": "สูงสุด",
+      "helper_min": "ต่ำสุด",
+      "helper_price": "ราคา",
+      "helper_rate": "อัตรา",
+      "helper_value": "มูลค่า",
+      "invalid_address": "ที่อยู่ไม่ถูกต้อง",
+      "new": "ใหม่",
+      "previous_short": "ก่อนหน้า.",
+      "receive_title": "รับไปยัง %{walletName}",
+      "send_max": "ส่งสูงสุด",
+      "send_title": "ส่งจาก %{walletName}",
+      "tx_confirm_amount": "จำนวน",
+      "tx_confirm_fee": "ค่าธรรมเนียมการทำธุรกรรม",
+      "tx_confirm_recipient": "ผู้รับ",
+      "tx_confirm_sender": "ผู้ส่ง",
+      "tx_fee": "ค่าธรรมเนียมการทำธุรกรรม",
+      "tx_hash": "แฮชการทำธุรกรรม",
+      "tx_verify": "ตรวจสอบการทำธุรกรรมของคุณที่นี่",
+      "withdrawal_dropdown_label": "สำหรับ",
+      "withdrawal_input_label": "รับ"
+    },
+    "minting": {
+      "hold_to_mint": "กดถือเพื่อเริ่มการสร้างเหรียญ",
+      "minting": "กำลังสร้างเหรียญ...",
+      "minted": "สร้าง",
+      "mint_unavailable": "ไม่สามารถสร้างเหรียญได้",
+      "mint_on_mintdotfun": "􀮶 สร้างเหรียญบน mint.fun",
+      "error_minting": "ผิดพลาดในการสร้างเหรียญ",
+      "mint_price": "ราคาการสร้างเหรียญ",
+      "free": "ฟรี",
+      "by": "โดย",
+      "unknown": "ไม่ทราบ",
+      "max": "สูงสุด",
+      "nft_count": "%{number} NFTs",
+      "description": "คำอธิบาย",
+      "total_minted": "ผลิตทั้งหมด",
+      "first_event": "เหตุการณ์แรก",
+      "last_event": "เหตุการณ์ล่าสุด",
+      "max_supply": "ปริมาณสูงสุด",
+      "contract": "สัญญา",
+      "network": "เครือข่าย",
+      "could_not_find_collection": "ไม่พบคอลเลกชัน",
+      "unable_to_find_check_again": "เราไม่สามารถค้นหาคอลเลกชันนี้ได้ โปรดตรวจสอบที่อยู่และเครือข่ายสองครั้งหรือลองอีกครั้งในภายหลัง",
+      "mintdotfun_unsupported_network": "Mint.fun ไม่สนับสนุนเครือข่ายนี้"
+    },
+    "nfts": {
+      "selling": "ขาย",
+      "sort": {
+        "ABC": "Abc",
+        "abc": "Abc",
+        "MOST_RECENT": "ล่าสุด",
+        "most_recent": "ล่าสุด",
+        "FLOOR_PRICE": "ราคาพื้น",
+        "floor_price": "ราคาพื้น",
+        "order": {
+          "asc": "ลำดับจากน้อยไปมาก",
+          "desc": "ลำดับจากมากไปน้อย"
+        }
+      },
+      "empty": "สะสม",
+      "collect_now": "เก็บสะสมทันที",
+      "will_appear_here": "ของสะสมจะปรากฏที่นี่"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1 ข้อเสนอ",
+          "plural": "%{numOffers} ข้อเสนอ"
+        },
+        "button": "ดูข้อเสนอทั้งหมด",
+        "expired": "หมดอายุ"
+      },
+      "sheet": {
+        "title": "ข้อเสนอ",
+        "total": "ทั้งหมด",
+        "above_floor": "เหนือชั้น",
+        "below_floor": "ชั้นราคาต่ำสุด",
+        "no_offers_found": "ไม่พบข้อเสนอ"
+      },
+      "sort_menu": {
+        "highest": "สูงสุด",
+        "from_floor": "จากชั้น",
+        "recent": "ล่าสุด"
+      },
+      "single_offer_sheet": {
+        "title": "ข้อเสนอ",
+        "expires_in": "หมดอายุใน %{timeLeft}",
+        "floor_price": "ราคาพื้น",
+        "marketplace": "ตลาด",
+        "marketplace_fees": "%{marketplace} ค่าธรรมเนียม",
+        "creator_royalties": "ผลตอบแทนของผู้สร้าง",
+        "receive": "รับ",
+        "proceeds": "รายได้รวม",
+        "view_offer": "ดูข้อเสนอ",
+        "offer_expired": "ข้อเสนอหมดอายุ",
+        "expired": "หมดอายุ",
+        "hold_to_sell": "ถือเพื่อขาย",
+        "selling": "ขาย",
+        "error": {
+          "title": "ข้อผิดพลาดในการขาย NFT",
+          "message": "กรุณาติดต่อฝ่ายสนับสนุน Rainbow เพื่อขอความช่วยเหลือ."
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "ไม่สามารถเข้าถึงรายการทำรายการของบัญชี",
+        "failed_get_gas_prices": "ไม่สามารถรับราคาการ์ส Ethereum",
+        "failed_get_tx_fee": "ไม่สามารถประเมินค่าธรรมเนียมการทำธุรกรรม",
+        "failed_scanning_qr_code": "การสแกน QR code ล้มเหลว, โปรดลองอีกครั้ง",
+        "generic_error": "เกิดข้อผิดพลาดบางอย่าง, โปรดลองอีกครั้ง",
+        "insufficient_balance": "ยอดเงินในบัญชีนี้ไม่เพียงพอ",
+        "insufficient_for_fees": "ยอดเงินไม่เพียงพอสำหรับค่าธรรมเนียมการทำธุรกรรม",
+        "invalid_address": "ที่อยู่ไม่ถูกต้อง, โปรดตรวจสอบอีกครั้ง",
+        "invalid_address_scanned": "ที่อยู่ที่สแกนไม่ถูกต้อง, โปรดลองอีกครั้ง",
+        "invalid_private_key_scanned": "คีย์ส่วนตัวที่สแกนไม่ถูกต้อง, โปรดลองอีกครั้ง",
+        "no_accounts_found": "ไม่พบบัญชี Ethereum"
+      },
+      "info": {
+        "address_copied_to_clipboard": "ได้คัดลอกที่อยู่ไปยังคลิปบอร์ดแล้ว"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "กิจกรรม",
+        "trades_count": "%{count} การซื้อขาย",
+        "no_previous_trades": "ไม่มีการซื้อขายก่อนหน้า"
+      },
+      "common": {
+        "not_available": "ไม่พร้อมใช้งาน",
+        "current_price": "ราคาปัจจุบัน",
+        "title": "Perps",
+        "error_submitting_order": "เกิดข้อผิดพลาดในการส่งคำสั่ง",
+        "submitting": "ส่ง...",
+        "more": "เพิ่มเติม",
+        "error": "ข้อผิดพลาด",
+        "cancel": "ยกเลิก",
+        "close": "ปิด",
+        "add": "เพิ่ม",
+        "liq_price": "ราคา liq.",
+        "liq": "liquid."
+      },
+      "add_to_position": {
+        "title": "เพิ่มไปยังตำแหน่ง",
+        "new_total": "ยอดรวมใหม่"
+      },
+      "feature_card": {
+        "title": "Perps",
+        "subtitle": "การซื้อขายที่มีความเสี่ยงสูง ได้ผลตอบแทนสูง"
+      },
+      "actions": {
+        "fund_wallet": "เติมเงินในกระเป๋าของฉัน",
+        "new_position": "ตำแหน่งใหม่",
+        "close_position": "ปิดตำแหน่ง",
+        "open_position": "เปิดตำแหน่ง"
+      },
+      "account": {
+        "available_balance": "ยอดคงเหลือที่มี"
+      },
+      "markets": {
+        "title": "ตลาด",
+        "view_all": "ดูทั้งหมด",
+        "up_to": "สูงสุดถึง",
+        "already_open": "เปิดแล้ว"
+      },
+      "deposit": {
+        "title": "ฝาก",
+        "no_balance": "ไม่มีคงเหลือ",
+        "receive": "รับ",
+        "slider_label": "กำลังฝาก",
+        "zero_amount_error": "กรอกจำนวนเงินที่จะฝาก",
+        "confirm_button_text": "กดและยังฝาก",
+        "confirm_button_loading_text": "กำลังฝาก...",
+        "confirm_button_zero_text": "ป้อนจำนวน",
+        "confirm_button_over_balance_text": "เงินทุนไม่เพียงพอ",
+        "confirm_button_error_text": "ข้อผิดพลาดของราคาที่เสนอ",
+        "quote_error": "􀇿 ไม่มีใบเสนอราคา",
+        "insufficient_balance": "􀫲 เงินทุนไม่เพียงพอ",
+        "insufficient_gas": "แก๊สไม่เพียงพอ",
+        "gas_sponsored": "ฟรี",
+        "invalid_route_recipient_error": "เส้นทางบริดจ์ไม่ได้กำหนดเป้าหมายไปยังบัญชีของคุณ โปรดลองอีกครั้ง",
+        "missing_recipient_error": "ขาดที่อยู่ผู้รับ",
+        "no_wallet_connected": "ไม่มีวอลเล็ตที่เชื่อมต่ออยู่",
+        "unknown_execution_error": "เกิดข้อผิดพลาดที่ไม่ทราบระหว่างประมวลผลการฝาก"
+      },
+      "withdraw": {
+        "title": "ถอน",
+        "slider_label": "กำลังถอน",
+        "confirm_button_text": "กดเพื่อถอน",
+        "confirm_button_loading_text": "กำลังถอน...",
+        "available_balance_suffix": " ว่าง",
+        "confirm_button_zero_text": "ป้อนจำนวน",
+        "confirm_button_over_balance_text": "เงินทุนไม่เพียงพอ",
+        "info_card_title_prefix": "กำลังถอนไปที่ ",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "เครือข่ายเพิ่มเติมจะมาเร็วๆ นี้ ขณะนี้มีค่าธรรมเนียม Hyperliquid $1.00 สำหรับการถอน"
+      },
+      "position_side": {
+        "long": "ยาว",
+        "short": "สั้น"
+      },
+      "positions": {
+        "entry": "เข้า",
+        "mark_price": "ราคามาร์ก",
+        "mark_price_full": "ราคามาร์ก",
+        "open_positions": "ตำแหน่งที่เปิดอยู่",
+        "no_open_positions": "ไม่มีตำแหน่งที่เปิดอยู่",
+        "position_value": "ค่าตำแหน่ง",
+        "entry_price": "ราคาเข้า",
+        "funding": "การจัดหาเงิน",
+        "liquidation_price": "ราคาการชำระหนี้",
+        "total": "ทั้งหมด",
+        "learn_more_about_perps": "เรียนรู้เกี่ยวกับ Perps เพิ่มเติม",
+        "open": "เปิด",
+        "close": "ปิด"
+      },
+      "new_position": {
+        "hold_to_long": "กดค้างเพื่อยาว",
+        "hold_to_short": "กดค้างเพื่อสั้น",
+        "liquidated_at": "การขายหมดที่",
+        "from_current_price": "จากราคาปัจจุบัน",
+        "details": "รายละเอียด",
+        "funding_rate": "อัตราการจัดหาเงิน",
+        "max_slippage": "สลิปเปจสูงสุด",
+        "no_liquidation_risk": "ไม่มีความเสี่ยงในการชำระหนี้",
+        "trading_without_leverage": "ซื้อขายโดยไม่มีการยืม"
+      },
+      "inputs": {
+        "amount": "จำนวน",
+        "available": "ที่มีอยู่",
+        "max": "สูงสุด",
+        "maximum_amount_is": "จำนวนสูงสุดคือ",
+        "minimum": "ขั้นต่ำ",
+        "minimum_amount_is": "จำนวนขั้นต่ำคือ",
+        "no_balance": "ไม่มีคงเหลือ"
+      },
+      "about": {
+        "title": "เกี่ยวกับ",
+        "read_more": "อ่านเพิ่มเติม",
+        "volume_24h": "ปริมาณ 24 ชั่วโมง",
+        "open_interest": "สถานะสัญญาคงค้าง",
+        "funding": "การจัดหาเงิน"
+      },
+      "history": {
+        "title": "ประวัติ",
+        "no_trades": "ไม่มีการซื้อขาย",
+        "trade_execution": {
+          "take_profit_executed": "เรียกผลกำไร",
+          "stop_loss_executed": "เรียกขาดทุน",
+          "long_opened": "เปิดยาว",
+          "short_opened": "เปิดสั้น",
+          "long_closed": "ปิดยาว",
+          "short_closed": "ปิดสั้น",
+          "long_liquidated": "ยาวถูกชำระ",
+          "short_liquidated": "สั้นถูกชำระ"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "ตลาด",
+        "entry_price": "ราคาเริ่มต้น",
+        "close_price": "ราคาปิด",
+        "date": "วันที่",
+        "profit": "กำไร",
+        "loss": "ขาดทุน",
+        "outcome": {
+          "liquidated": "ถูกชำระ",
+          "opened": "เปิด",
+          "lost": "เสีย",
+          "earned": "ได้รับ"
+        }
+      },
+      "trigger_orders": {
+        "title": "คำสั่งกระตุ้น",
+        "take_profit": "เรียกผลกำไร",
+        "stop_loss": "เรียกขาดทุน",
+        "sell": "ขาย",
+        "cancel_failed": "ยกเลิกคำสั่งไม่สำเร็จ",
+        "add_stop_loss": "เพิ่มเรียกขาดทุน",
+        "add_take_profit": "เพิ่มเรียกผลกำไร",
+        "price": "ราคา",
+        "projected_profit": "ผลกำไรที่คาดการณ์",
+        "projected_loss": "ขาดทุนที่คาดการณ์",
+        "add": "เพิ่ม",
+        "adding": "กำลังเพิ่ม...",
+        "above": "เหนือ",
+        "below": "ต่ำกว่า",
+        "must_be": "ต้องเป็น",
+        "failed_to_create": "สร้างคำสั่งกระตุ้นไม่สำเร็จ",
+        "gain": "กำไร",
+        "loss": "ขาดทุน"
+      },
+      "search": {
+        "search_markets": "ค้นหาตลาด",
+        "markets_count": "%{count} ตลาด",
+        "choose_a_market": "เลือกตลาด",
+        "no_markets_found": "ไม่พบตลาด"
+      },
+      "close_position": {
+        "estimated_loss": "ขาดทุนที่คาดการณ์",
+        "estimated_profit": "ผลกำไรที่คาดการณ์",
+        "minimum_amount_is": "จำนวนขั้นต่ำคือ",
+        "closing": "กำลังปิด...",
+        "hold_to_close": "กดค้างเพื่อปิด"
+      },
+      "explain_sheet": {
+        "next": "ถัดไป",
+        "got_it": "รับทราบ",
+        "title": "Perps",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "ฟิวเจอร์สถาวร"
+            ],
+            "subtitle_parts": [
+              "เดิมพันกับการเปลี่ยนแปลงราคา เปิดและปิดตำแหน่งเมื่อคุณต้องการ ไม่มีการหมดอายุ\nขับเคลื่อนโดย Hyperliquid."
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "ไป",
+              "ยาว",
+              "หรือ",
+              "สั้น"
+            ],
+            "subtitle_parts": [
+              "ยาวเมื่อคุณคิดว่าราคาจะขึ้น สั้นเมื่อคุณคิดว่าจะตก ทำกำไรเมื่อคุณทำทิศทางได้ถูกต้อง"
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "ซื้อขายด้วยการยืม"
+            ],
+            "subtitle_parts": [
+              "การยืมขยายความเสี่ยงของคุณ กำไรมากขึ้นเมื่อคุณถูก ขาดทุนเร็วขึ้น และชำระหนี้เมื่อคุณผิด"
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "ตามปริมาณ",
+        "by_change": "ตามการเปลี่ยนแปลง",
+        "by_price": "ตามราคา"
+      },
+      "leverage": "เลเวอเรจ",
+      "up_to": "สูงสุดถึง"
+    },
+    "points": {
+      "points": {
+        "try_again": "ลองใหม่"
+      }
+    },
+    "pools": {
+      "deposit": "ฝาก",
+      "pools_title": "สระ",
+      "withdraw": "ถอน"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "แก้ไขโปรไฟล์",
+        "unwatch_ens": "ยกเลิกการติดตาม %{ensName}",
+        "unwatch_ens_title": "คุณแน่ใจหรือว่าต้องการยกเลิกการติดตาม %{ensName}?",
+        "watch": "ติดตาม",
+        "watching": "กำลังรับชม"
+      },
+      "banner": {
+        "register_name": "สร้างโปรไฟล์ ENS ของคุณ",
+        "and_create_ens_profile": "ค้นหาชื่อ .eth ที่ใช้งานได้"
+      },
+      "select_ens_name": "ชื่อ ENS ของฉัน",
+      "confirm": {
+        "confirm_registration": "ยืนยันการลงทะเบียน",
+        "confirm_updates": "ยืนยันการอัปเดต",
+        "duration_plural": "%{content} ปี",
+        "duration_singular": "1 ปี",
+        "estimated_fees": "ค่าธรรมเนียมเครือข่ายโดยประมาณ",
+        "estimated_total": "รวมโดยประมาณ",
+        "estimated_total_eth": "รวมโดยประมาณใน ETH",
+        "extend_by": "ขยายโดย",
+        "extend_registration": "ขยายการลงทะเบียน",
+        "hold_to_begin": "กดค้างเพื่อเริ่ม",
+        "hold_to_confirm": "กดค้างเพื่อยืนยัน",
+        "hold_to_extend": "กดค้างเพื่อขยาย",
+        "hold_to_register": "กดค้างเพื่อลงทะเบียน",
+        "insufficient_bnb": "BNB ไม่เพียงพอ",
+        "insufficient_eth": "ETH ไม่เพียงพอ",
+        "last_step": "ขั้นตอนสุดท้าย",
+        "last_step_description": "ยืนยันด้านล่างเพื่อลงทะเบียนชื่อและกำหนดค่าโปรไฟล์ของคุณ",
+        "new_expiration_date": "วันหมดอายุใหม่",
+        "registration_cost": "ค่าใช้จ่ายในการลงทะเบียน",
+        "registration_details": "รายละเอียดการลงทะเบียน",
+        "registration_duration": "ลงทะเบียนชื่อสำหรับ",
+        "requesting_register": "ร้องขอการลงทะเบียน",
+        "reserving_name": "จองชื่อของคุณ",
+        "set_ens_name": "ตั้งเป็นชื่อ ENS หลักของฉัน",
+        "set_name_registration": "ตั้งเป็นชื่อหลัก",
+        "speed_up": "เร่งความเร็ว",
+        "suggestion": "ซื้อปีเพิ่มเติมทันทีเพื่อประหยัดค่าธรรมเนียม",
+        "transaction_pending": "รายการที่รอดำเนินการ",
+        "transaction_pending_description": "คุณจะถูกนำไปยังขั้นตอนถัดไปโดยอัตโนมัติเมื่อรายการนี้ได้รับการยืนยันที่บล็อกเชน",
+        "wait_one_minute": "รออีกหนึ่งนาที",
+        "wait_one_minute_description": "ช่วงรอนี้จะรับรองว่าไม่มีบุคคลอื่นที่สามารถลงทะเบียนชื่อนี้ก่อนคุณได้"
+      },
+      "create": {
+        "add_cover": "เพิ่มภาพปก",
+        "back": "􀆉 ย้อนกลับ",
+        "bio": "ชีวประวัติ",
+        "bio_placeholder": "เพิ่มชีวประวัติลงในโปรไฟล์ของคุณ",
+        "btc": "บิตคอยน์",
+        "cancel": "ยกเลิก",
+        "choose_nft": "เลือก NFT",
+        "content": "เนื้อหา",
+        "content_placeholder": "เพิ่มแฮชเนื้อหา",
+        "discord": "Discord",
+        "doge": "โดจคอยน์",
+        "email": "อีเมล",
+        "invalid_email": "อีเมลไม่ถูกต้อง",
+        "email_placeholder": "เพิ่มอีเมลของคุณ",
+        "invalid_username": "ชื่อผู้ใช้ %{app} ไม่ถูกต้อง",
+        "eth": "อีเธอเรียม",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "ที่อยู่ %{coin} ไม่ถูกต้อง",
+        "invalid_content_hash": "แฮชเนื้อหาไม่ถูกต้อง",
+        "keywords": "คำหลัก",
+        "keywords_placeholder": "เพิ่มคำหลัก",
+        "label": "สร้างโปรไฟล์ของคุณ",
+        "ltc": "Litecoin",
+        "name": "ชื่อ",
+        "name_placeholder": "เพิ่มชื่อที่แสดง",
+        "notice": "ประกาศ",
+        "notice_placeholder": "เพิ่มประกาศ",
+        "pronouns": "คำนำหน้าชื่อ",
+        "pronouns_placeholder": "เพิ่มคำนำหน้าชื่อ",
+        "reddit": "Reddit",
+        "remove": "ลบ",
+        "review": "ตรวจสอบ",
+        "skip": "ข้าม",
+        "snapchat": "Snapchat",
+        "telegram": "Telegram",
+        "twitter": "X (ทวิตเตอร์)",
+        "upload_photo": "อัปโหลดรูปภาพ",
+        "uploading": "กำลังอัปโหลด",
+        "username_placeholder": "ชื่อผู้ใช้",
+        "wallet_placeholder": "เพิ่ม %{coin} ที่อยู่",
+        "website": "เว็บไซต์",
+        "invalid_website": "URL ไม่ถูกต้อง",
+        "website_placeholder": "เพิ่มเว็บไซต์ของคุณ"
+      },
+      "details": {
+        "add_to_contacts": "เพิ่มเป็นผู้ติดต่อ",
+        "copy_address": "คัดลอกที่อยู่",
+        "open_wallet": "เปิดกระเป๋าเงิน",
+        "remove_from_contacts": "ลบจากรายชื่อผู้ติดต่อ",
+        "share": "แบ่งปัน",
+        "view_on_etherscan": "ดูบน Etherscan"
+      },
+      "edit": {
+        "label": "แก้ไขโปรไฟล์ของคุณ"
+      },
+      "intro": {
+        "choose_another_name": "เลือกชื่อ ENS อื่น",
+        "create_your": "สร้างของคุณ",
+        "ens_profile": "โปรไฟล์ ENS",
+        "find_your_name": "ค้นหาชื่อของคุณ",
+        "my_ens_names": "ชื่อ ENS ของฉัน",
+        "portable_identity_info": {
+          "description": "พกพาชื่อ ENS และโปรไฟล์ของคุณไประหว่างเว็บไซต์ ไม่ต้องสมัครสมาชิกอีกต่อไป",
+          "title": "ตัวตนดิจิตอลที่สามารถพกพา"
+        },
+        "search_new_ens": "ค้นหาชื่อใหม่",
+        "search_new_name": "ค้นหา ENS ชื่อใหม่",
+        "stored_on_blockchain_info": {
+          "description": "โปรไฟล์ของคุณถูกเก็บไว้โดยตรงบน Ethereum และเป็นของคุณเอง",
+          "title": "เก็บไว้บน Ethereum"
+        },
+        "edit_name": "แก้ไข %{name}",
+        "use_existing_name": "ใช้ ENS ชื่อที่มีอยู่",
+        "use_name": "ใช้ %{name}",
+        "wallet_address_info": {
+          "description": "ส่งไปยัง ENS ชื่อแทนที่อยู่กระเป๋าเงินที่ยากที่จะจำ",
+          "title": "ที่อยู่กระเป๋าเงินที่ดีกว่า"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "ยกเลิก",
+        "alert_confirm": "ทำต่อใ anyway",
+        "alert_message": "`คุณกำลังจะหยุดกระบวนการลงทะเบียน\n  คุณจะต้องเริ่มมันอีกครั้งซึ่งหมายความว่าคุณจะต้องส่งธุรกรรมเพิ่มเติม`",
+        "alert_title": "คุณแน่ใจไหม?",
+        "finish": "เสร็จสิ้น",
+        "in_progress": "กำลังดำเนินการ"
+      },
+      "profile_avatar": {
+        "choose_from_library": "เลือกจากห้องสมุด",
+        "create_profile": "สร้างโปรไฟล์",
+        "edit_profile": "แก้ไขโปรไฟล์",
+        "pick_emoji": "เลือกอีโมจิ",
+        "shuffle_emoji": "สลับอีโมจิ",
+        "remove_photo": "ลบรูปภาพ",
+        "view_profile": "ดูโปรไฟล์"
+      },
+      "search": {
+        "header": "ค้นหาชื่อของคุณ",
+        "description": "ค้นหาชื่อ ENS ที่ว่างอยู่",
+        "available": "🥳 ว่าง",
+        "taken": "😭 ถูกยึดแล้ว",
+        "registered_on": "ชื่อนี้ถูกลงทะเบียนครั้งล่าสุดวันที่ %{content}",
+        "price": "%{content} / ปี",
+        "expiration": "ถึง %{content}",
+        "3_char_min": "ตัวอักษรขั้นต่ำ 3 ตัว",
+        "already_registering_name": "คุณกำลังลงทะเบียนชื่อนี้แล้ว",
+        "estimated_total_cost_1": "ราคาทั้งหมดที่คาดการณ์ของ",
+        "estimated_total_cost_2": "ด้วยค่าธรรมเนียมเครือข่ายปัจจุบัน",
+        "loading_fees": "กำลังโหลดค่าธรรมเนียมเครือข่าย…",
+        "clear": "􀅉 ยกเลิก",
+        "continue": "ดำเนินการต่อ 􀆊",
+        "finish": "เสร็จสิ้น 􀆊",
+        "and_create_ens_profile": "ค้นหาชื่อ .eth ที่ใช้ได้",
+        "register_name": "สร้างโปรไฟล์ ENS ของคุณ"
+      },
+      "search_validation": {
+        "invalid_domain": "นี่เป็นโดเมนที่ไม่ถูกต้อง",
+        "tld_not_supported": "TLD นี้ไม่ได้รับการสนับสนุน",
+        "subdomains_not_supported": "ไม่สนับสนุนโดเมนย่อย",
+        "invalid_length": "ชื่อของคุณต้องมีอย่างน้อย 3 ตัวอักษร",
+        "invalid_special_characters": "ชื่อของคุณไม่สามารถรวมอักขระพิเศษ"
+      },
+      "records": {
+        "since": "ตั้งแต่"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "กำหนดค่า",
+          "permissions_not_enabled": "เปิดใช้งาน"
+        },
+        "secondary_button": "ไม่ตอนนี้",
+        "info_row_1": {
+          "title": "สำหรับกิจกรรมต่างๆ ในกระเป๋าเงินของคุณ",
+          "description": "รับการแจ้งเตือนเกี่ยวกับกิจกรรมในกระเป๋าเงินของคุณหรือกระเป๋าเงินที่คุณกำลังดูอยู่"
+        },
+        "info_row_2": {
+          "title": "เร็วแสงฟ้า",
+          "description": "รู้ทันทีที่การทำธุรกรรมได้รับการยืนยันบน blockchain"
+        },
+        "info_row_3": {
+          "title": "ปรับแต่งได้",
+          "description": "การส่ง, การรับ, การขาย, การสร้าง, การแลกเปลี่ยน, และอื่น ๆ อีกมากมาย คุณเลือกสิ่งที่คุณต้องการ"
+        },
+        "header": "การแจ้งเตือน",
+        "subheader": "เราขอแนะนำ"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "คุณสนุกกับ Rainbow หรือไม่? 🥰",
+        "leave_a_review": "ไปเขียนรีวิวใน App Store!",
+        "no": "ไม่",
+        "yes": "ใช่"
+      }
+    },
+    "poaps": {
+      "title": "คุณพบ POAP!",
+      "view_on_poap": "ดูบน POAP 􀮶",
+      "mint_poap": "􀑒 Mint POAP",
+      "minting": "กำลังสร้างเหรียญ...",
+      "minted": "POAP สร้างแล้ว!",
+      "error": "ผิดพลาดในการสร้างเหรียญ",
+      "error_messages": {
+        "limit_exceeded": "POAP นี้ถูกสร้างเหรียญออกไปทั้งหมดแล้ว!",
+        "event_expired": "การสร้างเหรียญ POAP นี้หมดอายุแล้ว!",
+        "unknown": "ข้อผิดพลาดที่ไม่รู้จัก"
+      }
+    },
+    "rewards": {
+      "total_earnings": "รายได้รวม",
+      "you_earned": "คุณได้รับ ",
+      "pending_earnings": "รายได้ที่รอดำเนินการ",
+      "next_airdrop": "การปล่อยเงินสดถัดไป",
+      "last_airdrop": "การปล่อยเงินสดล่าสุด",
+      "my_stats": "สถิติของฉัน",
+      "swapped": "แลกเปลี่ยน",
+      "bridged": "สะพาน",
+      "position": "ตำแหน่ง",
+      "leaderboard": "ตารางลำดับ",
+      "leaderboard_data_refresh_notice": "อัปเดตประจำวัน ถ้ากิจกรรมเมื่อเร็วๆ นี้ยังไม่ได้รับการเปลี่ยนแปลงก็รีเฟรชหน้าเว็บ",
+      "program_paused": "􀊗 หยุด",
+      "program_paused_description": "การแข่งขันพักตอนนี้ และจะกลับมาเริ่มงานอีกครั้งเร็วๆ นี้ กรุณาตรวจสอบอีกครั้งในภายหลังสำหรับการอัพเดท.",
+      "program_finished": "􀜪 จบแล้ว",
+      "program_finished_description": "การแข่งขันครั้งแรกได้จบแล้ว ผลสรุปและรางวัลที่ได้รับแสดงอยู่ด้านล่าง.",
+      "days_left": "%{days} วันที่เหลือ",
+      "data_powered_by": "ข้อมูลจาก",
+      "current_value": "มูลค่าปัจจุบัน",
+      "rewards_claimed": "รางวัลประจำสัปดาห์ที่โอนไปแล้ว",
+      "refreshes_next_week": "จะรีเฟรชสัปดาห์หน้า",
+      "all_rewards_claimed": "รางวัลทั้งหมดถูกเคลมไปในสัปดาห์นี้",
+      "rainbow_users_claimed": "ผู้ใช้รุ่น Rainbow เคลม %{amount}",
+      "refreshes_in_with_days": "รีเฟรชในอีก %{days} วัน %{hours} ชั่วโมง",
+      "refreshes_in_without_days": "รีเฟรชในอีก %{hours} ชั่วโมง",
+      "percent": "รางวัล %{percent}%",
+      "error_title": "มีบางอย่างผิดพลาด",
+      "error_text": "โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและตรวจสอบใหม่ภายหลัง.",
+      "ended_title": "โปรแกรมสิ้นสุด",
+      "ended_text": "เตรียมตัวเพื่อสิ่งที่เรามีให้คุณครั้งถัดไป!",
+      "info": {
+        "title": "รับคะแนน OP โดยการสลับและสะสม",
+        "description": "รับเงินคืนโดยสลับหรือเชื่อมต่อกับ Optimism รางวัลจะแจกจ่ายรายเดือน"
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "แอร์ดรอปทุกสัปดาห์",
+          "text": "สลับบน Optimism หรือสร้างสะพานไปยัง Optimism เพื่อรับรางวัล OP ที่สิ้นสุดแต่ละสัปดาห์ รางวัลที่คุณได้รับจะถูกแอร์ดรอปไปยังกระเป๋าสตางค์ของคุณ."
+        },
+        "amount_distributed": {
+          "title": "67,850 OP ทุกสัปดาห์",
+          "text": "สูงสุด 67,850 OP จะได้รับรางวัลแต่ละสัปดาห์ หากรางวัลในสัปดาห์หมด รางวัลจะหยุดชั่วคราวและจะกลับมาอีกครั้งในสัปดาห์ถัดไป."
+        },
+        "bridge": {
+          "title": "สร้าง 0.125% จากการทำเป็นสะพาน",
+          "text": "ในขณะที่รางวัลมีอยู่, การส่งโทเค็นที่ผ่านการตรวจสอบไปยัง Optimism จะทำให้คุณได้รับประมาณ 0.125% กลับมาเป็น OP.\n\nสถิติจะอัปเดตเป็นระยะๆ ตลอดทั้งวัน กรุณาเช็คกลับมาใหม่หากคุณไม่เห็นการส่งของคุณที่เพิ่งมีการสะท้อนที่นี่."
+        },
+        "swap": {
+          "title": "ได้รับ 0.425% จากการแลกเปลี่ยน",
+          "text": "ในขณะที่รางวัลมีอยู่, การแลกเปลี่ยนโทเค็นที่ผ่านการตรวจสอบบน Optimism จะทำให้คุณได้รับประมาณ 0.425% กลับมาเป็น OP.\n\nสถิติจะอัปเดตเป็นระยะๆ ตลอดทั้งวัน กรุณาเช็คกลับมาใหม่หากคุณไม่เห็นการแลกเปลี่ยนล่าสุดของคุณที่สะท้อนที่นี่."
+        },
+        "position": {
+          "title": "ตำแหน่งบน Leaderboard",
+          "text": "OP ที่คุณได้รับจากการแลกเปลี่ยนและส่งยิ่งมากเท่าใด คุณก็จะยกไปต่ำกว่าบน leaderboard ถ้าคุณอยู่ใน 100 อันดับแรกในช่วงสิ้นสุดการแข่งขัน, คุณจะได้รับรางวัลเพิ่มเติมสูงสุด 8,000 OP."
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "ช่วงเต็ม",
+        "out_of_range": "นอกช่วง",
+        "in_range": "ในช่วง"
+      },
+      "lp_allocation": {
+        "other": "อื่น ๆ"
+      },
+      "open_dapp": "เปิด 􀮶",
+      "deposits": "การฝาก",
+      "borrows": "การยืม",
+      "stakes": "วางเดิมทุนแล้ว",
+      "rewards": "รางวัล",
+      "pools": "สระน้ำ"
+    },
+    "profile": {
+      "title": "กิจกรรม"
+    },
+    "savings": {
+      "deposit": "ฝาก",
+      "deposit_from_wallet": "ฝากจากกระเป๋าเงิน",
+      "earned_lifetime_interest": "รับได้ %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100 ปี",
+        "10_year": "10 ปี",
+        "20_year": "20 ปี",
+        "50_year": "50 ปี",
+        "5_year": "5 ปี",
+        "est": "ประมาณ",
+        "label": "รายได้",
+        "monthly": "รายเดือน",
+        "yearly": "รายปี"
+      },
+      "get_prefix": "รับ",
+      "label": "เงินออม",
+      "on_your_dollars_suffix": "บนเงินของคุณ",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "ด้วยดอลลาร์ดิจิตอลเช่น Dai, การออม",
+      "with_digital_dollars_line_2": "ทำให้คุณได้รายได้มากกว่าที่เคยมีมาก่อน",
+      "withdraw": "ถอน",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "คัดลอกที่อยู่อีเมล",
+      "email_error": {
+        "description": "คุณต้องการคัดลอกที่อยู่อีเมลของเราไปยังคลิปบอร์ดด้วยตนเองหรือไม่?",
+        "title": "ข้อผิดพลาดในการเปิดอีเมลไคลเอ็นต์"
+      },
+      "no_thanks": "ไม่ ขอบคุณ"
+    },
+    "settings": {
+      "backup": "วอลเล็ทและข้อมูลสำรอง",
+      "delete_backups": "ลบข้อมูลสำรองทั้งหมดใน %{cloudPlatform}",
+      "confirm_delete_backups": "ยืนยันและลบข้อมูลสำรอง",
+      "manage_backups": "จัดการข้อมูลสำรอง %{cloudPlatformOrEmail}",
+      "confirm_delete_backups_description": "คุณแน่ใจหรือว่าต้องการลบข้อมูลสำรองวอลเล็ทของคุณบน %{cloudPlatform}?",
+      "google_account_used": "บัญชี Google ที่ใช้สำหรับการสำรองข้อมูล",
+      "backup_switch_google_account": "สลับบัญชี Google",
+      "backup_sign_out": "ลงชื่อออก",
+      "backup_sign_in": "ลงชื่อเข้าใช้",
+      "backup_loading": "กำลังโหลด...",
+      "backup_google_account": "บัญชี Google",
+      "currency": {
+        "title": "สกุลเงิน",
+        "ETH": {
+          "label": "อีเธอเรียม",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "ดอลลาร์สหรัฐฯ",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "ยูโร",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "ปอนด์อังกฤษ",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "ดอลลาร์ออสเตรเลีย",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "หยวนจีน",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "วอนเกาหลีใต้",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "เยนญี่ปุ่น",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "รูเบิลรัสเซีย",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "รูปีอินเดีย",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "ลีราตุรกี",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "ดอลลาร์แคนาดา",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "ดอลลาร์นิวซีแลนด์",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "แรนด์แอฟริกาใต้",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "ไอคอนแอป",
+      "developer": "การตั้งค่าของผู้พัฒนา",
+      "done": "เสร็จสิ้น",
+      "feedback_and_reports": "ข้อเสนอแนะและรายงานข้อผิดพลาด",
+      "follow_us_on_twitter": "ติดตามเราบน X",
+      "hey_friend_message": "👋️ สวัสดีเพื่อน! คุณควรดาวน์โหลด Rainbow, มันเป็นกระเป๋า Ethereum ที่ชื่นชอบ 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "การตั้งค่า",
+      "language": "ภาษา",
+      "learn": "เรียนรู้เกี่ยวกับ Ethereum",
+      "network": "เครือข่าย",
+      "notifications": "การแจ้งเตือน",
+      "notifications_section": {
+        "my_wallets": "กระเป๋าของฉัน",
+        "points": "แต้ม",
+        "watched_wallets": "กระเป๋าที่สังเกต",
+        "allow_notifications": "อนุญาตการแจ้งเตือน",
+        "sent": "ส่งแล้ว",
+        "received": "ได้รับแล้ว",
+        "purchased": "ซื้อแล้ว",
+        "sold": "ขายแล้ว",
+        "minted": "สร้าง",
+        "swapped": "แลกเปลี่ยน",
+        "approvals": "ได้รับการอนุมัติ",
+        "other": "สัญญาและอื่น ๆ",
+        "all": "ทั้งหมด",
+        "off": "ปิด",
+        "plus_n_more": "+ %{n} เพิ่มเติม",
+        "no_permissions": "ดูเหมือนว่าสิทธิ์การแจ้งเตือนของคุณถูกปิดใช้งาน กรุณาเปิดการใช้งานใน 'การตั้งค่า' เพื่อรับการแจ้งเตือนจาก Rainbow.",
+        "no_watched_wallets": "คุณไม่ได้ติดตามวอลเล็ตใด ๆ",
+        "no_owned_wallets": "คุณไม่มีวอลเล็ตใด ๆ ใน Rainbow สร้างวอลเล็ตหรือนำเข้าวอลเล็ตด้วยวลีลับของคุณ",
+        "open_system_settings": "เปิดการตั้งค่า",
+        "unsupported_network": "การแจ้งเตือนใช้ได้เฉพาะกับธุรกรรม Ethereum Mainnet ในเวลานี้",
+        "change_network": "เปลี่ยนเครือข่ายของคุณ",
+        "no_first_time_permissions": "โปรดให้ Rainbow ส่งการแจ้งเตือนไปยังคุณ.",
+        "first_time_allow_notifications": "อนุญาตการแจ้งเตือน",
+        "error_alert_title": "การสมัครสมาชิกล้มเหลว",
+        "error_alert_content": "กรุณาลองใหม่ภายหลัง.",
+        "offline_alert_content": "ดูเหมือนว่าคุณไม่มีการเชื่อมต่ออินเทอร์เน็ต\n\nกรุณาลองใหม่ภายหลัง.",
+        "no_settings_for_address_title": "ไม่มีการตั้งค่าสำหรับกระเป๋าเงินนี้",
+        "no_settings_for_address_content": "ไม่มีการตั้งค่าสำหรับกระเป๋าเงินนี้\nกรุณาลองรีสตาร์ตแอพหรือลองใหม่ภายหลัง."
+      },
+      "privacy": "ความเป็นส่วนตัว",
+      "privacy_section": {
+        "public_showcase": "โชว์เคสสาธารณะ",
+        "when_public": "เมื่อเป็นสาธารณะ, แนวทาง NFT ของคุณจะปรากฏบนโปรไฟล์ Rainbow ของคุณ!",
+        "when_public_prefix": "เมื่อเป็นสาธารณะ, โชว์เคส NFT ของคุณจะปรากฏบนโปรไฟล์เว็บ Rainbow ของคุณ! คุณสามารถดูโปรไฟล์ของคุณที่",
+        "view_profile": "ดูโปรไฟล์ของคุณ",
+        "analytics_toggle": "วิเคราะห์",
+        "analytics_toggle_description": "ช่วยให้ Rainbow ปรับปรุงผลิตภัณฑ์และบริการของเราได้ดีขึ้นโดยอนุญาตให้วิเคราะห์ข้อมูลการใช้งาน ข้อมูลที่เก็บรวบรวมไม่ได้เชื่อมโยงกับคุณหรือบัญชีของคุณ"
+      },
+      "restore": "สร้างคืนสู่การวางแผนเดิม",
+      "review": "รีวิว Rainbow",
+      "share_rainbow": "แบ่งปัน Rainbow",
+      "theme": "ธีม",
+      "theme_section": {
+        "system": "ระบบ",
+        "dark": "มืด",
+        "light": "สว่าง"
+      },
+      "icon_change": {
+        "title": "ยืนยันการเปลี่ยนไอคอน",
+        "warning": "การเปลี่ยนไอคอนของคุณอาจทำให้ Rainbow ทำการรีสตาร์ท",
+        "confirm": "ยืนยัน",
+        "cancel": "ยกเลิก"
+      },
+      "support": {
+        "title": "การสนับสนุนและคำติชม",
+        "entry": {
+          "contact_support": "ติดต่อฝ่ายสนับสนุน",
+          "contact_support_description": "การสนับสนุนทางอีเมลแบบเฉพาะบุคคลสำหรับปัญหา คำถาม หรือเรื่องเร่งด่วน",
+          "get_started": "เริ่มทำงาน",
+          "category_picker_description": "คุณต้องการความช่วยเหลือเรื่องอะไร?",
+          "share_feedback": "แชร์คำติชม",
+          "share_feedback_description": "ส่งไอเดียมาให้เราทางอีเมล หรือแค่ทักทายก็ได้",
+          "faqs_and_guides": "คำถามที่พบบ่อยและคู่มือ"
+        },
+        "category": {
+          "getting_started": {
+            "name": "เริ่มต้นใช้งาน",
+            "description": "การตั้งค่า พื้นฐาน เครือข่าย"
+          },
+          "backup_recovery": {
+            "name": "การสำรองข้อมูลและการกู้คืน",
+            "description": "กู้คืน สร้างการสำรองข้อมูล"
+          },
+          "tokens_transactions": {
+            "name": "โทเค็นและธุรกรรม",
+            "description": "โทเค็นหาย ยอดคงเหลือ"
+          },
+          "bridge_swap": {
+            "name": "บริดจ์และสวอป",
+            "description": "ข้ามเชน ปัญหาการสวอป"
+          },
+          "rewards": {
+            "name": "รางวัล",
+            "description": "รางวัล, airdrops, การเปิดตัว"
+          },
+          "security": {
+            "name": "ข้อกังวลด้านความปลอดภัย",
+            "description": "กระเป๋าเงินถูกบุกรุก วลีหาย"
+          },
+          "partnership": {
+            "name": "ติดต่อสอบถามพาร์ทเนอร์ชิป",
+            "description": "ธุรกิจ การผสานรวม"
+          },
+          "other": {
+            "name": "อย่างอื่น",
+            "description": "คำถามอื่นๆ"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "ขออภัย, คุณได้สมัครด้วยอีเมลนี้แล้ว",
+      "generic_error": "อุ๊ย, เกิดข้อผิดพลาดบางอย่าง",
+      "sending": "กำลังส่ง...",
+      "successful": "ตรวจสอบอีเมลของคุณ",
+      "too_many_signup_request": "คำขอสมัครเยอะเกินไป, โปรดลองอีกครั้งในภายหลัง"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "กดแลกเปลี่ยน",
+        "hold_to_bridge": "กดที่สะพาน",
+        "earning_rewards": "รับรางวัล",
+        "save": "บันทึก",
+        "enter_amount": "ป้อนจำนวน",
+        "review": "รีวิว",
+        "fetching_prices": "กำลังดึงข้อมูล",
+        "swapping": "กำลังแลกเปลี่ยน",
+        "select_token": "เลือกโทเคน",
+        "insufficient_funds": "เงินทุนไม่เพียงพอ",
+        "insufficient": "ไม่เพียงพอ",
+        "quote_error": "ข้อผิดพลาดของราคาที่เสนอ"
+      },
+      "aggregators": {
+        "rainbow": "ค่าธรรมเนียม Rainbow"
+      },
+      "bridging": "กำลังสร้างสะพาน",
+      "swapping": "กำลังแลกเปลี่ยน",
+      "max": "สูงสุด",
+      "select": "เลือก",
+      "token_to_get": "โทเคนที่จะได้รับ",
+      "token_to_swap": "โทเคนที่จะแลกเปลี่ยน",
+      "no_balance": "ไม่มีคงเหลือ",
+      "find_a_token_to_buy": "ค้นหาโทเคนที่จะซื้อ",
+      "search_your_tokens": "ค้นหาโทเค็นของคุณ",
+      "error_executing_swap": "ข้อผิดพลาดในการดำเนินการแลกเปลี่ยน",
+      "sponsorship_unavailable": "การสวอปฟรีไม่สามารถใช้งานได้ชั่วคราวบนเครือข่ายนี้ โปรดลองอีกครั้งโดยชำระค่าธรรมเนียมเครือข่าย",
+      "tokens_input": {
+        "tokens": "โทเคน",
+        "sort": "เรียงลำดับ",
+        "available": "ที่มีอยู่",
+        "token_balance": "ยอดโทเคน",
+        "networks": "เครือข่าย",
+        "filter_by_network": "กรองตามเครือข่าย",
+        "switch_networks": "เปลี่ยนเครือข่าย",
+        "nothing_found_description": "บางโทเคนมีขาดแคลนความชื้นเพื่อทำการ %{action}อย่างสำเร็จ",
+        "nothing_found_description_l2": "บางโทเคนไม่มีความสุกใสขั้นที่ 2 เพียงพอที่จะทำ %{action}อย่างสำเร็จ",
+        "output_quotes_disabled": "ปิดใช้งานคำพูดผลลัพธ์"
+      },
+      "choose_token": "เลือก Token",
+      "gas": {
+        "custom": "กำหนดเอง",
+        "edit_price": "แก้ไขราคาแก๊ส",
+        "enter_price": "กรอกราคาแก๊ส",
+        "estimated_fee": "ค่าธรรมเนียมที่คาดว่าจะได้",
+        "fast": "รวดเร็ว",
+        "network_fee": "ค่าธรรมเนียมเครือข่าย",
+        "normal": "ปกติ",
+        "slow": "ช้า",
+        "gas_sponsored": "ฟรี"
+      },
+      "loading": "กำลังโหลด...",
+      "modal_types": {
+        "bridge": "สะพาน",
+        "confirm": "ยืนยัน",
+        "deposit": "ฝาก",
+        "receive": "รับ",
+        "swap": "แลกเปลี่ยน",
+        "get_symbol_with": "รับ %{symbol} ด้วย",
+        "withdraw": "ถอน",
+        "withdraw_symbol": "ถอน %{symbol}"
+      },
+      "unknown": "ไม่ทราบ",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "คุณแน่ใจหรือไม่?",
+          "this_transaction_will_cost_you_more": "ธุรกรรมนี้จะทำให้คุณต้องจ่ายเงินมากกว่าคุณคาดว่าจะได้รับ คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ"
+        },
+        "edit_price": "แก้ไขราคาแก๊ส",
+        "invalid_price": {
+          "message": "คุณต้องกรอกจำนวนที่ถูกต้อง",
+          "title": "ราคาแก๊สไม่ถูกต้อง"
+        },
+        "too_high": {
+          "message": "ตรวจสอบอีกครั้งดูว่าคุณได้ป้อนจำนวนที่ถูกต้อง - คุณมักจะจ่ายมากกว่าที่คุณต้องการ!",
+          "title": "ราคาแก๊สสูง!"
+        },
+        "too_low": {
+          "message": "แนะนำให้ตั้งราคาแก๊สที่สูงขึ้นเพื่อหลีกเลี่ยงปัญหา",
+          "title": "ราคาแก๊สต่ำ - ธุรกรรมอาจติดขัด!"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "ไม่พบอะไร",
+      "section_header": {
+        "recent": "ล่าสุด",
+        "popular": "เป็นที่นิยมใน Rainbow",
+        "favorites": "รายการโปรด",
+        "bridge": "สะพาน",
+        "verified": "ได้รับการตรวจสอบ",
+        "unverified": "ยังไม่ได้รับการตรวจสอบ",
+        "on_other_networks": "ในเครือข่ายอื่น ๆ"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "เพิ่มเป็นผู้ติดต่อ",
+        "cancel": "☠️ ยกเลิก",
+        "close": "ปิด",
+        "speedUp": "🚀 เร่ง",
+        "trySwapAgain": "ลองแลกเปลี่ยนอีกครั้ง",
+        "viewContact": "ดูข้อมูลติดต่อ"
+      },
+      "pending_title": "รอดำเนินการ",
+      "dropped_title": "ถูกยกเลิก",
+      "type": {
+        "savings": "เงินออม",
+        "cancelled": "การทำธุรกรรมถูกยกเลิกแล้ว",
+        "burn": {
+          "pending": "กำลังเผาไหม้",
+          "confirmed": "เผาไหม้แล้ว",
+          "failed": "การเผาไหม้ล้มเหลว"
+        },
+        "cancel": {
+          "pending": "กำลังยกเลิก",
+          "confirmed": "ยกเลิกแล้ว",
+          "failed": "การยกเลิกล้มเหลว"
+        },
+        "speed_up": {
+          "pending": "กำลังเร่ง",
+          "confirmed": "เร่งแล้ว",
+          "failed": "เร่งไม่สำเร็จ"
+        },
+        "send": {
+          "pending": "การส่ง",
+          "confirmed": "ส่ง",
+          "failed": "การส่งล้มเหลว"
+        },
+        "receive": {
+          "pending": "กำลังรับ",
+          "confirmed": "ได้รับ",
+          "failed": "รับล้มเหลว"
+        },
+        "withdraw": {
+          "pending": "กำลังถอน",
+          "confirmed": "ถอนแล้ว",
+          "failed": "ถอนไม่สำเร็จ"
+        },
+        "deposit": {
+          "pending": "กำลังฝาก",
+          "confirmed": "ฝากแล้ว",
+          "failed": "ฝากไม่สำเร็จ"
+        },
+        "mint": {
+          "pending": "กำลังสร้างเหรียญ",
+          "confirmed": "สร้าง",
+          "failed": "สร้างไม่สำเร็จ"
+        },
+        "approve": {
+          "pending": "กำลังอนุมัติ",
+          "confirmed": "ได้รับการอนุมัติ",
+          "failed": "อนุมัติไม่สำเร็จ"
+        },
+        "contract_interaction": {
+          "pending": "กำลังรอการปฏิสัมพันธ์",
+          "confirmed": "ปฏิสัมพันธ์แล้ว",
+          "failed": "ปฏิสัมพันธ์ไม่สำเร็จ"
+        },
+        "launch": {
+          "pending": "กำลังเปิดตัว",
+          "confirmed": "เปิดตัวแล้ว",
+          "failed": "การเปิดตัวล้มเหลว"
+        },
+        "swap": {
+          "pending": "กำลังแลกเปลี่ยน",
+          "confirmed": "แลกเปลี่ยน",
+          "failed": "แลกเปลี่ยนล้มเหลว"
+        },
+        "borrow": {
+          "pending": "กำลังยืม",
+          "confirmed": "ยืมแล้ว",
+          "failed": "การยืมล้มเหลว"
+        },
+        "claim": {
+          "pending": "กำลังเรียกร้อง",
+          "confirmed": "เรียกร้องแล้ว",
+          "failed": "การเรียกร้องล้มเหลว"
+        },
+        "deployment": {
+          "pending": "กำลังปรับปรุง",
+          "confirmed": "ปรับปรุงแล้ว",
+          "failed": "การปรับปรุงล้มเหลว"
+        },
+        "repay": {
+          "pending": "กำลังจ่ายคืน",
+          "confirmed": "จ่ายคืนแล้ว",
+          "failed": "การจ่ายคืนล้มเหลว"
+        },
+        "stake": {
+          "pending": "กำลังวางเดิมทุน",
+          "confirmed": "วางเดิมทุนแล้ว",
+          "failed": "การวางเดิมทุนล้มเหลว"
+        },
+        "unstake": {
+          "pending": "กำลังถอนเดิมทุน",
+          "confirmed": "ถอนเดิมทุนแล้ว",
+          "failed": "การถอนสินทรัพย์ล้มเหลว"
+        },
+        "purchase": {
+          "pending": "กำลังซื้อ",
+          "confirmed": "ซื้อแล้ว",
+          "failed": "การซื้อไม่สำเร็จ"
+        },
+        "revoke": {
+          "pending": "กำลังถอนความยินยอม",
+          "confirmed": "ถอนความยินยอมเรียบร้อย",
+          "failed": "การถอนความยินยอมล้มเหลว"
+        },
+        "delegate": {
+          "pending": "กำลังมอบสิทธิ์",
+          "confirmed": "ได้รับการอนุมัติ",
+          "failed": "การมอบสิทธิ์ไม่สำเร็จ"
+        },
+        "revoke_delegation": {
+          "pending": "กำลังถอนความยินยอม",
+          "confirmed": "ถอนความยินยอมเรียบร้อย",
+          "failed": "การถอนความยินยอมล้มเหลว"
+        },
+        "sale": {
+          "pending": "ขาย",
+          "confirmed": "ขายแล้ว",
+          "failed": "การขายล้มเหลว"
+        },
+        "bridge": {
+          "pending": "กำลังสร้างสะพาน",
+          "confirmed": "สะพาน",
+          "failed": "การสร้างสะพานล้มเหลว"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "ได้รับโดยการฝังดรอป",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "กำลังห่อ",
+          "confirmed": "ห่อเรียบร้อย",
+          "failed": "การห่อล้มเหลว"
+        },
+        "unwrap": {
+          "pending": "กำลังถอดห่อ",
+          "confirmed": "ปลอกออก",
+          "failed": "การปลอกไม่สำเร็จ"
+        },
+        "bid": {
+          "pending": "การประมูล",
+          "confirmed": "ประมูล",
+          "failed": "การประมูลไม่สำเร็จ"
+        }
+      },
+      "approvals": {
+        "no_allowance": "ไม่มีวงเงิน",
+        "unlimited": "ไม่ จำกัด"
+      },
+      "no_value": "ไม่มีค่า",
+      "savings": "เงินออม",
+      "signed": "ลงนามแล้ว",
+      "contract_interaction": "การทำงานร่วมกับสัญญา",
+      "delegate_description": "การมอบสิทธิ์กระเป๋าเงิน",
+      "revoke_delegation_description": "การมอบสิทธิ์กระเป๋าเงิน",
+      "deposited_with_token": "ฝาก %{name}",
+      "withdrew_with_token": "ถอน %{name}"
+    },
+    "transaction_details": {
+      "from": "จาก",
+      "to": "ถึง",
+      "value": "มูลค่า",
+      "hash": "Tx Hash",
+      "you": "คุณ",
+      "network_fee": "ค่าธรรมเนียมเครือข่าย",
+      "hash_copied": "􀁣 คัดลอกฮาชธุรกรรมแล้ว",
+      "address_copied": "􀁣 คัดลอกที่อยู่แล้ว",
+      "smart_account": "บัญชีอัจฉริยะ",
+      "try_again": "􀅉 ลองอีกครั้ง",
+      "context_menu": {
+        "copy_address": "คัดลอกที่อยู่",
+        "send": "ส่ง",
+        "add_contact": "เพิ่มไปยังรายชื่อผู้ติดต่อ",
+        "edit_contact": "แก้ไขรายชื่อผู้ติดต่อ"
+      },
+      "actions_menu": {
+        "speed_up": "เร่ง",
+        "cancel": "ยกเลิก",
+        "remove": "ลบ"
+      }
+    },
+    "time": {
+      "today_caps": "วันนี้",
+      "today": "วันนี้",
+      "yesterday_caps": "เมื่อวาน",
+      "yesterday": "เมื่อวาน",
+      "this_month_caps": "เดือนนี้",
+      "days": {
+        "long": {
+          "plural": "วัน",
+          "singular": "วัน"
+        },
+        "micro": "ว",
+        "short": {
+          "plural": "วัน",
+          "singular": "วัน"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "ชั่วโมง",
+          "singular": "ชั่วโมง"
+        },
+        "micro": "ชม",
+        "short": {
+          "plural": "ชม",
+          "singular": "ชม"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "มิลลิวินาที",
+          "singular": "มิลลิวินาที"
+        },
+        "micro": "มิลลิวินา",
+        "short": {
+          "plural": "มิลลิวินาที",
+          "singular": "มิลลิวินาที"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "นาที",
+          "singular": "นาที"
+        },
+        "micro": "น.",
+        "short": {
+          "plural": "นาที",
+          "singular": "น."
+        }
+      },
+      "now": "ตอนนี้",
+      "seconds": {
+        "long": {
+          "plural": "วินาที",
+          "singular": "วินาที"
+        },
+        "micro": "ว.",
+        "short": {
+          "plural": "วินาที",
+          "singular": "ว."
+        }
+      }
+    },
+    "toasts": {
+      "copied": "คัดลอก \"%{copiedText}\"",
+      "invalid_paste": "คุณไม่สามารถวางอย่างนี้ที่นี่"
+    },
+    "tokens_tab": {
+      "unknown_token": "โทเคนที่ไม่รู้จัก"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "จับคู่ Nano X ของคุณ",
+      "connect_your_ledger": "เชื่อมต่อ Ledger Nano X ของคุณกับ Rainbow ผ่าน Bluetooth หากนี่เป็นครั้งแรกของคุณ Rainbow จะขออนุญาตใช้ Bluetooth",
+      "learn_more_about_ledger": "เรียนรู้เพิ่มเติมเกี่ยวกับ Ledger",
+      "pair_a_new_ledger": "เพิ่ม Ledger ใหม่",
+      "looking_for_devices": "กำลังค้นหาอุปกรณ์",
+      "confirm_on_device": "ยืนยันบนอุปกรณ์",
+      "transaction_rejected": "การทำธุรกรรมถูกปฏิเสธ",
+      "please_try_again": "โปรดลองอีกครั้งหากคุณต้องการดำเนินการต่อ",
+      "connected_and_ready": "เลดเจอร์ของคุณถูกเชื่อมต่อแล้ว โปรดตรวจสอบและยืนยันการทำธุรกรรมบนอุปกรณ์ของคุณ",
+      "make_sure_bluetooth_enabled": "ตรวจสอบให้แน่ใจว่าคุณเปิดใช้งาน Bluetooth และเลดเจอร์แนโน X ของคุณถูกปลดล็อค",
+      "device_connected": "เชื่อมต่ออุปกรณ์แล้ว",
+      "almost_done": "เกือบเสร็จสิ้นแล้ว ก่อนที่คุณจะเสร็จสิ้นคุณต้องเปิดใช้งานการลงนามอย่างบอดในอุปกรณ์ Ledger ของคุณ",
+      "enable_blind_signing": "เปิดใช้งานการลงนามอย่างบอด",
+      "blind_signing_enabled": "เปิดใช้งานการลงนามอย่างบอดแล้ว",
+      "blind_signing_description": "การลงนามอย่างบอดช่วยให้อุปกรณ์ของคุณอนุมัติการลงนามข้อตกลงสมาร์ทคอนแทรกซ์",
+      "learn_more": "เรียนรู้เพิ่มเติม",
+      "finish_importing": "เสร็จสิ้นการนำเข้า",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "บน Ledger เปิดแอป ETH",
+          "description": "เชื่อมต่อและปลดล็อกอุปกรณ์ของคุณและเปิดแอปพลิเคชัน Ethereum (ETH)"
+        },
+        "step_2": {
+          "title": "ไปยังการตั้งค่า",
+          "description": "กดปุ่มทางขวาเพื่อนำทางไปยังการตั้งค่า จากนั้นกดทั้งสองปุ่มเพื่อยืนยันว่าอุปกรณ์ Ledger ของคุณแสดงการเซ็นสมบูรณ์แบบบอดทิศ"
+        },
+        "step_3": {
+          "title": "เปิดใช้งานการลงนามแบบไม่เปิดเผย",
+          "description": "กดทั้งสองปุ่มเพื่อเปิดใช้งานการเซ็นสมบูรณ์แบบบอดทิศสำหรับการทำธุรกรรม หากข้อมูลบนอุปกรณ์แสดงว่าเปิดใช้งานแล้ว คุณได้ทำการเปิดใช้งานแล้ว"
+        }
+      },
+      "unlock_ledger": "ปลดล็อค Ledger",
+      "open_eth_app": "เปิดแอป ETH",
+      "open_eth_app_description": "แอป Ethereum ต้องถูกเปิดบน Ledger ของคุณเพื่อดำเนินการทำธุรกรรมต่อ",
+      "enter_passcode": "ป้อนรหัสผ่านของคุณเพื่อปลดล็อค Ledger หลังจากปลดล็อคแล้ว ให้เปิดแอป Ethereum โดยการกดทั้งสองปุ่มพร้อมกัน",
+      "errors": {
+        "off_or_locked": "ตรวจสอบว่าอุปกรณ์ของคุณถูกปลดล็อคแล้ว",
+        "no_eth_app": "เปิดแอป Eth บนอุปกรณ์ของคุณ",
+        "unknown": "ข้อผิดพลาดที่ไม่รู้จัก ปิดและเปิดใบนี้ใหม่"
+      },
+      "pairing_error_alert": {
+        "title": "ข้อผิดพลาดในการเชื่อมต่อ",
+        "body": "โปรดลองอีกครั้ง หากยังคงมีปัญหา ปิดแอปแล้วลองอีกครั้ง"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "เพิ่มกระเป๋าเงินอื่นๆ",
+        "cancel": "ยกเลิก",
+        "copy_contract_address": "คัดลอกที่อยู่สัญญา",
+        "delete": "ลบกระเป๋าเงิน",
+        "delete_confirm": "คุณแน่ใจหรือว่าต้องการลบกระเป๋าเงินนี้?",
+        "edit": "แก้ไขกระเป๋าเงิน",
+        "hide": "ซ่อน",
+        "create_wallet_group": "สร้างกลุ่มกระเป๋าเงิน",
+        "create_wallet_group_placeholder": "กลุ่ม Wallet %{numWalletGroups}",
+        "import_wallet": "เพิ่มกระเป๋าเงิน",
+        "input": "รายการที่ทำธุรกรรม",
+        "notifications": {
+          "action_title": "การตั้งค่าการแจ้งเตือน",
+          "alert_title": "ไม่มีการตั้งค่าสำหรับกระเป๋าเงินนี้",
+          "alert_message": "ไม่มีการตั้งค่าสำหรับกระเป๋าเงินนี้\nโปรดลองรีสตาร์ทแอปหรือลองอีกครั้งในภายหลัง"
+        },
+        "pair_hardware_wallet": "จับคู่กับ Ledger Nano X",
+        "paste": "วาง",
+        "pin": "ตรา",
+        "reject": "ปฏิเสธ",
+        "remove": "นำกระเป๋าเงินออก",
+        "remove_confirm": "คุณแน่ใจหรือว่าต้องการนำกระเป๋าเงินนี้ออก?",
+        "send": "ส่ง",
+        "to": "ถึง",
+        "unhide": "แสดง",
+        "unpin": "ยกเลิกการปักหมุด",
+        "value": "ค่า",
+        "view_on": "ดูใน %{blockExplorerName}"
+      },
+      "add_cash": {
+        "card_notice": "ทำงานได้กับรูปแบบบัตรเดบิตทั่วไป",
+        "interstitial": {
+          "other_amount": "จำนวนเงินอื่นๆ"
+        },
+        "need_help_button_email_subject": "สนับสนุน",
+        "need_help_button_label": "รับการสนับสนุน",
+        "on_the_way_line_1": "%{currencySymbol} ของคุณกำลังจะถึง",
+        "on_the_way_line_2": "และจะถึงในไม่ช้า",
+        "purchase_failed_order_id": "รหัสการสั่งซื้อ: %{orderId}",
+        "purchase_failed_subtitle": "คุณไม่ได้รับค่าใช้จ่าย.",
+        "purchase_failed_support_subject": "การซื้อไม่สำเร็จ",
+        "purchase_failed_support_subject_with_order_id": "การซื้อไม่สำเร็จ - การสั่งซื้อ %{orderId}",
+        "purchase_failed_title": "ขออภัย, การซื้อของคุณไม่สำเร็จ.",
+        "purchasing_dai_requires_eth_message": "ก่อนที่คุณจะซื้อ DAI คุณต้องมี ETH บางส่วนในกระเป๋าเงินของคุณ!",
+        "purchasing_dai_requires_eth_title": "คุณไม่มี ETH!",
+        "running_checks": "กำลังตรวจสอบ...",
+        "success_message": "มาแล้ว 🥳",
+        "watching_mode_confirm_message": "กระเป๋าสตางค์ที่คุณเปิดอยู่มีการอ่านอย่างเดียว ดังนั้นคุณไม่สามารถควบคุมสิ่งที่อยู่ภายใน คุณแน่ใจหรือไม่ว่าต้องการเพิ่มเงินสดใน %{truncatedAddress}?",
+        "watching_mode_confirm_title": "คุณอยู่ในโหมดตรวจสอบ"
+      },
+      "add_cash_v2": {
+        "sheet_title": "เลือกวิธีการชำระเงินเพื่อซื้อคริปโต",
+        "fees_title": "ค่าธรรมเนียม",
+        "instant_title": "ทันที",
+        "method_title": "วิธีการ",
+        "methods_title": "วิธีการ",
+        "network_title": "เครือข่าย",
+        "networks_title": "เครือข่าย",
+        "generic_error": {
+          "title": "เกิดข้อผิดพลาดบางอย่าง",
+          "message": "ทีมของเราได้รับแจ้งและจะตรวจสอบเร็วที่สุด",
+          "button": "ตกลง"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "เราขออภัย, คุณไม่ผ่านการตรวจสอบ",
+          "message": "เพื่อความปลอดภัยของคุณ, คุณต้องผ่านการตรวจสอบก่อนที่คุณจะสามารถซื้อคริปโตด้วยราซิโอ"
+        },
+        "support_emails": {
+          "help": "ฉันต้องการความช่วยเหลือในการซื้อคริปโตด้วย %{provider}",
+          "account_recovery": "การกู้คืนบัญชีสำหรับการซื้อคริปโต"
+        },
+        "sheet_empty_state": {
+          "title": "ไม่พบผู้ให้บริการที่คุณต้องการ?",
+          "description": "กลับมาเช็คอีกครั้งเร็วๆ นี้สำหรับตัวเลือกเพิ่มเติม"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "การซื้อสำเร็จ!",
+            "text": "เรายังไม่สนับสนุนสินทรัพย์นี้เต็มที่ แต่เรากำลังแก้ไข! คุณควรได้เห็นมันปรากฏในกระเป๋าสตางค์ของคุณเร็วๆ นี้"
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "การนำเข้าสิ้นสุด",
+        "looks_like_imported_public_address": "\nดูเหมือนว่าคุณได้นำเข้ากระเป๋าเงินนี้โดยใช้เฉพาะที่อยู่สาธารณะ ในการควบคุมสิ่งที่อยู่ข้างใน คุณจะต้องนำเข้ากุญแจส่วนตัวหรือวลีลับเสียก่อน",
+        "nevermind": "ไม่เป็นไร",
+        "this_wallet_in_watching_mode": "กระเป๋าเงินนี้อยู่ในโหมด \"การดู\" ในขณะนี้!"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "ดูเหมือนว่าคุณไม่มีสินทรัพย์นั้นในกระเป๋าเงินของคุณ...",
+        "invalid_ethereum_url": "url ethereum ไม่ถูกต้อง",
+        "ooops": "อุ๊ย!",
+        "this_action_not_supported": "การดำเนินการนี้ไม่ได้รับการสนับสนุนในขณะนี้ :("
+      },
+      "assets": {
+        "no_price": "ยอดเงินคงเหลือเล็กน้อย"
+      },
+      "authenticate": {
+        "please": "กรุณายืนยันตัวตน"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} กระเป๋าเงิน",
+        "wallet_count_gt_one": "%{numAccounts} กระเป๋าเงิน",
+        "and_more_wallets": "และ %{moreWalletCount} วอลเล็ตอื่น ๆ",
+        "create_new_wallet": "สร้างกระเป๋าเงินใหม่",
+        "create_new_wallet_description": "สร้างกระเป๋าเงินใหม่โดยใช้คำลับนี้",
+        "backed_up": "สำรองข้อมูลแล้ว",
+        "backed_up_manually": "สำรองข้อมูลด้วยตนเอง",
+        "imported": "นำเข้า",
+        "cloud_backup_title": "สำรองข้อมูลบนคลาวด์",
+        "not_backed_up": "ยังไม่ได้สำรองข้อมูล",
+        "not_backed_up_to_cloud_message": "สำรองข้อมูลของคุณไม่เต็มที่ สำรองข้อมูลไปที่ %{cloudPlatform} เลยเพื่อที่คุณจะสามารถกู้คืนได้หากคุณเสียอุปกรณ์หรือได้อุปกรณ์ใหม่",
+        "not_backed_up_message": "การสำรองข้อมูลไม่สำเร็จ สำรองข้อมูลทันทีเพื่อที่คุณจะสามารถกู้คืนได้หากคุณเสียอุปกรณ์หรือได้อุปกรณ์ใหม่",
+        "backed_up_message": "คุณเลือกที่จะจัดเก็บ %{backupType} นี้ด้วยตัวของคุณเอง โปรดตรวจสอบให้แน่ใจว่าคุณเก็บในที่ปลอดภัย",
+        "backed_up_to_cloud_message": "กระเป๋าเงินทั้งหมดของคุณถูกสำรองข้อมูลไปที่ %{cloudPlatform} ถ้าคุณเสียอุปกรณ์หรือได้อุปกรณ์ใหม่ คุณจะสามารถกู้คืนกระเป๋าเงินที่แสดงด้านล่างนี้ได้",
+        "cloud_backup_out_of_date_description": "กระเป๋าเงินบางส่วนไม่ได้อยู่ในการสำรองข้อมูลล่าสุดของคุณ สำรองข้อมูลไปที่ %{cloudPlatform} เลยเพื่อกู้คืนพวกมันหากคุณเสียอุปกรณ์หรือได้อุปกรณ์ใหม่",
+        "cloud_backup_description": "สำรองข้อมูลกระเป๋าเงินของคุณไปยัง %{cloudPlatform} อย่างปลอดภัยเพื่อที่คุณจะสามารถกู้คืนได้หากคุณเสียอุปกรณ์หรือได้อุปกรณ์ใหม่",
+        "cloud_backup_link": "เรียนรู้เพิ่มเติม…",
+        "view_secret_phrase": "ดูคำลับ",
+        "view_private_key": "ดูคีย์ส่วนตัว",
+        "copy_wallet_address": "คัดลอกที่อยู่",
+        "edit_smart_wallet": "แก้ไข Smart Wallet"
+      },
+      "delegations": {
+        "active": "กำลังใช้งาน",
+        "not_active": "ไม่ใช้งาน",
+        "smart_wallet": "Smart Wallet",
+        "smart_wallet_description": "Smart Wallet ช่วยให้การใช้งานกระเป๋าเงินเร็วขึ้น ถูกลง และเชื่อถือได้มากขึ้น",
+        "activated_networks": "เครือข่ายที่เปิดใช้งานแล้ว",
+        "other_smart_accounts": "บัญชีอัจฉริยะอื่นๆ",
+        "delegated_to": "มอบสิทธิ์ให้กับ %{name}",
+        "delegated_to_another_wallet": "มอบสิทธิ์ให้กับกระเป๋าเงินอื่น",
+        "enable_smart_wallet": "เปิดใช้งาน Smart Wallet",
+        "disable_smart_wallet": "ปิดใช้งาน Smart Wallet",
+        "enabled_description": "คุณจะพลาดธุรกรรมที่เร็วขึ้นและต้นทุนเครือข่ายที่ต่ำลง",
+        "disabled_description": "การอัปเดตจะมีผลในการสว็อปครั้งถัดไปของคุณ",
+        "will_delegate_callout": "รวมการเปิดใช้งาน Smart Wallet",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "ปิดใช้งาน Smart Wallet",
+          "disable_smart_wallet_subtitle": "การดำเนินการนี้จะเพิกถอนการมอบสิทธิ์ที่ใช้งานอยู่ทั้งหมด และปิดใช้งานฟีเจอร์ Smart Wallet",
+          "disable_smart_wallet_button": "กดค้างเพื่อปิดใช้งาน",
+          "disable_single_network_title": "ปิดใช้งานบน %{network}",
+          "disable_single_network_subtitle": "การดำเนินการนี้จะลบการมอบสิทธิ์ Smart Wallet สำหรับเครือข่ายนี้",
+          "disable_single_network_button": "กดค้างเพื่อปิดใช้งาน",
+          "disable_third_party_title": "ปิดใช้งานบัญชี",
+          "disable_third_party_subtitle": "กระเป๋าเงินของคุณถูกมอบสิทธิ์ให้กับ Smart Wallet อื่น ปิดใช้งานเพื่อใช้ Rainbow",
+          "disable_third_party_button": "กดค้างเพื่อปิดใช้งาน",
+          "alert_vulnerability_title": "ความปลอดภัยของ Smart Wallet",
+          "alert_vulnerability_subtitle": "ตรวจพบช่องโหว่ในสัญญา Smart Wallet ของคุณ เพิกถอนเป็นการป้องกันไว้ก่อนเพื่อคุ้มครองสินทรัพย์ของคุณ",
+          "alert_vulnerability_button": "กดค้างเพื่อเพิกถอน",
+          "alert_bug_title": "ปัญหา Smart Wallet",
+          "alert_bug_subtitle": "ตรวจพบปัญหากับสัญญา Smart Wallet ของคุณ เพิกถอนเพื่อปรับปรุงประสบการณ์การใช้งานกระเป๋าเงินของคุณ",
+          "alert_bug_button": "กดค้างเพื่อเพิกถอน",
+          "alert_unrecognized_title": "การมอบสิทธิ์ที่มีความเสี่ยง",
+          "alert_unrecognized_subtitle": "ตรวจพบสัญญาการมอบสิทธิ์ที่ไม่รู้จักและมีความเสี่ยง เพิกถอนเพื่อทำให้กระเป๋าเงินของคุณปลอดภัย",
+          "alert_unrecognized_button": "กดค้างเพื่อเพิกถอน",
+          "alert_unspecified_title": "ปัญหาการมอบสิทธิ์",
+          "alert_unspecified_subtitle": "ขณะนี้กระเป๋าเงินของคุณถูกมอบสิทธิ์ให้กับสัญญาอัจฉริยะที่มีความเสี่ยง เพิกถอนเพื่อทำให้กระเป๋าเงินของคุณปลอดภัย",
+          "alert_unspecified_button": "กดค้างเพื่อเพิกถอน",
+          "revoking": "กำลังเพิกถอน...",
+          "done": "เสร็จสิ้น",
+          "next": "ถัดไป",
+          "try_again": "ลองใหม่",
+          "gas_fee": "เพื่อเพิกถอนบน %{chainName}"
+        }
+      },
+      "balance_title": "ยอดคงเหลือ",
+      "buy": "ซื้อ",
+      "change_wallet": {
+        "loading_balance": "กำลังโหลดยอดคงเหลือ...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "กำลังรับชม",
+        "ledger": "เลเจอร์",
+        "delegated": "มอบสิทธิ์แล้ว",
+        "alt_delegation": "การมอบสิทธิ์ทางเลือก",
+        "not_delegated": "ยังไม่ได้มอบสิทธิ์",
+        "disabled": "ปิดการใช้งาน",
+        "wallets": "กระเป๋าเงิน",
+        "all_wallets": "กระเป๋าเงินทั้งหมด",
+        "total_balance": "ยอดรวม",
+        "edit_hint_tooltip": {
+          "title": "กำหนดกระเป๋าเงินของคุณเอง",
+          "subtitle": {
+            "prefix": "แตะที่",
+            "action": "แก้ไข",
+            "suffix": "ปุ่มด้านบนเพื่อกำหนดค่า"
+          }
+        },
+        "address_menu": {
+          "edit": "แก้ไขกระเป๋าเงิน",
+          "copy": "คัดลอกที่อยู่",
+          "settings": "การตั้งค่ากระเป๋าเงิน",
+          "notifications": "การตั้งค่าการแจ้งเตือน",
+          "remove": "นำกระเป๋าเงินออก"
+        }
+      },
+      "connected_apps": "แอปที่เชื่อมต่อ",
+      "copy": "คัดลอก",
+      "copy_address": "คัดลอกที่อยู่",
+      "diagnostics": {
+        "authenticate_with_pin": "ตรวจสอบสิทธิ์ด้วย PIN",
+        "restore": {
+          "address": "ที่อยู่",
+          "created_at": "สร้างที่",
+          "heads_up_title": "คำเตือน!",
+          "key": "คีย์",
+          "label": "ป้ายกำกับ",
+          "restore": "คืนสภาพ",
+          "secret": "ความลับ",
+          "this_action_will_completely_replace": "การกระทำนี้จะทำการเปลี่ยนแปลงกระเป๋าเงินนี้ทั้งหมด คุณแน่ใจหรือไม่?",
+          "type": "ประเภท",
+          "yes_i_understand": "ใช่, ฉันเข้าใจ"
+        },
+        "secret": {
+          "copy_secret": "คัดลอกความลับ",
+          "okay_i_understand": "โอเค, ฉันเข้าใจ",
+          "reminder_title": "การแจ้งเตือน",
+          "these_words_are_for_your_eyes_only": "คำเหล่านี้สำหรับตาของคุณเท่านั้น วลีลับของคุณให้สิทธิในการเข้าถึงกระเป๋าเงินทั้งหมดของคุณ \n\n       ระมัดระวังกับมันอย่างยิ่ง"
+        },
+        "uuid": "UUID ของคุณ",
+        "uuid_copied": "􀁣 คัดลอก UUID แล้ว",
+        "uuid_description": "ตัวระบุนี้ช่วยให้เราสามารถค้นหาข้อผิดพลาดและรายงานการล่มของแอปพลิเคชันของคุณได้.",
+        "loading": "กำลังโหลด...",
+        "app_state_diagnostics_title": "สถานะแอปพลิเคชัน",
+        "app_state_diagnostics_description": "ช่วยให้คุณสามารถทำสแน็ปช็อตของสถานะแอปพลิเคชันเพื่อแบ่งปันกับทีมสนับสนุนของเรา.",
+        "wallet_diagnostics_title": "กระเป๋าสตางค์",
+        "sheet_title": "การวินิจฉัย",
+        "pin_auth_title": "การตรวจสอบ PIN",
+        "you_need_to_authenticate_with_your_pin": "คุณต้องรับรองความถูกต้องด้วย PIN ของคุณเพื่อเข้าถึงความลับของ Wallet",
+        "share_application_state": "แบ่งปันสถานะการสลักลายของแอพพลิเคชัน",
+        "wallet_details_title": "รายละเอียดกระเป๋าสตางค์",
+        "wallet_details_description": "ด้านล่างนี้คือรายละเอียดของกระเป๋าสตางค์ทั้งหมดที่เพิ่มเข้าไปใน Rainbow."
+      },
+      "error_displaying_address": "ข้อผิดพลาดในการแสดงที่อยู่",
+      "feedback": {
+        "cancel": "ไม่ ขอบคุณ",
+        "choice": "คุณต้องการคัดลอกที่อยู่อีเมลของเราไปยังคลิปบอร์ดด้วยตนเองหรือไม่?",
+        "copy_email_address": "คัดลอกที่อยู่อีเมล",
+        "email_subject": "📱 คำติชม Rainbow Beta",
+        "error": "ข้อผิดพลาดในการเปิดแอปพลิเคชันอีเมล",
+        "send": "ส่งคำติชม"
+      },
+      "import_failed_invalid_private_key": "การนำเข้าล้มเหลวเนื่องจากคีย์ส่วนตัวไม่ถูกต้อง กรุณาลองอีกครั้ง.",
+      "intro": {
+        "create_wallet": "สร้างกระเป๋าเงิน",
+        "instructions": "กรุณาไม่เก็บเงินในกระเป๋าเงินของคุณมากกว่าที่คุณพร้อมที่จะสูญเสีย.",
+        "warning": "นี่เป็นซอฟต์แวร์แบบ alpha.",
+        "welcome": "ยินดีต้อนรับสู่ Rainbow"
+      },
+      "invalid_address_title": "ที่อยู่ไม่ถูกต้อง",
+      "invalid_address_message": "ตรวจสอบตัวพิมพ์เล็ก-ใหญ่ให้ถูกต้องแล้วลองอีกครั้ง",
+      "invalid_ens_name": "นี่ไม่ใช่ชื่อ ENS ที่ถูกต้อง",
+      "invalid_unstoppable_name": "นี่ไม่ใช่ชื่อ Unstoppable ที่ถูกต้อง",
+      "label": "กระเป๋าเงิน",
+      "loading": {
+        "error": "เกิดข้อผิดพลาดในการโหลดกระเป๋าเงิน กรุณาปิดแอปและลองอีกครั้ง.",
+        "message": "กำลังโหลด"
+      },
+      "message_signing": {
+        "failed_signing": "ล้มเหลวในการลงชื่อข้อความ",
+        "message": "ข้อความ",
+        "request": "คำขอการเซ็นข้อความ",
+        "sign": "เซ็นข้อความ"
+      },
+      "my_account_address": "ที่อยู่บัญชีของฉัน:",
+      "network_title": "เครือข่าย",
+      "new": {
+        "choose_wallet_group": {
+          "title": "เลือกกลุ่มกระเป๋าเงิน",
+          "description": "เลือกกลุ่มกระเป๋าเงินที่คุณต้องการสร้างหรือสร้างใหม่"
+        },
+        "new_wallet_group": {
+          "title": "กลุ่ม Wallet ใหม่",
+          "description": "สร้างกระเป๋าเงินใหม่"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "ถ้าคุณเคยสำรองข้อมูลไปที่ %{cloudPlatform} ให้แตะที่นี่เพื่อกู้คืน",
+              "description_with_latest_backup_date": "สำรองข้อมูลล่าสุด %{fromNow} ที่ %{time}",
+              "title": "คืนค่าจาก %{platform}",
+              "no_backups": "ไม่พบการสำรองข้อมูล",
+              "no_google_backups": "เราไม่พบการสำรองข้อมูลใดๆ บน Google Drive ตรวจสอบว่าคุณได้เข้าสู่ระบบด้วยบัญชีที่ถูกต้อง"
+            },
+            "create_new": {
+              "description": "สร้างกระเป๋าสตางค์ใหม่บนวลีคีย์การสร้างของคุณ",
+              "title": "สร้างกระเป๋าเงินใหม่"
+            },
+            "hardware_wallet": {
+              "description": "เพิ่มบัญชีจากกระเป๋าเงินฮาร์ดแวร์บลูทูธของคุณ",
+              "title": "เชื่อมต่อกระเป๋าเงินฮาร์ดแวร์ของคุณ"
+            },
+            "seed": {
+              "description": "ใช้คำลับของคุณจาก Rainbow, MetaMask หรือกระเป๋าเงินอื่น",
+              "title": "นำเข้าคำลับหรือคีย์ส่วนตัว"
+            },
+            "watch": {
+              "description": "ดูชื่อ ENS หรือที่อยู่สาธารณะ",
+              "title": "ดูกระเป๋าเงิน"
+            }
+          },
+          "first_wallet": {
+            "description": "นำเข้ากระเป๋าเงินของคุณเองหรือดูของคนอื่น",
+            "title": "เพิ่มกระเป๋าเงินครั้งแรกของคุณ"
+          },
+          "additional_wallet": {
+            "description": "สร้างกระเป๋าเงินใหม่หรือเพิ่มกระเป๋าเงินที่มีอยู่แล้ว",
+            "title": "เพิ่มกระเป๋าเงินอื่น"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "วาง",
+          "continue": "ดำเนินการต่อ",
+          "import": {
+            "title": "กู้คืนกระเป๋าเงิน",
+            "description": "คืนค่าด้วยวลีการกู้คืนหรือคีย์ส่วนตัวจาก Rainbow หรือกระเป๋าสตางค์คริปโตคู่หนึ่ง",
+            "placeholder": "ป้อนเฟรชการกู้คืนหรือคีย์ส่วนตัว",
+            "button": "นำเข้า"
+          },
+          "watch": {
+            "title": "ดูที่อยู่",
+            "placeholder": "ป้อนที่อยู่ Ethereum หรือชื่อ ENS",
+            "button": "ดู"
+          },
+          "watch_or_import": {
+            "title": "เพิ่มกระเป๋าสตางค์",
+            "placeholder": "ป้อนวลีลับ, คีย์ส่วนตัว, ที่อยู่ Ethereum, หรือชื่อ ENS"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "ดูเหมือนว่าคุณได้นำเข้ากระเป๋าสตางค์นี้แล้ว!",
+          "oops": "อ๊ะ!"
+        },
+        "already_have_wallet": "ฉันมีอยู่แล้ว",
+        "create_wallet": "สร้าง Wallet",
+        "enter_seeds_placeholder": "วลีลับ, คีย์ส่วนตัว, ที่อยู่ Ethereum, หรือชื่อ ENS",
+        "get_new_wallet": "รับกระเป๋าสตางค์ใหม่",
+        "import_wallet": "นำเข้า Wallet",
+        "name_wallet": "ตั้งชื่อสำหรับกระเป๋าเงินของคุณ",
+        "terms": "ด้วยการดำเนินการต่อ, คุณตกลงกับข้อกำหนดของ Rainbow ",
+        "terms_link": "ข้อกำหนดการใช้งาน"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "เลือก PIN ของคุณ",
+        "confirm_your_pin": "ยืนยัน PIN ของคุณ",
+        "still_blocked": "ยังถูกบล็อก",
+        "too_many_tries": "ลองทำแล้วมากเกินไป!",
+        "type_your_pin": "พิมพ์ PIN ของคุณ",
+        "you_need_to_wait_minutes_plural": "คุณจำเป็นต้องรอ %{minutesCount} นาที ก่อนลองอีกครั้ง",
+        "you_still_need_to_wait": "คุณยังคงต้องรอ ~ %{timeAmount} %{unitName} ก่อนลองอีกครั้ง"
+      },
+      "push_notifications": {
+        "please_enable_body": "ดูเหมือนว่าคุณกำลังใช้ WalletConnect กรุณาเปิดใช้งานการแจ้งเตือนเพื่อรับการแจ้งเตือนเกี่ยวกับการร้องขอธุรกรรมจาก WalletConnect",
+        "please_enable_title": "Rainbow ต้องการส่งการแจ้งเตือนไปหาคุณ"
+      },
+      "qr": {
+        "camera_access_needed": "ต้องการการเข้าถึงกล้องเพื่อสแกน!",
+        "enable_camera_access": "เปิดใช้งานการเข้าถึงกล้อง",
+        "error_mounting_camera": "ข้อผิดพลาดในการติดตั้งกล้อง",
+        "find_a_code": "ค้นหารหัสเพื่อสแกน",
+        "qr_1_app_connected": "1 แอพที่เชื่อมต่อ",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} แอพที่เชื่อมต่อ",
+        "scan_to_connect": "สแกนเพื่อเชื่อมต่อ",
+        "scan_to_pay_or_connect": "สแกนเพื่อจ่ายเงินหรือเชื่อมต่อ",
+        "simulator_mode": "โหมดจำลอง",
+        "sorry_could_not_be_recognized": "ขออภัย, ไม่สามารถรู้จำรหัส QR นี้ได้.",
+        "unrecognized_qr_code_title": "รหัส QR ที่ไม่รู้จัก"
+      },
+      "settings": {
+        "copy_address": "คัดลอกที่อยู่",
+        "copy_address_capitalized": "คัดลอกที่อยู่",
+        "copy_seed_phrase": "คัดลอกวลีลับ",
+        "hide_seed_phrase": "ซ่อนวลีลับ",
+        "show_seed_phrase": "แสดงวลีลับ"
+      },
+      "something_went_wrong_importing": "เกิดข้อผิดพลาดขณะนำเข้า กรุณาลองอีกครั้ง!",
+      "sorry_cannot_add_ens": "ขออภัย ขณะนี้เราไม่สามารถเพิ่มชื่อ ENS นี้ กรุณาลองอีกครั้งในภายหลัง!",
+      "sorry_cannot_add_unstoppable": "ขออภัย ขณะนี้เราไม่สามารถเพิ่มชื่อ Unstoppable นี้ กรุณาลองอีกครั้งในภายหลัง!",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "มีปัญหาขณะดึงข้อมูลการทำธุรกรรม โปรดลองอีกครั้ง...",
+        "unable_to_speed_up": "ไม่สามารถเร่งการทำธุรกรรม"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "การยืนยันตัวตนล้มเหลว",
+          "cancelled_transaction": "ล้มเหลวในการส่งธุรกรรมที่ถูกยกเลิกไปยัง WalletConnect",
+          "connection_expired": "การเชื่อมต่อหมดอายุ",
+          "failed_sign_message": "ไม่สามารถเซ็นข้อความ",
+          "failed_transaction": "การส่งธุรกรรมล้มเหลว",
+          "failed_transaction_status": "ไม่สามารถส่งสถานะธุรกรรมล้มเหลว",
+          "invalid_transaction": "ธุรกรรมไม่ถูกต้อง",
+          "please_go_back_and_reconnect": "โปรดกลับไปยัง dapp และเชื่อมต่ออีกครั้งกับกระเป๋าสตางค์ของคุณ",
+          "transaction_status": "ไม่สามารถส่งสถานะธุรกรรม"
+        },
+        "speed_up": {
+          "speed_up_title": "เร่งรัดการทำธุรกรรม",
+          "cancel_tx_title": "ยกเลิกการทำธุรกรรม",
+          "speed_up_text": "นี่จะพยายามยกเลิกการทำธุรกรรมที่รอดำเนินการของคุณ มันต้องการส่งธุรกรรมอื่นอีกครั้ง!",
+          "cancel_tx_text": "การกระทำนี้จะเร่งการทำธุรกรรมที่รอดำเนินการของคุณโดยการแทนที่มัน มีโอกาสที่ธุรกรรมเดิมของคุณจะได้รับการยืนยันก่อน!"
+        },
+        "checkboxes": {
+          "clear_profile_information": "ลบข้อมูลโปรไฟล์",
+          "point_name_to_recipient": "ชี้ชื่อนี้ไปยังที่อยู่กระเป๋าสตางค์ของผู้รับ",
+          "transfer_control": "โอนการควบคุมไปยังผู้รับ",
+          "has_a_wallet_that_supports": "ที่อยู่ที่ฉันกำลังส่งไปรองรับ %{networkName}",
+          "im_not_sending_to_an_exchange": "ฉันไม่ได้ส่งไปยังแลกเปลี่ยน"
+        },
+        "errors": {
+          "unpredictable_gas": "โอโห! เราไม่สามารถประมาณค่าลิมิตแก๊สได้ โปรดลองอีกครั้ง",
+          "insufficient_funds": "โอโห! ราคาแก๊สเปลี่ยนและคุณไม่มีเงินเพียงพอสำหรับการทำธุรกรรมนี้แล้ว โปรดลองอีกครั้งด้วยจำนวนที่ต่ำกว่า",
+          "generic": "โอโห! มีปัญหาในการส่งการทำธุรกรรม โปรดลองอีกครั้ง"
+        },
+        "complete_check": "ตรวจสอบครบถ้วน",
+        "ens_configuration_options": "ตัวเลือกการกำหนดค่า ENS",
+        "confirm": "ยืนยันธุรกรรม",
+        "max": "สูงสุด",
+        "placeholder_title": "ตัวยึด",
+        "request": "คำขอธุรกรรม",
+        "send": "ส่งธุรกรรม",
+        "sending_title": "การส่ง",
+        "you_own_this_wallet": "คุณเป็นเจ้าของกระเป๋าสตางค์นี้",
+        "first_time_send": "ส่งครั้งแรก",
+        "previous_send": "%{number} ครั้งที่ส่งก่อนหน้านี้",
+        "previous_sends": "%{number} ครั้งที่ส่งก่อนหน้านี้"
+      },
+      "wallet_connect": {
+        "error": "เกิดข้อผิดพลาดในการเริ่มต้นกับ WalletConnect",
+        "failed_to_disconnect": "ล้มเหลวในการตัดการเชื่อมต่อทุกเซสชัน WalletConnect",
+        "failed_to_send_request_status": "ล้มเหลวในการส่งสถานะคำขอไปยัง WalletConnect.",
+        "missing_fcm": "ไม่สามารถเริ่มต้น WalletConnect: ขาดโทเค็นการแจ้งเตือน push กรุณาลองอีกครั้ง.",
+        "walletconnect_session_has_expired_while_trying_to_send": "เซสชัน WalletConnect หมดอายุขณะพยายามส่งสถานะคำขอ กรุณาเชื่อมต่อใหม่."
+      },
+      "wallet_title": "กระเป๋าสตางค์"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "คัดลอกที่อยู่อีเมล",
+        "no_thanks": "ไม่ ขอบคุณ",
+        "message": "คุณต้องการคัดลอกที่อยู่อีเมล์สนับสนุนของเราไปยังคลิปบอร์ดหรือไม่?",
+        "title": "ข้อผิดพลาดในการเปิดอีเมลไคลเอ็นต์",
+        "subject": "สนับสนุน Rainbow"
+      },
+      "wallet_alert": {
+        "message_support": "ข้อความสนับสนุน",
+        "close": "ปิด",
+        "learn_more": "เรียนรู้เพิ่มเติม",
+        "message": "สำหรับความช่วยเหลือ, กรุณาติดต่อฝ่ายสนับสนุน! \nเราจะติดต่อกลับคุณในเร็ววัน!",
+        "title": "เกิดข้อผิดพลาด"
+      }
+    },
+    "walletconnect": {
+      "connecting": "กำลังเชื่อมต่อ",
+      "loading": "กำลังโหลด",
+      "wants_to_connect": "ต้องการเชื่อมต่อกับกระเป๋าสตางค์ของคุณ",
+      "wants_to_connect_to_network": "ต้องการเชื่อมต่อกับเครือข่าย %{network}",
+      "available_networks": "เครือข่ายที่ใช้ได้",
+      "change_network": "เปลี่ยนเครือข่าย",
+      "connected_apps": "แอปที่เชื่อมต่อ",
+      "no_connected_apps": "ยังไม่มีแอปที่เชื่อมต่อ 😢",
+      "disconnect": "ยกเลิกการเชื่อมต่อ",
+      "go_back_to_your_browser": "กลับไปที่เบราว์เซอร์ของคุณ",
+      "paste_uri": {
+        "button": "วาง URI เซสชัน",
+        "message": "วาง URI WalletConnect ด้านล่าง",
+        "title": "เซสชัน WalletConnect ใหม่"
+      },
+      "none": "ไม่มี",
+      "switch_network": "สลับเครือข่าย",
+      "switch_wallet": "สลับกระเป๋าสตางค์",
+      "titles": {
+        "connect": "คุณเชื่อมต่อแล้ว!",
+        "reject": "การเชื่อมต่อถูกยกเลิก",
+        "sign": "ลงนามข้อความแล้ว!",
+        "sign_canceled": "การทำธุรกรรมถูกยกเลิก!",
+        "transaction_canceled": "ยกเลิกการทำธุรกรรม!",
+        "transaction_sent": "ส่งธุรกรรมแล้ว!"
+      },
+      "unknown_application": "แอ็ปพลิเคชันที่ไม่รู้จัก",
+      "connection_failed": "การเชื่อมต่อล้มเหลว",
+      "failed_to_connect_to": "ล้มเหลวในการเชื่อมต่อไปยัง %{appName}",
+      "go_back": "ย้อนกลับ",
+      "requesting_network": "ขอ %{num} เครือข่าย",
+      "requesting_networks": "ขอ %{num} เครือข่าย",
+      "unknown_dapp": "Dapp ไม่รู้จัก",
+      "unknown_url": "URL ไม่รู้จัก",
+      "approval_sheet_network": "เครือข่าย",
+      "approval_sheet_networks": "%{length} เครือข่าย",
+      "auth": {
+        "signin_title": "เข้าสู่ระบบ",
+        "signin_prompt": "คุณต้องการเข้าสู่ระบบ %{name} ด้วยวอลเล็ตของคุณหรือไม่?",
+        "signin_with": "เข้าสู่ระบบด้วย",
+        "signin_button": "ดำเนินการต่อ",
+        "signin_notice": "ด้วยการดำเนินการต่อ คุณจะลงนามในข้อความฟรีที่พิสูจน์ว่าคุณเป็นเจ้าของวอลเล็ตนี้",
+        "error_alert_title": "การรับรองความถูกต้องล้มเหลว",
+        "error_alert_description": "เกิดข้อผิดพลาด โปรดลองอีกครั้งหรือติดต่อทีมสนับสนุนของเรา."
+      },
+      "menu_options": {
+        "disconnect": "ยกเลิกการเชื่อมต่อ",
+        "connect": "เชื่อมต่อ",
+        "switch_wallet": "เปลี่ยน Wallet",
+        "switch_network": "เปลี่ยนเครือข่าย",
+        "available_networks": "เครือข่ายที่ใช้ได้"
+      },
+      "errors": {
+        "go_back": "กลับ",
+        "generic_title": "การเชื่อมต่อล้มเหลว",
+        "generic_error": "เกิดข้อผิดพลาด โปรดลองอีกครั้งหรือติดต่อทีมสนับสนุนของเรา.",
+        "pairing_timeout": "เซสชันนี้หมดเวลาก่อนที่การเชื่อมต่อจะสามารถจัดตั้งได้ นี่เป็นเพราะข้อผิดพลาดของเครือข่าย โปรดลองอีกครั้ง.",
+        "pairing_unsupported_methods": "ดัพขอใช้วิธีการ RPC ในกระเป๋าเงินที่ Rainbow ไม่สนับสนุน",
+        "pairing_unsupported_networks": "แอปพลิเคชั่นที่ร้องขอไม่รองรับเครือข่าย (s) โดย Rainbow.",
+        "read_only_wallet_on_signing_method": "ดูเหมือนว่าคุณกำลังใช้กระเป๋าเงินที่มีสิทธิ์แก้ไขอ่านอย่างเดียว ซึ่งไม่ได้รับอนุญาตสำหรับคำขอนี้",
+        "namespaces_invalid": "มีปัญหาเกี่ยวกับ Namespaces ที่ร้องขอโดย Dapp กรุณาลองอีกครั้งหรือติดต่อทีม Rainbow และ / หรือทีม Dapp สนับสนุน",
+        "request_invalid": "คำขอมีพารามิเตอร์ที่ไม่ถูกต้อง โปรดลองอีกครั้งหรือติดต่อทีมสนับสนุน Rainbow และ/หรือ ดัพ",
+        "eth_sign": "Rainbow ไม่สนับสนุน eth_sign แบบเก่าเนื่องจากมีข้อกังวลเรื่องความปลอดภัย \n หากคุณมีคำถาม โปรดติดต่อทีมสนับสนุน Rainbow และ/หรือ dapp",
+        "request_unsupported_network": "Rainbow ไม่รองรับเครือข่ายที่ระบุไว้ในคำขอนี้.",
+        "request_unsupported_methods": "วิธีการ RPC ที่ระบุในคำขอนี้ไม่ได้รับการสนับสนุนโดย Rainbow",
+        "no_accounts_found": "ไม่พบบัญชีในพื้นที่ที่ได้รับการอนุมัติ"
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "แอปนี้เป็นที่น่าอัปรีย์",
+          "description": "การเซ็นสมุดบัญชีหรือธุรกรรมจากแอปนี้อาจทำให้คุณสูญเสียทรัพย์สิน"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "การขอข้อความ",
+          "transaction_request": "คำขอธุรกรรม"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "ไม่เพียงพอ %{symbol}",
+            "likely_to_fail": "แน่นอนที่จะล้มเหลว",
+            "simulation_unavailable": "การจำลองไม่สามารถใช้งานได้",
+            "simulation_result": "ผลลัพธ์ลัพธ์",
+            "simulating": "กำลังจำลอง",
+            "proceed_carefully": "ดำเนินการอย่างระมัดระวัง",
+            "suspicious_transaction": "ธุรกรรมที่น่าสงสัย"
+          },
+          "messages": {
+            "no_changes": "ไม่พบการเปลี่ยนแปลง",
+            "need_more_native": "คุณจะต้องมี %{symbol} เพิ่มเติมบน %{network} สำหรับการจ่ายเงินในการทำธุรกรรมนี้ ซื้อ %{symbol} ด้านล่างเพื่อดำเนินการต่อกับคำขอนี้.",
+            "unavailable_personal_sign": "ยังไม่สนับสนุนการจำลองสำหรับการเซ็นส่วนตัว",
+            "unavailable_zora_network": "การจำลองที่ Zora ยังไม่รองรับ",
+            "failed_to_simulate": "การจำลองล้มเหลว ซึ่งแสดงให้เห็นว่าธุรกรรมของคุณมีความเป็นไปได้ที่จะล้มเหลว นี่อาจเป็นปัญหาเกี่ยวกับแอปที่คุณใช้",
+            "tx_api_error": "เราไม่สามารถระบุได้ว่าธุรกรรมของคุณจะสำเร็จหรือล้มเหลว โปรดระมัดระวังในการดำเนินการ",
+            "warning": "ไม่พบพฤติกรรมที่เป็นอันตรายที่เป็นที่รู้จัก แต่ธุรกรรมนี้มีลักษณะที่อาจเป็นความเสี่ยงต่อกระเป๋าเงินของท่าน",
+            "malicious": "การเซ็นชื่อในธุรกรรมนี้อาจทำให้ท่านสูญเสียการเข้าถึงสิ่งที่อยู่ในกระเป๋าเงินของท่านทั้งหมด"
+          },
+          "event_row": {
+            "unlimited": "ไม่ จำกัด",
+            "types": {
+              "send": "ส่ง",
+              "receive": "รับ",
+              "approve": "อนุมัติ",
+              "revoke": "เพิกถอน"
+            }
+          }
+        },
+        "details_card": {
+          "title": "รายละเอียด",
+          "types": {
+            "chain": "เครือข่าย",
+            "contract": "สัญญา",
+            "contract_created": "สร้างสัญญา",
+            "to": "ถึง",
+            "function": "ฟังก์ชั่น",
+            "source_code": "รหัสต้นฉบับ",
+            "nonce": "Nonce"
+          },
+          "unknown": "ไม่ทราบ"
+        },
+        "message_card": {
+          "title": "ข้อความ",
+          "copy": "คัดลอก"
+        },
+        "profile_section": {
+          "signing_with": "เทียบลายเซ็นด้วย",
+          "free_to_sign": "เล่นฟรี",
+          "no_native_balance": "ไม่มี %{symbol}",
+          "on_network": "บน %{network}"
+        },
+        "buttons": {
+          "cancel": "ยกเลิก",
+          "confirm": "􀎽 ส่งธุรกรรม",
+          "confirming": "ยืนยัน",
+          "get_native_token": "รับ %{symbol}",
+          "buy_native_token": "ซื้อ %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "นาทีที่ผ่านมา",
+          "minutes_ago": "นาทีที่แล้ว",
+          "hour_ago": "ชั่วโมงที่ผ่านมา",
+          "hours_ago": "หลายชั่วโมงที่ผ่านมา",
+          "today": "วันนี้",
+          "day_ago": "เมื่อวันก่อน",
+          "days_ago": "เมื่อวันก่อน",
+          "week_ago": "เมื่อสัปดาห์ก่อน",
+          "weeks_ago": "เมื่อสัปดาห์ก่อน",
+          "month_ago": "เมื่อเดือนก่อน",
+          "months_ago": "เมื่อเดือนก่อน"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "การเชื่อมต่อออฟไลน์ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ",
+      "user_is_online": "เชื่อมต่อแล้ว! คุณกลับไปออนไลน์อีกครั้ง"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "ค้นหาหรือใส่เว็บไซต์"
+      },
+      "control_panel": {
+        "connected": "เชื่อมต่อแล้ว",
+        "not_connected": "ไม่ได้เชื่อมต่อ",
+        "switch_wallet": "สลับกระเป๋าสตางค์",
+        "switch_network": "สลับเครือข่าย",
+        "disconnect": "ยกเลิกการเชื่อมต่อ",
+        "favorite": "รายการโปรด",
+        "undo_favorite": "เลิกทำ",
+        "connect": "เชื่อมต่อ",
+        "swap": "สลับ",
+        "bridge": "สะพาน",
+        "more": "เพิ่มเติม"
+      },
+      "error": {
+        "title": "มีบางอย่างผิดพลาด",
+        "default_msg": "เกิดข้อผิดพลาดในการโหลดหน้า กรุณาลองอีกครั้ง"
+      },
+      "no_wc_needed": {
+        "title": "อุ๊ย!",
+        "description": "ดูเหมือนว่าคุณพยายามเชื่อมต่อกับแอปนี้ผ่าน WalletConnect ซึ่งไม่จำเป็นอีกต่อไปกับเบราว์เซอร์ในแอปของ Rainbow กลับไปเลือก \"MetaMask\" แล้วทุกอย่างจะทำงานได้ดี",
+        "cta": "รับทราบ"
+      },
+      "provider_error": {
+        "unsupported_chain": "โซ่ที่ไม่รองรับ",
+        "no_active_session": "คุณต้องเชื่อมต่อกับแอปก่อนที่จะพยายามสลับโซ่"
+      },
+      "homepage": {
+        "trending": "เทรนด์",
+        "recents": "ล่าสุด",
+        "favorites": "รายการโปรด"
+      },
+      "search": {
+        "find_apps_and_more": "ค้นหาแอปและอื่นๆ",
+        "more_results": "ผลลัพธ์เพิ่มเติม",
+        "search": "ค้นหา"
+      },
+      "menus": {
+        "favorite": "รายการโปรด",
+        "home": "หน้าหลัก",
+        "undo_favorite": "เลิกทำรายการโปรด",
+        "remove": "ลบ",
+        "forward": "ส่งต่อ",
+        "back": "ย้อนกลับ",
+        "share": "แบ่งปัน",
+        "close_all_tabs": "ปิดแท็บทั้งหมด %{numberOfClosableTabs} แท็บ",
+        "close_both_tabs": "ปิดทั้งสองแท็บ",
+        "close_this_tab": "ปิดแท็บนี้",
+        "close_tab": "ปิดแท็บ",
+        "new_tab": "แท็บใหม่"
+      }
+    },
+    "trending_tokens": {
+      "all": "ทั้งหมด",
+      "no_results": {
+        "title": "ไม่มีผลลัพธ์",
+        "body": "ลองเรียกดูช่วงเวลาที่กว้างขึ้นหรือเครือข่ายหรือหมวดหมู่ที่แตกต่าง"
+      },
+      "and": "และ",
+      "and_others": {
+        "one": "และ%{count} อื่น",
+        "other": "และ%{count} อื่น ๆ"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "เทรนด์",
+          "RAINBOW": "ค่าธรรมเนียม Rainbow",
+          "NEW": "ใหม่",
+          "FARCASTER": "ฟาร์คาสเตอร์"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "เรียงลำดับ",
+            "menuOption": "ค่าเริ่มต้น"
+          },
+          "VOLUME": "ปริมาณ",
+          "MARKET_CAP": "มูลค่าตามตลาด",
+          "TOP_GAINERS": "ผู้ที่ได้กำไรมากที่สุด",
+          "TOP_LOSERS": "ผู้ที่ขาดทุนมากที่สุด"
+        },
+        "time": {
+          "H12": "12 ชั่วโมง",
+          "H12_ABBREVIATED": "12ชม.",
+          "H24": "24 ชั่วโมง",
+          "H24_ABBREVIATED": "24h",
+          "D7": "1 สัปดาห์",
+          "D3": "3 วัน"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "กำหนดค่าเครือข่าย",
+        "tap_the": "แตะที่",
+        "button_to_set_up": "ปุ่มด้านล่างเพื่อตั้งค่า"
+      },
+      "drop_here_to_unpin": "วางที่นี่เพื่อปลดหมุด",
+      "edit": "แก้ไข",
+      "network": "เครือข่าย",
+      "networks": "เครือข่าย",
+      "drag_to_rearrange": "ลากเพื่อจัดเรียงใหม่",
+      "show_less": "แสดงน้อยลง",
+      "more": "เพิ่มเติม",
+      "show_more": "เครือข่ายเพิ่มเติม",
+      "all_networks": "ทุกเครือข่าย",
+      "search": "ค้นหา"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "ที่อยู่หรือ ENS",
+        "suggested_users": "ผู้ใช้ที่แนะนำ",
+        "airdrop_lists": "รายการ Airdrop",
+        "max_recipients_reached": "จำนวนผู้รับสูงสุด %{maxRecipientCount} คนถูกใช้แล้ว"
+      },
+      "image_upload_error": {
+        "title": "ขออภัย เกิดข้อผิดพลาดในการอัปโหลดรูปภาพของคุณ.",
+        "subtitle": "กรุณาลองอีกครั้ง."
+      },
+      "network_field": {
+        "balance": "ยอดคงเหลือ: %{balance}",
+        "not_enough_funds": "เงินไม่เพียงพอที่จะเปิดตัวโทเค็น"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "ยอดคงเหลือที่มีอยู่: %{balance}",
+        "title": "ซื้อโทเค็นล่วงหน้า"
+      },
+      "review": {
+        "token_allocation": "การจัดสรรโทเค็น",
+        "your_share": "ส่วนที่คุณถือครอง",
+        "airdropping": "การกระจายทางอากาศ",
+        "about": "เกี่ยวกับ",
+        "total_cost": "ค่าใช้จ่ายทั้งหมด",
+        "initial_price": "ราคาเริ่มต้น",
+        "market_cap": "มูลค่าตามราคาตลาด",
+        "total_supply": "อุปทานทั้งหมด",
+        "network": "เครือข่าย"
+      },
+      "creating": {
+        "deploying": "กำลังเรียกใช้งาน %{symbol}..."
+      },
+      "success": {
+        "title": "%{symbol} เปิดตัวแล้ว!",
+        "congrats": "ยินดีด้วย คุณเพิ่งเปิดตัว %{name} ไปทั่วโลก! แชร์เพื่อกระจายบรรยากาศดีๆ."
+      },
+      "input_errors": {
+        "too_long": "ยาวเกินไป, เพื่อน.",
+        "invalid_input": "ข้อมูลไม่ถูกต้อง",
+        "symbol_required": "ต้องระบุสัญลักษณ์",
+        "name_required": "ต้องระบุชื่อ",
+        "too_big": "ใหญ่เกินไป.",
+        "must_be_greater_than_0": "ต้องมากกว่า 0",
+        "amount_is_greater_than_balance": "จำนวนมากกว่ายอดคงเหลือ",
+        "amount_is_greater_than_max_prebuy_amount": "เกินจำนวนการซื้อสูงสุดล่วงหน้า %{maxPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_is_less_than_min_prebuy_amount": "ต้องมากกว่าจำนวนการซื้อล่วงหน้าขั้นต่ำ %{minPrebuyAmount} %{chainNativeAssetSymbol}",
+        "amount_too_small": "จำนวนเงินน้อยเกินไป! ลองเพิ่มอีกเล็กน้อย!"
+      },
+      "titles": {
+        "total_supply": "อุปทานทั้งหมด",
+        "ticker": "สัญลักษณ์",
+        "name": "ชื่อ",
+        "network": "เครือข่าย",
+        "description": "คำอธิบาย",
+        "airdrop": "Airdrop ให้เพื่อน",
+        "required_info": "ข้อมูลที่จำเป็น",
+        "about": "เกี่ยวกับ",
+        "token_allocation": "การจัดสรรโทเค็น",
+        "token_allocation_breakdown": "รายละเอียดการจัดสรรโทเค็น",
+        "mcap": "มูลค่าตลาด"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "ใส่ชื่อเหรียญ",
+        "describe_your_coin": "อธิบายเหรียญของคุณ"
+      },
+      "buttons": {
+        "hold_to_create": "กดค้างเพื่อสร้าง",
+        "creating": "กำลังสร้าง...",
+        "share_link": "แชร์ลิงค์",
+        "token_allocation_info": "ข้อมูลเพิ่มเติม",
+        "got_it": "รับทราบ",
+        "cancel": "ยกเลิก"
+      },
+      "header": {
+        "new_coin": "เหรียญใหม่",
+        "review": "รีวิว",
+        "creating": "กำลังสร้าง"
+      },
+      "links": {
+        "x": {
+          "name": "X (ทวิตเตอร์)",
+          "placeholder": "ชื่อผู้ใช้"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "ช่อง"
+        },
+        "farcaster": {
+          "name": "ฟาร์คาสเตอร์",
+          "placeholder": "ชื่อผู้ใช้"
+        },
+        "website": {
+          "name": "เว็บไซต์",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "อื่น ๆ",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "เพิ่มอีก"
+      },
+      "discard_and_exit": "ยกเลิก & ออกจากการ",
+      "airdrops_sheet": {
+        "claim_button_text": "เคลม",
+        "empty_state_title": "ยังไม่มี Airdrop",
+        "title": "ขอรับเหรียญ Rainbow"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "กำลังโหลด",
+          "subtitle_has_airdrops": "พร้อมที่จะรับ",
+          "subtitle_no_airdrops": "ยังไม่มี Airdrop",
+          "title": "Airdrops",
+          "title_singular": "Airdrop"
+        },
+        "launch": {
+          "line_one": "เปิดตัว\n",
+          "line_two": "เหรียญของคุณ"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "โดย",
+        "claiming": "กำลังเรียกร้อง",
+        "created_by": "สร้างโดย %{name}",
+        "gifted_to": "มอบให้แก่",
+        "hold_to_claim": "กดค้างเพื่อรับแบบอัตโนมัติ",
+        "hold_to_retry": "กดค้างเพื่อทดลองใหม่",
+        "successfully_claimed": "ได้รับแบบอัตโนมัติเรียบร้อย",
+        "title": "รับ $%{symbol}",
+        "to_claim_on": "เพียงรับบน %{network}",
+        "view_coin": "ดูเหรียญ",
+        "you": "คุณ"
+      },
+      "errors": {
+        "header": "ข้อผิดพลาดในการเปิดตัวโทเค็น",
+        "contract_interaction_failed": "การโต้ตอบสัญญาล้มเหลว",
+        "gas_estimation_failed": "การประมาณการค่าแก๊สล้มเหลว",
+        "insufficient_funds": "เงินทุนไม่เพียงพอ",
+        "unknown_error": "ข้อผิดพลาดที่ไม่รู้จัก",
+        "transaction_failed": "การทำธุรกรรมล้มเหลว",
+        "wallet_connection_error": "ข้อผิดพลาดในการเชื่อมต่อกระเป๋า",
+        "invalid_params": "พารามิเตอร์ไม่ถูกต้อง",
+        "missing_required_param": "ขาดพารามิเตอร์ที่จำเป็น",
+        "unsupported_network": "เครือข่ายนี้ไม่รองรับการเปิดตัวโทเค็น"
+      }
+    },
+    "done": "เสร็จสิ้น",
+    "copy": "คัดลอก",
+    "paste": "วาง",
+    "new": "ใหม่",
+    "market_data": {
+      "vol": "VOL",
+      "price": "ราคา",
+      "mcap": "มูลค่าตลาด"
+    },
+    "king_of_hill": {
+      "title": "เปิดตัว",
+      "launch": "เปิดตัว",
+      "current_king": "ราชาปัจจุบัน",
+      "last_winner": "ผู้ชนะครั้งล่าสุด",
+      "no_previous_winner": "ไม่มีผู้ชนะก่อนหน้านี้",
+      "round_ends_in": "สิ้นสุดรอบใน",
+      "how_it_works": "วิธีการทำงาน",
+      "starting_next_round": "เริ่มรอบถัดไป",
+      "left": "ซ้าย",
+      "king_of_the_hill": "ราชาแห่งเขา",
+      "name": "ชื่อ",
+      "explain_sheet": {
+        "next": "ถัดไป",
+        "got_it": "รับทราบ",
+        "steps": {
+          "step_1": {
+            "title": "การแข่งขันกำลังดำเนินอยู่",
+            "subtitle_parts": [
+              "ราชาปัจจุบันคือโทเค็นที่ถูกสร้างขึ้นในช่วง 30 วันที่ผ่านมาและมีจำนวน",
+              "ปริมาณการซื้อ",
+              "วันนี้"
+            ]
+          },
+          "step_2": {
+            "title": "หนึ่งมงกุฎต่อวัน",
+            "subtitle_parts": [
+              "ที่",
+              "เที่ยงคืน (12:00 น. UTC), ",
+              "โทเค็นชั้นนำจะได้รับการสวมมงกุฎเป็นผู้ชนะประจำวัน"
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "การพยากรณ์",
+        "subtitle": "เดิมพันกับเหตุการณ์ในโลกจริง"
+      },
+      "explain_sheet": {
+        "next": "ถัดไป",
+        "get_started": "เริ่มต้นใช้งาน",
+        "title": "การพยากรณ์",
+        "steps": {
+          "step_1": {
+            "title": "การพยากรณ์",
+            "subtitle_parts": [
+              "ลองวิธีใหม่ในการติดตามเหตุการณ์ในตลาด ขับเคลื่อนโดย Polymarket"
+            ]
+          },
+          "step_2": {
+            "title": "เดิมพันได้ทุกอย่าง",
+            "subtitle_parts": [
+              "เลือกตลาดที่คุณชอบ วางตำแหน่งของคุณ และดูว่ามันไปทางไหน"
+            ]
+          },
+          "step_3": {
+            "title": "เลือกผลลัพธ์ของคุณ",
+            "subtitle_parts": [
+              "แต่ละตลาดมีตัวเลือกที่ชัดเจน เลือกสิ่งที่คุณเชื่อและติดตามความคืบหน้า"
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "การพยากรณ์"
+      },
+      "new_position": {
+        "title": "วางเดิมพัน",
+        "amount": "จำนวน",
+        "chance_of_outcome": "โอกาสของผลลัพธ์",
+        "to_win": "เพื่อชนะ",
+        "spread": "สเปรด",
+        "hold_to_place_bet": "กดค้างเพื่อวางเดิมพัน",
+        "placing_bet": "กำลังวางเดิมพัน...",
+        "approving_trading": "กำลังอนุมัติการเทรด...",
+        "converting_collateral": "กำลังแปลงหลักประกัน...",
+        "confirming_order": "กำลังยืนยันคำสั่ง...",
+        "deposit_funds": "ฝากเงิน",
+        "average_price": "ราคาเฉลี่ย",
+        "no_liquidity_title": "ไม่มีสภาพคล่อง",
+        "no_liquidity_description": "ไม่มีผู้ขายสำหรับผลลัพธ์นี้",
+        "insufficient_liquidity_title": "สภาพคล่องไม่เพียงพอ",
+        "insufficient_liquidity_description": "ลองใช้จำนวนที่น้อยลงสำหรับคำสั่งซื้อนี้",
+        "errors": {
+          "not_enough_liquidity": "ไม่มีสภาพคล่องเพียงพอในการสั่งซื้อตามจำนวนเต็ม.",
+          "please_lower_amount": "กรุณาลดจำนวนเงินและลองอีกครั้ง.",
+          "no_liquidity_at_price": "ไม่มีสภาพคล่องในราคานี้.",
+          "trading_approval_failed_title": "ไม่สามารถอนุมัติการเทรดได้",
+          "trading_approval_failed_message": "กรุณาลองอีกครั้ง.",
+          "collateral_conversion_failed_title": "ไม่สามารถแปลงหลักประกันได้",
+          "collateral_conversion_failed_message": "กรุณาลองอีกครั้ง."
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "กดค้างเพื่อรับแบบอัตโนมัติ",
+        "hold_to_clear": "กดค้างเพื่อล้าง",
+        "hold_to_cash_out": "กดค้างเพื่อขึ้นเงินออก",
+        "claiming": "กำลังเรียกร้อง...",
+        "clearing": "กำลังล้าง...",
+        "cashing_out": "กำลังขึ้นเงินออก...",
+        "confirming_order": "กำลังยืนยันคำสั่ง...",
+        "position_value": "ค่าตำแหน่ง"
+      },
+      "cash_out": {
+        "title": "ขึ้นเงินออกเดิมพัน",
+        "current_price": "ราคาปัจจุบัน",
+        "average_price": "ราคาเฉลี่ย",
+        "profit_loss": "กำไร / ขาดทุน",
+        "receive": "รับ",
+        "spread": "สเปรด",
+        "cash_out": "ขึ้นเงินออก",
+        "no_liquidity_title": "ไม่มีสภาพคล่อง",
+        "no_liquidity_description": "ไม่มีผู้ซื้อสำหรับผลลัพธ์นี้",
+        "insufficient_liquidity_title": "สภาพคล่องไม่เพียงพอ",
+        "insufficient_liquidity_description": "ลองใช้จำนวนที่น้อยลงเพื่อถอนเงินออก"
+      },
+      "search": {
+        "placeholder": "ค้นหาตลาดการพยากรณ์",
+        "input_placeholder": "ค้นหาตลาด",
+        "no_results": "ไม่พบผลลัพธ์"
+      },
+      "event": {
+        "outcomes": "ผลลัพธ์",
+        "about": "เกี่ยวกับ",
+        "show_rules": "แสดงกฎ",
+        "rules": "กฎ",
+        "end_date": "วันที่สิ้นสุด",
+        "resolution_source": "ที่มาของการแก้ไข",
+        "category": "หมวดหมู่",
+        "hide_resolved": "ซ่อนไอเทมที่แก้ไขแล้ว",
+        "show_resolved": "แสดงไอเทมที่แก้ไขแล้ว",
+        "open_positions": "ตำแหน่งที่เปิดอยู่",
+        "market_resolved": "ตลาดที่แก้ไขแล้ว",
+        "volume_suffix": "VOL",
+        "show_less": "แสดงน้อยลง",
+        "show_more": "แสดงเพิ่มเติม",
+        "resolved": "แก้ไขแล้ว"
+      },
+      "position": {
+        "outcome": "ผลลัพธ์",
+        "odds": "อัตราต่อรอง",
+        "bet": "เดิมพัน",
+        "won": "ชนะ",
+        "to_win": "เพื่อชนะ",
+        "claim": "เคลม",
+        "clear": "ยกเลิก",
+        "cash_out": "ขึ้นเงินออก",
+        "no_open_positions": "ไม่มีตำแหน่งเปิด",
+        "won_badge": "ชนะ",
+        "lost_badge": "แพ้",
+        "learn_more": "เรียนรู้เพิ่มเติมเกี่ยวกับการพยากรณ์"
+      },
+      "tabs": {
+        "browse": "เรียกดู",
+        "portfolio": "พอร์ตโฟลิโอ"
+      },
+      "market": {
+        "buy_outcome": "ซื้อ %{outcome}"
+      },
+      "bet_types": {
+        "winner": "ผู้ชนะ",
+        "spreads": "สเปรด",
+        "totals": "ทั้งหมด",
+        "other": "อื่น ๆ"
+      },
+      "sports": {
+        "vs": "เทียบกับ",
+        "live": "ถ่ายทอดสด",
+        "game_best_of": "เกม %{currentPeriod} - ดีที่สุดจาก %{bestOf}",
+        "final": "รอบชิงชนะเลิศ",
+        "no_games": "ไม่มีการแข่งขันวันนี้หรือพรุ่งนี้"
+      },
+      "outcomes": {
+        "yes": "ใช่",
+        "yes_badge": "ใช่",
+        "no_badge": "ไม่"
+      },
+      "errors": {
+        "title": "ข้อผิดพลาด",
+        "failed_to_place_bet": "การวางเดิมพันไม่สำเร็จ กรุณาลองอีกครั้ง",
+        "failed_to_cash_out": "การขึ้นเงินออกไม่สำเร็จ กรุณาลองอีกครั้ง",
+        "failed_to_claim": "การเรียกร้องตำแหน่งไม่สำเร็จ กรุณาลองอีกครั้ง"
+      },
+      "account": {
+        "hide_lost_bets": "ซ่อนการเดิมพันที่แพ้",
+        "show_lost_bets": "แสดงการเดิมพันที่แพ้",
+        "lost_bets_dont_clear": "การเดิมพันที่แพ้ไม่ได้ถูกลบโดยอัตโนมัติ. คุณสามารถลบได้ด้านล่าง."
+      },
+      "in_review": "อยู่ระหว่างการตรวจสอบ"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "ขอแนะนำ",
+        "rainbow_token": "โทเค็น Rainbow",
+        "description_prefix": "ขอต้อนรับ ",
+        "description_suffix": " ตรวจสอบว่าคุณมีสิทธิ์รับ airdrop ตอนนี้หรือไม่",
+        "check_eligibility": "ตรวจสอบสิทธิ์"
+      },
+      "feature_card": {
+        "subtitle": "ขอต้อนรับ $RNBW ตรวจสอบสิทธิ์ของคุณตอนนี้"
+      },
+      "claim": {
+        "claim_title": "รับ $RNBW",
+        "available_to_claim": "พร้อมสำหรับการรับ",
+        "your_airdrop": "Airdrop ของคุณ",
+        "your_airdrop_description": "ขอบคุณที่ใช้ Rainbow Airdrop ของคุณถูกคำนวณจากกิจกรรมก่อนหน้าของคุณ",
+        "claim_failed_title": "เกิดข้อผิดพลาดในการขอรับรางวัล",
+        "claim_failed_message": "กรุณาลองอีกครั้ง.",
+        "claim_later": "ขอรับภายหลัง",
+        "almost_there": "ใกล้แล้ว..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "ขอรับ Airdrop แล้ว",
+        "you_claimed": "คุณขอรับ"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "ขอรับรางวัลแล้ว",
+        "you_claimed": "คุณขอรับ"
+      },
+      "airdrop": {
+        "no_airdrop": "ไม่มี Airdrop",
+        "no_airdrop_description": "กระเป๋าเงินนี้ไม่ได้รับ airdrop",
+        "already_claimed": "ขอรับแล้ว",
+        "already_claimed_description": "คุณได้ขอรับ airdrop ของคุณแล้ว"
+      },
+      "airdrop_card": {
+        "your_airdrop": "Airdrop ของคุณ"
+      },
+      "how_to_earn": {
+        "earn_rewards": "รับรางวัล",
+        "description": "รับ $RNBW โดยการสวอปโทเค็น จะมีวิธีรับเพิ่มอีกเร็วๆ นี้"
+      },
+      "loading_labels": {
+        "checking_historical_activity": "กำลังตรวจสอบกิจกรรมย้อนหลัง...",
+        "checking_eligibility": "กำลังตรวจสอบสิทธิ์...",
+        "claiming_rewards": "กำลังขอรับรางวัล...",
+        "submitting_transaction": "กำลังส่งธุรกรรม...",
+        "claiming_airdrop": "กำลังขอรับ Airdrop...",
+        "counting_your_points": "กำลังนับพอยท์ของคุณ...",
+        "oh_i_see": "อ๋อ เข้าใจแล้ว..."
+      },
+      "longer_than_usual": "การขอรับใช้เวลานานกว่าปกติ อาจใช้เวลาสูงสุดหนึ่งนาที"
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "Airdrop",
+        "rewards": "รางวัล"
+      },
+      "shared": {
+        "tier_label": "ระดับ %{tierName}",
+        "loyalty_progress": "ความคืบหน้าความภักดี",
+        "fee_cashback": "เงินคืนค่าธรรมเนียม"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "สเตกเพื่อไปยังระดับถัดไป"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "สเตกเพื่อปลดล็อก"
+      },
+      "staking_card": {
+        "stake": "สเตก",
+        "enable_staking": "เปิดใช้งานการสเตก",
+        "buy_rnbw": "ซื้อ RNBW",
+        "unstake": "ถอนสเตก",
+        "available_to_stake": "พร้อมสำหรับการสเตก",
+        "available_to_add": "พร้อมสำหรับการเพิ่ม",
+        "minimum_stake_amount_required": "คุณต้องมีอย่างน้อย %{minStakeAmount} RNBW เพื่อทำการสเตก"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "รายได้ตลอดอายุการใช้งาน",
+        "exit_fee_rewards": "รางวัลค่าธรรมเนียมการออก"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "ถึงจุดคุ้มทุนแล้ว!",
+        "earned_prefix": "คุณได้รับ ",
+        "earned_middle": " จากพูล แค่อีก ",
+        "earned_suffix": " เพื่อไปถึงกำไรล้วนๆ"
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "กดค้างเพื่อสเตก",
+        "confirm_button_error": "ไม่สามารถสเตกได้",
+        "confirm_button_loading": "กำลังสเตก...",
+        "confirm_button_over_balance": "RNBW ไม่เพียงพอ",
+        "confirm_button_zero_amount": "ป้อนจำนวน",
+        "execution_error_title": "เกิดข้อผิดพลาดในการสเตก",
+        "insufficient_gas": "แก๊สไม่เพียงพอ",
+        "quote_error": "ไม่สามารถเตรียมการสเตกได้",
+        "receive": "รางวัลจะถูกรับโดยอัตโนมัติ",
+        "title": "สเตก $RNBW",
+        "minimum_amount": "ขั้นต่ำ 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "เราขอแนะนำ",
+        "title": "กำลังวางเดิมทุน",
+        "description": "สเตก RNBW เพื่อปลดล็อกระดับสถานะและสิทธิประโยชน์สำหรับสมาชิกสุดพิเศษ",
+        "fee_cashback": "เงินคืนค่าธรรมเนียม",
+        "fee_cashback_subtitle": "รับคืนค่าธรรมเนียมสูงสุด 100% เป็น RNBW ที่สเตกไว้",
+        "exit_fee_title": "ค่าธรรมเนียมออก %{exitFeePercentage}%",
+        "exit_fee_subtitle": "คุณสามารถยกเลิกการสเตกได้ทุกเมื่อ เพียงจ่ายค่าธรรมเนียมการออก %{exitFeePercentage}% ซึ่งจะถูกแจกจ่ายให้กับผู้สเตกรายอื่น",
+        "stay_in_to_earn_more": "อยู่ต่อเพื่อรับมากขึ้น",
+        "stay_in_to_earn_more_subtitle": "เมื่อมีคนยกเลิกการสเตก RNBW ของตน ค่าธรรมเนียมการออกจะกลับไปให้กับผู้ที่ยังอยู่ในพูล",
+        "enable_staking": "เปิดใช้งานการสเตก"
+      },
+      "unstake_sheet": {
+        "exit_fee": "ค่าธรรมเนียมออก",
+        "warning_description": "การยกเลิกการสเตกจะเรียกเก็บค่าธรรมเนียม %{exitFeePercentage}% จากยอดที่คุณสเตกอยู่ในปัจจุบัน",
+        "unstake_failed_title": "การถอนสินทรัพย์ล้มเหลว",
+        "unstake_failed_message": "เกิดข้อผิดพลาดขณะถอนสเตก RNBW ของคุณ โปรดลองอีกครั้ง",
+        "unstake_title": "ถอนสเตก $%{symbol}",
+        "receive": "รับ",
+        "total_return": "ผลตอบแทนรวม",
+        "hold_to_unstake": "กดค้างเพื่อถอนสเตก",
+        "unstaking": "กำลังถอนสเตก..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "กู้คืนกระเป๋าเงินของคุณ",
+      "restore": "คืนสภาพ",
+      "dismiss": "ยกเลิก",
+      "cause_passcode_disabled": "ดูเหมือนว่าคุณอาจจะปิดรหัสผ่านของคุณ",
+      "cause_switched_devices": "ดูเหมือนว่าคุณอาจจะเปลี่ยนอุปกรณ์",
+      "resolution_enable_passcode": "เพื่อใช้กระเป๋าเงินของคุณ เปิดใช้งานอีกครั้งในการตั้งค่าอุปกรณ์ของคุณ",
+      "resolution_restore_backup": "เพื่อใช้กระเป๋าเงินของคุณ กู้คืนจากการสำรองข้อมูลหรือคืนค่าประโยคการกู้คืนลับของคุณ"
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "รับรางวัล",
+      "this_transaction_will_earn": "ธุรกรรมนี้จะได้รับประมาณ "
+    }
+  }
+}

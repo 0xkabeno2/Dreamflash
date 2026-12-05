@@ -1,0 +1,105 @@
+import { OperationType, type SafeTransaction } from '@polymarket/builder-relayer-client';
+import { ethers, type BigNumber } from 'ethers';
+import { type Address } from 'viem';
+
+import {
+  POLYGON_USDC_ADDRESS,
+  POLYMARKET_COLLATERAL_OFFRAMP_ADDRESS,
+  POLYMARKET_COLLATERAL_ONRAMP_ADDRESS,
+  POLYMARKET_PUSD_ADDRESS,
+} from '@/features/polymarket/constants';
+import { getMissingErc20ApprovalTransaction } from '@/features/polymarket/utils/erc20Approval';
+import { type PolymarketWallet } from '@/features/polymarket/utils/polymarketWallet';
+import { waitForRelayerTransaction } from '@/features/polymarket/utils/relayExecution';
+import { getErc20Balance } from '@/features/token/data/api/erc20Read';
+import { getProvider } from '@/handlers/web3';
+import { ChainId } from '@rainbow-me/swaps';
+
+// ========== Contracts ==========
+
+const polygonProvider = getProvider({ chainId: ChainId.polygon });
+const collateralRampInterface = new ethers.utils.Interface([
+  'function wrap(address _asset, address _to, uint256 _amount)',
+  'function unwrap(address _asset, address _to, uint256 _amount)',
+]);
+
+// ========== Transaction Builders ==========
+
+function buildWrapUsdcToPusdTransaction(recipient: Address, amount: BigNumber): SafeTransaction {
+  return {
+    to: POLYMARKET_COLLATERAL_ONRAMP_ADDRESS,
+    data: collateralRampInterface.encodeFunctionData('wrap', [POLYGON_USDC_ADDRESS, recipient, amount]),
+    value: '0',
+    operation: OperationType.Call,
+  };
+}
+
+function buildUnwrapPusdToUsdcTransaction(recipient: Address, amount: BigNumber): SafeTransaction {
+  return {
+    to: POLYMARKET_COLLATERAL_OFFRAMP_ADDRESS,
+    data: collateralRampInterface.encodeFunctionData('unwrap', [POLYGON_USDC_ADDRESS, recipient, amount]),
+    value: '0',
+    operation: OperationType.Call,
+  };
+}
+
+// ========== Public API ==========
+
+export async function getPolygonUsdcBalance(address: Address): Promise<BigNumber> {
+  return getErc20Balance({ owner: address, provider: polygonProvider, tokenAddress: POLYGON_USDC_ADDRESS });
+}
+
+export async function buildUnwrapPusdToUsdcTransactions({
+  amount,
+  proxyAddress,
+  recipient,
+}: {
+  amount: BigNumber;
+  proxyAddress: Address;
+  recipient: Address;
+}): Promise<SafeTransaction[]> {
+  return [
+    ...(await getMissingErc20ApprovalTransaction({
+      amount: amount.toString(),
+      owner: proxyAddress,
+      provider: polygonProvider,
+      spender: POLYMARKET_COLLATERAL_OFFRAMP_ADDRESS,
+      tokenAddress: POLYMARKET_PUSD_ADDRESS,
+    })),
+    buildUnwrapPusdToUsdcTransaction(recipient, amount),
+  ];
+}
+
+export async function buildEnsureUsdcBalanceTransactions({
+  amount,
+  proxyAddress,
+}: {
+  amount: BigNumber;
+  proxyAddress: Address;
+}): Promise<SafeTransaction[]> {
+  const usdcBalance = await getPolygonUsdcBalance(proxyAddress);
+  if (usdcBalance.gte(amount)) return [];
+
+  return buildUnwrapPusdToUsdcTransactions({
+    amount: amount.sub(usdcBalance),
+    proxyAddress,
+    recipient: proxyAddress,
+  });
+}
+
+export async function wrapUsdcToPusd({ amount, wallet }: { amount: BigNumber; wallet: PolymarketWallet }): Promise<void> {
+  const proxyAddress = wallet.address;
+  const transactions = [
+    ...(await getMissingErc20ApprovalTransaction({
+      amount: amount,
+      owner: proxyAddress,
+      provider: polygonProvider,
+      spender: POLYMARKET_COLLATERAL_ONRAMP_ADDRESS,
+      tokenAddress: POLYGON_USDC_ADDRESS,
+    })),
+    buildWrapUsdcToPusdTransaction(proxyAddress, amount),
+  ];
+
+  const description = 'wrap USDC.e to pUSD';
+  await waitForRelayerTransaction(await wallet.execute(transactions, description), description);
+}

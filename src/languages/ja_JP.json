@@ -1,0 +1,3981 @@
+{
+  "translation": {
+    "account": {
+      "hide": "非表示",
+      "label_24h": "24時間",
+      "label_asset": "資産",
+      "label_price": "価格",
+      "label_quantity": "数量",
+      "label_status": "ステータス",
+      "label_total": "合計",
+      "low_market_value": "市場価値が低い場合",
+      "no_market_value": "市場価値がない場合",
+      "show": "表示",
+      "show_all": "すべて表示",
+      "show_less": "表示を短縮",
+      "tab_tokens": "トークン",
+      "tab_balances_empty_state": "残高",
+      "tab_balances_tooltip": "イーサリアムとトークンの残高",
+      "tab_claimables": "請求可能",
+      "tab_collectibles": "コレクタブル",
+      "tab_interactions": "インタラクション",
+      "tab_interactions_tooltip": "スマートコントラクトのインタラクション",
+      "tab_investments": "プール",
+      "tab_savings": "貯蓄",
+      "tab_showcase": "ショーケース",
+      "tab_perps": "\"Perps\"",
+      "tab_polymarket": "予測",
+      "tab_positions": "ポジション",
+      "tab_rewards": "報酬",
+      "tab_transactions": "取引",
+      "tab_transactions_tooltip": "取引とトークンの送金",
+      "tab_uniquetokens": "ユニークトークン",
+      "tab_uniquetokens_tooltip": "ユニークトークン",
+      "token": "トークン",
+      "tokens": "トークン",
+      "tx_failed": "失敗",
+      "tx_fee": "手数料",
+      "tx_from": "送信元",
+      "tx_from_lowercase": "送信元",
+      "tx_hash": "トランザクションハッシュ",
+      "tx_pending": "保留中",
+      "tx_received": "受信済み",
+      "tx_self": "自分自身",
+      "tx_sent": "送信済み",
+      "tx_timestamp": "タイムスタンプ",
+      "tx_to": "宛先",
+      "tx_to_lowercase": "to",
+      "unknown_token": "不明なトークン"
+    },
+    "activity_list": {
+      "title": "アクティビティ",
+      "empty_state": {
+        "default_label": "まだ取引はありません",
+        "recycler_label": "まだ取引はありません",
+        "testnet_label": "テストネットのトランザクション履歴がスタートしました！"
+      }
+    },
+    "add_funds": {
+      "eth": {
+        "or_send_eth": "またはウォレットにETHを送信してください",
+        "send_from_another_source": "Coinbaseや他の取引所から送信するか、友人に頼んでください！"
+      },
+      "limit_left_this_week": "今週の残高：$%{remainingLimit}",
+      "limit_left_this_year": "今年の残高：$%{remainingLimit}",
+      "test_eth": {
+        "add_from_faucet": "蛇口から追加",
+        "or_send_test_eth": "またはテストETHをウォレットに送信してください",
+        "request_test_eth": "蛇口を通じてテストETHをリクエストしてください： %{testnetName}",
+        "send_test_eth_from_another_source": "テストETHを別の %{testnetName} ウォレットから送信するか、友人に頼んでください！"
+      },
+      "to_get_started_android": "始めるには、ETHを購入してください",
+      "to_get_started_ios": "始めるには、Apple PayでETHを購入してください",
+      "weekly_limit_reached": "週間の制限に達しました",
+      "yearly_limit_reached": "年間上限に達しました"
+    },
+    "assets": {
+      "unkown_token": "不明なトークン"
+    },
+    "avatar_builder": {
+      "emoji_categories": {
+        "activities": "アクティビティ",
+        "animals": "動物と自然",
+        "flags": "旗",
+        "food": "食べ物と飲み物",
+        "objects": "オブジェクト",
+        "smileys": "笑顔と人々",
+        "symbols": "シンボル",
+        "travel": "旅行と場所"
+      }
+    },
+    "back_up": {
+      "errors": {
+        "keychain_access": "バックアッププロセスを進めるためには認証が必要です",
+        "decrypting_data": "パスワードが間違っています！もう一度お試しください。",
+        "no_backups_found": "前回のバックアップが見つかりませんでした！",
+        "cant_get_encrypted_data": "現在、バックアップにアクセスできません。後でもう一度お試しください。",
+        "missing_pin": "PINコードの処理中に何か問題が発生しました。後でもう一度お試しください。",
+        "generic": "バックアップを試みる際にエラーが発生しました。エラーコード： %{errorCodes}",
+        "no_keys_found": "キーが見つかりませんでした。もう一度お試しください。",
+        "backup_not_found": "バックアップが見つかりませんでした。もう一度お試しください。",
+        "no_account_found": "バックアップファイルを取得できません。ログインしていることを確認してください。",
+        "damaged_wallet": "ウォレットをバックアップできません。キーチェーンデータが欠落しています。"
+      },
+      "wrong_pin": "入力したPINコードが正しくないため、バックアップを作成できません。正しいコードで再試行してください。",
+      "already_backed_up": {
+        "backed_up": "バックアップ済み",
+        "backed_up_manually": "手動でバックアップ済み",
+        "backed_up_message": "ウォレットはバックアップされました",
+        "imported": "インポート済み",
+        "imported_message": "ウォレットはインポートされました"
+      },
+      "wallet_group_title_plural": "ウォレットグループ %{walletGroupNumber}",
+      "wallet_group_title_singular": "ウォレットグループ",
+      "private_key_plural": "プライベートキー %{privateKeyNumber}",
+      "private_key_singluar": "プライベートキー",
+      "backup_deleted_successfully": "バックアップは正常に削除されました",
+      "cloud": {
+        "no_backups": "バックアップが見つかりません",
+        "failed_to_fetch_backups": "バックアップの取得に失敗しました",
+        "retry": "再試行",
+        "refresh": "更新",
+        "syncing_cloud_store": "%{cloudPlatformName}に同期中",
+        "fetching_backups": "%{cloudPlatformName}からバックアップを取得中",
+        "back_up_to_platform": "%{cloudPlatformName}にバックアップ",
+        "restore_from_platform": "%{cloudPlatformName}から復元する",
+        "restoration_in_progress": "復旧中",
+        "how_would_you_like_to_backup": "ウォレットのバックアップ方法を選択してください。",
+        "manage_platform_backups": "%{cloudPlatformName}バックアップを表示",
+        "cloud_platform_backup_settings": "%{cloudPlatformName}バックアップ設定",
+        "cloud_backup": "クラウドバックアップ",
+        "backing_up": "バックアップ中...",
+        "backup_success": "バックアップ成功",
+        "backup_failed": "バックアップ失敗",
+        "manual_backup": "手動バックアップ",
+        "back_to_cloud_platform_now": "今すぐ%{cloudPlatform}にバックアップ",
+        "add_wallet_to_cloud_backups": "このウォレットをクラウドバックアップに追加しますか？",
+        "enable_cloud_backups": "クラウドバックアップを有効にする",
+        "mayber_later": "後で",
+        "recommended_for_beginners": "初心者におすすめ。",
+        "choose_backup": "復元したいバックアップを選択してください",
+        "backup_to_cloud_now": "今すぐ%{cloudPlatformName}にバックアップ",
+        "choose_backup_cloud_description": "デバイスを紛失したり新しいものを購入した場合に復元できるように、%{cloudPlatform}に安全にウォレットをバックアップしましょう。",
+        "choose_backup_manual_description": "秘密のフレーズを安全な場所に保存して、手動でウォレットをバックアップしてください。",
+        "enable_cloud_backups_description": "ウォレットを手動でバックアップすることを好む場合、以下で行うことができます。",
+        "latest_backup": "最新のバックアップ: %{date}",
+        "back_up_all_wallets_to_cloud": "すべてのウォレットを%{cloudPlatformName}にバックアップ",
+        "most_recent_backup": "最も最近のバックアップ",
+        "out_of_date": "最新ではありません",
+        "up_to_date": "最新です",
+        "older_backups": "以前のバックアップ",
+        "no_older_backups": "以前のバックアップがありません",
+        "older_backups_title": "%{date} %{time}時",
+        "statuses": {
+          "not_enabled": "無効",
+          "syncing": "同期中",
+          "out_of_date": "最新ではありません",
+          "up_to_date": "最新です"
+        },
+        "password": {
+          "a_password_youll_remember_part_one": "このパスワードは",
+          "not": "復元できません",
+          "a_password_youll_remember_part_two": "。忘れずに覚えているパスワードを選んでください。",
+          "backup_password": "パスワード",
+          "choose_a_password": "バックアップを保護するためにパスワードを作成してください",
+          "confirm_backup": "バックアップの確認",
+          "enter_backup_password": "バックアップパスワードを入力してください",
+          "to_restore_from_backup": "このバックアップから復元するには、バックアップ時に作成したパスワードを入力してください",
+          "confirm_password": "パスワードの確認",
+          "confirm_placeholder": "パスワードを再入力",
+          "it_cant_be_recovered": "回復することはできません！",
+          "minimum_characters": "最小 %{minimumLength} 文字",
+          "passwords_dont_match": "パスワードが一致しません",
+          "strength": {
+            "level1": "弱いパスワード",
+            "level2": "良いパスワード",
+            "level3": "素晴らしいパスワード",
+            "level4": "強力なパスワード"
+          },
+          "use_a_longer_password": "より長いパスワードを使用してください"
+        }
+      },
+      "confirm_password": {
+        "add_to_cloud_platform": "%{cloudPlatformName} データバックアップに追加",
+        "backup_password_placeholder": "バックアップパスワード",
+        "confirm_backup": "バックアップの確認",
+        "enter_backup_description": "このウォレットをあなたの %{cloudPlatformName} バックアップに追加するためには、既存のバックアップパスワードを入力してください",
+        "enter_backup_password": "バックアップパスワードを入力してください"
+      },
+      "explainers": {
+        "backup": "このパスワードを忘れないでください！あなたの %{cloudPlatformName} パスワードとは別で、安全な場所に保管してください。\n\nこれは将来、バックアップからウォレットを復元するために必要です。",
+        "add_to_backups": "バックアップが必要なウォレットが複数あります。セキュリティ上の理由から、現在、一度に1つのウォレットしかバックアップできません。",
+        "if_lose_cloud": "このデバイスを紛失した場合、暗号化されたウォレットのバックアップを %{cloudPlatformName}から回復することができます。",
+        "if_lose_imported": "このデバイスを紛失した場合、元々インポートしたキーでウォレットを復元することができます。",
+        "if_lose_manual": "このデバイスを紛失した場合、保存した秘密フレーズでウォレットを復元することができます。"
+      },
+      "manual": {
+        "backup_manually": "手動でバックアップ",
+        "label": "%{typeName}を保存",
+        "with_your_label": "あなたの%{typeName}",
+        "backup_manually_now": "このウォレットをバックアップしますか？",
+        "back_up_now": "今すぐバックアップ",
+        "already_backed_up": "バックアップ済み",
+        "pkey": {
+          "confirm_save": "􀆅 鍵を保存しました",
+          "save_them": "コピーしてパスワードマネージャーまたは別の安全な場所に保存してください。",
+          "these_keys": "これがウォレットのキーです！",
+          "description": "この鍵を持つ人は、あなたのウォレット全体にアクセスできます！共有しないようにしてください。"
+        },
+        "seed": {
+          "confirm_save": "􀆅 これらの単語を保存しました",
+          "save_them": "書き留めるかパスワードマネージャーに保存してください。",
+          "these_keys": "これらの単語はウォレットのキーです！",
+          "description": "これらの単語を保管すると、あなたのウォレット全体にアクセスできます！安全な場所に保管し、他の人と共有しないようにしてください。"
+        },
+        "create_new_secret_phrase": "新しいリカバリーフレーズを作成する"
+      },
+      "needs_backup": {
+        "back_up_your_wallet": "ウォレットのバックアップ",
+        "dont_risk": "お金を危険にさらさないでください！このデバイスを紛失した場合、ウォレットを回復するためにバックアップを作成してください。",
+        "not_backed_up": "バックアップされていません"
+      },
+      "restore_cloud": {
+        "backup_password_placeholder": "バックアップパスワード",
+        "confirm_backup": "バックアップの確認",
+        "enter_backup_password": "バックアップパスワードを入力してください",
+        "enter_backup_password_description": "バックアップパスワードを入力してウォレットを復元してください",
+        "error_while_restoring": "バックアップの復元中にエラーが発生しました",
+        "incorrect_pin_code": "不正なPINコードです",
+        "incorrect_password": "パスワードが間違っています",
+        "restore_from_cloud_platform": "%{cloudPlatformName}から復元する"
+      },
+      "secret": {
+        "anyone_who_has_these": "これらの単語を持っている人は、あなたのウォレット全体にアクセスできます！",
+        "biometrically_secured": "バイオメトリクス（指紋や顔認識など）であなたのアカウントが保護されています。リカバリーフレーズを表示するには、携帯電話の設定でバイオメトリクスをオンにしてください。",
+        "no_seed_phrase": "シードフレーズを取得できませんでした。指紋や顔認識などのバイオメトリクスデータを正しく認証したか、PINコードを正しく入力したか確認してください。",
+        "copy_to_clipboard": "クリップボードにコピー",
+        "for_your_eyes_only": "あなたの目だけに",
+        "private_key_title": "プライベートキー",
+        "secret_phrase_title": "シークレットフレーズ",
+        "show_recovery": "リカバリーを表示する %{typeName}",
+        "view_private_key": "プライベートキーを表示する",
+        "view_secret_phrase": "シークレットフレーズを表示する",
+        "you_need_to_authenticate": "リカバリー %{typeName}にアクセスするために認証が必要です"
+      },
+      "warning": {
+        "before_you_proceed": "続行する前に",
+        "title": "表示 %{typeName}で",
+        "never_share": "秘密鍵を共有せず、アプリに入力しないでください。",
+        "access": "プライベートキーを持っている人は、あなたのウォレット全体にアクセスできます。",
+        "hide": "リカバリーフレーズを表示するときに、画面を他の人が見られないようにしてください。",
+        "support": "Rainbowサポートは、あなたのリカバリーフレーズを求めることはありません。",
+        "button": "􀎽 %{typeName}を表示"
+      }
+    },
+    "bluetooth": {
+      "powered_off_alert": {
+        "title": "Bluetoothがオフになっています",
+        "message": "この機能を使用するには、Bluetoothをオンにしてください",
+        "open_settings": "設定を開く",
+        "cancel": "キャンセル"
+      },
+      "permissions_alert": {
+        "title": "Bluetoothの許可",
+        "message": "この機能を使用するには、設定でBluetoothの許可を有効にしてください",
+        "open_settings": "設定を開く",
+        "cancel": "キャンセル"
+      }
+    },
+    "button": {
+      "add": "追加",
+      "add_cash": "現金を追加",
+      "add_to_list": "リストに追加",
+      "all": "全て",
+      "attempt_cancellation": "キャンセルを実行",
+      "buy_eth": "Ethereumを購入",
+      "cancel": "キャンセル",
+      "close": "閉じる",
+      "confirm": "確認",
+      "confirm_exchange": {
+        "deposit": "デポジット保留中",
+        "enter_amount": "金額を入力してください",
+        "fetching_quote": "見積もりを取得中",
+        "insufficient_eth": "ETHが不足しています",
+        "insufficient_bnb": "BNBが不足しています",
+        "insufficient_funds": "資金が不足しています",
+        "insufficient_liquidity": "􀅵 決済が不十分です",
+        "fee_on_transfer": "􀅵 トランスファートークンの手数料",
+        "no_route_found": "􀅵 ルートが見つかりません",
+        "insufficient_matic": "MATICが不足しています",
+        "insufficient_token": "不足している %{tokenName}",
+        "invalid_fee": "無効な手数料",
+        "invalid_fee_lowercase": "無効な手数料",
+        "loading": "読み込み中...",
+        "no_quote_available": "􀅵 の見積もりがありません",
+        "review": "レビュー",
+        "submitting": "送信中",
+        "swap": "スワップを保持",
+        "bridge": "ブリッジを保持",
+        "swap_anyway": "とにかく交換する",
+        "symbol_balance_too_low": "残高が低すぎる %{symbol}",
+        "view_details": "詳細を表示",
+        "withdraw": "引き出しを保持"
+      },
+      "connect": "接続",
+      "connect_walletconnect": "WalletConnectを使用する",
+      "continue": "続ける",
+      "delete": "削除",
+      "dismiss": "閉じる",
+      "disconnect_account": "ログアウト",
+      "donate": "ETHを寄付",
+      "done": "完了",
+      "edit": "編集",
+      "exchange": "交換",
+      "exchange_again": "再度交換",
+      "exchange_search_placeholder": "トークンの検索",
+      "exchange_search_placeholder_network": "%{network}でトークンの検索",
+      "favorites": "お気に入り",
+      "go_back": "戻る",
+      "go_back_lowercase": "戻る",
+      "got_it": "理解しました",
+      "hide": "非表示",
+      "hold_to_authorize": {
+        "authorizing": "認証中",
+        "confirming_on_ledger": "Ledgerで確認中",
+        "hold_keyword": "保留中",
+        "tap_keyword": "タップ",
+        "hold_to_claim": "主張するまでホールド",
+        "claiming": "請求中..."
+      },
+      "hold_to_send": "送信のために保持",
+      "import": "インポート",
+      "learn_more": "さらに詳しく",
+      "less": "少ない",
+      "loading": "読み込み中",
+      "more": "もっと",
+      "my_qr_code": "私のQRコード",
+      "next": "次へ",
+      "no_thanks": "いいえ、結構です",
+      "notify_me": "通知を受け取る",
+      "offline": "オフライン",
+      "ok": "OK",
+      "okay": "わかりました",
+      "paste": "貼り付け",
+      "paste_address": "貼り付け",
+      "paste_seed_phrase": "貼り付け",
+      "pin": "ピン",
+      "proceed": "続ける",
+      "proceed_anyway": "続ける",
+      "receive": "受け取る",
+      "remove": "削除",
+      "save": "保存する",
+      "skip": "スキップ",
+      "send": "送信する",
+      "send_another": "別の送信",
+      "share": "共有する",
+      "swap": "交換する",
+      "try_again": "もう一度試す",
+      "unhide": "表示する",
+      "unpin": "固定を解除する",
+      "view": "表示",
+      "hidden": "非表示",
+      "claim": "請求"
+    },
+    "cards": {
+      "ens_create_profile": {
+        "title": "ENSプロファイルを作成する",
+        "body": "プロファイルは完全にあなたが所有するウォレットアドレスに置き換えられます。"
+      },
+      "ens_search": {
+        "mini_title": "ENS",
+        "title": ".eth名前を登録する"
+      },
+      "eth": {
+        "today": "今日"
+      },
+      "gas": {
+        "average": "平均",
+        "gwei": "ギガウェイ",
+        "high": "高い",
+        "loading": "読み込み中…",
+        "low": "低い",
+        "network_fees": "ネットワーク手数料",
+        "surging": "急増中",
+        "very_low": "非常に低い"
+      },
+      "learn": {
+        "learn": "学ぶ",
+        "cards": {
+          "get_started": {
+            "title": "レインボーのはじめ方",
+            "description": "レインボーへようこそ！こちらのガイドは、レインボーやWeb3、イーサリアムの基本を理解し、新しい旅にスタートするためのサポートをします。"
+          },
+          "backups": {
+            "title": "バックアップの重要性",
+            "description": "ウォレットを所有する上で、安全でセキュアでバックアップされた状態を保つことは重要です。ウォレットのバックアップの重要性やバックアップの方法についてご説明します。"
+          },
+          "crypto_and_wallets": {
+            "title": "暗号通貨とウォレット",
+            "description": "簡単に言うと、ウォレットは個人的でユニークな暗号鍵です（以下の画像を参照）。レインボーなどのウォレットアプリは、技術的なスキルや知識を持たなくても、暗号鍵の作成、保存、管理を行えるユーザーインターフェースです。"
+          },
+          "protect_wallet": {
+            "title": "ウォレットの保護",
+            "description": "イーサリアムウォレットを持つ最大の利点の1つは、お金を完全に自分で管理できることです。ウェルズ・ファーゴの銀行口座やCoinbaseのような仮想通貨取引所とは異なり、私たちはあなたの資産を代理で保持しません。"
+          },
+          "connect_to_dapp": {
+            "title": "ウェブサイトまたはアプリに接続する",
+            "description": "イーサリアムウォレットを持っているので、それを使用して特定のウェブサイトにログインできます。対象のウェブサイトごとに新しいアカウントとパスワードを作成する代わりに、ウォレットを接続するだけで済みます。"
+          },
+          "avoid_scams": {
+            "title": "暗号通貨詐欺を回避する",
+            "description": "Rainbowでは、イーサリアムの新しい世界を探索することを楽しく、友好的、安全にすることを目指しています。詐欺は楽しくも友好的でもないものです。誰も詐欺は好きではありません。私たちはあなたが詐欺に遭わないようにお手伝いするために、この短いガイドを作成しました。"
+          },
+          "understanding_web3": {
+            "title": "Web3の理解",
+            "description": "インターネットは作成されて以来、進化し続けており、多くの時代を経てきました。Web1は1990年代に始まり、人々がインターネットに接続し、存在する情報を読むことができる時代でしたが、自ら情報を発信することはありませんでした。"
+          },
+          "manage_connections": {
+            "title": "接続とネットワークの管理",
+            "description": "ウォレットを接続する多くのウェブサイトやアプリケーションでは、特定のネットワークを使用する必要があります。現在、ほとんどのウェブサイトはメインのイーサリアムネットワークを使用しており、ウォレットへの新しい接続は通常、このネットワークをデフォルトにします。"
+          },
+          "supported_networks": {
+            "title": "サポートされるネットワーク",
+            "description": "最近まで、虹や他の多くのブロックチェーンプロジェクトは、世界の公共分散型台帳であるEthereumとのみ互換性がありました。Ethereumは非常に安全で信頼性が高いですが、速度と効率には適していないことがあります。"
+          },
+          "collect_nfts": {
+            "title": "OpenSeaでNFTを収集する",
+            "description": "NFTは所有および取引可能なデジタルコレクタブルです。NFTとは「非代替可能トークン」の略であり、デジタルトレーディングカードからデジタルアートまで様々な形式で存在します。物理的なアイテムの鑑定証明書のようなNFTも存在します。"
+          }
+        },
+        "categories": {
+          "essentials": "基本",
+          "staying_safe": "安全に保つ",
+          "beginners_guides": "初心者ガイド",
+          "blockchains_and_fees": "ブロックチェーンと手数料",
+          "what_is_web3": "Web3とは何か",
+          "apps_and_connections": "アプリと接続",
+          "navigating_your_wallet": "ウォレットの操作方法"
+        }
+      },
+      "ledger": {
+        "title": "ハードウェアウォレットをペアリングする",
+        "body": "ブルートゥース経由であなたのレジャーナノエックスをレインボーに接続する"
+      },
+      "receive": {
+        "receive_assets": "アセットを受け取る",
+        "copy_address": "アドレスをコピー",
+        "description": "また、上記の\nアドレスを長押ししてコピーすることもできます"
+      }
+    },
+    "check_identifier": {
+      "title": "認証が必要です",
+      "description": "デバイスを変更するか、またはRainbowを再インストールした可能性があります。キー チェーンデータが健全な状態にあることを確認するために、認証を行ってください。",
+      "action": "認証",
+      "dismiss": "閉じる",
+      "error_alert": {
+        "title": "キーチェーンの検証エラー",
+        "message": "キーチェーンデータの検証中にエラーが発生しました。もう一度試してください。問題が解決しない場合は、サポートに連絡してください。",
+        "contact_support": "サポートに連絡",
+        "cancel": "キャンセル"
+      },
+      "failure_alert": {
+        "title": "無効なキーチェーンデータ",
+        "message": "キーチェーンデータの整合性を確認できませんでした。ウォレットをリストアしてから再試行してください。問題が解決しない場合は、サポートに連絡してください。",
+        "action": "続ける"
+      }
+    },
+    "claimables": {
+      "panel": {
+        "estimating_gas_fee": "ガス料金を推定中...",
+        "gas_error": "ガスエラー",
+        "quote_error": "見積りエラー",
+        "no_route_found": "ルートが見つかりません",
+        "fetching_quote": "見積もりを取得中...",
+        "merkl_claimable": "%{dappName} Vault",
+        "merkl_claimable_description": "%{assetSymbols} 戦略",
+        "select_a_network": "ネットワークを選択",
+        "select_a_token": "トークンを選択",
+        "amount_to_claim_on_network": "%{amount}を%{network}で請求する",
+        "claim": "請求",
+        "claiming": "主張",
+        "claim_in_progress": "請求中...",
+        "claimed": "主張済み!",
+        "claiming_failed": "主張失敗",
+        "insufficient_funds": "資金が不足しています",
+        "hold_to_claim": "主張するまでホールド",
+        "creator_lp_fees": "クリエイターLP手数料",
+        "rainbow_token_launcher": "レインボートークンローンチャー",
+        "claim_amount": "%{amount}を請求",
+        "done": "完了",
+        "try_again": "再試行",
+        "tokens_on_the_way": "トークンが届きます！",
+        "a_token": "トークン",
+        "a_network": "ネットワーク",
+        "swap_failed": "交換失敗",
+        "receive": "受け取る",
+        "on": "オン",
+        "reset": "リセット"
+      }
+    },
+    "cloud": {
+      "backup_success": "ウォレットは正常にバックアップされました！"
+    },
+    "contacts": {
+      "contact_row": {
+        "balance_eth": "%{balanceEth} ETH"
+      },
+      "contacts_title": "連絡先",
+      "input_placeholder": "名前",
+      "my_wallets": "マイウォレット",
+      "options": {
+        "add": "連絡先を追加",
+        "cancel": "キャンセル",
+        "delete": "連絡先を削除",
+        "edit": "連絡先を編集",
+        "view": "プロフィールを表示"
+      },
+      "send_header": "送信する",
+      "suggestions": "提案",
+      "to_header": "宛先",
+      "watching": "ウォッチ中"
+    },
+    "deeplinks": {
+      "couldnt_recognize_url": "あっと！このURLを認識できませんでした！",
+      "tried_to_use_android": "Androidバンドルを使用しようとしました",
+      "tried_to_use_ios": "iOSバンドルを使用しようとしました"
+    },
+    "developer_settings": {
+      "alert": "アラート",
+      "analyze_env_variables": "環境変数を解析",
+      "analyze_react_query": "React Queryを解析",
+      "analyze_user_assets_query": "ユーザー資産クエリを解析",
+      "applied": "適用済み",
+      "backups_deleted_successfully": "バックアップは正常に削除されました",
+      "clear_async_storage": "AsyncStorageをクリア",
+      "clear_pending_txs": "保留中のトランザクションをクリア",
+      "clear_image_cache": "画像キャッシュをクリア",
+      "clear_image_metadata_cache": "クリアイメージメタデータキャッシュ",
+      "clear_local_storage": "ローカルストレージをクリア",
+      "clear_mmkv_storage": "MMKVストレージをクリア",
+      "clear_react_query_cache": "React Queryキャッシュをクリア",
+      "connect_to_anvil": "Anvilに接続する",
+      "copy_fcm_token": "FCMトークンをコピー",
+      "copy_log_lines": "ログラインをコピー",
+      "copy_signing_wallet_address": "署名ウォレットアドレスをコピー",
+      "disconnect_to_anvil": "Anvilから切断",
+      "crash_app_render_error": "アプリクラッシュ（レンダーエラー）",
+      "enable_testnets": "テストネットを有効にする",
+      "installing_update": "アップデートのインストール",
+      "navigation_entry_point": "ナビゲーションエントリーポイント",
+      "no_update": "アップデートなし",
+      "not_applied": "適用されていません",
+      "notifications_debug": "通知デバッグ",
+      "remove_all_backups": "すべてのバックアップを削除",
+      "keychain": {
+        "menu_title": "キーチェーンをリセットする",
+        "delete_wallets": "すべてのウォレットを削除",
+        "alert_title": "注意！",
+        "alert_body": "🚨🚨🚨 \nこれによりすべてのウォレットの秘密鍵とデータが永久に削除されますので、続行する前にバックアップされていることを確認してください！ \n🚨🚨🚨"
+      },
+      "restart_app": "アプリを再起動",
+      "reset_experimental_config": "実験的なコンフィグをリセット",
+      "status": "ステータス",
+      "sync_codepush": "CodePushを同期",
+      "simulate_device_transfer": "デバイス転送をシミュレートする",
+      "headers": {
+        "normie_settings": "一般ユーザー設定",
+        "rainbow_developer_settings": "Rainbow 開発者設定",
+        "feature_flags": "機能フラグ",
+        "delegation_settings": "委任設定"
+      },
+      "delegation_settings": {
+        "clear_store": "委任ストアをクリア",
+        "simulate_disable_smart_wallet": "スマートウォレットの無効化をシミュレート",
+        "simulate_disable_single_network": "単一ネットワークの無効化をシミュレート",
+        "simulate_disable_third_party": "サードパーティの無効化をシミュレート",
+        "simulate_alert_vulnerability": "脆弱性アラートをシミュレート",
+        "simulate_alert_bug": "アラート（バグ）をシミュレート",
+        "simulate_alert_unrecognized": "アラート（未認識）をシミュレート",
+        "simulate_alert_unspecified": "アラート（未指定）をシミュレート"
+      }
+    },
+    "discover": {
+      "pulse": {
+        "pulse_description": "すべての主要なDeFiトークンを集めました",
+        "today_suffix": "今日",
+        "trading_at_prefix": "取引中の"
+      },
+      "search": {
+        "search_ethereum": "Ethereum全体を検索",
+        "search_ethereum_short": "Ethereumを検索",
+        "search": "検索する",
+        "discover": "発見する"
+      },
+      "strategies": {
+        "strategies_title": "ストラテジー",
+        "yearn_finance_description": "yearn.financeからのスマートイールドストラテジー"
+      },
+      "title_discover": "発見する",
+      "title_search": "検索する",
+      "top_movers": {
+        "disabled_testnets": "テストネット上でのトップムーバーは無効です",
+        "top_movers_title": "トップムーバー"
+      },
+      "uniswap": {
+        "data": {
+          "annualized_fees": "年間化手数料",
+          "pool_size": "プールサイズ",
+          "profit_30_days": "30日の利益",
+          "volume_24_hours": "24時間のボリューム"
+        },
+        "disabled_testnets": "テストネット上でのプールは無効です",
+        "error_loading_uniswap": "Uniswapプールデータの読み込み中にエラーが発生しました",
+        "show_more": "さらに表示",
+        "title_pools": "Uniswap プール"
+      },
+      "op_rewards": {
+        "card_subtitle": "OptimismでブリッジするかスワップするたびにOPトークンを獲得します。",
+        "card_title": "$OP リワード",
+        "button_title": "􀐚 私の収益を表示する"
+      }
+    },
+    "error_boundary": {
+      "error_boundary_oops": "おっと！",
+      "restart_rainbow": "レインボーを再起動してください",
+      "something_went_wrong": "何か問題が発生しました",
+      "wallets_are_safe": "心配しないで、ウォレットは安全です！アプリを再起動して、ビジネスに戻りましょう"
+    },
+    "exchange": {
+      "coin_row": {
+        "expires_in": "%{minutes}分後に期限切れになります",
+        "from_divider": "送信元",
+        "to_divider": "to",
+        "token": "トークン",
+        "view_on": "%{blockExplorerName}で表示する",
+        "view_on_etherscan": "Etherscanで見る",
+        "copy_contract_address": "契約アドレスをコピー"
+      },
+      "all_networks": "全てのネットワーク",
+      "filter_by_network": "ネットワークでフィルタリング",
+      "my_tokens": "マイトークン",
+      "flip": "フリップ",
+      "max": "最大",
+      "movers": {
+        "loser": "敗者",
+        "mover": "移動者"
+      },
+      "long_wait": {
+        "prefix": "長い待ち時間",
+        "time": "スワップするまで最大 %{estimatedWaitTime} 受け取れます"
+      },
+      "no_results": {
+        "description": "いくつかのトークンは、成功したスワップを行うのに十分な流動性を持っていません",
+        "description_l2": "いくつかのトークンは十分な第2層の流動性がなく、成功したスワップを実行することができません。",
+        "description_no_assets": "あなたは %{action}のトークンを持っていません。",
+        "nothing_found": "何も見つかりません",
+        "nothing_here": "ここには何もありません！",
+        "nothing_to_send": "送るものがありません"
+      },
+      "quote_errors": {
+        "501": "見積もりは利用できません",
+        "no_quote_available": "見積もりは利用できません",
+        "502": "流動性不足",
+        "insufficient_liquidity": "流動性不足",
+        "503": "トランスファートークンの手数料",
+        "fee_on_transfer": "トランスファートークンの手数料",
+        "504": "ルートが見つかりません",
+        "no_route_found": "ルートが見つかりません"
+      },
+      "price_impact": {
+        "long_wait": {
+          "title": "長い待ち時間",
+          "description": "Approx. %{time}",
+          "description_prefix": "約"
+        },
+        "unknown_price": {
+          "title": "市場価値不明",
+          "description": "続行する場合は、提示された金額に満足していることを確認してください。"
+        },
+        "losing_prefix": "損失中",
+        "small_market": "小さな市場",
+        "small_market_try_smaller_amount": "小さな市場 — より小さい金額を試してください",
+        "you_are_losing": "価格インパクト %{priceImpact}",
+        "you_are_losing_prefix": "損失が発生しています",
+        "label": "可能な損失"
+      },
+      "source": {
+        "rainbow": "自動",
+        "0x": "0x",
+        "1inch": "1inch"
+      },
+      "settings": "設定",
+      "use_defaults": "デフォルトを使用する",
+      "done": "完了",
+      "losing": "損失中",
+      "high": "高い",
+      "slippage_tolerance": "最大スリッページ",
+      "source_picker": "経路スワップ経由",
+      "swapping_for_prefix": "次のものとスワップ",
+      "view_details": "詳細を表示",
+      "token_sections": {
+        "bridgeTokenSection": "􀊝 ブリッジ",
+        "crosschainMatchSection": "􀤆 他のネットワークで",
+        "favoriteTokenSection": "􀋃 お気に入り",
+        "lowLiquidityTokenSection": "􀇿 流動性低下",
+        "unverifiedTokenSection": "􀇿 未確認",
+        "verifiedTokenSection": "􀇻 確認済み",
+        "unswappableTokenSection": "􀘰 トレードルートなし"
+      }
+    },
+    "expanded_state": {
+      "asset": {
+        "about_asset": "約 %{assetName}",
+        "balance": "残高",
+        "get_asset": "%{assetSymbol}を入手",
+        "market_cap": "時価総額",
+        "l2_disclaimer": "この %{symbol} は %{network} ネットワーク上にあります",
+        "l2_disclaimer_send": "%{network} ネットワークで送信",
+        "l2_disclaimer_dapp": "このアプリは %{network} ネットワーク上にあります",
+        "social": {
+          "facebook": "Facebook",
+          "homepage": "ホームページ",
+          "website": "ウェブサイト",
+          "reddit": "Reddit",
+          "telegram": "Telegram",
+          "twitter": "Ｘ（ツイッター）",
+          "farcaster": "Farcaster",
+          "other": "その他",
+          "search_on_twitter": "Xで検索"
+        },
+        "uniswap_liquidity": "ユニスワップ流動性",
+        "value": "価値",
+        "volume_24_hours": "24時間のボリューム",
+        "liquidity_cap_disclaimer": {
+          "value_lower_than": "次の値よりも低い",
+          "due_to_low_liquidity": "流動性の低下により"
+        },
+        "menu": {
+          "view_on": "%{blockExplorerName}で表示する",
+          "share": "共有する",
+          "copy_contract_address": "契約アドレスをコピー",
+          "pin": "ピン",
+          "unpin": "固定を解除する",
+          "hide": "非表示",
+          "unhide": "表示する"
+        },
+        "no_data_available": "利用可能なデータがありません"
+      },
+      "sections": {
+        "market_stats": {
+          "title": "マーケット統計",
+          "circulating_supply": "流通供給量",
+          "max_supply": "最大供給量",
+          "fully_diluted_valuation": "完全に希釈された時価総額",
+          "created_by": "作成者",
+          "market_cap": "時価総額",
+          "created": "作成日",
+          "volume_24_hours": "24時間のボリューム",
+          "rank": "ランキング"
+        },
+        "buy": {
+          "title": "購入",
+          "pay_with": "で購入",
+          "available_balance": "利用可能残高",
+          "open_swaps": "オープンスワップ",
+          "low_balance": "残高不足"
+        },
+        "claim": {
+          "claim_button": "エアドロップを請求する",
+          "created_by": "%{creator}によって作成",
+          "title": "請求"
+        },
+        "about": {
+          "title": "概要",
+          "created_by": "作成者",
+          "protocol": "プロトコル",
+          "created_via": "経由で作成",
+          "what_is": "%{assetName}とは何ですか？"
+        },
+        "details": {
+          "title": "詳細",
+          "what_is": "%{assetName}とは何ですか？"
+        },
+        "history": {
+          "title": "履歴",
+          "tabs": {
+            "all": "全て",
+            "buys": "購入",
+            "sells": "売却"
+          },
+          "more": "もっと",
+          "less": "少ない",
+          "bought": "購入済み",
+          "sold": "売却済み",
+          "received": "受信済み",
+          "sent": "送信済み",
+          "unknown": "不明"
+        }
+      },
+      "chart": {
+        "candlestick": {
+          "candle_field_labels": {
+            "c": "閉じる",
+            "h": "H",
+            "l": "L",
+            "o": "開く",
+            "t": "",
+            "v": "V"
+          },
+          "no_volume_label": "なし"
+        },
+        "all_time": "すべての時間",
+        "date": {
+          "months": {
+            "month_00": "1月",
+            "month_01": "2月",
+            "month_02": "3月",
+            "month_03": "4月",
+            "month_04": "5月",
+            "month_05": "6月",
+            "month_06": "7月",
+            "month_07": "8月",
+            "month_08": "9月",
+            "month_09": "10月",
+            "month_10": "11月",
+            "month_11": "12月"
+          }
+        },
+        "no_chart_data": "チャートデータがありません",
+        "no_price_data": "価格データがありません",
+        "past_timespan": "過去 %{formattedTimespan}",
+        "today": "過去の日",
+        "token_pool": "%{tokenName} プール"
+      },
+      "contact_profile": {
+        "name": "名前"
+      },
+      "liquidity_pool": {
+        "annualized_fees": "年間化手数料",
+        "fees_earned": "手数料収入",
+        "half": "半分",
+        "pool_makeup": "プールメイクアップ",
+        "pool_shares": "プールシェア",
+        "pool_size": "プールサイズ",
+        "pool_volume_24h": "24時間のプールボリューム",
+        "total_value": "総価値",
+        "underlying_tokens": "下層トークン"
+      },
+      "nft_brief_token_info": {
+        "for_sale": "売り物",
+        "last_sale": "前回の売却価格"
+      },
+      "swap": {
+        "swap": "交換する",
+        "bridge": "ブリッジ",
+        "losing": "損失中",
+        "on": "オン",
+        "off": "オフ",
+        "price_impact": "価格へのインパクト",
+        "price_row_per_token": "あたり",
+        "slippage_message": "これは小さな市場なので、あなたは悪い価格を取得しています。 より小さな取引を試してみてください！",
+        "swapping_via": "経由",
+        "unicorn_one": "そのユニコーンのひとつ",
+        "uniswap_v2": "ユニスワップ v2",
+        "view_on": "%{blockExplorerName}で表示する",
+        "network_switcher": "%{network} ネットワークでのスワッピング",
+        "settling_time": "推定決済時間",
+        "swap_max_alert": {
+          "title": "確認しますか？",
+          "message": "ウォレットにあるすべての %{inputCurrencyAddress} をスワップしようとしています。 %{inputCurrencyAddress}に戻すためには、手数料を支払うことができないかもしれません。\n\nいくらかの %{inputCurrencyAddress}を残してバランスを自動調整しますか？",
+          "no_thanks": "いいえ、結構です",
+          "auto_adjust": "自動調整"
+        },
+        "swap_max_insufficient_alert": {
+          "title": "不十分な %{symbol}",
+          "message": "最大金額をスワップするための手数料をカバーするために、 %{symbol} が不足しています。"
+        }
+      },
+      "swap_details": {
+        "reward": "報酬",
+        "exchange_rate": "為替レート",
+        "rainbow_fee": "含まれるレインボーフィー",
+        "refuel": "追加のネットワークトークン",
+        "review": "レビュー",
+        "show_details": "詳細",
+        "hide_details": "詳細を非表示",
+        "price_impact": "価値の差",
+        "minimum_received": "最小受取額",
+        "maximum_sold": "最大売却額",
+        "token_contract": "%{token} コントラクト",
+        "number_of_exchanges": "%{number} 取引所",
+        "number_of_steps": "%{number} ステップ",
+        "input_exchange_rate": "1 %{inputSymbol} につき %{executionRate} %{outputSymbol}",
+        "output_exchange_rate": "1 %{outputSymbol} につき %{executionRate} %{inputSymbol}"
+      },
+      "swap_details_v2": {
+        "automatic": "自動",
+        "degen_mode": "Degenモード",
+        "degen_mode_description": "レビューステップをスキップしてより早くスワップ",
+        "maximum_sold": "最大売却数量",
+        "minimum_received": "受け取る最小額",
+        "preferred_network": "優先ネットワーク",
+        "rainbow_fee": "Rainbow手数料込み",
+        "smart_wallet_activation_fee": "推定スマートウォレット手数料",
+        "settings": "設定"
+      },
+      "token_index": {
+        "get_token": "%{assetSymbol}を入手",
+        "makeup_of_token": "1 %{assetSymbol}の構成",
+        "underlying_tokens": "下層トークン"
+      },
+      "unique": {
+        "save": {
+          "access_to_photo_library_was_denied": "Access to photo library was denied",
+          "failed_to_save_image": "Failed to save Image",
+          "image_download_permission": "Image Download Permission",
+          "nft_image": "NFT image",
+          "your_permission_is_required": "Your permission is required to save images to your device"
+        }
+      },
+      "unique_expanded": {
+        "about": "%{assetFamilyName}について",
+        "attributes": "Attributes",
+        "collection_website": "Collection Website",
+        "configuration": "Configuration",
+        "copy": "Copy",
+        "copy_token_id": "Copy Token ID",
+        "description": "Description",
+        "discord": "Discord",
+        "edit": "編集",
+        "expires_in": "Expires in",
+        "expires_on": "有効期限",
+        "floor_price": "最低価格",
+        "for_sale": "売り物",
+        "in_showcase": "ショーケースに含まれています",
+        "last_sale_price": "前回の売却価格",
+        "manager": "マネージャー",
+        "open_in_web_browser": "ウェブブラウザで開く",
+        "owner": "オーナー",
+        "profile_info": "プロファイル情報",
+        "properties": "プロパティ",
+        "registrant": "登録者",
+        "resolver": "リゾルバ",
+        "save_to_photos": "写真に保存",
+        "sell_for_x": "%{price}で売却",
+        "set_primary_name": "私のENS名として設定",
+        "share_token_info": "情報共有 %{uniqueTokenName}",
+        "showcase": "ショーケース",
+        "toast_added_to_showcase": "ショーケースに追加されました",
+        "toast_removed_from_showcase": "ショーケースから削除されました",
+        "refreshing": "メタデータを更新中...",
+        "reported": "スパムとして報告されました",
+        "twitter": "Ｘ（ツイッター）",
+        "view_all_with_property": "プロパティですべて表示",
+        "view_collection": "コレクションを表示",
+        "view_on_marketplace": "マーケットプレースで表示...",
+        "view_on_block_explorer": "%{blockExplorerName}で表示する",
+        "view_on_marketplace_name": "%{marketplaceName}で表示",
+        "view_on_platform": "%{platform}で表示",
+        "view_on_web": "ウェブで表示する",
+        "refresh": "メタデータを更新する",
+        "report": "スパムとして報告",
+        "hide": "非表示",
+        "unhide": "表示する"
+      }
+    },
+    "app_icon_unlock_sheet": {
+      "smol_description": "宝物を見つけました！Smolverse NFTを保有しているため、カスタムアイコンをアンロックしました！",
+      "smol_title": "アンロック\nRainbow 􀆄 SMOL",
+      "optimism_description": "OptimismのNFTを祝うために、RainbowとOptimismが協力し、あなたのような楽観主義的な探検家のために限定版のアプリアイコンをリリースしました！",
+      "optimism_title": "アンロック\nRainbow 􀆄 Optimism",
+      "zora_description": "魔法のような思索のために作られた特別版のRainbow Zorbアイコン。",
+      "zora_title": "アンロック\nRainbow 􀆄 Zora",
+      "finiliar_description": "ガスの価格を常に把握するための特別版Rainbow Finiアイコン。",
+      "finiliar_title": "アンロック\nRainbow Fini",
+      "golddoge_description": "Kabosuの17歳の誕生日を祝うための限定版のゴールデンRainbowアプリアイコン。",
+      "golddoge_title": "アンロック\nRainbow 􀆄 DOGE",
+      "raindoge_description": "Kabosuの17歳の誕生日を祝うための限定版のRainbowアプリアイコン。",
+      "raindoge_title": "アンロック\nRainbow 􀆄 The Doge NFT",
+      "pooly_description": "自由を支持する特別版Rainbow Poolyアイコン。",
+      "pooly_title": "アンロック\nRainbow Pooly",
+      "zorb_description": "特別版のRainbow Zorb：\nあなたの愛するすべての要素を、より速く、より効率的に。",
+      "zorb_title": "アンロック\nRainbow Zorb Energy!",
+      "poolboy_description": "オンチェーンサマーのための特別版Rainbow x Poolsuiteアイコン。",
+      "poolboy_title": "アンロック\nRainbow Poolboy!",
+      "adworld_description": "Rainbow World Citizenとして、特別版のAdWorld x Rainbowアプリアイコンをアンロックできます。",
+      "adworld_title": "ウェルカムトゥレインボーワールド！",
+      "farcaster_description": "Farcasterのシンプルなミニマリズムに触発された、最も退屈なアプリアイコン。",
+      "farcaster_title": "アンロック\nRainbowcast",
+      "redacted_description": "真のGdupi愛好者のための独占的なRainbowアイコン。",
+      "redacted_title": "ロック解除されました\nRedacted Rainbow",
+      "baggy_description": "街からチェーンまで、この小さなバッグはあなたのポータブルなRainbowのエッセンスを持ち運びます。色を味わい、違いを感じてください。",
+      "baggy_title": "アンロック\n Rainbow Baggy",
+      "chonks_description": "Rainbowの髪を風に感じながら、101号線を走り、Chonkyを感じる瞬間を想像してください。",
+      "chonks_title": "チョンキエスト アイコンをアンロックしました。",
+      "mog_description": "簡単に宇宙を支配し、色でモッグします。",
+      "mog_title": "アンロック\nRainbow Mogs",
+      "rnbw_description": "420ozの純粋な信念から鍛造された、Rainbowアイコンの輝かしい進化。",
+      "rnbw_title": "ロック解除しました\n ゴールデン $RNBW",
+      "button": "アイコンをキャッチ"
+    },
+    "explain": {
+      "output_disabled": {
+        "text": "%{fromNetwork}のために、レインボーは %{outputToken} の量に基づいてスワップを準備することはできません。 \n\n の代わりにスワップしたい %{inputToken} の量を入力してみてください。",
+        "title": "代わりに %{inputToken} を入力してください",
+        "title_crosschain": "代わりに %{fromNetwork} %{inputToken} を入力してください",
+        "text_crosschain": "%{outputToken} の量に基づいてレインボーはスワップを準備することはできません。 \n\n の代わりにスワップしたい %{inputToken} の量を入力してみてください。",
+        "text_bridge": "レインボーは、あなたが希望する受け取り量に基づいてブリッジを準備することはできません %{outputToken} 。 %{toNetwork} の目的地で。 \n\n 代わりに、ブリッジしたい %{fromNetwork} %{inputToken} の量を入力してみてください。",
+        "title_empty": "トークンを選択してください"
+      },
+      "available_networks": {
+        "text": "%{networks}では、%{tokenSymbol} を使用できます。Hop のようなブリッジを使用して、 %{tokenSymbol} をネットワーク間で移動します。",
+        "title_plural": "%{length} のネットワークで使用できます",
+        "title_singular": "%{network} のネットワークで使用できます"
+      },
+      "default_network_explainer": {
+        "text": "%{chainName}はEthereum上で動作するLayer <b>2</b>ネットワークであり、より安価で高速なトランザクションを提供しながら、Ethereumの基礎的なセキュリティの利点を享受できます。",
+        "title": "%{chainName}とは何ですか？"
+      },
+      "arbitrum": {
+        "text": "Arbitrum は Ethereum の上で動作するレイヤー 2 ネットワークであり、より安価で高速なトランザクションを可能にします。それでいて Ethereum の基盤となるセキュリティの恩恵も受けられます。\n\nは、トランザクションを Ethereum に送る前にそれらを「ロールアップ」して束ね、永久的に生き残らせます。",
+        "title": "Arbitrum とは何ですか？"
+      },
+      "add_to_backups": {
+        "title": "%{walletName}をバックアップ中"
+      },
+      "backup": {
+        "title": "重要"
+      },
+      "base_fee": {
+        "text_falling": "\n\n手数料は現在下がっています！",
+        "text_prefix": "基準手数料は Ethereum ネットワークによって設定され、ネットワークの混雑具合に応じて変更されます。",
+        "text_rising": "\n\n手数料は現在上昇しています！取引がスタックしないように、最大基本手数料を高く設定することがベストです。",
+        "text_stable": "\n\nネットワークトラフィックは現在安定しています。楽しんでください！",
+        "text_surging": "\n\n手数料は現在非常に高いです！あなたの取引が緊急でない限り、手数料が下がるのを待つのがベストです。",
+        "title": "現在の基本手数料"
+      },
+      "failed_walletconnect": {
+        "text": "おっと、何か問題が発生しました！サイトが接続障害になっている可能性があります。後で再試行するか、サイトのチームにお問い合わせください。",
+        "title": "接続に失敗しました"
+      },
+      "failed_wc_invalid_methods": {
+        "text": "DappがRainbowでサポートされていないウォレット署名（RPC）メソッドを要求しました。",
+        "title": "接続に失敗しました"
+      },
+      "failed_wc_invalid_chains": {
+        "text": "DappがRainbowでサポートされていないネットワークを要求しました。",
+        "title": "接続に失敗しました"
+      },
+      "failed_wc_invalid_chain": {
+        "text": "このリクエストで指定されたネットワークは、Rainbowでサポートされていません。",
+        "title": "処理に失敗しました"
+      },
+      "floor_price": {
+        "text": "コレクションの最低価格は、現在販売中のすべてのアイテムの最低要求価格です。",
+        "title": "コレクションの最低価格"
+      },
+      "gas": {
+        "text": "これは、あなたの取引を安全に検証するために %{networkName} ブロックチェーンで使用される「ガス手数料」です。\n\nこの手数料は、あなたの取引の複雑さとネットワークの混雑具合により変動します！",
+        "title": "%{networkName} ネットワーク手数料"
+      },
+      "smart_wallet_activation": {
+        "text": "このトランザクションには、%{networkName}でのスマートウォレットの一度限りの有効化が含まれています。これにより、バッチトランザクションやその他のスマートアカウント機能に対応するようウォレットがアップグレードされます。\n\n有効化手数料は、このスワップのネットワーク手数料に含まれています。",
+        "title": "スマートウォレットの有効化"
+      },
+      "max_base_fee": {
+        "text": "これは、このトランザクションのために支払いたい最大のベース手数料です。\n\nより高い最大ベース手数料を設定すると、手数料が上昇した場合にトランザクションが詰まるのを防ぎます。",
+        "title": "最大ベース手数料"
+      },
+      "miner_tip": {
+        "text": "マイナーチップは、ネットワーク上でトランザクションを確認するマイナーに直接支払われます。\n\nより高いチップを設定すると、トランザクションが迅速に確認される可能性が高くなります。",
+        "title": "マイナーチップ"
+      },
+      "apechain": {
+        "text": "ApeChainはArbitrum OrbitとEthereumの上で動作するLayer <b>3</b>ネットワークです。\n\nそれはApeCoinの実用性を著しく向上させ、$APEによって駆動される強力かつ動的な経済を促進します。",
+        "title": "ApeChainとは何ですか？"
+      },
+      "avalanche": {
+        "text": "AvalancheはEthereumと共に動作する別個のネットワークであるサイドチェーンです。\n\nより安価かつ高速なトランザクションが可能ですが、Layer 2ネットワークとは異なり、Avalancheには独自のセキュリティとコンセンサスメカニズムがあります。",
+        "title": "Avalancheとは何ですか？"
+      },
+      "base": {
+        "text": "ベースはEthereumの上で動作するLayer 2ネットワークであり、より安価で高速なトランザクションを実現しながら、Ethereumの基礎的なセキュリティの恩恵も受けます。\n\nロールアップでトランザクションをまとめてから、それらを永久的にEthereum上に送信します。",
+        "title": "ベースとは？"
+      },
+      "blast": {
+        "text": "BlastはEthereum上で動作するLayer 2ネットワークであり、Ethereumの基盤のセキュリティを活用しながら、より安価かつ高速なトランザクションを可能にします。\n\n多くのトランザクションを「ロールアップ」としてまとめた後、それをEthereumに永続転送します。",
+        "title": "Blastとは？"
+      },
+      "bsc": {
+        "text": "Binance Smart Chain（BSC）は取引所Binanceのブロックチェーンです。 \n\nBSCは安価で高速なトランザクションが可能ですが、Layer 2ネットワークとは異なり、独自のセキュリティとコンセンサスメカニズムを持っています。",
+        "title": "Binance Smart Chainとは"
+      },
+      "degen": {
+        "text": "ディージェンチェーンは、アービトラムとイーサリアムの上で動作するレイヤー<b>3</b>ネットワークです。",
+        "title": "Degen Chainとは？"
+      },
+      "gravity": {
+        "text": "GravityはGalxeによって構築された高性能のレイヤー1ブロックチェーンであり、1秒あたり1ギガガスを超えるスループットと秒未満の確定性を達成しています。\n\nこれはパイプライン化されたAptosBFTコンセンサスエンジンと並列EVMランタイムを利用し、再ステーキング技術を介してプルーフ・オブ・ステークのセキュリティを維持します。",
+        "title": "Gravityとは？"
+      },
+      "gnosis": {
+        "text": "Gnosisチェーンは、世界中の多様なバリデーターによって運営されているコミュニティ所有のEthereumサイドチェーンです。\n\nそれは回復力と信頼できる中立性に焦点を当て、より安価で迅速な取引を提供しながら、自身のセキュリティとコンセンサスメカニズムを維持しています。",
+        "title": "Gnosisとは？"
+      },
+      "ink": {
+        "text": "Inkは、OPスタックに基づいて構築されたレイヤー2ネットワークであり、Ethereumをスケールアップするために設計されており、秒未満のブロック時間と低い取引手数料を提供します。\n\nKrakenによって解放され、Superchainの一部として、Inkは分散型金融（DeFi）アプリケーションのパフォーマンスとアクセシビリティを向上させることを目指しています。",
+        "title": "Inkとは？"
+      },
+      "linea": {
+        "text": "LineaはConsenSysによって開発された安全で低コストのEthereumに相当するレイヤー2ブロックチェーンです。\n\nそれはセキュリティと分散化を犠牲にすることなく、より迅速で手頃な取引を可能にし、次の10億のWeb3ユーザーをオンボードすることを目指しています。",
+        "title": "Lineaとは？"
+      },
+      "opmainnet": {
+        "text": "Optimismは、Ethereumの基盤のセキュリティを利用しつつ、より安価かつ高速なトランザクションを実現するLayer 2ネットワークです。\n\nEthereum上で永久的に生き残る前に、多くのトランザクションをまとめて\"roll up\"して送信します。",
+        "title": "Optimismとは？"
+      },
+      "polygon": {
+        "text": "PolygonはEthereumと並行して実行され、互換性も持つサイドチェーンです。\n\n安価で高速なトランザクションが可能ですが、Layer 2ネットワークとは異なり、Polygonには独自のセキュリティとコンセンサスメカニズムがあります。",
+        "title": "Polygonとは"
+      },
+      "scroll": {
+        "text": "ScrollはEthereumの上に構築されたレイヤー2ソリューションで、スケーラビリティとトランザクションの効率を向上させることを目的としています。\n\nそれはトランザクションをバンドルしてからEthereumに提出するロールアップ技術を利用しており、そのセキュリティインフラストラクチャの恩恵を受けています。",
+        "title": "Scrollとは？"
+      },
+      "sanko": {
+        "text": "SankoはArbitrumとEthereumの上で動作するレイヤー3ネットワークで、NFTおよびゲームに焦点を当てています。\n\nこれはAnyTrust Data Availabilityと不正証明を状態検証に使用し、Ethereumのセキュリティを活用しながら高速で安価なトランザクションを可能にします。Sankoは、DMTと呼ばれるネイティブトークンを特徴とし、状態ルートの提案と挑戦にホワイトリストバリデーターを雇用しています。",
+        "title": "Sankoとは？"
+      },
+      "zksync": {
+        "text": "ZKsyncは、高度なゼロ知識暗号化証明を使用してEthereumをスケールするために設計されたレイヤー2プロトコルです。\n\nそれは分散化とセキュリティを維持しながらEthereumのスループットを向上させ、より速く、より安価なトランザクションを可能にします。",
+        "title": "Zksyncとは？"
+      },
+      "zora": {
+        "text": "ZoraはEthereumの上で動作するLayer 2ネットワークであり、より安価で高速なトランザクションを実現しながら、Ethereumの基礎的なセキュリティの恩恵も受けます。\n\nロールアップでトランザクションをまとめてから、それらを永久的にEthereum上に送信します。",
+        "title": "Zoraとは"
+      },
+      "read_more": "さらに読む",
+      "learn_more": "詳細を学ぶ",
+      "sending_to_contract": {
+        "text": "入力したアドレスはスマートコントラクト用です。\n\n珍しい状況を除いて、おそらくこれは行わない方が良いです。資産を失ったり、誤った場所に送金される可能性があります。\n\nアドレスを再確認し、受信者に確認するか、サポートに連絡してください。",
+        "title": "おおきく待ってください！"
+      },
+      "verified": {
+        "text": "バッジが付いたトークンは、少なくとも他の3つの外部トークンリストに表示されていることを意味します。\n\n信頼できるトークンとやり取りしているか確認するために、自分自身で調査を行ってください。",
+        "title": "検証済みトークン"
+      },
+      "unverified": {
+        "fragment1": "Rainbowはできるだけ多くのトークンを表示しますが、誰でもトークンを作成したり、偽の契約でプロジェクトを代表すると主張することができます。 \n\n こちらの ",
+        "fragment2": "トークン契約",
+        "fragment3": " および必ず研究を行い、信頼できるトークンとやり取りすることを確認してください。",
+        "title": "%{symbol} は未検証です",
+        "go_back": "戻る"
+      },
+      "obtain_l2_asset": {
+        "fragment1": "%{networkName} で他のトークンを取得して、 %{networkName} %{tokenName}と交換する必要があります。 \n\n は、Hopのようなブリッジを使用することで簡単に %{networkName} にブリッジングできます。まだ疑問がありますか？ ",
+        "fragment2": "続きを読む",
+        "fragment3": " について",
+        "title": "%{networkName}にトークンがありません"
+      },
+      "insufficient_liquidity": {
+        "fragment1": "交換所には、このトランザクションを完了するために必要なトークンが十分にありません。 \n\n 依然として興味がありますか？ ",
+        "fragment2": "続きを読む",
+        "fragment3": " について",
+        "title": "流動性不足"
+      },
+      "fee_on_transfer": {
+        "fragment1": "%{tokenName} 契約には追加手数料が発生するため、このスワップはRainbowで失敗します。  \n\n 読む ",
+        "fragment2": "私たちのガイド",
+        "fragment3": " このトークンの交換方法を確認してください！",
+        "title": "トランスファートークンの手数料"
+      },
+      "no_route_found": {
+        "fragment1": "このスワップのルートが見つかりませんでした。 ",
+        "fragment2": "ルートが存在しないか、金額が小さすぎる可能性があります。",
+        "title": "ルートが見つかりません"
+      },
+      "no_quote": {
+        "title": "見積もりは利用できません",
+        "text": "このスワップの見積もりは見つかりませんでした。これは、スワップのために十分な流動性がないか、トークンの実装に問題があるためかもしれません。"
+      },
+      "cross_chain_swap": {
+        "title": "ブリッジの遅延が予想されます",
+        "text": "このスワップは予想以上に時間がかかる可能性があります。 \n\n クロスチェーンスワップでは、資金を目的のネットワークにブリッジする必要があり、ブリッジは場合によっては予想よりも時間がかかることがあります。この期間中、あなたの資金は安全に保管されます。"
+      },
+      "go_to_hop_with_icon": {
+        "text": "Hop Bridge 􀮶に移動する"
+      },
+      "rainbow_fee": {
+        "text": "Rainbowはスワップから %{feePercentage} の手数料を取ります。これが私たちが最高のEthereum体験を提供するための一部です。"
+      },
+      "swap_routing": {
+        "text": "Rainbowはデフォルトでスワップに最も安いルートを選択します。もし0xまたは1inchのいずれかを特に使用したい場合は、それも可能です。",
+        "title": "スワップルーティング",
+        "still_curious": {
+          "fragment1": "まだ気になりますか？ ",
+          "fragment2": "続きを読む",
+          "fragment3": " スワップルーティングについて"
+        }
+      },
+      "slippage": {
+        "text": "スリッページとは、取引の提出とその確認の間にスワップの価格が変わることを指します。 \n\nより高いスリッページ許容度を設定すると、スワップが成功する可能性が高まりますが、より悪い価格で取引が成立する可能性もあります。",
+        "title": "スリッページ",
+        "still_curious": {
+          "fragment1": "まだ気になりますか？ ",
+          "fragment2": "続きを読む",
+          "fragment3": " スリッページとスワップに与える影響について"
+        }
+      },
+      "swap_refuel": {
+        "title": "%{networkName} %{gasToken} が検出されません",
+        "text": "%{networkName} を使用するには %{networkName} %{gasToken}が必要です。あなたのウォレットから約$3のETHを使って、このブリッジとシームレスにバンドルできます。",
+        "button": "%{networkName} の$3を追加 %{gasToken}"
+      },
+      "swap_refuel_deduct": {
+        "title": "%{networkName} %{gasToken} が検出されません",
+        "text": "%{networkName} を使用するには %{networkName} %{gasToken}が必要です。私たちはこのスワップから差し引かれた約$3のETHを使って、このブリッジとシームレスにバンドルできます。",
+        "button": "%{gasToken}の調整と追加が$3されます"
+      },
+      "swap_refuel_notice": {
+        "title": "%{networkName} %{gasToken} が検出されません",
+        "text": "この取引を進めると、 %{networkName} %{gasToken}なしでは %{networkName} を使用できません。この取引を行うと、 %{networkName} トークンをスワップ、ブリッジ、または転送する際に、ウォレットに %{networkName} %{gasToken} を追加することができません。",
+        "button": "それでも進める"
+      },
+      "ens_primary_name": {
+        "title": "ENS名を設定するとはどういう意味ですか？",
+        "text": "他のユーザーが何かを送信したいときに、完全なEthereumアドレスの代わりにdAppsで.eth名を入力できるようになります。dAppsは.eth名とプロフィールを使用してあなたに関する情報を表示できます。これは、ENS名を\"primary\"（プライマリ）に設定するとも知られています。"
+      },
+      "ens_on_chain_data_warning": {
+        "title": "注意！",
+        "text": "ここで提供したデータはEthereumブロックチェーンに保存されます。それは、誰にでも見られ、アクセス可能であることを意味します。公開することに不安を感じるデータは共有しないでください。"
+      },
+      "ens_manager": {
+        "title": ".ethマネージャーとは何ですか？",
+        "text": ".eth名のマネージャーは、そのレコードを設定および更新したり、その名前のサブドメインを作成したり、その設定を管理したりできます。マネージャーは.eth名の所有者によって設定され、ENS名のコントローラーとしても知られています。"
+      },
+      "ens_owner": {
+        "title": ".eth名の所有者とは何ですか？",
+        "text": "eth 名称の所有者は、その名称に対して完全かつ最終的な管理権を持ちます。所有者は、その名称の所有権を移転し、他の人がその名称を管理できるようにすることができます（レコード設定など）。所有者はまた、ENS 名称の登録者としても知られています。"
+      },
+      "ens_resolver": {
+        "title": ".eth レゾルバとは何ですか？",
+        "text": "レゾルバは、名称とリソース（例：暗号通貨アドレス、コンテンツハッシュなど）をマッピングするコントラクトです。レゾルバはレジストリのレゾルバフィールドで指定されています。"
+      },
+      "ens_configuration": {
+        "title": "これらのオプションは何を意味しますか？",
+        "text": "ENS 名称を他者に送信し、新しい ENS 名称所有者にする場合、事前に設定を行い、将来の取引を省くことを考えるかもしれません。Rainbow は、現在設定されているプロフィール情報をクリアし、ENS 名称を受信者のアドレスを指すように設定し、受信者アドレスを名称の管理者とすることを可能にします。"
+      }
+    },
+    "fedora": {
+      "cannot_verify_bundle": "バンドルを検証できません！これは詐欺かもしれません。インストールがブロックされました。",
+      "error": "エラー",
+      "fedora": "フェドラ",
+      "this_will_override_bundle": "これによりバンドルが上書きされます。ご注意ください。あなたはRainbowの従業員ですか？",
+      "wait": "待つ"
+    },
+    "fields": {
+      "address": {
+        "long_placeholder": "名前、ENS、またはアドレス",
+        "short_placeholder": "ENSまたはアドレス"
+      }
+    },
+    "gas": {
+      "gas_settings": "ガス設定",
+      "card": {
+        "falling": "下降中",
+        "rising": "上昇",
+        "stable": "安定",
+        "surging": "急増中"
+      },
+      "speeds": {
+        "slow": "低速",
+        "normal": "通常",
+        "fast": "高速",
+        "urgent": "緊急",
+        "custom": "カスタム"
+      },
+      "unable_to_determine_selected_gas": "選択されたガスを判断できません",
+      "network_fee": "推定ネットワーク手数料",
+      "current_base_fee": "現在の基本手数料",
+      "max_base_fee": "最大ベース手数料",
+      "miner_tip": "マイナーチップ",
+      "gas_price": "ガス価格",
+      "max_transaction_fee": "最大取引手数料",
+      "warning_separator": "·",
+      "lower_than_suggested": "低い · スタックする可能性あり",
+      "higher_than_suggested": "高い · 過剰支払い",
+      "likely_to_fail": "低い · 失敗する可能性が高い",
+      "max_base_fee_too_low_error": "低い · 失敗する可能性が高い",
+      "tip_too_low_error": "低い · 失敗する可能性が高い",
+      "alert_message_higher_miner_tip_needed": "問題を回避するために、より高いマイナーチップの設定が推奨されます。",
+      "alert_message_higher_max_base_fee_needed": "問題を避けるため、より高い最大基本料金が推奨されます。",
+      "alert_message_lower": "正しい金額を入力したかどうかを再確認してください。おそらく必要以上に支払っています!",
+      "alert_title_higher_max_base_fee_needed": "低い最大基本料金 -トランザクションが詰まる可能性があります!",
+      "alert_title_higher_miner_tip_needed": "低いマイナーチップ -トランザクションが詰まる可能性があります!",
+      "alert_title_lower_max_base_fee_needed": "大きな最大基本料金です!",
+      "alert_title_lower_miner_tip_needed": "大きなマイナーチップです!",
+      "proceed_anyway": "続ける",
+      "edit_max_bass_fee": "最大基本料金を編集",
+      "edit_miner_tip": "マイナーチップを編集"
+    },
+    "homepage": {
+      "back": "rainbow.meに戻る",
+      "coming_soon": "近日公開予定です。",
+      "connect_ledger": {
+        "button": "Ledgerに接続",
+        "description": "あなたの ",
+        "link_text": "Ledgerハードウェアウォレット",
+        "link_title": "Ledgerハードウェアウォレットを購入する"
+      },
+      "connect_metamask": {
+        "button": "MetaMaskに接続",
+        "description": "次の ",
+        "link_text": "MetaMaskブラウザウォレット",
+        "link_title": "MetaMaskブラウザウォレット"
+      },
+      "connect_trezor": {
+        "button": "Trezorに接続",
+        "description": "あなたの ",
+        "link_text": "Trezorハードウェアウォレット",
+        "link_title": "Trezorハードウェアウォレットを購入する"
+      },
+      "connect_trustwallet": {
+        "button": "Trust Walletに接続",
+        "description_part_one": "ツールを使用してください ",
+        "description_part_three": " アプリを使用して接続します",
+        "description_part_two": " Ethereum ",
+        "link_text_browser": "dappブラウザ",
+        "link_text_wallet": "Trust Wallet",
+        "link_title_browser": "Trust DAppブラウザを発見します",
+        "link_title_wallet": "Trust Walletを発見します"
+      },
+      "connect_walletconnect": {
+        "button": "WalletConnectを使用する",
+        "button_mobile": "WalletConnectで接続します",
+        "description": "モバイルウォレットをリンクするためにQRコードをスキャンします ",
+        "description_mobile": "サポートするウォレットに接続します ",
+        "link_text": "WalletConnectを使用して",
+        "link_text_mobile": "WalletConnect",
+        "link_title": "WalletConnectを使用する",
+        "link_title_mobile": "WalletConnectで接続します"
+      },
+      "reassurance": {
+        "access_link": "資金へのアクセス権がありません",
+        "assessment": "セキュリティ評価の結果",
+        "security": "私たちはますます安全な資金の保護に取り組んでいます。このツールはプライベートキーに触れることは絶対にありませんので、攻撃対象の範囲が大幅に削減されます。プログラミングに詳しい方は、GitHub上で私たちのコードを確認することができます。",
+        "security_title": "Balance Managerのセキュリティはどれくらい安全ですか",
+        "source": "ソースコードを表示する",
+        "text_mobile": "EtherやEthereumベースのトークンを表示、送信、交換するには、Ethereumウォレットを使用する必要があります",
+        "tracking_link": "あなたの行動を追跡しません",
+        "work": "これはウォレット内の資金を管理するのに役立つウェブベースのツールです。これは、ウォレットにアクセスするためにそのアプリケーションプログラミングインターフェース（API）を通じて接続します。以下はBalance Managerの設計に関するいくつかの重要なポイントです。",
+        "work_title": "マネージャーはどのように動作しますか？"
+      },
+      "discover_web3": "Web3を発見する"
+    },
+    "image_picker": {
+      "cancel": "キャンセル",
+      "confirm": "ライブラリのアクセスを有効にする",
+      "message": "これにより、Rainbowはライブラリから写真を使用することができます",
+      "title": "Rainbowがあなたの写真にアクセスすることを許可します"
+    },
+    "input": {
+      "asset_amount": "金額",
+      "donation_address": "Balance Managerのアドレス",
+      "email": "メール",
+      "email_placeholder": "your@email.com",
+      "input_placeholder": "ここに入力してください",
+      "input_text": "入力",
+      "password": "パスワード",
+      "password_placeholder": "••••••••••",
+      "private_key": "プライベートキー",
+      "recipient_address": "受取人のアドレス"
+    },
+    "list": {
+      "share": {
+        "check_out_my_wallet": "🌈 Rainbowで私のコレクションをチェックしてください %{showcaseUrl}",
+        "check_out_this_wallet": "🌈 Rainbowでこのウォレットのコレクションをチェックしてください %{showcaseUrl}"
+      }
+    },
+    "loading": {
+      "backing_up": "バックアップ中...",
+      "creating_wallet": "ウォレットを作成中...",
+      "importing_wallet": "インポート中...",
+      "restoring": "復元中..."
+    },
+    "message": {
+      "click_to_copy_to_clipboard": "クリップボードにコピーするにはクリックしてください",
+      "coming_soon": "近日公開...",
+      "exchange_not_available": "新しいKYC要件により、Shapeshiftのサポートは終了しました。異なる取引所プロバイダへのサポートに取り組んでいます。",
+      "failed_ledger_connection": "Ledgerへの接続に失敗しました。デバイスを確認してください。",
+      "failed_request": "リクエストに失敗しました。更新してください。",
+      "failed_trezor_connection": "Trezorへの接続に失敗しました。デバイスを確認してください。",
+      "failed_trezor_popup_blocked": "Trezorを使用するために、Balenceでポップアップを許可してください。",
+      "learn_more": "さらに詳しく",
+      "no_interactions": "このアカウントにはインタラクションが見つかりません。",
+      "no_transactions": "このアカウントにはトランザクションが見つかりません。",
+      "no_unique_tokens": "このアカウントにはユニークなトークンが見つかりません。",
+      "opensea_footer": " ユニーク（または'非代替可能'）トークンのマーケットです。人々がマーケットで取引することで価値が生まれます。トークンを担保にしてお金を得ることもできます。これらすべてはEthereum上で実行されます。 ",
+      "opensea_header": "このシステムは内部でどのように動作しますか？",
+      "page_not_found": "404 ページが見つかりません",
+      "please_connect_ledger": "Ledgerに接続し、Ethereumを選択してください。",
+      "please_connect_trezor": "Trezorを接続し、指示に従ってください。",
+      "power_by": "Powered by",
+      "walletconnect_not_unlocked": "WalletConnectを使用して接続してください。",
+      "web3_not_available": "MetaMask Chrome拡張機能をインストールしてください。",
+      "web3_not_unlocked": "MetaMaskウォレットをアンロックしてください。",
+      "web3_unknown_network": "不明なネットワークです。別のネットワークに切り替えてください。"
+    },
+    "mints": {
+      "mints_sheet": {
+        "mints": "ミント",
+        "no_data_found": "データが見つかりません。",
+        "card": {
+          "x_ago": "%{timeElapsed} 前",
+          "one_mint_past_hour": "1時間前のミント",
+          "x_mints_past_hour": "%{numMints} 時間前のミント",
+          "x_mints": "%{numMints} ミント",
+          "mint": "ミント",
+          "free": "無料"
+        }
+      },
+      "mints_card": {
+        "view_all_mints": "すべてのミントを見る",
+        "mints": "ミント",
+        "collection_cell": {
+          "free": "無料"
+        }
+      },
+      "featured_mint_card": {
+        "featured_mint": "注目のミント",
+        "one_mint": "1ミント",
+        "x_mints": "%{numMints} ミント",
+        "x_past_hour": "%{numMints} 過去の時間"
+      },
+      "filter": {
+        "all": "全て",
+        "free": "無料",
+        "paid": "有料"
+      }
+    },
+    "modal": {
+      "approve_tx": "%{walletType}でトランザクションを承認してください。",
+      "back_up": {
+        "alerts": {
+          "cloud_not_enabled": {
+            "description": "デバイスでiCloudドライブが有効になっていないようです。\n\n 有効にする方法を見ることができますか？",
+            "label": "iCloudが有効にされていません",
+            "no_thanks": "いいえ、結構です",
+            "show_me": "はい、見せてください"
+          }
+        },
+        "default": {
+          "button": {
+            "cloud": "ウォレットのバックアップ",
+            "cloud_platform": "%{cloudPlatformName}にバックアップ",
+            "manual": "手動でバックアップする"
+          },
+          "description": "財布を失わないでください！暗号化されたコピーを %{cloudPlatformName}に保存してください",
+          "title": "ウォレットのバックアップ方法を選択してください。"
+        },
+        "existing": {
+          "button": {
+            "later": "後で",
+            "now": "今すぐバックアップする"
+          },
+          "description": "バックアップされていないウォレットがあります。このデバイスを紛失した場合に備えて、バックアップしてください",
+          "title": "バックアップしますか？"
+        },
+        "imported": {
+          "button": {
+            "back_up": "%{cloudPlatformName}にバックアップ",
+            "no_thanks": "いいえ、結構です"
+          },
+          "description": "財布を失わないでください！暗号化されたコピーを %{cloudPlatformName}に保存してください",
+          "title": "バックアップしますか？"
+        }
+      },
+      "confirm_tx": "%{walletName}からの取引を確認してください",
+      "default_wallet": " ウォレット",
+      "deposit_dropdown_label": "通貨を交換する",
+      "deposit_input_label": "支払う",
+      "donate_title": "%{walletName} からバランスマネージャーへ送信",
+      "exchange_fee": "交換手数料",
+      "exchange_max": "最大交換量",
+      "exchange_title": "%{walletName}から交換する",
+      "external_link_warning": {
+        "go_back": "戻る",
+        "visit_external_link": "外部リンクを訪問しますか？",
+        "you_are_attempting_to_visit": "Rainbowと関連のないリンクを訪問しようとしています"
+      },
+      "gas_average": "平均",
+      "gas_fast": "高速",
+      "gas_fee": "手数料",
+      "gas_slow": "低速",
+      "helper_max": "最大",
+      "helper_min": "最小",
+      "helper_price": "価格",
+      "helper_rate": "レート",
+      "helper_value": "価値",
+      "invalid_address": "無効なアドレス",
+      "new": "新しい",
+      "previous_short": "前",
+      "receive_title": "%{walletName}に受信",
+      "send_max": "送信最大",
+      "send_title": "%{walletName}から送る",
+      "tx_confirm_amount": "金額",
+      "tx_confirm_fee": "トランザクション手数料",
+      "tx_confirm_recipient": "受取人",
+      "tx_confirm_sender": "送信者",
+      "tx_fee": "トランザクション手数料",
+      "tx_hash": "トランザクションハッシュ",
+      "tx_verify": "ここでトランザクションを検証してください",
+      "withdrawal_dropdown_label": "ために",
+      "withdrawal_input_label": "ゲット"
+    },
+    "minting": {
+      "hold_to_mint": "保留してミント",
+      "minting": "鋳造中...",
+      "minted": "発行済み",
+      "mint_unavailable": "ミント不可",
+      "mint_on_mintdotfun": "􀮶 ミントはmint.funで",
+      "error_minting": "鋳造エラー",
+      "mint_price": "ミント価格",
+      "free": "無料",
+      "by": "By",
+      "unknown": "未知",
+      "max": "最大",
+      "nft_count": "%{number} NFTs",
+      "description": "Description",
+      "total_minted": "ミントされた総数",
+      "first_event": "最初のイベント",
+      "last_event": "最後のイベント",
+      "max_supply": "最大供給量",
+      "contract": "契約",
+      "network": "Network",
+      "could_not_find_collection": "コレクションが見つかりませんでした",
+      "unable_to_find_check_again": "このコレクションが見つかりませんでした。アドレスとネットワークを再確認するか、後でもう一度試してください",
+      "mintdotfun_unsupported_network": "Mint.funはこのネットワークをサポートしていません"
+    },
+    "nfts": {
+      "selling": "販売",
+      "sort": {
+        "ABC": "Abc",
+        "abc": "Abc",
+        "MOST_RECENT": "最近の",
+        "most_recent": "最新順",
+        "FLOOR_PRICE": "フロア価格",
+        "floor_price": "フロア価格",
+        "order": {
+          "asc": "昇順",
+          "desc": "降順"
+        }
+      },
+      "empty": "コレクタブル",
+      "collect_now": "今すぐコレクト",
+      "will_appear_here": "あなたのコレクティブルはこちらに表示されます"
+    },
+    "nft_offers": {
+      "card": {
+        "title": {
+          "singular": "1オファー",
+          "plural": "%{numOffers} オファー"
+        },
+        "button": "すべてのオファーを見る",
+        "expired": "期限切れ"
+      },
+      "sheet": {
+        "title": "オファー",
+        "total": "合計",
+        "above_floor": "上のフロア",
+        "below_floor": "下のフロア",
+        "no_offers_found": "オファーが見つかりません"
+      },
+      "sort_menu": {
+        "highest": "最高",
+        "from_floor": "フロアから",
+        "recent": "最近の"
+      },
+      "single_offer_sheet": {
+        "title": "オファー",
+        "expires_in": "有効期限が %{timeLeft}",
+        "floor_price": "フロア価格",
+        "marketplace": "マーケットプレイス",
+        "marketplace_fees": "%{marketplace} 手数料",
+        "creator_royalties": "創造者ロイヤルティ",
+        "receive": "受け取る",
+        "proceeds": "収益",
+        "view_offer": "オファーを表示",
+        "offer_expired": "オファーの有効期限切れ",
+        "expired": "期限切れ",
+        "hold_to_sell": "売却するために保持する",
+        "selling": "販売",
+        "error": {
+          "title": "NFTの売却中にエラーが発生しました",
+          "message": "サポートにご連絡ください。"
+        }
+      }
+    },
+    "notification": {
+      "error": {
+        "failed_get_account_tx": "アカウントトランザクションの取得に失敗しました",
+        "failed_get_gas_prices": "Ethereumのガス価格の取得に失敗しました",
+        "failed_get_tx_fee": "トランザクション手数料の見積もりに失敗しました",
+        "failed_scanning_qr_code": "QRコードのスキャンに失敗しました、もう一度お試しください",
+        "generic_error": "何か問題が発生しました、もう一度お試しください",
+        "insufficient_balance": "この口座の残高が不足しています",
+        "insufficient_for_fees": "トランザクション手数料をカバーするための残高が不足しています",
+        "invalid_address": "アドレスが無効です、もう一度確認してください",
+        "invalid_address_scanned": "無効なアドレスがスキャンされました、もう一度お試しください",
+        "invalid_private_key_scanned": "無効なプライベートキーがスキャンされました、もう一度お試しください",
+        "no_accounts_found": "Ethereumアカウントが見つかりませんでした"
+      },
+      "info": {
+        "address_copied_to_clipboard": "アドレスがクリップボードにコピーされました"
+      }
+    },
+    "perps": {
+      "activity": {
+        "title": "アクティビティ",
+        "trades_count": "%{count} 取引",
+        "no_previous_trades": "前の取引はありません"
+      },
+      "common": {
+        "not_available": "N/A",
+        "current_price": "現在の価格",
+        "title": "\"Perps\"",
+        "error_submitting_order": "注文送信エラー",
+        "submitting": "送信中...",
+        "more": "もっと",
+        "error": "エラー",
+        "cancel": "キャンセル",
+        "close": "閉じる",
+        "add": "追加",
+        "liq_price": "清算価格",
+        "liq": "清算"
+      },
+      "add_to_position": {
+        "title": "ポジションに追加",
+        "new_total": "新しい合計"
+      },
+      "feature_card": {
+        "title": "\"Perps\"",
+        "subtitle": "ハイリスク、高報酬の取引"
+      },
+      "actions": {
+        "fund_wallet": "ウォレットに資金を追加",
+        "new_position": "新規ポジション",
+        "close_position": "ポジションをクローズする",
+        "open_position": "ポジションをオープンする"
+      },
+      "account": {
+        "available_balance": "利用可能残高"
+      },
+      "markets": {
+        "title": "マーケット",
+        "view_all": "全て見る",
+        "up_to": "最大",
+        "already_open": "既にオープン済み"
+      },
+      "deposit": {
+        "title": "預金",
+        "no_balance": "残高なし",
+        "receive": "受け取る",
+        "slider_label": "預け入れ中",
+        "zero_amount_error": "入金額を入力してください",
+        "confirm_button_text": "デポジット保留中",
+        "confirm_button_loading_text": "預け入れ中...",
+        "confirm_button_zero_text": "金額を入力してください",
+        "confirm_button_over_balance_text": "資金が不足しています",
+        "confirm_button_error_text": "見積りエラー",
+        "quote_error": "􀇿 見積もりは利用できません",
+        "insufficient_balance": "􀫲 資金が不足しています",
+        "insufficient_gas": "ガスが不足しています",
+        "gas_sponsored": "無料",
+        "invalid_route_recipient_error": "ブリッジのルートがあなたのアカウント宛てではありません。もう一度お試しください。",
+        "missing_recipient_error": "受取人のアドレスがありません",
+        "no_wallet_connected": "ウォレットが接続されていません",
+        "unknown_execution_error": "入金の処理中に不明なエラーが発生しました"
+      },
+      "withdraw": {
+        "title": "引き出す",
+        "slider_label": "引き出し中",
+        "confirm_button_text": "引き出しを保持",
+        "confirm_button_loading_text": "引き出し中...",
+        "available_balance_suffix": " 利用可能",
+        "confirm_button_zero_text": "金額を入力してください",
+        "confirm_button_over_balance_text": "資金が不足しています",
+        "info_card_title_prefix": "への引き出し",
+        "info_card_title_suffix": "Arbitrum",
+        "info_card_subtitle": "追加のネットワークが近日中に登場予定です。現在、引き出しには$1.00のHyperliquid手数料がかかります。"
+      },
+      "position_side": {
+        "long": "ロング",
+        "short": "ショート"
+      },
+      "positions": {
+        "entry": "エントリー",
+        "mark_price": "マーケット価格",
+        "mark_price_full": "マーケット価格",
+        "open_positions": "オープンポジション",
+        "no_open_positions": "オープンポジションなし",
+        "position_value": "ポジションバリュー",
+        "entry_price": "エントリー価格",
+        "funding": "資金調達",
+        "liquidation_price": "清算価格",
+        "total": "合計",
+        "learn_more_about_perps": "Perpsについてもっと学びましょう",
+        "open": "オープン",
+        "close": "閉じる"
+      },
+      "new_position": {
+        "hold_to_long": "ロングするにはホールド",
+        "hold_to_short": "ショートするにはホールド",
+        "liquidated_at": "清算された価格",
+        "from_current_price": "現在の価格から",
+        "details": "詳細",
+        "funding_rate": "ファンディングレート",
+        "max_slippage": "最大スリッページ",
+        "no_liquidation_risk": "清算リスクなし",
+        "trading_without_leverage": "レバレッジなしでの取引"
+      },
+      "inputs": {
+        "amount": "金額",
+        "available": "利用可能",
+        "max": "最大",
+        "maximum_amount_is": "最大金額は",
+        "minimum": "最小",
+        "minimum_amount_is": "最小金額は",
+        "no_balance": "残高なし"
+      },
+      "about": {
+        "title": "概要",
+        "read_more": "続きを読む",
+        "volume_24h": "24時間のボリューム",
+        "open_interest": "建玉",
+        "funding": "資金調達"
+      },
+      "history": {
+        "title": "履歴",
+        "no_trades": "取引なし",
+        "trade_execution": {
+          "take_profit_executed": "利食い実行済み",
+          "stop_loss_executed": "ストップロス実行済み",
+          "long_opened": "ロング開始",
+          "short_opened": "ショート開始",
+          "long_closed": "ロング終了",
+          "short_closed": "ショート終了",
+          "long_liquidated": "ロング清算",
+          "short_liquidated": "ショート清算"
+        }
+      },
+      "trade_details_sheet": {
+        "market": "マーケット",
+        "entry_price": "エントリー価格",
+        "close_price": "クローズ価格",
+        "date": "日付",
+        "profit": "利益",
+        "loss": "損失",
+        "outcome": {
+          "liquidated": "清算済み",
+          "opened": "開始済み",
+          "lost": "失われた",
+          "earned": "稼いだ"
+        }
+      },
+      "trigger_orders": {
+        "title": "トリガーオーダー",
+        "take_profit": "利食い",
+        "stop_loss": "ストップロス",
+        "sell": "売却",
+        "cancel_failed": "注文のキャンセルに失敗しました",
+        "add_stop_loss": "ストップロスを追加",
+        "add_take_profit": "利益確定の追加",
+        "price": "価格",
+        "projected_profit": "予測利益",
+        "projected_loss": "予測損失",
+        "add": "追加",
+        "adding": "追加中...",
+        "above": "上で",
+        "below": "下で",
+        "must_be": "である必要があります",
+        "failed_to_create": "トリガー注文作成に失敗しました",
+        "gain": "増加",
+        "loss": "損失"
+      },
+      "search": {
+        "search_markets": "マーケットを検索",
+        "markets_count": "%{count} メーカー",
+        "choose_a_market": "マーケットを選択",
+        "no_markets_found": "マーケットが見つかりません"
+      },
+      "close_position": {
+        "estimated_loss": "予測損失",
+        "estimated_profit": "予測利益",
+        "minimum_amount_is": "最小金額は",
+        "closing": "クローズ中...",
+        "hold_to_close": "クローズするにはホールド"
+      },
+      "explain_sheet": {
+        "next": "次へ",
+        "got_it": "理解しました",
+        "title": "\"Perps\"",
+        "steps": {
+          "step_1": {
+            "title_parts": [
+              "永久先物"
+            ],
+            "subtitle_parts": [
+              "価格変動に賭けよう。いつでもポジションをオープンし、クローズできます。期限なし。\nHyperliquidが提供。"
+            ]
+          },
+          "step_2": {
+            "title_parts": [
+              "行く",
+              "ロング",
+              "または",
+              "ショート"
+            ],
+            "subtitle_parts": [
+              "価格が上がると思った時はロング。下がると思った時はショート。方向性をうまく予想して利益を上げましょう。"
+            ]
+          },
+          "step_3": {
+            "title_parts": [
+              "レバレッジで取引"
+            ],
+            "subtitle_parts": [
+              "レバレッジはリスクを増幅します。当たりの時は大きな利益、間違いの時は速い損失と清算。"
+            ]
+          }
+        }
+      },
+      "sort": {
+        "by_volume": "ボリューム別",
+        "by_change": "変動別",
+        "by_price": "価格別"
+      },
+      "leverage": "レバレッジ",
+      "up_to": "最大"
+    },
+    "points": {
+      "points": {
+        "try_again": "再試行"
+      }
+    },
+    "pools": {
+      "deposit": "預金",
+      "pools_title": "プール",
+      "withdraw": "引き出す"
+    },
+    "profiles": {
+      "actions": {
+        "edit_profile": "プロフィールの編集",
+        "unwatch_ens": "ウォッチ解除 %{ensName}",
+        "unwatch_ens_title": "本当に %{ensName}のウォッチ解除を行いますか？",
+        "watch": "ウォッチ",
+        "watching": "ウォッチ中"
+      },
+      "banner": {
+        "register_name": "ENSプロファイルを作成",
+        "and_create_ens_profile": ".eth名を検索する"
+      },
+      "select_ens_name": "マイENS名",
+      "confirm": {
+        "confirm_registration": "登録を確認する",
+        "confirm_updates": "更新を確認する",
+        "duration_plural": "%{content} 年",
+        "duration_singular": "1年",
+        "estimated_fees": "ネットワーク手数料の推定",
+        "estimated_total": "推定総額",
+        "estimated_total_eth": "推定総額（ETH）",
+        "extend_by": "延長",
+        "extend_registration": "登録の延長",
+        "hold_to_begin": "開始のための保持",
+        "hold_to_confirm": "確認のための保持",
+        "hold_to_extend": "延長のための保持",
+        "hold_to_register": "登録のための保持",
+        "insufficient_bnb": "BNBが不足しています",
+        "insufficient_eth": "ETHが不足しています",
+        "last_step": "最後のステップ",
+        "last_step_description": "以下の内容を確認して、名前を登録し、プロフィールを構成してください",
+        "new_expiration_date": "新しい有効期限",
+        "registration_cost": "登録費用",
+        "registration_details": "登録の詳細",
+        "registration_duration": "期間のために名前を登録する",
+        "requesting_register": "登録を要求する",
+        "reserving_name": "名前の予約",
+        "set_ens_name": "私の主なENS名として設定",
+        "set_name_registration": "主な名前として設定する",
+        "speed_up": "スピードアップ",
+        "suggestion": "手数料を節約するために今すぐもっと年数を購入してください",
+        "transaction_pending": "トランザクション保留中",
+        "transaction_pending_description": "このトランザクションがブロックチェーン上で確認されたら、自動的に次のステップに進みます",
+        "wait_one_minute": "1分待つ",
+        "wait_one_minute_description": "この待機期間は、他の人があなたよりも先にこの名前を登録することを防ぎます"
+      },
+      "create": {
+        "add_cover": "カバーを追加",
+        "back": "􀆉 戻る",
+        "bio": "バイオ",
+        "bio_placeholder": "プロフィールにバイオを追加",
+        "btc": "ビットコイン",
+        "cancel": "キャンセル",
+        "choose_nft": "NFTを選択",
+        "content": "コンテンツ",
+        "content_placeholder": "コンテンツのハッシュを追加",
+        "discord": "Discord",
+        "doge": "ドージコイン",
+        "email": "メール",
+        "invalid_email": "無効なメールアドレス",
+        "email_placeholder": "メールアドレスを追加",
+        "invalid_username": "無効な %{app} ユーザ名",
+        "eth": "イーサリアム",
+        "github": "GitHub",
+        "instagram": "Instagram",
+        "invalid_asset": "無効な %{coin} アドレス",
+        "invalid_content_hash": "無効なコンテンツハッシュ",
+        "keywords": "キーワード",
+        "keywords_placeholder": "キーワードを追加する",
+        "label": "プロフィールを作成する",
+        "ltc": "ライトコイン",
+        "name": "名前",
+        "name_placeholder": "表示名を追加",
+        "notice": "注意事項",
+        "notice_placeholder": "注意事項を追加",
+        "pronouns": "代名詞",
+        "pronouns_placeholder": "代名詞を追加",
+        "reddit": "Reddit",
+        "remove": "削除",
+        "review": "レビュー",
+        "skip": "スキップ",
+        "snapchat": "スナップチャット",
+        "telegram": "Telegram",
+        "twitter": "Ｘ（ツイッター）",
+        "upload_photo": "写真をアップロード",
+        "uploading": "アップロード中",
+        "username_placeholder": "ユーザー名",
+        "wallet_placeholder": "%{coin} アドレスを追加",
+        "website": "ウェブサイト",
+        "invalid_website": "無効なURL",
+        "website_placeholder": "ウェブサイトを追加"
+      },
+      "details": {
+        "add_to_contacts": "連絡先に追加",
+        "copy_address": "アドレスをコピー",
+        "open_wallet": "ウォレットを開く",
+        "remove_from_contacts": "連絡先から削除",
+        "share": "共有する",
+        "view_on_etherscan": "Etherscanで見る"
+      },
+      "edit": {
+        "label": "プロフィールを編集"
+      },
+      "intro": {
+        "choose_another_name": "別の ENS 名前を選択",
+        "create_your": "あなたの",
+        "ens_profile": "ENS プロフィール",
+        "find_your_name": "名前を見つける",
+        "my_ens_names": "マイENS名",
+        "portable_identity_info": {
+          "description": "ウェブサイト間で ENS 名前とプロフィールを持ち運びましょう。もうサインアップは不要です。",
+          "title": "携帯可能なデジタルアイデンティティ"
+        },
+        "search_new_ens": "新しい名前を見つける",
+        "search_new_name": "新しいENS名を検索する",
+        "stored_on_blockchain_info": {
+          "description": "あなたのプロフィールは直接Ethereumに保存され、あなたが所有しています。",
+          "title": "Ethereumに保存されています"
+        },
+        "edit_name": "編集 %{name}",
+        "use_existing_name": "既存のENS名を使用する",
+        "use_name": "使用する %{name}",
+        "wallet_address_info": {
+          "description": "複雑な記憶が必要なウォレットアドレスの代わりにENS名に送信します。",
+          "title": "より良いウォレットアドレス"
+        }
+      },
+      "pending_registrations": {
+        "alert_cancel": "キャンセル",
+        "alert_confirm": "続ける",
+        "alert_message": "`登録プロセスを停止しようとしています。\n  再開するには追加のトランザクションを送る必要があります。`",
+        "alert_title": "確認しますか？",
+        "finish": "完了",
+        "in_progress": "進行中"
+      },
+      "profile_avatar": {
+        "choose_from_library": "ライブラリから選択",
+        "create_profile": "プロフィールを作成する",
+        "edit_profile": "プロフィールを編集する",
+        "pick_emoji": "絵文字を選ぶ",
+        "shuffle_emoji": "絵文字をシャッフルする",
+        "remove_photo": "写真を削除する",
+        "view_profile": "プロフィールを表示"
+      },
+      "search": {
+        "header": "名前を見つける",
+        "description": "利用可能なENS名を検索する",
+        "available": "🥳 利用可能",
+        "taken": "😭 取られました",
+        "registered_on": "この名前は最後の登録が %{content}になりました",
+        "price": "%{content} 年 / 年",
+        "expiration": "〜 %{content}まで",
+        "3_char_min": "最低3文字",
+        "already_registering_name": "既にこの名前を登録しています",
+        "estimated_total_cost_1": "見込み合計費用",
+        "estimated_total_cost_2": "現在のネットワーク手数料を含む",
+        "loading_fees": "ネットワーク手数料を読み込んでいます…",
+        "clear": "􀅉 クリア",
+        "continue": "続行 􀆊",
+        "finish": "終了 􀆊",
+        "and_create_ens_profile": ".eth名を検索する",
+        "register_name": "ENSプロファイルを作成"
+      },
+      "search_validation": {
+        "invalid_domain": "これは無効なドメインです",
+        "tld_not_supported": "このTLDはサポートされていません",
+        "subdomains_not_supported": "サブドメインはサポートされていません",
+        "invalid_length": "名前は少なくとも3文字以上でなければなりません",
+        "invalid_special_characters": "名前に特殊文字を含めることはできません"
+      },
+      "records": {
+        "since": "から"
+      }
+    },
+    "promos": {
+      "notifications_launch": {
+        "primary_button": {
+          "permissions_enabled": "設定",
+          "permissions_not_enabled": "有効化"
+        },
+        "secondary_button": "今はやめる",
+        "info_row_1": {
+          "title": "ウォレットのすべてのアクティビティに対応",
+          "description": "ご自身のウォレットまたは監視中のウォレットのアクティビティについて通知を受け取ります。"
+        },
+        "info_row_2": {
+          "title": "ライトニングスピード",
+          "description": "ブロックチェーン上でトランザクションが確認される瞬間を知る。"
+        },
+        "info_row_3": {
+          "title": "カスタマイズ可能",
+          "description": "送受信、販売、鋳造、交換など、自分の望むものを選択してください。"
+        },
+        "header": "通知",
+        "subheader": "紹介"
+      }
+    },
+    "review": {
+      "alert": {
+        "are_you_enjoying_rainbow": "Rainbowをお楽しみいただけていますか？ 🥰",
+        "leave_a_review": "App Storeでレビューしてください！",
+        "no": "いいえ",
+        "yes": "はい"
+      }
+    },
+    "poaps": {
+      "title": "POAPを見つけました！",
+      "view_on_poap": "POAPで見る 􀮶",
+      "mint_poap": "􀑒 POAPを鋳造",
+      "minting": "鋳造中...",
+      "minted": "POAPが鋳造されました！",
+      "error": "鋳造エラー",
+      "error_messages": {
+        "limit_exceeded": "このPOAPは完全に鋳造済みです！",
+        "event_expired": "このPOAPの鋳造は期限切れです！",
+        "unknown": "不明なエラー"
+      }
+    },
+    "rewards": {
+      "total_earnings": "総収益",
+      "you_earned": "あなたは稼ぎました ",
+      "pending_earnings": "保留中の収益",
+      "next_airdrop": "次のエアドロップ",
+      "last_airdrop": "最後のエアドロップ",
+      "my_stats": "私の統計",
+      "swapped": "スワップ済み",
+      "bridged": "ブリッジ済み",
+      "position": "ポジション",
+      "leaderboard": "リーダーボード",
+      "leaderboard_data_refresh_notice": "更新は毎日定期的に行われます。直近のアクティビティが反映されていない場合は、すぐにチェックしてください",
+      "program_paused": "􀊗 一時停止中",
+      "program_paused_description": "現在、コンテストは一時停止中であり、近日再開されます。更新のために後で再びチェックしてください。",
+      "program_finished": "􀜪 終了しました",
+      "program_finished_description": "最初のコンテストが終了しました。最終のリーダーボードおよびボーナス報酬は以下に表示されます。",
+      "days_left": "%{days} 日残り",
+      "data_powered_by": "データ提供元",
+      "current_value": "現在の値",
+      "rewards_claimed": "今週の報酬請求済み",
+      "refreshes_next_week": "次週にリフレッシュ",
+      "all_rewards_claimed": "今週の報酬は全て請求済みです",
+      "rainbow_users_claimed": "レインボーユーザーが %{amount}件請求済み",
+      "refreshes_in_with_days": "%{days} 日 %{hours} 時間後にリフレッシュ",
+      "refreshes_in_without_days": "%{hours} 時間後にリフレッシュ",
+      "percent": "%{percent}%の報酬",
+      "error_title": "何か問題が発生しました",
+      "error_text": "インターネット接続を確認してから、後で再試行してください",
+      "ended_title": "プログラムが終了しました",
+      "ended_text": "次回ご利用いただくためにお楽しみに！",
+      "info": {
+        "title": "スワップとブリッジングでOPを獲得",
+        "description": "Optimismにスワップするか、Optimismにブリッジすることでキャッシュバックを受け取れます。報酬は毎月配布されます。"
+      },
+      "op": {
+        "airdrop_timing": {
+          "title": "毎週エアドロップ",
+          "text": "Optimism上でスワップまたはOptimismにブリッジすると、獲得した報酬がウォレットにエアドロップされます"
+        },
+        "amount_distributed": {
+          "title": "毎週67,850OP",
+          "text": "最大67,850OPの報酬が毎週配布されます。週次の報酬がなくなると、一時的に報酬が停止し、翌週に再開されます"
+        },
+        "bridge": {
+          "title": "ブリッジで0.125%獲得",
+          "text": "報酬が実施中の間、確認されたトークンをOptimismにブリッジすると、約0.125%のOPが返回されます。\n\n統計は一日中定期的に更新されます。最近のブリッジがここに反映されていない場合は、後ほど再度ご確認ください。"
+        },
+        "swap": {
+          "title": "スワップで0.425%獲得",
+          "text": "報酬が実施中の間、Optimismで確認済みのトークンを交換すると約0.425％のOPが返されます。\n\n統計は日中定期的に更新されます。最近の交換がここに反映されていない場合は、後ほど再度ご確認ください。"
+        },
+        "position": {
+          "title": "リーダーボードの位置",
+          "text": "スワップやブリッジングで獲得するOPが多ければ多いほど、リーダーボードで上位にランクインします。コンテスト終了時にトップ100に入っていれば、最大8,000 OPのボーナス報酬を獲得できます。"
+        }
+      }
+    },
+    "positions": {
+      "lp_range_status": {
+        "full_range": "全範囲",
+        "out_of_range": "範囲外",
+        "in_range": "範囲内"
+      },
+      "lp_allocation": {
+        "other": "その他"
+      },
+      "open_dapp": "オープン 􀮶",
+      "deposits": "預金",
+      "borrows": "借入",
+      "stakes": "ステイクされた",
+      "rewards": "報酬",
+      "pools": "プール"
+    },
+    "profile": {
+      "title": "アクティビティ"
+    },
+    "savings": {
+      "deposit": "預金",
+      "deposit_from_wallet": "ウォレットからの預金",
+      "earned_lifetime_interest": "獲得済み %{lifetimeAccruedInterest}",
+      "earnings": {
+        "100_year": "100年間",
+        "10_year": "10年間",
+        "20_year": "20年間",
+        "50_year": "50年間",
+        "5_year": "5年間",
+        "est": "見積もり",
+        "label": "利益",
+        "monthly": "月次",
+        "yearly": "年次"
+      },
+      "get_prefix": "ゲット",
+      "label": "貯蓄",
+      "on_your_dollars_suffix": "ドルに対して",
+      "percentage": "%{percentage}%",
+      "percentage_apy": "%{percentage}% APY",
+      "with_digital_dollars_line_1": "With digital dollars like Dai, saving",
+      "with_digital_dollars_line_2": "earns you more than ever before",
+      "withdraw": "引き出す",
+      "zero_currency": "$0.00"
+    },
+    "send_feedback": {
+      "copy_email": "Copy email address",
+      "email_error": {
+        "description": "Would you like to manually copy our feedback email address to your clipboard?",
+        "title": "Error launching email client"
+      },
+      "no_thanks": "いいえ、結構です"
+    },
+    "settings": {
+      "backup": "ウォレットとバックアップ",
+      "delete_backups": "すべての%{cloudPlatform}バックアップを削除",
+      "confirm_delete_backups": "バックアップの確認と削除",
+      "manage_backups": "%{cloudPlatformOrEmail}バックアップの管理",
+      "confirm_delete_backups_description": "%{cloudPlatform}ウォレットのバックアップを削除してよろしいですか？",
+      "google_account_used": "Google account used for backups",
+      "backup_switch_google_account": "Switch Google Account",
+      "backup_sign_out": "Sign out",
+      "backup_sign_in": "Sign in",
+      "backup_loading": "読み込み中...",
+      "backup_google_account": "Google Account",
+      "currency": {
+        "title": "通貨",
+        "ETH": {
+          "label": "イーサリアム",
+          "code": "ETH"
+        },
+        "USD": {
+          "label": "米ドル",
+          "code": "USD"
+        },
+        "EUR": {
+          "label": "ユーロ",
+          "code": "EUR"
+        },
+        "GBP": {
+          "label": "英ポンド",
+          "code": "GBP"
+        },
+        "AUD": {
+          "label": "豪ドル",
+          "code": "AUD"
+        },
+        "CNY": {
+          "label": "人民元",
+          "code": "CNY"
+        },
+        "KRW": {
+          "label": "韓国ウォン",
+          "code": "KRW"
+        },
+        "JPY": {
+          "label": "日本円",
+          "code": "JPY"
+        },
+        "RUB": {
+          "label": "ロシアルーブル",
+          "code": "RUB"
+        },
+        "INR": {
+          "label": "インドルピー",
+          "code": "INR"
+        },
+        "TRY": {
+          "label": "トルコリラ",
+          "code": "TRY"
+        },
+        "CAD": {
+          "label": "カナダドル",
+          "code": "CAD"
+        },
+        "NZD": {
+          "label": "ニュージーランドドル",
+          "code": "NZD"
+        },
+        "ZAR": {
+          "label": "南アフリカランド",
+          "code": "ZAR"
+        }
+      },
+      "app_icon": "App Icon",
+      "developer": "Developer Settings",
+      "done": "完了",
+      "feedback_and_reports": "Feedback & Bug Reports",
+      "follow_us_on_twitter": "Xでフォローする",
+      "hey_friend_message": "👋️ Hey friend! Rainbowをダウンロードするべきです。これは私のお気に入りのイーサリアムウォレットです 🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️🌈️",
+      "label": "設定",
+      "language": "Language",
+      "learn": "Learn about Ethereum",
+      "network": "Network",
+      "notifications": "通知",
+      "notifications_section": {
+        "my_wallets": "私の財布",
+        "points": "ポイント",
+        "watched_wallets": "ウォッチリストに追加された財布",
+        "allow_notifications": "通知の許可",
+        "sent": "送信済み",
+        "received": "受信済み",
+        "purchased": "購入済み",
+        "sold": "売却済み",
+        "minted": "発行済み",
+        "swapped": "スワップ済み",
+        "approvals": "承認済み",
+        "other": "契約とその他の情報",
+        "all": "全て",
+        "off": "オフ",
+        "plus_n_more": "+ %{n} 件以上",
+        "no_permissions": "通知の許可が無効になっているようです。Rainbowの設定で有効にしてください。",
+        "no_watched_wallets": "ウォッチリストに財布がありません。",
+        "no_owned_wallets": "Rainbowには財布がありません。秘密のフレーズで財布を作成するか、インポートしてください。",
+        "open_system_settings": "設定を開く",
+        "unsupported_network": "現時点では、通知はEthereum Mainnetのトランザクションのみ利用可能です。",
+        "change_network": "ネットワークを変更してください",
+        "no_first_time_permissions": "Rainbowからの通知を許可してください。",
+        "first_time_allow_notifications": "通知の許可",
+        "error_alert_title": "購読に失敗しました",
+        "error_alert_content": "後でもう一度お試しください。",
+        "offline_alert_content": "インターネットに接続されていないようです。\n\n後でもう一度お試しください。",
+        "no_settings_for_address_title": "この財布の設定はありません",
+        "no_settings_for_address_content": "このウォレットの設定はありません。\nアプリを再起動するか、後でもう一度お試しください。"
+      },
+      "privacy": "プライバシー",
+      "privacy_section": {
+        "public_showcase": "公開ショーケース",
+        "when_public": "公開にすると、NFTショーケースがRainbowプロフィールで表示されます！",
+        "when_public_prefix": "公開にすると、NFTショーケースがRainbowウェブプロフィールで表示されます！次のリンクでプロフィールをご覧いただけます：",
+        "view_profile": "プロフィールを表示",
+        "analytics_toggle": "アナリティクス",
+        "analytics_toggle_description": "使用データの分析を許可することで、Rainbowの製品とサービスの改善に役立ちます。収集されたデータは、あなたやあなたのアカウントと関連付けられません。"
+      },
+      "restore": "元の展開に復元",
+      "review": "Rainbowをレビュー",
+      "share_rainbow": "Rainbowを共有",
+      "theme": "テーマ",
+      "theme_section": {
+        "system": "システム",
+        "dark": "ダーク",
+        "light": "ライト"
+      },
+      "icon_change": {
+        "title": "アイコンの変更を確認",
+        "warning": "アイコンを変更すると、Rainbowが再起動される可能性があります。",
+        "confirm": "確認",
+        "cancel": "キャンセル"
+      },
+      "support": {
+        "title": "サポートとフィードバック",
+        "entry": {
+          "contact_support": "サポートに連絡",
+          "contact_support_description": "問題、質問、または緊急の懸念事項に対するパーソナライズされたメールサポート",
+          "get_started": "始める",
+          "category_picker_description": "どのようなことでお困りですか？",
+          "share_feedback": "フィードバックを共有する",
+          "share_feedback_description": "アイデアをメールで送る、または気軽にご挨拶ください",
+          "faqs_and_guides": "よくある質問とガイド"
+        },
+        "category": {
+          "getting_started": {
+            "name": "入門",
+            "description": "セットアップ、基本、ネットワーク"
+          },
+          "backup_recovery": {
+            "name": "バックアップと復元",
+            "description": "復元、バックアップの作成"
+          },
+          "tokens_transactions": {
+            "name": "トークンとトランザクション",
+            "description": "見つからないトークン、残高"
+          },
+          "bridge_swap": {
+            "name": "ブリッジとスワップ",
+            "description": "クロスチェーン、スワップの問題"
+          },
+          "rewards": {
+            "name": "報酬",
+            "description": "報酬、エアドロップ、ローンチ"
+          },
+          "security": {
+            "name": "セキュリティ上の懸念",
+            "description": "ウォレットの侵害、フレーズの紛失"
+          },
+          "partnership": {
+            "name": "パートナーシップに関するお問い合わせ",
+            "description": "ビジネス、連携"
+          },
+          "other": {
+            "name": "その他",
+            "description": "その他の質問"
+          }
+        }
+      }
+    },
+    "subscribe_form": {
+      "email_already_subscribed": "申し訳ありませんが、既にこのメールアドレスで登録されています",
+      "generic_error": "おっと、何か問題が発生しました",
+      "sending": "送信中...",
+      "successful": "メールを確認してください",
+      "too_many_signup_request": "登録リクエストが多すぎるため、後でもう一度お試しください"
+    },
+    "swap": {
+      "actions": {
+        "hold_to_swap": "スワップを保持",
+        "hold_to_bridge": "ブリッジを保持",
+        "earning_rewards": "報酬を稼ぐ",
+        "save": "保存する",
+        "enter_amount": "金額を入力してください",
+        "review": "レビュー",
+        "fetching_prices": "取得中",
+        "swapping": "スワップ中",
+        "select_token": "トークンを選択",
+        "insufficient_funds": "資金が不足しています",
+        "insufficient": "不足しています",
+        "quote_error": "見積りエラー"
+      },
+      "aggregators": {
+        "rainbow": "Rainbow"
+      },
+      "bridging": "ブリッジング中",
+      "swapping": "スワップ中",
+      "max": "最大",
+      "select": "選択",
+      "token_to_get": "取得するトークン",
+      "token_to_swap": "交換するトークン",
+      "no_balance": "残高なし",
+      "find_a_token_to_buy": "購入するトークンを探す",
+      "search_your_tokens": "トークンを検索",
+      "error_executing_swap": "スワップの実行エラー",
+      "sponsorship_unavailable": "無料スワップは現在このネットワークでは一時的にご利用いただけません。ネットワーク手数料を付けてもう一度お試しください。",
+      "tokens_input": {
+        "tokens": "トークン",
+        "sort": "ソート",
+        "available": "利用可能",
+        "token_balance": "トークン残高",
+        "networks": "ネットワーク",
+        "filter_by_network": "ネットワークでフィルタリング",
+        "switch_networks": "ネットワークを切り替える",
+        "nothing_found_description": "一部のトークンは成功した%{action}を行うための十分な流動性がありません。",
+        "nothing_found_description_l2": "一部のトークンは、成功した%{action}を実行するための十分なレイヤー2の流動性がありません。",
+        "output_quotes_disabled": "出力の見積もりは無効です"
+      },
+      "choose_token": "トークンを選択してください",
+      "gas": {
+        "custom": "カスタム",
+        "edit_price": "ガス価格を編集",
+        "enter_price": "ガス価格を入力してください",
+        "estimated_fee": "推定手数料",
+        "fast": "高速",
+        "network_fee": "ネットワーク手数料",
+        "normal": "通常",
+        "slow": "低速",
+        "gas_sponsored": "無料"
+      },
+      "loading": "読み込み中...",
+      "modal_types": {
+        "bridge": "ブリッジ",
+        "confirm": "確認",
+        "deposit": "預金",
+        "receive": "受け取る",
+        "swap": "交換する",
+        "get_symbol_with": "%{symbol} と入手",
+        "withdraw": "引き出す",
+        "withdraw_symbol": "%{symbol}を引き出す"
+      },
+      "unknown": "不明",
+      "warning": {
+        "cost": {
+          "are_you_sure_title": "確認しますか？",
+          "this_transaction_will_cost_you_more": "この取引は、スワップ先の価値を超えるコストがかかります。続行しますか？"
+        },
+        "edit_price": "ガス価格を編集",
+        "invalid_price": {
+          "message": "有効な金額を入力する必要があります",
+          "title": "ガス価格が無効です"
+        },
+        "too_high": {
+          "message": "正しい金額を入力したかどうかを再確認してください。おそらく必要以上に支払っています!",
+          "title": "ガス価格が高すぎます！"
+        },
+        "too_low": {
+          "message": "問題を避けるために、より高いガス価格を設定することをお勧めします",
+          "title": "ガス価格が低すぎます-取引が詰まる可能性があります！"
+        }
+      }
+    },
+    "token_search": {
+      "nothing_found": "何も見つかりません",
+      "section_header": {
+        "recent": "最近の",
+        "popular": "Rainbowの人気",
+        "favorites": "お気に入り",
+        "bridge": "ブリッジ",
+        "verified": "確認済み",
+        "unverified": "未確認",
+        "on_other_networks": "他のネットワーク上で"
+      }
+    },
+    "transactions": {
+      "actions": {
+        "addToContacts": "連絡先に追加",
+        "cancel": "☠️ キャンセル",
+        "close": "閉じる",
+        "speedUp": "🚀 加速",
+        "trySwapAgain": "もう一度スワップを試す",
+        "viewContact": "連絡先を見る"
+      },
+      "pending_title": "保留中",
+      "dropped_title": "落ちた",
+      "type": {
+        "savings": "貯蓄",
+        "cancelled": "取引がキャンセルされました",
+        "burn": {
+          "pending": "焼却中",
+          "confirmed": "焼却済み",
+          "failed": "焼却に失敗しました"
+        },
+        "cancel": {
+          "pending": "キャンセル中",
+          "confirmed": "キャンセルされました",
+          "failed": "キャンセルに失敗しました"
+        },
+        "speed_up": {
+          "pending": "スピードアップ中",
+          "confirmed": "スピードアップ",
+          "failed": "スピードアップに失敗しました"
+        },
+        "send": {
+          "pending": "送信中",
+          "confirmed": "送信済み",
+          "failed": "送信に失敗しました"
+        },
+        "receive": {
+          "pending": "受信中",
+          "confirmed": "受信済み",
+          "failed": "受信失敗"
+        },
+        "withdraw": {
+          "pending": "引き出し中",
+          "confirmed": "引き出し完了",
+          "failed": "引き出し失敗"
+        },
+        "deposit": {
+          "pending": "預け入れ中",
+          "confirmed": "預け入れ完了",
+          "failed": "預け入れ失敗"
+        },
+        "mint": {
+          "pending": "鋳造中",
+          "confirmed": "発行済み",
+          "failed": "鋳造失敗"
+        },
+        "approve": {
+          "pending": "承認中",
+          "confirmed": "承認済み",
+          "failed": "承認失敗"
+        },
+        "contract_interaction": {
+          "pending": "操作待ち",
+          "confirmed": "操作完了",
+          "failed": "操作失敗"
+        },
+        "launch": {
+          "pending": "起動中",
+          "confirmed": "起動済み",
+          "failed": "起動失敗"
+        },
+        "swap": {
+          "pending": "スワップ中",
+          "confirmed": "スワップ済み",
+          "failed": "交換失敗"
+        },
+        "borrow": {
+          "pending": "借りる",
+          "confirmed": "借りた",
+          "failed": "借用失敗"
+        },
+        "claim": {
+          "pending": "主張",
+          "confirmed": "主張済み",
+          "failed": "主張失敗"
+        },
+        "deployment": {
+          "pending": "デプロイ中",
+          "confirmed": "デプロイ済み",
+          "failed": "デプロイ失敗"
+        },
+        "repay": {
+          "pending": "返済中",
+          "confirmed": "返済済み",
+          "failed": "返済失敗"
+        },
+        "stake": {
+          "pending": "ステーキング",
+          "confirmed": "ステイクされた",
+          "failed": "ステーク失敗"
+        },
+        "unstake": {
+          "pending": "アンステーキング",
+          "confirmed": "アンステイク済み",
+          "failed": "アンステイク失敗"
+        },
+        "purchase": {
+          "pending": "購入中",
+          "confirmed": "購入済み",
+          "failed": "購入に失敗しました"
+        },
+        "revoke": {
+          "pending": "取り消し中",
+          "confirmed": "取り消し済み",
+          "failed": "取り消し失敗"
+        },
+        "delegate": {
+          "pending": "委任中",
+          "confirmed": "承認済み",
+          "failed": "委任に失敗"
+        },
+        "revoke_delegation": {
+          "pending": "取り消し中",
+          "confirmed": "取り消し済み",
+          "failed": "取り消し失敗"
+        },
+        "sale": {
+          "pending": "販売",
+          "confirmed": "売却済み",
+          "failed": "販売失敗"
+        },
+        "bridge": {
+          "pending": "ブリッジング中",
+          "confirmed": "ブリッジ済み",
+          "failed": "ブリッジ失敗"
+        },
+        "airdrop": {
+          "pending": "",
+          "confirmed": "エアドロップ済み",
+          "failed": ""
+        },
+        "wrap": {
+          "pending": "ラッピング中",
+          "confirmed": "ラップ済み",
+          "failed": "ラップ失敗"
+        },
+        "unwrap": {
+          "pending": "アンラッピング中",
+          "confirmed": "アンラップ済み",
+          "failed": "アンラップ失敗"
+        },
+        "bid": {
+          "pending": "入札中",
+          "confirmed": "入札",
+          "failed": "入札失敗"
+        }
+      },
+      "approvals": {
+        "no_allowance": "許可がありません",
+        "unlimited": "無制限"
+      },
+      "no_value": "価値なし",
+      "savings": "貯蓄",
+      "signed": "署名済み",
+      "contract_interaction": "契約相互作用",
+      "delegate_description": "ウォレットの委任",
+      "revoke_delegation_description": "ウォレットの委任",
+      "deposited_with_token": "%{name}を預けました",
+      "withdrew_with_token": "%{name}を引き出しました"
+    },
+    "transaction_details": {
+      "from": "送信元",
+      "to": "宛先",
+      "value": "価値",
+      "hash": "トランザクションハッシュ",
+      "you": "あなた",
+      "network_fee": "ネットワーク手数料",
+      "hash_copied": "􀁣 トランザクションハッシュがコピーされました",
+      "address_copied": "􀁣 アドレスがコピーされました",
+      "smart_account": "スマートアカウント",
+      "try_again": "􀅉 もう一度試してください",
+      "context_menu": {
+        "copy_address": "アドレスをコピー",
+        "send": "送信する",
+        "add_contact": "連絡先に追加",
+        "edit_contact": "連絡先を編集"
+      },
+      "actions_menu": {
+        "speed_up": "スピードアップ",
+        "cancel": "キャンセル",
+        "remove": "削除"
+      }
+    },
+    "time": {
+      "today_caps": "今日",
+      "today": "今日",
+      "yesterday_caps": "昨日",
+      "yesterday": "昨日",
+      "this_month_caps": "今月",
+      "days": {
+        "long": {
+          "plural": "日",
+          "singular": "日"
+        },
+        "micro": "日",
+        "short": {
+          "plural": "日",
+          "singular": "日"
+        }
+      },
+      "hours": {
+        "long": {
+          "plural": "時間",
+          "singular": "時間"
+        },
+        "micro": "h",
+        "short": {
+          "plural": "時間",
+          "singular": "時間"
+        }
+      },
+      "milliseconds": {
+        "long": {
+          "plural": "ミリ秒",
+          "singular": "ミリ秒"
+        },
+        "micro": "ms",
+        "short": {
+          "plural": "ms",
+          "singular": "ms"
+        }
+      },
+      "minutes": {
+        "long": {
+          "plural": "分",
+          "singular": "分"
+        },
+        "micro": "m",
+        "short": {
+          "plural": "分",
+          "singular": "分"
+        }
+      },
+      "now": "今",
+      "seconds": {
+        "long": {
+          "plural": "秒",
+          "singular": "秒"
+        },
+        "micro": "s",
+        "short": {
+          "plural": "秒",
+          "singular": "秒"
+        }
+      }
+    },
+    "toasts": {
+      "copied": "「%{copiedText}」をコピーしました",
+      "invalid_paste": "ここには貼り付けできません"
+    },
+    "tokens_tab": {
+      "unknown_token": "不明なトークン"
+    },
+    "hardware_wallets": {
+      "pair_your_nano": "Nano Xをペアリングしてください",
+      "connect_your_ledger": "Bluetooth経由でLedger Nano XをRainbowに接続します。初めての場合、RainbowはBluetoothへのアクセスを要求します。",
+      "learn_more_about_ledger": "Ledgerについて詳しくはこちら",
+      "pair_a_new_ledger": "新しいLedgerをペアリングする",
+      "looking_for_devices": "デバイスを検索中",
+      "confirm_on_device": "デバイスで確認してください",
+      "transaction_rejected": "トランザクションが拒否されました",
+      "please_try_again": "続行する場合は、もう一度お試しください",
+      "connected_and_ready": "接続されたレジャーを確認し、トランザクションをデバイスで確認してください",
+      "make_sure_bluetooth_enabled": "Bluetoothが有効になっていることと、Ledger Nano Xがアンロックされていることを確認してください",
+      "device_connected": "デバイスが接続されました",
+      "almost_done": "ほぼ完了しました。終了する前にLedgerデバイスで盲目的署名を有効にする必要があります",
+      "enable_blind_signing": "盲目的署名を有効にする",
+      "blind_signing_enabled": "Blind signing enabled",
+      "blind_signing_description": "Blind signing enables your device to approve signing a smart contract transactions.",
+      "learn_more": "詳細を学ぶ",
+      "finish_importing": "Finish importing",
+      "blind_signing_instructions": {
+        "step_1": {
+          "title": "On Ledger, open the ETH app",
+          "description": "Connect and unlock your device and open the Ethereum (ETH) application."
+        },
+        "step_2": {
+          "title": "Navigate to settings",
+          "description": "Press the right button to navigate to Settings. Then press both buttons to validate your Ledger device displays Blind Signing."
+        },
+        "step_3": {
+          "title": "盲目的署名を有効にする",
+          "description": "Press both buttons to enable blind signing for transactions. If the device displays Enabled, you're good to go."
+        }
+      },
+      "unlock_ledger": "Unlock Ledger",
+      "open_eth_app": "Open the ETH app",
+      "open_eth_app_description": "The Ethereum app needs to be open on your Ledger to proceed with the transaction.",
+      "enter_passcode": "Enter your passcode to unlock your Ledger. Once unlocked, open the Ethereum app by pressing both buttons at once.",
+      "errors": {
+        "off_or_locked": "Make sure your device is unlocked",
+        "no_eth_app": "Open the Eth App on your device",
+        "unknown": "Unknown Error, close and reopen this sheet"
+      },
+      "pairing_error_alert": {
+        "title": "Error Connecting",
+        "body": "問題が解決しない場合は再度お試しください。アプリを閉じてから再度お試しください"
+      }
+    },
+    "wallet": {
+      "action": {
+        "add_another": "別のウォレットを追加する",
+        "cancel": "キャンセル",
+        "copy_contract_address": "契約アドレスをコピー",
+        "delete": "ウォレットを削除する",
+        "delete_confirm": "このウォレットを削除してもよろしいですか？",
+        "edit": "ウォレットを編集する",
+        "hide": "非表示",
+        "create_wallet_group": "ウォレットを作成する",
+        "create_wallet_group_placeholder": "ウォレットグループ %{numWalletGroups}",
+        "import_wallet": "ウォレットを追加する",
+        "input": "トランザクションの入力",
+        "notifications": {
+          "action_title": "通知設定",
+          "alert_title": "この財布の設定はありません",
+          "alert_message": "このウォレットの設定はありません。\nアプリを再起動するか、後でもう一度お試しください。"
+        },
+        "pair_hardware_wallet": "Ledger Nano Xをペアリングする",
+        "paste": "貼り付け",
+        "pin": "ピン",
+        "reject": "拒否する",
+        "remove": "ウォレットを削除する",
+        "remove_confirm": "このウォレットを削除してもよろしいですか？",
+        "send": "送信する",
+        "to": "宛先",
+        "unhide": "表示する",
+        "unpin": "固定を解除する",
+        "value": "価値",
+        "view_on": "%{blockExplorerName}で表示する"
+      },
+      "add_cash": {
+        "card_notice": "ほとんどのデビットカードに対応しています",
+        "interstitial": {
+          "other_amount": "その他の金額"
+        },
+        "need_help_button_email_subject": "サポート",
+        "need_help_button_label": "サポートを受ける",
+        "on_the_way_line_1": "お使いの %{currencySymbol} が準備中です",
+        "on_the_way_line_2": "すぐに到着します",
+        "purchase_failed_order_id": "注文ID： %{orderId}",
+        "purchase_failed_subtitle": "料金は発生しませんでした。",
+        "purchase_failed_support_subject": "購入に失敗しました",
+        "purchase_failed_support_subject_with_order_id": "購入失敗 - 注文 %{orderId}",
+        "purchase_failed_title": "申し訳ありませんが、購入に失敗しました",
+        "purchasing_dai_requires_eth_message": "DAIを購入する前にウォレットにETHが必要です",
+        "purchasing_dai_requires_eth_title": "ETHがありません",
+        "running_checks": "チェックを実行中...",
+        "success_message": "おめでとうございます 🥳",
+        "watching_mode_confirm_message": "開いているウォレットは読み取り専用なので、中のものを管理することはできません。本当に %{truncatedAddress}にキャッシュを追加しますか？",
+        "watching_mode_confirm_title": "ウォッチングモードです"
+      },
+      "add_cash_v2": {
+        "sheet_title": "クリプトを購入するための支払いオプションを選択してください",
+        "fees_title": "手数料",
+        "instant_title": "インスタント",
+        "method_title": "方法",
+        "methods_title": "方法",
+        "network_title": "Network",
+        "networks_title": "ネットワーク",
+        "generic_error": {
+          "title": "何か問題が発生しました",
+          "message": "私たちのチームは通知を受け、できるだけ早く対応いたします",
+          "button": "OK"
+        },
+        "unauthenticated_ratio_error": {
+          "title": "申し訳ありませんが、認証に失敗しました",
+          "message": "安全上の理由から、Ratioで暗号通貨を購入する前に認証する必要があります"
+        },
+        "support_emails": {
+          "help": "私は %{provider}で暗号を購入する助けが必要",
+          "account_recovery": "暗号通貨購入のアカウント回復"
+        },
+        "sheet_empty_state": {
+          "title": "お好みのプロバイダが見つかりませんか？",
+          "description": "もうしばらくお待ちください。他のオプションが追加されます。"
+        },
+        "explain_sheet": {
+          "semi_supported": {
+            "title": "購入が成功しました！",
+            "text": "この資産はまだ完全にサポートされていませんが、対応中です！お財布にすぐ表示されるはずです。"
+          }
+        }
+      },
+      "alert": {
+        "finish_importing": "インポートの完了",
+        "looks_like_imported_public_address": "\nこのウォレットは、公開アドレスだけでインポートされたようです。内部のデータを操作するためには、最初に秘密鍵またはシークレットフレーズをインポートする必要があります。",
+        "nevermind": "キャンセル",
+        "this_wallet_in_watching_mode": "このウォレットは現在「監視」モードです！"
+      },
+      "alerts": {
+        "dont_have_asset_in_wallet": "そのアセットはウォレットに存在しないようです…",
+        "invalid_ethereum_url": "無効なEthereum URL",
+        "ooops": "おっと！",
+        "this_action_not_supported": "このアクションは現在サポートされていません :("
+      },
+      "assets": {
+        "no_price": "小口残高"
+      },
+      "authenticate": {
+        "please": "認証してください"
+      },
+      "back_ups": {
+        "wallet_count": "%{numAccounts} ウォレット",
+        "wallet_count_gt_one": "%{numAccounts} ウォレット",
+        "and_more_wallets": "そして %{moreWalletCount} 以上のウォレット",
+        "create_new_wallet": "新しいウォレットを作成",
+        "create_new_wallet_description": "このシークレットフレーズを使用して新しいウォレットを作成",
+        "backed_up": "バックアップ済み",
+        "backed_up_manually": "手動でバックアップ済み",
+        "imported": "インポート済み",
+        "cloud_backup_title": "クラウドバックアップ",
+        "not_backed_up": "バックアップされていません",
+        "not_backed_up_to_cloud_message": "この %{backupType} は最後のバックアップに含まれていません。デバイスを紛失したり新しいものに変更したりした場合に復元できるように、今すぐ %{cloudPlatform} にバックアップしてください。",
+        "not_backed_up_message": "この %{backupType} がバックアップされていません。デバイスを紛失したり新しいものに変更したりした場合に復元できるように、今すぐバックアップしてください。",
+        "backed_up_message": "この %{backupType} を自分で保存することを選択しました。安全な場所に保管していることを確認してください。",
+        "backed_up_to_cloud_message": "すべてのウォレットが %{cloudPlatform} にバックアップされています。デバイスを紛失したり新しいものに変更したりした場合、以下に表示されるウォレットを復元できます。",
+        "cloud_backup_out_of_date_description": "いくつかのウォレットが最後のバックアップに含まれていません。デバイスを紛失したり新しいものに変更したりした場合に復元できるように、今すぐ %{cloudPlatform} にバックアップしてください。",
+        "cloud_backup_description": "デバイスを紛失したり新しいものに変更したりした場合に復元できるように、ウォレットを %{cloudPlatform} に安全にバックアップしてください。",
+        "cloud_backup_link": "詳しくはこちら",
+        "view_secret_phrase": "シークレットフレーズを表示",
+        "view_private_key": "秘密鍵を表示",
+        "copy_wallet_address": "アドレスをコピー",
+        "edit_smart_wallet": "スマートウォレットを編集する"
+      },
+      "delegations": {
+        "active": "有効",
+        "not_active": "有効ではありません",
+        "smart_wallet": "スマートウォレット",
+        "smart_wallet_description": "スマートウォレットにより、より速く、より安く、より信頼性の高いウォレット体験が可能になります。",
+        "activated_networks": "有効化済みネットワーク",
+        "other_smart_accounts": "その他のスマートアカウント",
+        "delegated_to": "%{name}に委任済み",
+        "delegated_to_another_wallet": "別のウォレットに委任済み",
+        "enable_smart_wallet": "スマートウォレットを有効化",
+        "disable_smart_wallet": "スマートウォレットを無効化",
+        "enabled_description": "より速いトランザクションや、より低いネットワークコストを利用できなくなります",
+        "disabled_description": "更新は次回のスワップで反映されます",
+        "will_delegate_callout": "スマートウォレットの有効化が含まれます",
+        "revoke_panel": {
+          "disable_smart_wallet_title": "スマートウォレットを無効化",
+          "disable_smart_wallet_subtitle": "これにより、有効な委任がすべて取り消され、スマートウォレット機能が無効になります。",
+          "disable_smart_wallet_button": "無効化するまで保持",
+          "disable_single_network_title": "%{network}で無効化",
+          "disable_single_network_subtitle": "このネットワークのスマートウォレット委任が削除されます。",
+          "disable_single_network_button": "無効化するまで保持",
+          "disable_third_party_title": "アカウントを無効化",
+          "disable_third_party_subtitle": "あなたのウォレットは別のスマートウォレットに委任されています。Rainbowを使用するには無効化してください。",
+          "disable_third_party_button": "無効化するまで保持",
+          "alert_vulnerability_title": "スマートウォレットのセキュリティ",
+          "alert_vulnerability_subtitle": "あなたのスマートウォレットコントラクトで脆弱性が検出されました。資産を保護するための予防策として取り消してください。",
+          "alert_vulnerability_button": "取り消すまでホールド",
+          "alert_bug_title": "スマートウォレットの問題",
+          "alert_bug_subtitle": "あなたのスマートウォレットコントラクトで問題が検出されました。ウォレット体験を向上させるため、取り消してください。",
+          "alert_bug_button": "取り消すまでホールド",
+          "alert_unrecognized_title": "リスクの高い委任",
+          "alert_unrecognized_subtitle": "未認識でリスクの高い委任コントラクトが検出されました。ウォレットを安全にするため、取り消してください。",
+          "alert_unrecognized_button": "取り消すまでホールド",
+          "alert_unspecified_title": "委任の問題",
+          "alert_unspecified_subtitle": "あなたのウォレットは現在、リスクの高いスマートコントラクトに委任されています。ウォレットを安全にするため、取り消してください。",
+          "alert_unspecified_button": "取り消すまでホールド",
+          "revoking": "取り消し中...",
+          "done": "完了",
+          "next": "次へ",
+          "try_again": "再試行",
+          "gas_fee": "%{chainName}で取り消すため"
+        }
+      },
+      "balance_title": "残高",
+      "buy": "購入",
+      "change_wallet": {
+        "loading_balance": "残高を読み込み中...",
+        "balance_eth": "%{balanceEth} ETH",
+        "watching": "ウォッチ中",
+        "ledger": "Ledger",
+        "delegated": "委任済み",
+        "alt_delegation": "代替の委任",
+        "not_delegated": "委任されていません",
+        "disabled": "無効",
+        "wallets": "財布",
+        "all_wallets": "すべてのウォレット",
+        "total_balance": "合計残高",
+        "edit_hint_tooltip": {
+          "title": "ウォレットをカスタマイズする",
+          "subtitle": {
+            "prefix": "をタップ",
+            "action": "編集",
+            "suffix": "ボタンを押して設定する"
+          }
+        },
+        "address_menu": {
+          "edit": "ウォレットを編集する",
+          "copy": "アドレスをコピー",
+          "settings": "ウォレット設定",
+          "notifications": "通知設定",
+          "remove": "ウォレットを削除する"
+        }
+      },
+      "connected_apps": "接続されたアプリ",
+      "copy": "Copy",
+      "copy_address": "アドレスをコピー",
+      "diagnostics": {
+        "authenticate_with_pin": "PINで認証する",
+        "restore": {
+          "address": "住所",
+          "created_at": "作成日時",
+          "heads_up_title": "注意！",
+          "key": "キー",
+          "label": "ラベル",
+          "restore": "復元",
+          "secret": "シークレット",
+          "this_action_will_completely_replace": "このアクションによってウォレットが完全に置き換えられます。本当によろしいですか？",
+          "type": "タイプ",
+          "yes_i_understand": "はい、了解しました"
+        },
+        "secret": {
+          "copy_secret": "シークレットをコピーする",
+          "okay_i_understand": "はい、了解しました",
+          "reminder_title": "リマインダー",
+          "these_words_are_for_your_eyes_only": "これらの言葉はあなたのためだけのものです。あなたの秘密のフレーズはウォレット全体へのアクセス権を提供します。 \n\n       非常に注意して取り扱ってください。"
+        },
+        "uuid": "あなたのUUID",
+        "uuid_copied": "􀁣 UUIDがコピーされました",
+        "uuid_description": "この識別子は、アプリケーションのエラーやクラッシュレポートを見つけるためのものです。",
+        "loading": "読み込み中...",
+        "app_state_diagnostics_title": "アプリケーションの状態",
+        "app_state_diagnostics_description": "アプリケーションの状態のスナップショットを取得し、サポートチームと共有することができます。",
+        "wallet_diagnostics_title": "ウォレット",
+        "sheet_title": "診断",
+        "pin_auth_title": "PIN認証",
+        "you_need_to_authenticate_with_your_pin": "ウォレットの秘密情報にアクセスするためには、PINで認証する必要があります",
+        "share_application_state": "アプリケーションの状態ダンプを共有する",
+        "wallet_details_title": "ウォレットの詳細",
+        "wallet_details_description": "すべてのRainbowに追加されたウォレットの詳細が以下に表示されます。"
+      },
+      "error_displaying_address": "アドレスの表示エラー",
+      "feedback": {
+        "cancel": "いいえ、結構です",
+        "choice": "Would you like to manually copy our feedback email address to your clipboard?",
+        "copy_email_address": "Copy email address",
+        "email_subject": "📱 Rainbow Beta フィードバック",
+        "error": "Error launching email client",
+        "send": "フィードバックを送信する"
+      },
+      "import_failed_invalid_private_key": "無効な秘密鍵のため、インポートに失敗しました。もう一度お試しください。",
+      "intro": {
+        "create_wallet": "ウォレットを作成する",
+        "instructions": "ウォレットには、失っても構わない範囲を超える金額を保存しないでください。",
+        "warning": "これはアルファ版のソフトウェアです。",
+        "welcome": "Rainbowへようこそ"
+      },
+      "invalid_address_title": "無効なアドレス",
+      "invalid_address_message": "大文字・小文字の区別を確認して、もう一度お試しください。",
+      "invalid_ens_name": "有効なENS名ではありません",
+      "invalid_unstoppable_name": "これは有効なアンストッパブルの名前ではありません",
+      "label": "財布",
+      "loading": {
+        "error": "ウォレットの読み込み中にエラーが発生しました。アプリを終了して再試行してください",
+        "message": "読み込み中"
+      },
+      "message_signing": {
+        "failed_signing": "メッセージの署名に失敗しました",
+        "message": "メッセージ",
+        "request": "メッセージ署名リクエスト",
+        "sign": "メッセージを署名する"
+      },
+      "my_account_address": "私のアカウントのアドレス:",
+      "network_title": "Network",
+      "new": {
+        "choose_wallet_group": {
+          "title": "ウォレットグループを選択",
+          "description": "新しいウォレットを作成するウォレットグループを選択するか、新しいグループを作成してください。"
+        },
+        "new_wallet_group": {
+          "title": "新しいウォレットグループ",
+          "description": "新しいウォレットグループを作成する"
+        },
+        "add_wallet_sheet": {
+          "options": {
+            "cloud": {
+              "description_restore_sheet": "以前に %{cloudPlatform} にバックアップした場合は、ここをタップして復元してください。",
+              "description_with_latest_backup_date": "最新のバックアップ %{fromNow} に %{time}",
+              "title": "%{platform}から復元する",
+              "no_backups": "バックアップが見つかりません",
+              "no_google_backups": "Google Driveにバックアップが見つかりません。正しいアカウントでログインしていることを確認してください"
+            },
+            "create_new": {
+              "description": "シードフレーズのいずれかで新しいウォレットを作成する",
+              "title": "新しいウォレットを作成する"
+            },
+            "hardware_wallet": {
+              "description": "Bluetoothハードウェアウォレットからアカウントを追加する",
+              "title": "ハードウェアウォレットを接続する"
+            },
+            "seed": {
+              "description": "Rainbow、MetaMask、または他のウォレットからのシークレットフレーズを使用",
+              "title": "シークレットフレーズまたは秘密鍵をインポート"
+            },
+            "watch": {
+              "description": "ENS 名または公開アドレスをウォッチ",
+              "title": "ウォレットをウォッチ"
+            }
+          },
+          "first_wallet": {
+            "description": "独自のウォレットをインポートするか、他の人のウォレットを監視する",
+            "title": "最初のウォレットを追加する"
+          },
+          "additional_wallet": {
+            "description": "新しいウォレットを作成するか、既存のウォレットを追加する",
+            "title": "別のウォレットを追加する"
+          }
+        },
+        "import_or_watch_wallet_sheet": {
+          "paste": "貼り付け",
+          "continue": "続ける",
+          "import": {
+            "title": "ウォレットを復元する",
+            "description": "Rainbowや他の暗号通貨ウォレットからの回復フレーズまたはプライベートキーで復元する",
+            "placeholder": "回復フレーズまたはプライベートキーを入力してください",
+            "button": "インポート"
+          },
+          "watch": {
+            "title": "アドレスを監視する",
+            "placeholder": "EthereumアドレスまたはENS名を入力してください",
+            "button": "ウォッチ"
+          },
+          "watch_or_import": {
+            "title": "ウォレットを追加する",
+            "placeholder": "シークレットフレーズ、プライベートキー、Ethereumアドレス、またはENS名を入力してください"
+          }
+        },
+        "alert": {
+          "looks_like_already_imported": "このウォレットはすでにインポートされているようです！",
+          "oops": "おっと！"
+        },
+        "already_have_wallet": "すでに持っています",
+        "create_wallet": "ウォレットを作成する",
+        "enter_seeds_placeholder": "秘密のフレーズ、プライベートキー、Ethereumアドレス、またはENS名を入力してください",
+        "get_new_wallet": "新しいウォレットを取得する",
+        "import_wallet": "ウォレットをインポートする",
+        "name_wallet": "ウォレットに名前を付ける",
+        "terms": "続行することにより、Rainbowの ",
+        "terms_link": "利用規約"
+      },
+      "pin_authentication": {
+        "choose_your_pin": "PINを選択してください",
+        "confirm_your_pin": "PINを確認してください",
+        "still_blocked": "まだブロックされています",
+        "too_many_tries": "試行回数が多すぎます！",
+        "type_your_pin": "PINを入力してください",
+        "you_need_to_wait_minutes_plural": "再試行する前に %{minutesCount} 分待機する必要があります",
+        "you_still_need_to_wait": "再試行する前に ~ %{timeAmount} %{unitName} 待機する必要があります"
+      },
+      "push_notifications": {
+        "please_enable_body": "WalletConnectを使用しているようです。WalletConnectからのトランザクションリクエストを通知するためにプッシュ通知を有効にしてください",
+        "please_enable_title": "Rainbowからのプッシュ通知の送信を許可しますか"
+      },
+      "qr": {
+        "camera_access_needed": "スキャンするにはカメラにアクセスする必要があります！",
+        "enable_camera_access": "カメラにアクセスを許可する",
+        "error_mounting_camera": "カメラのマウントエラー",
+        "find_a_code": "スキャンするコードを見つける",
+        "qr_1_app_connected": "1つの連携アプリ",
+        "qr_multiple_apps_connected": "%{appsConnectedCount} 接続されたアプリ",
+        "scan_to_connect": "スキャンして接続",
+        "scan_to_pay_or_connect": "支払いまたは接続するためにスキャン",
+        "simulator_mode": "シミュレーターモード",
+        "sorry_could_not_be_recognized": "申し訳ありませんが、このQRコードは認識されませんでした。",
+        "unrecognized_qr_code_title": "認識されないQRコード"
+      },
+      "settings": {
+        "copy_address": "アドレスをコピーする",
+        "copy_address_capitalized": "アドレスをコピー",
+        "copy_seed_phrase": "シークレットフレーズをコピーする",
+        "hide_seed_phrase": "シークレットフレーズを非表示にする",
+        "show_seed_phrase": "シークレットフレーズを表示する"
+      },
+      "something_went_wrong_importing": "インポート中に問題が発生しました。もう一度お試しください！",
+      "sorry_cannot_add_ens": "申し訳ありませんが、このENS名は現在追加できません。後でもう一度お試しください！",
+      "sorry_cannot_add_unstoppable": "申し訳ありませんが、このUnstoppable名は現在追加できません。後でもう一度お試しください！",
+      "speed_up": {
+        "problem_while_fetching_transaction_data": "トランザクションデータの取得中に問題が発生しました。もう一度お試しください...",
+        "unable_to_speed_up": "トランザクションを加速できません"
+      },
+      "transaction": {
+        "alert": {
+          "authentication": "認証に失敗しました",
+          "cancelled_transaction": "キャンセルされたトランザクションをWalletConnectに送信できませんでした",
+          "connection_expired": "接続が切れました",
+          "failed_sign_message": "メッセージの署名に失敗しました",
+          "failed_transaction": "トランザクションの送信に失敗しました",
+          "failed_transaction_status": "トランザクションの失敗ステータスの送信に失敗しました",
+          "invalid_transaction": "無効なトランザクション",
+          "please_go_back_and_reconnect": "Dappに戻ってウォレットを再接続してください",
+          "transaction_status": "トランザクションステータスの送信に失敗しました"
+        },
+        "speed_up": {
+          "speed_up_title": "取引を早める",
+          "cancel_tx_title": "取引をキャンセルする",
+          "speed_up_text": "これは、保留中の取引をキャンセルしようとします。もう一つの取引をブロードキャストする必要があります！",
+          "cancel_tx_text": "これは、待機中の取引を置き換えることによって取引を早めます。元の取引が先に確認される可能性もあります！"
+        },
+        "checkboxes": {
+          "clear_profile_information": "プロファイル情報をクリアする",
+          "point_name_to_recipient": "この名前を受取人のウォレットアドレスに指定する",
+          "transfer_control": "制御を受取人に譲渡する",
+          "has_a_wallet_that_supports": "送信先のアドレスは %{networkName}をサポートしています",
+          "im_not_sending_to_an_exchange": "取引所に送信していません"
+        },
+        "errors": {
+          "unpredictable_gas": "おっと！ ガスリミットの見積もりができませんでした。もう一度お試しください。",
+          "insufficient_funds": "おっと！ ガス価格が変動し、この取引に必要な資金が不足しています。より低い額で再試行してください。",
+          "generic": "おっと！ 取引の提出中に問題が発生しました。もう一度お試しください。"
+        },
+        "complete_check": "チェックを完了してください",
+        "ens_configuration_options": "ENSの設定オプション",
+        "confirm": "取引を確認する",
+        "max": "最大",
+        "placeholder_title": "プレースホルダー",
+        "request": "トランザクションリクエスト",
+        "send": "トランザクションを送信する",
+        "sending_title": "送信中",
+        "you_own_this_wallet": "このウォレットはあなたのものです",
+        "first_time_send": "初めての送信",
+        "previous_send": "%{number} 回の前の送信",
+        "previous_sends": "%{number} 回の前の送信"
+      },
+      "wallet_connect": {
+        "error": "WalletConnectの初期化エラー",
+        "failed_to_disconnect": "全てのWalletConnectセッションの切断に失敗しました",
+        "failed_to_send_request_status": "WalletConnectへのリクエストステータスの送信に失敗しました",
+        "missing_fcm": "WalletConnectの初期化ができません：プッシュ通知トークンがありません。再試行してください。",
+        "walletconnect_session_has_expired_while_trying_to_send": "WalletConnectセッションが期限切れになりました。再接続してください。"
+      },
+      "wallet_title": "ウォレット"
+    },
+    "support": {
+      "error_alert": {
+        "copy_email_address": "Copy email address",
+        "no_thanks": "いいえ、結構です",
+        "message": "サポートのメールアドレスを手動でクリップボードにコピーしますか？",
+        "title": "Error launching email client",
+        "subject": "レインボーサポート"
+      },
+      "wallet_alert": {
+        "message_support": "メッセージサポート",
+        "close": "閉じる",
+        "learn_more": "詳細を学ぶ",
+        "message": "助けが必要な場合は、サポートに連絡してください！ \n私たちはすぐにあなたに連絡します！",
+        "title": "エラーが発生しました"
+      }
+    },
+    "walletconnect": {
+      "connecting": "接続中",
+      "loading": "読み込み中",
+      "wants_to_connect": "あなたのウォレットに接続を許可します",
+      "wants_to_connect_to_network": "%{network} ネットワークに接続を許可します",
+      "available_networks": "利用可能なネットワーク",
+      "change_network": "ネットワークを変更する",
+      "connected_apps": "接続されたアプリ",
+      "no_connected_apps": "まだ接続されたアプリはありません 😢",
+      "disconnect": "切断する",
+      "go_back_to_your_browser": "ブラウザに戻る",
+      "paste_uri": {
+        "button": "セッションURIを貼り付ける",
+        "message": "以下にWalletConnect URIを貼り付ける",
+        "title": "新しいWalletConnectセッション"
+      },
+      "none": "なし",
+      "switch_network": "ネットワークを切り替える",
+      "switch_wallet": "ウォレットを切り替える",
+      "titles": {
+        "connect": "接続されています！",
+        "reject": "接続がキャンセルされました",
+        "sign": "メッセージが署名されました！",
+        "sign_canceled": "トランザクションがキャンセルされました！",
+        "transaction_canceled": "トランザクションがキャンセルされました！",
+        "transaction_sent": "トランザクションが送信されました！"
+      },
+      "unknown_application": "未知のアプリケーション",
+      "connection_failed": "接続に失敗しました",
+      "failed_to_connect_to": "接続に失敗しました %{appName}",
+      "go_back": "戻る",
+      "requesting_network": "%{num} のネットワークをリクエストしています",
+      "requesting_networks": "%{num} のネットワークをリクエストしています",
+      "unknown_dapp": "未知のDapp",
+      "unknown_url": "未知のURL",
+      "approval_sheet_network": "Network",
+      "approval_sheet_networks": "%{length} のネットワーク",
+      "auth": {
+        "signin_title": "サインインする",
+        "signin_prompt": "ウォレットを使って %{name} にサインインしたいですか？",
+        "signin_with": "でサインインする",
+        "signin_button": "続ける",
+        "signin_notice": "続行することで、このウォレットが所有していることを証明する無料のメッセージにサインします",
+        "error_alert_title": "認証に失敗しました",
+        "error_alert_description": "何か問題が発生しました。もう一度試すか、サポートチームに連絡してください"
+      },
+      "menu_options": {
+        "disconnect": "切断する",
+        "connect": "接続",
+        "switch_wallet": "ウォレットを切り替える",
+        "switch_network": "ネットワークを切り替える",
+        "available_networks": "利用可能なネットワーク"
+      },
+      "errors": {
+        "go_back": "戻る",
+        "generic_title": "接続に失敗しました",
+        "generic_error": "何か問題が発生しました。もう一度試すか、サポートチームに連絡してください",
+        "pairing_timeout": "接続が確立する前にセッションがタイムアウトしました。通常、ネットワークエラーのためです。もう一度試してください",
+        "pairing_unsupported_methods": "DappがRainbowでサポートされていないウォレットRPCメソッドを要求しました",
+        "pairing_unsupported_networks": "DappがRainbowでサポートされていないネットワークを要求しました。",
+        "read_only_wallet_on_signing_method": "読み取り専用のウォレットを使用しているようですが、このリクエストには許可されていません。",
+        "namespaces_invalid": "DAppがリクエストした名前空間に問題がありました。もう一度試してみるか、Rainbowと/またはDAppサポートチームに連絡してください。",
+        "request_invalid": "リクエストに無効なパラメータが含まれています。もう一度試すか、Rainbowおよび/またはDappのサポートチームに連絡してください",
+        "eth_sign": "Rainbowは、セキュリティ上の懸念から旧式のeth_signをサポートしていません。  \n ご不明な点がありましたら、Rainbowおよび/またはdappのサポートチームにお問い合わせください。",
+        "request_unsupported_network": "このリクエストで指定されたネットワークは、Rainbowでサポートされていません。",
+        "request_unsupported_methods": "このリクエストで指定されたRPCメソッドはRainbowでサポートされていません",
+        "no_accounts_found": "承認された名前空間にアカウントが見つかりませんでした。"
+      },
+      "dapp_warnings": {
+        "info_alert": {
+          "title": "このアプリはおそらく悪意のあるものです",
+          "description": "このアプリからのメッセージまたはトランザクションの署名は、資産の損失を引き起こす可能性があります"
+        }
+      },
+      "simulation": {
+        "titles": {
+          "message_request": "メッセージリクエスト",
+          "transaction_request": "トランザクションリクエスト"
+        },
+        "simulation_card": {
+          "titles": {
+            "not_enough_native_balance": "不足しています %{symbol}",
+            "likely_to_fail": "失敗する可能性が高い",
+            "simulation_unavailable": "シミュレーションが利用できません",
+            "simulation_result": "シミュレーション結果",
+            "simulating": "シミュレーション中",
+            "proceed_carefully": "慎重に進んでください",
+            "suspicious_transaction": "怪しいトランザクション"
+          },
+          "messages": {
+            "no_changes": "変更が検出されませんでした",
+            "need_more_native": "このトランザクションの支払いには、 %{network} 上でさらに %{symbol} が必要です。下記から %{symbol} を取得して、このリクエストを続行してください。",
+            "unavailable_personal_sign": "パーソナルサインのシミュレーションはまだサポートされていません",
+            "unavailable_zora_network": "Zoraでのシミュレーションはまだサポートされていません",
+            "failed_to_simulate": "シミュレーションに失敗しました。これは使用しているアプリに問題がある可能性があります。",
+            "tx_api_error": "トランザクションが成功するか失敗するかを判断することができません。注意して進んでください。",
+            "warning": "悪意のある行動は検出されませんでしたが、このトランザクションには財布にリスクを及ぼす可能性のある特徴があります。",
+            "malicious": "このトランザクションに署名すると、財布の中のすべてにアクセスできなくなる可能性があります。"
+          },
+          "event_row": {
+            "unlimited": "無制限",
+            "types": {
+              "send": "送信する",
+              "receive": "受け取る",
+              "approve": "承認",
+              "revoke": "取り消す"
+            }
+          }
+        },
+        "details_card": {
+          "title": "詳細",
+          "types": {
+            "chain": "Network",
+            "contract": "契約",
+            "contract_created": "契約が作成されました",
+            "to": "宛先",
+            "function": "関数",
+            "source_code": "ソースコード",
+            "nonce": "Nonce"
+          },
+          "unknown": "不明"
+        },
+        "message_card": {
+          "title": "メッセージ",
+          "copy": "Copy"
+        },
+        "profile_section": {
+          "signing_with": "署名付きで",
+          "free_to_sign": "自由に署名",
+          "no_native_balance": "なし %{symbol}",
+          "on_network": "on %{network}"
+        },
+        "buttons": {
+          "cancel": "キャンセル",
+          "confirm": "􀎽 トランザクションを送信する",
+          "confirming": "確認",
+          "get_native_token": "取得します %{symbol}",
+          "buy_native_token": "購入します %{symbol}"
+        },
+        "formatted_dates": {
+          "minute_ago": "1分前",
+          "minutes_ago": "数分前",
+          "hour_ago": "1時間前",
+          "hours_ago": "数時間前",
+          "today": "今日",
+          "day_ago": "1日前",
+          "days_ago": "%s日前",
+          "week_ago": "1週間前",
+          "weeks_ago": "%s週間前",
+          "month_ago": "1ヵ月前",
+          "months_ago": "%sヵ月前"
+        }
+      }
+    },
+    "warning": {
+      "user_is_offline": "接続がオフラインです。インターネット接続を確認してください",
+      "user_is_online": "接続が確立されました！オンラインに戻りました"
+    },
+    "dapp_browser": {
+      "address_bar": {
+        "input_placeholder": "検索またはウェブサイトを入力"
+      },
+      "control_panel": {
+        "connected": "接続しました",
+        "not_connected": "接続されていません",
+        "switch_wallet": "ウォレットを切り替える",
+        "switch_network": "ネットワークを切り替える",
+        "disconnect": "切断する",
+        "favorite": "お気に入り",
+        "undo_favorite": "元に戻す",
+        "connect": "接続",
+        "swap": "交換する",
+        "bridge": "ブリッジ",
+        "more": "もっと"
+      },
+      "error": {
+        "title": "何か問題が発生しました",
+        "default_msg": "ページの読み込み中にエラーが発生しました。再試行してください。"
+      },
+      "no_wc_needed": {
+        "title": "おっと！",
+        "description": "WalletConnect 経由でこの dapp に接続しようとしているようです。これは Rainbow のアプリ内ブラウザでは不要です。戻って「MetaMask」を選択すれば、正常に動作するはずです。",
+        "cta": "理解しました"
+      },
+      "provider_error": {
+        "unsupported_chain": "未対応のチェーン",
+        "no_active_session": "チェーンを切り替える前に、dappに接続する必要があります"
+      },
+      "homepage": {
+        "trending": "トレンド",
+        "recents": "最近",
+        "favorites": "お気に入り"
+      },
+      "search": {
+        "find_apps_and_more": "アプリなどを見つける",
+        "more_results": "さらに結果を表示",
+        "search": "検索する"
+      },
+      "menus": {
+        "favorite": "お気に入り",
+        "home": "ホーム",
+        "undo_favorite": "お気に入りを元に戻す",
+        "remove": "削除",
+        "forward": "進む",
+        "back": "戻る",
+        "share": "共有する",
+        "close_all_tabs": "すべての%{numberOfClosableTabs}タブを閉じる",
+        "close_both_tabs": "両方のタブを閉じる",
+        "close_this_tab": "このタブを閉じる",
+        "close_tab": "タブを閉じる",
+        "new_tab": "新しいタブ"
+      }
+    },
+    "trending_tokens": {
+      "all": "全て",
+      "no_results": {
+        "title": "結果がありません",
+        "body": "より大きな時間枠、または異なるネットワークやカテゴリでブラウズしてみてください。"
+      },
+      "and": "と",
+      "and_others": {
+        "one": "と%{count}その他",
+        "other": "と%{count}その他"
+      },
+      "filters": {
+        "categories": {
+          "TRENDING": "トレンド",
+          "RAINBOW": "Rainbow",
+          "NEW": "新しい",
+          "FARCASTER": "Farcaster"
+        },
+        "sort": {
+          "RECOMMENDED": {
+            "label": "ソート",
+            "menuOption": "デフォルト"
+          },
+          "VOLUME": "出来高",
+          "MARKET_CAP": "時価総額",
+          "TOP_GAINERS": "トップ上昇者",
+          "TOP_LOSERS": "トップ減少者"
+        },
+        "time": {
+          "H12": "12時間",
+          "H12_ABBREVIATED": "12時間",
+          "H24": "24時間",
+          "H24_ABBREVIATED": "24時間",
+          "D7": "1週間",
+          "D3": "3日間"
+        }
+      }
+    },
+    "network_selector": {
+      "customize_networks_banner": {
+        "title": "ネットワークをカスタマイズする",
+        "tap_the": "をタップ",
+        "button_to_set_up": "ボタンを押して設定する"
+      },
+      "drop_here_to_unpin": "ここにドロップして固定を解除",
+      "edit": "編集",
+      "network": "Network",
+      "networks": "ネットワーク",
+      "drag_to_rearrange": "ドラッグして並べ替え",
+      "show_less": "表示を減らす",
+      "more": "もっと",
+      "show_more": "もっとネットワークを見る",
+      "all_networks": "全てのネットワーク",
+      "search": "検索する"
+    },
+    "token_launcher": {
+      "airdrop": {
+        "address_or_ens": "アドレスまたはENS",
+        "suggested_users": "おすすめユーザー",
+        "airdrop_lists": "エアドロップリスト",
+        "max_recipients_reached": "最大の%{maxRecipientCount}件の受信者に到達しました"
+      },
+      "image_upload_error": {
+        "title": "画像のアップロード中にエラーが発生しました。申し訳ありません。",
+        "subtitle": "もう一度やり直してください。"
+      },
+      "network_field": {
+        "balance": "残高: %{balance}",
+        "not_enough_funds": "トークンを起動するのに十分な資金がありません"
+      },
+      "prebuy": {
+        "balance_after_gas_fee": "利用可能残高: %{balance}",
+        "title": "プリバイでトークンを購入"
+      },
+      "review": {
+        "token_allocation": "トークン配分",
+        "your_share": "あなたのシェア",
+        "airdropping": "エアドロップ",
+        "about": "概要",
+        "total_cost": "総費用",
+        "initial_price": "初期価格",
+        "market_cap": "時価総額",
+        "total_supply": "総供給",
+        "network": "Network"
+      },
+      "creating": {
+        "deploying": "%{symbol}をデプロイ中…"
+      },
+      "success": {
+        "title": "%{symbol}が稼働中！",
+        "congrats": "おめでとう、%{name}を世界にリリースしました！シェアして雰囲気を広げましょう。"
+      },
+      "input_errors": {
+        "too_long": "あまりにも長すぎましたね。",
+        "invalid_input": "無効な入力",
+        "symbol_required": "ティッカーは必須です",
+        "name_required": "名前は必須です",
+        "too_big": "大きすぎます。",
+        "must_be_greater_than_0": "0より大きくなければなりません",
+        "amount_is_greater_than_balance": "金額が残高を超えています",
+        "amount_is_greater_than_max_prebuy_amount": "%{maxPrebuyAmount}%{chainNativeAssetSymbol}の最大プリバイ金額を超えています",
+        "amount_is_less_than_min_prebuy_amount": "%{minPrebuyAmount}%{chainNativeAssetSymbol}の最小プリバイ金額を超過する必要があります",
+        "amount_too_small": "金額が小さすぎます！もう少し試してみてください！"
+      },
+      "titles": {
+        "total_supply": "総供給",
+        "ticker": "ティッカー",
+        "name": "名前",
+        "network": "Network",
+        "description": "Description",
+        "airdrop": "友人にエアドロップ",
+        "required_info": "必要な情報",
+        "about": "事について",
+        "token_allocation": "トークン配分",
+        "token_allocation_breakdown": "トークン配分の内訳",
+        "mcap": "時価総額"
+      },
+      "placeholders": {
+        "ticker": "$NAME",
+        "enter_coin_name": "コイン名を入力",
+        "describe_your_coin": "コインの説明を入力"
+      },
+      "buttons": {
+        "hold_to_create": "作成するまで保持",
+        "creating": "作成中…",
+        "share_link": "リンクを共有する",
+        "token_allocation_info": "詳細情報",
+        "got_it": "理解しました",
+        "cancel": "キャンセル"
+      },
+      "header": {
+        "new_coin": "新しいコイン",
+        "review": "レビュー",
+        "creating": "作成中"
+      },
+      "links": {
+        "x": {
+          "name": "Ｘ（ツイッター）",
+          "placeholder": "ユーザー名"
+        },
+        "telegram": {
+          "name": "Telegram",
+          "placeholder": "チャンネル"
+        },
+        "farcaster": {
+          "name": "Farcaster",
+          "placeholder": "ユーザー名"
+        },
+        "website": {
+          "name": "ウェブサイト",
+          "placeholder": "https://homepage.com"
+        },
+        "other": {
+          "name": "その他",
+          "placeholder": "https://other.com"
+        },
+        "add_more": "もっと追加"
+      },
+      "discard_and_exit": "破棄して終了",
+      "airdrops_sheet": {
+        "claim_button_text": "請求",
+        "empty_state_title": "まだエアドロップがありません",
+        "title": "レインボーコインを主張する"
+      },
+      "cards": {
+        "airdrops": {
+          "subtitle_loading": "読み込み中",
+          "subtitle_has_airdrops": "主張可能",
+          "subtitle_no_airdrops": "まだエアドロップがありません",
+          "title": "エアドロップ",
+          "title_singular": "エアドロップ"
+        },
+        "launch": {
+          "line_one": "ローンチ\n",
+          "line_two": "コイン"
+        }
+      },
+      "claim_airdrop_sheet": {
+        "by": "によって",
+        "claiming": "主張",
+        "created_by": "%{name}によって作成",
+        "gifted_to": "に贈呈",
+        "hold_to_claim": "主張するまでホールド",
+        "hold_to_retry": "再試行するまでホールド",
+        "successfully_claimed": "成功裏に主張されました",
+        "title": "$%{symbol}を請求する",
+        "to_claim_on": "%{network}で請求",
+        "view_coin": "コインを見る",
+        "you": "あなた"
+      },
+      "errors": {
+        "header": "トークンの発行エラー",
+        "contract_interaction_failed": "契約相互作用が失敗しました",
+        "gas_estimation_failed": "ガス見積もりが失敗しました",
+        "insufficient_funds": "資金が不足しています",
+        "unknown_error": "不明なエラー",
+        "transaction_failed": "トランザクションが失敗しました",
+        "wallet_connection_error": "ウォレット接続エラー",
+        "invalid_params": "無効なパラメータ",
+        "missing_required_param": "必要なパラメータが不足しています",
+        "unsupported_network": "このネットワークではトークンのローンチはサポートされていません"
+      }
+    },
+    "done": "完了",
+    "copy": "Copy",
+    "paste": "貼り付け",
+    "new": "新しい",
+    "market_data": {
+      "vol": "ボリューム",
+      "price": "価格",
+      "mcap": "時価総額"
+    },
+    "king_of_hill": {
+      "title": "ローンチパッド",
+      "launch": "ローンチ",
+      "current_king": "現在のキング",
+      "last_winner": "最後の勝者",
+      "no_previous_winner": "以前の勝者はいません",
+      "round_ends_in": "ラウンドが終了するまで",
+      "how_it_works": "仕組み",
+      "starting_next_round": "次のラウンド開始",
+      "left": "残り",
+      "king_of_the_hill": "キング・オブ・ザ・ヒル",
+      "name": "名前",
+      "explain_sheet": {
+        "next": "次へ",
+        "got_it": "理解しました",
+        "steps": {
+          "step_1": {
+            "title": "レースが開始",
+            "subtitle_parts": [
+              "現在のキングは、過去30日間に作成されたトークンで、",
+              " 購入ボリューム ",
+              "今日。"
+            ]
+          },
+          "step_2": {
+            "title": "1日に1つの王冠",
+            "subtitle_parts": [
+              "午前零時（UTC）、",
+              "深夜 (午前0:00 UTC)",
+              "リーディングトークンが日ごとの勝者として戴冠します。"
+            ]
+          }
+        }
+      }
+    },
+    "predictions": {
+      "feature_card": {
+        "title": "予測",
+        "subtitle": "現実の出来事に賭ける"
+      },
+      "explain_sheet": {
+        "next": "次へ",
+        "get_started": "始める",
+        "title": "予測",
+        "steps": {
+          "step_1": {
+            "title": "予測",
+            "subtitle_parts": [
+              "市場での動向を新しい方法で追う。Polymarketによってパワーアップ"
+            ]
+          },
+          "step_2": {
+            "title": "ほとんど何にでも賭ける",
+            "subtitle_parts": [
+              "好きな市場を選び、ポジションを決め、追跡しましょう。"
+            ]
+          },
+          "step_3": {
+            "title": "結果を選択",
+            "subtitle_parts": [
+              "各市場には明確な選択肢があります。信じるオプションを選び、その結果を追跡しましょう。"
+            ]
+          }
+        }
+      },
+      "navbar": {
+        "title": "予測"
+      },
+      "new_position": {
+        "title": "賭けを行う",
+        "amount": "金額",
+        "chance_of_outcome": "結果の確率",
+        "to_win": "勝つために",
+        "spread": "スプレッド",
+        "hold_to_place_bet": "賭けを行うために保持",
+        "placing_bet": "賭けを行っています...",
+        "approving_trading": "取引を承認しています…",
+        "converting_collateral": "担保を変換しています…",
+        "confirming_order": "注文確認中...",
+        "deposit_funds": "資金の預け入れ",
+        "average_price": "平均価格",
+        "no_liquidity_title": "流動性なし",
+        "no_liquidity_description": "この結果の売り手がいません。",
+        "insufficient_liquidity_title": "流動性が不足しています",
+        "insufficient_liquidity_description": "この注文は、より少ない数量でお試しください。",
+        "errors": {
+          "not_enough_liquidity": "十分な流動性がないため、注文を完全に実行できません。",
+          "please_lower_amount": "金額を下げてもう一度お試しください。",
+          "no_liquidity_at_price": "この価格では流動性がありません。",
+          "trading_approval_failed_title": "取引を承認できません",
+          "trading_approval_failed_message": "もう一度やり直してください。",
+          "collateral_conversion_failed_title": "担保を変換できません",
+          "collateral_conversion_failed_message": "もう一度やり直してください。"
+        }
+      },
+      "manage_position": {
+        "hold_to_claim": "主張するまでホールド",
+        "hold_to_clear": "クリアするまで保持",
+        "hold_to_cash_out": "キャッシュアウトするために保持",
+        "claiming": "請求中...",
+        "clearing": "クリア中...",
+        "cashing_out": "キャッシュアウト中...",
+        "confirming_order": "注文確認中...",
+        "position_value": "ポジションバリュー"
+      },
+      "cash_out": {
+        "title": "ベットのキャッシュアウト",
+        "current_price": "現在の価格",
+        "average_price": "平均価格",
+        "profit_loss": "利益 / 損失",
+        "receive": "受け取る",
+        "spread": "スプレッド",
+        "cash_out": "キャッシュアウト",
+        "no_liquidity_title": "流動性なし",
+        "no_liquidity_description": "この結果の買い手がいません。",
+        "insufficient_liquidity_title": "流動性が不足しています",
+        "insufficient_liquidity_description": "換金する数量を減らしてお試しください。"
+      },
+      "search": {
+        "placeholder": "予測市場を検索",
+        "input_placeholder": "マーケットを検索",
+        "no_results": "結果が見つかりません"
+      },
+      "event": {
+        "outcomes": "結果",
+        "about": "概要",
+        "show_rules": "ルールを表示する",
+        "rules": "ルール",
+        "end_date": "終了日",
+        "resolution_source": "解決元",
+        "category": "カテゴリー",
+        "hide_resolved": "解決済みを隠す",
+        "show_resolved": "解決済みを表示する",
+        "open_positions": "オープンポジション",
+        "market_resolved": "市場が解決済み",
+        "volume_suffix": "ボリューム",
+        "show_less": "表示を減らす",
+        "show_more": "さらに表示",
+        "resolved": "解決済み"
+      },
+      "position": {
+        "outcome": "結果",
+        "odds": "オッズ",
+        "bet": "賭け",
+        "won": "勝利",
+        "to_win": "勝つために",
+        "claim": "請求",
+        "clear": "クリア",
+        "cash_out": "キャッシュアウト",
+        "no_open_positions": "オープンポジションなし",
+        "won_badge": "勝利",
+        "lost_badge": "敗北",
+        "learn_more": "予測についてもっと学ぶ"
+      },
+      "tabs": {
+        "browse": "ブラウズ",
+        "portfolio": "ポートフォリオ"
+      },
+      "market": {
+        "buy_outcome": "購入します %{outcome}"
+      },
+      "bet_types": {
+        "winner": "勝者",
+        "spreads": "スプレッズ",
+        "totals": "合計",
+        "other": "その他"
+      },
+      "sports": {
+        "vs": "対",
+        "live": "ライブ",
+        "game_best_of": "ゲーム %{currentPeriod} - ベストオブ %{bestOf}",
+        "final": "最終",
+        "no_games": "今日や明日のゲームはありません。"
+      },
+      "outcomes": {
+        "yes": "はい",
+        "yes_badge": "はい",
+        "no_badge": "いいえ"
+      },
+      "errors": {
+        "title": "エラー",
+        "failed_to_place_bet": "賭けの配置に失敗しました。もう一度お試しください。",
+        "failed_to_cash_out": "ポジションのキャッシュアウトに失敗しました。もう一度試してください。",
+        "failed_to_claim": "ポジションの請求に失敗しました。もう一度試してください。"
+      },
+      "account": {
+        "hide_lost_bets": "失った賭けを隠す",
+        "show_lost_bets": "失った賭けを表示する",
+        "lost_bets_dont_clear": "負けた賭けは自動的にクリアされません。下でそれらをクリアできます。"
+      },
+      "in_review": "審査中"
+    },
+    "rnbw_rewards": {
+      "introduction": {
+        "introducing": "ご紹介",
+        "rainbow_token": "Rainbowトークン",
+        "description_prefix": "ようこそ、",
+        "description_suffix": " 今すぐエアドロップの対象かどうか確認してください。",
+        "check_eligibility": "対象状況を確認"
+      },
+      "feature_card": {
+        "subtitle": "$RNBWへようこそ。今すぐ対象状況を確認してください。"
+      },
+      "claim": {
+        "claim_title": "$RNBWを請求",
+        "available_to_claim": "請求可能",
+        "your_airdrop": "あなたのエアドロップ",
+        "your_airdrop_description": "Rainbowをご利用いただきありがとうございます。エアドロップは、これまでのアクティビティに基づいて算出されます。",
+        "claim_failed_title": "報酬の請求中にエラーが発生しました",
+        "claim_failed_message": "もう一度やり直してください。",
+        "claim_later": "後で請求する",
+        "almost_there": "もう少しです..."
+      },
+      "airdrop_claim_finished": {
+        "airdrop_claimed": "エアドロップを請求しました",
+        "you_claimed": "あなたが請求したのは"
+      },
+      "rewards_claim_finished": {
+        "rewards_claimed": "報酬を請求しました",
+        "you_claimed": "あなたが請求したのは"
+      },
+      "airdrop": {
+        "no_airdrop": "エアドロップなし",
+        "no_airdrop_description": "このウォレットはエアドロップを受け取りませんでした。",
+        "already_claimed": "すでに請求済み",
+        "already_claimed_description": "エアドロップはすでに請求済みです。"
+      },
+      "airdrop_card": {
+        "your_airdrop": "あなたのエアドロップ"
+      },
+      "how_to_earn": {
+        "earn_rewards": "報酬を稼ぐ",
+        "description": "トークンをスワップして$RNBWを獲得。さらに獲得できる方法も近日登場。"
+      },
+      "loading_labels": {
+        "checking_historical_activity": "過去のアクティビティを確認中...",
+        "checking_eligibility": "対象状況を確認中...",
+        "claiming_rewards": "報酬を請求中...",
+        "submitting_transaction": "トランザクションを送信中...",
+        "claiming_airdrop": "エアドロップを請求中...",
+        "counting_your_points": "ポイントを集計中...",
+        "oh_i_see": "なるほど..."
+      },
+      "longer_than_usual": "請求に通常より時間がかかっています。最大1分かかる場合があります。"
+    },
+    "rnbw_membership": {
+      "claim_card": {
+        "airdrop": "エアドロップ",
+        "rewards": "報酬"
+      },
+      "shared": {
+        "tier_label": "%{tierName} ティア",
+        "loyalty_progress": "ロイヤルティの進捗",
+        "fee_cashback": "手数料キャッシュバック"
+      },
+      "membership_tier_card": {
+        "stake_to_next_tier": "次のティアへステーク"
+      },
+      "membership_tiers_sheet": {
+        "stake_to_unlock": "ステークしてアンロック"
+      },
+      "staking_card": {
+        "stake": "ステーク",
+        "enable_staking": "ステーキングを有効にする",
+        "buy_rnbw": "RNBWを購入",
+        "unstake": "アンステーク",
+        "available_to_stake": "ステーク可能",
+        "available_to_add": "追加可能",
+        "minimum_stake_amount_required": "ステークするには最低%{minStakeAmount} RNBWが必要です"
+      },
+      "staking_earnings_card": {
+        "lifetime_earnings": "累計収益",
+        "exit_fee_rewards": "退出手数料報酬"
+      },
+      "unstake_penalty_recovery_card": {
+        "break_even_reached": "損益分岐点に到達！",
+        "earned_prefix": "あなたは稼ぎました ",
+        "earned_middle": " をプールから獲得。あと ",
+        "earned_suffix": " で純利益になります。"
+      }
+    },
+    "rnbw_staking": {
+      "deposit": {
+        "confirm_button": "長押しでステーク",
+        "confirm_button_error": "ステークできません",
+        "confirm_button_loading": "ステーキング...",
+        "confirm_button_over_balance": "RNBWが不足しています",
+        "confirm_button_zero_amount": "金額を入力してください",
+        "execution_error_title": "ステーキングエラー",
+        "insufficient_gas": "ガスが不足しています",
+        "quote_error": "ステークの準備ができません",
+        "receive": "報酬は自動的に請求されます",
+        "title": "$RNBWをステーク",
+        "minimum_amount": "最小 1 RNBW"
+      },
+      "learn_screen": {
+        "introducing": "紹介",
+        "title": "ステーキング",
+        "description": "RNBWをステークして、ステータスティアと会員限定特典をアンロックしましょう。",
+        "fee_cashback": "手数料キャッシュバック",
+        "fee_cashback_subtitle": "手数料の最大100%をステーク済みRNBWとして受け取れます。",
+        "exit_fee_title": "%{exitFeePercentage}% 退出手数料",
+        "exit_fee_subtitle": "いつでもアンステークできます。%{exitFeePercentage}%の退出手数料を支払うだけで、その手数料は他のステーカーに分配されます。",
+        "stay_in_to_earn_more": "続けるほど、より多く稼げます",
+        "stay_in_to_earn_more_subtitle": "誰かがRNBWをアンステークすると、退出手数料はプールに残っている人に戻ります。",
+        "enable_staking": "ステーキングを有効にする"
+      },
+      "unstake_sheet": {
+        "exit_fee": "退出手数料",
+        "warning_description": "アンステークすると、現在ステーク中の残高に対して%{exitFeePercentage}%の手数料がかかります。",
+        "unstake_failed_title": "アンステイク失敗",
+        "unstake_failed_message": "RNBWのアンステーク中にエラーが発生しました。もう一度お試しください。",
+        "unstake_title": "$%{symbol}をアンステーク",
+        "receive": "受け取る",
+        "total_return": "総リターン",
+        "hold_to_unstake": "長押しでアンステーク",
+        "unstaking": "アンステーキング..."
+      }
+    },
+    "wallet_error_sheet": {
+      "title": "ウォレットを復元する",
+      "restore": "復元",
+      "dismiss": "閉じる",
+      "cause_passcode_disabled": "パスコードが無効になっている可能性があります。",
+      "cause_switched_devices": "デバイスを切り替えた可能性があります。",
+      "resolution_enable_passcode": "ウォレットを使用するには、デバイス設定で再度有効にしてください。",
+      "resolution_restore_backup": "ウォレットを使用するには、バックアップから復元するか、シークレットリカバリーフレーズを再インポートしてください。"
+    },
+    "rnbw_rewards_estimate_sheet": {
+      "earning_rewards": "報酬を稼ぐ",
+      "this_transaction_will_earn": "このトランザクションでは、およそ"
+    }
+  }
+}

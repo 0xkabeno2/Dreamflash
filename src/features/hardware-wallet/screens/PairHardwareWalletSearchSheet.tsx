@@ -1,0 +1,51 @@
+import React from 'react';
+
+import { useSetRecoilState } from 'recoil';
+
+import { Box, Inset, Stack, Text } from '@/design-system';
+import * as i18n from '@/languages';
+import { useNavigation } from '@/navigation/Navigation';
+import Routes from '@/navigation/routesNames';
+
+import { ActionButton } from '../components/ActionButton';
+import { CancelButton } from '../components/CancelButton';
+import { Layout } from '../components/Layout';
+import { useLedgerImport } from '../hooks/useLedgerImport';
+import { ledgerImportDeviceIdAtom } from '../state/pairHardwareWalletState';
+import { TRANSLATIONS } from './constants';
+
+export const PairHardwareWalletSearchSheet = () => {
+  const { navigate, goBack } = useNavigation();
+  const setDeviceId = useSetRecoilState(ledgerImportDeviceIdAtom);
+  const [isConnected, setIsConnected] = React.useState(false);
+
+  useLedgerImport({
+    successCallback: deviceId => {
+      setDeviceId(deviceId);
+      setIsConnected(true);
+    },
+  });
+
+  return (
+    <Layout>
+      <Inset horizontal="36px">
+        <Stack alignHorizontal="center" space="20px">
+          <Text align="center" color="label" weight="bold" size="26pt">
+            {isConnected ? i18n.t(TRANSLATIONS.device_connected) : i18n.t(TRANSLATIONS.looking_for_devices)}
+          </Text>
+          <Text align="center" color="labelTertiary" weight="semibold" size="15pt / 135%">
+            {isConnected ? i18n.t(TRANSLATIONS.almost_done) : i18n.t(TRANSLATIONS.make_sure_bluetooth_enabled)}
+          </Text>
+        </Stack>
+      </Inset>
+      <Box width="full">
+        <Stack space="16px">
+          {isConnected && (
+            <ActionButton label={i18n.t(i18n.l.button.next)} onPress={() => navigate(Routes.PAIR_HARDWARE_WALLET_SIGNING_SHEET)} />
+          )}
+          <CancelButton onPress={goBack} />
+        </Stack>
+      </Box>
+    </Layout>
+  );
+};

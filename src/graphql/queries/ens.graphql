@@ -1,0 +1,44 @@
+# https://api.thegraph.com/subgraphs/name/ensdomains/ens
+
+query getCoinTypesByName($name: String!) {
+  domains(first: 1, where: { name: $name }) {
+    resolver {
+      coinTypes
+    }
+  }
+}
+
+query getDomainsByAddress($address: ID!) {
+  account(id: $address) {
+    domains(orderBy: createdAt, orderDirection: desc) {
+      name
+    }
+    registrations(orderBy: registrationDate, orderDirection: desc) {
+      domain {
+        name
+        owner {
+          id
+        }
+      }
+    }
+  }
+}
+
+query getTextRecordKeysByName($name: String!) {
+  domains(first: 1, where: { name: $name }) {
+    resolver {
+      texts
+    }
+  }
+}
+
+query getRegistration($id: ID!) {
+  registration(id: $id) {
+    id
+    registrationDate
+    expiryDate
+    registrant {
+      id
+    }
+  }
+}

@@ -1,0 +1,187 @@
+import { memo, useMemo } from 'react';
+
+import ConditionalWrap from 'conditional-wrap';
+import { format } from 'date-fns';
+
+import { getColorValueForThemeWorklet } from '@/__swaps__/utils/swaps';
+import { ButtonPressAnimation } from '@/components/animations/ButtonPressAnimation';
+import { Box, globalColors, Text, TextIcon, TextShadow, useColorMode } from '@/design-system';
+import { opacity } from '@/design-system/utils/opacity';
+import { CATEGORIES } from '@/features/polymarket/constants';
+import { type PolymarketEvent, type PolymarketMarketEvent } from '@/features/polymarket/types/polymarket-event';
+import { ExpandableDescriptionCard } from '@/framework/ui/components/ExpandableDescriptionCard';
+import * as i18n from '@/languages';
+import Navigation from '@/navigation/Navigation';
+import Routes from '@/navigation/routesNames';
+import { THICK_BORDER_WIDTH } from '@/styles/constants';
+import { openInBrowser } from '@/utils/openInBrowser';
+import { getSolidColorEquivalent } from '@/worklets/colors';
+
+export const AboutSection = memo(function AboutSection({
+  event,
+  screenBackgroundColor,
+}: {
+  event: PolymarketEvent | PolymarketMarketEvent;
+  screenBackgroundColor: string;
+}) {
+  const { isDarkMode } = useColorMode();
+  const eventColor = useMemo(() => getColorValueForThemeWorklet(event?.color, isDarkMode), [event?.color, isDarkMode]);
+
+  return (
+    <Box gap={24}>
+      <Box flexDirection="row" alignItems="center" gap={10}>
+        <TextIcon size="icon 17px" weight="bold" color={isDarkMode ? 'label' : { custom: eventColor }} opacity={isDarkMode ? 0.4 : 1}>
+          {'􀅴'}
+        </TextIcon>
+        <Text size="20pt" weight="heavy" color="label">
+          {i18n.t(i18n.l.predictions.event.about)}
+        </Text>
+      </Box>
+      <Description screenBackgroundColor={screenBackgroundColor} description={event.description} />
+      <InfoRows event={event} />
+    </Box>
+  );
+});
+
+const Description = memo(function Description({
+  screenBackgroundColor,
+  description,
+}: {
+  screenBackgroundColor: string;
+  description: string;
+}) {
+  const { isDarkMode } = useColorMode();
+  const backgroundColor = isDarkMode
+    ? getSolidColorEquivalent({ background: screenBackgroundColor, foreground: '#F5F8FF', opacity: 0.04 })
+    : getSolidColorEquivalent({ background: screenBackgroundColor, foreground: '#09111F', opacity: 0.02 });
+  const borderColor = opacity(isDarkMode ? '#F5F8FF' : '#09111F', 0.02);
+
+  return (
+    <ExpandableDescriptionCard
+      backgroundColor={backgroundColor}
+      borderColor={borderColor}
+      borderWidth={isDarkMode ? 2 : THICK_BORDER_WIDTH}
+      ctaColor="label"
+      ctaIcon="􀆊"
+      ctaLabel={i18n.t(i18n.l.predictions.event.show_rules)}
+      description={description}
+      onPress={() => {
+        Navigation.handleAction(Routes.POLYMARKET_MARKET_DESCRIPTION_SHEET, { description });
+      }}
+      scaleTo={0.95}
+    />
+  );
+});
+
+const InfoRows = memo(function InfoRows({ event }: { event: PolymarketEvent | PolymarketMarketEvent }) {
+  const rowItems = useMemo(() => {
+    const items = [];
+    if (event.endDate) {
+      items.push({
+        title: i18n.t(i18n.l.predictions.event.end_date),
+        value: format(new Date(event.endDate), 'MMM d, yyyy'),
+        icon: '􀐫',
+      });
+    }
+
+    if (event.resolutionSource) {
+      items.push({
+        title: i18n.t(i18n.l.predictions.event.resolution_source),
+        value: new URL(event.resolutionSource).hostname.replace('www.', ''),
+        icon: '􀉣',
+        rightIcon: '􀄯',
+        onPress: () => openInBrowser(event.resolutionSource, false),
+      });
+    }
+
+    const primaryTag = 'tags' in event ? event.tags[0] : undefined;
+    const category = CATEGORIES[primaryTag?.slug as keyof typeof CATEGORIES];
+
+    if (category) {
+      items.push({
+        title: i18n.t(i18n.l.predictions.event.category),
+        value: category.label,
+        icon: '􀋡',
+      });
+    }
+
+    return items;
+  }, [event]);
+
+  return (
+    <Box gap={4}>
+      {rowItems.map((infoRow, index) => (
+        <ConditionalWrap
+          key={infoRow.title}
+          condition={Boolean(infoRow.onPress)}
+          wrap={children => (
+            <ButtonPressAnimation onPress={infoRow.onPress} key={infoRow.title}>
+              {children}
+            </ButtonPressAnimation>
+          )}
+        >
+          <InfoRow
+            key={infoRow.title}
+            title={infoRow.title}
+            value={infoRow.value}
+            icon={infoRow.icon}
+            highlighted={index % 2 === 1}
+            rightIcon={infoRow.rightIcon}
+          />
+        </ConditionalWrap>
+      ))}
+    </Box>
+  );
+});
+
+function InfoRow({
+  title,
+  value,
+  icon,
+  highlighted,
+  rightIcon,
+}: {
+  title: string;
+  value: string;
+  icon: string;
+  highlighted: boolean;
+  rightIcon: string | undefined;
+}) {
+  const { isDarkMode } = useColorMode();
+  const highlightedBackgroundColor = isDarkMode ? opacity(globalColors.white100, 0.04) : opacity(globalColors.grey100, 0.03);
+  const highlightedBorderColor = opacity(isDarkMode ? globalColors.white100 : globalColors.grey100, 0.02);
+
+  return (
+    <Box
+      height={36}
+      backgroundColor={highlighted ? highlightedBackgroundColor : 'transparent'}
+      justifyContent="center"
+      paddingHorizontal="10px"
+      borderRadius={14}
+      borderWidth={THICK_BORDER_WIDTH}
+      borderColor={{ custom: highlighted ? highlightedBorderColor : 'transparent' }}
+    >
+      <Box width={'full'} flexDirection="row" alignItems="center" gap={12}>
+        <TextIcon color="labelSecondary" containerSize={20} size="icon 15px" weight="medium">
+          {icon}
+        </TextIcon>
+        <Text style={{ flex: 1 }} numberOfLines={1} ellipsizeMode="tail" color="labelSecondary" weight="medium" size="17pt">
+          {title}
+        </Text>
+
+        <Box flexDirection="row" alignItems="center" gap={8}>
+          <TextShadow blur={12} shadowOpacity={0.24}>
+            <Text align="right" color="label" weight="semibold" numberOfLines={1} size="17pt">
+              {value}
+            </Text>
+          </TextShadow>
+          {rightIcon && (
+            <TextIcon color="labelSecondary" containerSize={20} size="icon 15px" weight="medium">
+              {rightIcon}
+            </TextIcon>
+          )}
+        </Box>
+      </Box>
+    </Box>
+  );
+}

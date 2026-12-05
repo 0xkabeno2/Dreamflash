@@ -1,0 +1,255 @@
+import { memo, useCallback, useMemo, useState } from 'react';
+import { StyleSheet, View } from 'react-native';
+
+import { useRoute, type RouteProp } from '@react-navigation/native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { BlurView } from 'react-native-blur-view';
+
+import { getColorValueForThemeWorklet } from '@/__swaps__/utils/swaps';
+import { analytics } from '@/analytics';
+import { HoldToActivateButton } from '@/components/hold-to-activate-button/HoldToActivateButton';
+import { PanelSheet } from '@/components/PanelSheet/PanelSheet';
+import { Box, globalColors, Separator, Text, useColorMode, useForegroundColor } from '@/design-system';
+import { opacity } from '@/design-system/utils/opacity';
+import { formatUsd } from '@/features/currency/utils/formatUsd';
+import { PolymarketNoLiquidityCard } from '@/features/polymarket/components/PolymarketNoLiquidityCard';
+import { PolymarketOutcomeCard } from '@/features/polymarket/components/PolymarketOutcomeCard';
+import { POLYMARKET_BACKGROUND_LIGHT } from '@/features/polymarket/constants';
+import { createSellExecutionStore } from '@/features/polymarket/screens/polymarket-sell-position-sheet/stores/createSellExecutionStore';
+import { usePolymarketPositionsStore } from '@/features/polymarket/stores/polymarketPositionsStore';
+import { getPositionColors } from '@/features/polymarket/utils/getMarketColor';
+import { getOutcomeDescriptions } from '@/features/polymarket/utils/getOutcomeDescriptions';
+import { executePolymarketSellPosition } from '@/features/polymarket/utils/polymarketOrderExecution';
+import { presentPolymarketOrderAlert } from '@/features/polymarket/utils/presentPolymarketOrderAlert';
+import { mulWorklet, subWorklet, toFixedWorklet, trimTrailingZeros } from '@/framework/core/safeMath';
+import * as i18n from '@/languages';
+import { ensureError, logger, RainbowError } from '@/logger';
+import Navigation from '@/navigation/Navigation';
+import type Routes from '@/navigation/routesNames';
+import { type RootStackParamList } from '@/navigation/types';
+import { checkIfReadOnlyWallet, getAccountAddress } from '@/state/wallets/walletsStore';
+import { getSolidColorEquivalent } from '@/worklets/colors';
+
+export const PolymarketSellPositionSheet = memo(function PolymarketSellPositionSheet() {
+  const {
+    params: { position: initialPosition },
+  } = useRoute<RouteProp<RootStackParamList, typeof Routes.POLYMARKET_SELL_POSITION_SHEET>>();
+
+  const { isDarkMode } = useColorMode();
+  const red = useForegroundColor('red');
+  const green = useForegroundColor('green');
+
+  const [isProcessing, setIsProcessing] = useState(false);
+  const position = usePolymarketPositionsStore(
+    state => state.getPosition(initialPosition.asset, initialPosition.proxyWallet) ?? initialPosition
+  );
+  const sellAmountTokens = String(position.size);
+  const executionStore = useMemo(() => createSellExecutionStore(sellAmountTokens), [sellAmountTokens]);
+
+  const { title: outcomeTitle, subtitle: outcomeSubtitle } = getOutcomeDescriptions({
+    eventTitle: position.market.events?.[0].title ?? '',
+    market: position.market,
+    outcome: position.outcome,
+    outcomeIndex: position.outcomeIndex,
+  });
+
+  const accentColor = getColorValueForThemeWorklet(getPositionColors(position), isDarkMode);
+  const buttonBackgroundColor = getSolidColorEquivalent({
+    background: opacity(accentColor, 0.7),
+    foreground: '#000000',
+    opacity: 0.4,
+  });
+
+  const gradientFillColors: [string, string] = isDarkMode
+    ? [opacity(accentColor, 0.22), opacity(accentColor, 0)]
+    : [opacity(accentColor, 0), opacity(accentColor, 0.06)];
+
+  const {
+    worstPrice,
+    bestPrice,
+    expectedPayoutUsd,
+    grossProceedsUsd,
+    averagePrice,
+    fee,
+    rainbowFee,
+    tokensSold,
+    spread,
+    hasNoLiquidityAtMarketPrice,
+    hasInsufficientLiquidity,
+    isQuoteReady,
+  } = executionStore(s => s);
+
+  const hasBlockedLiquidity = hasNoLiquidityAtMarketPrice || hasInsufficientLiquidity;
+  const canSubmit = isQuoteReady && !hasBlockedLiquidity;
+  const formattedBestPrice = `${trimTrailingZeros(toFixedWorklet(mulWorklet(bestPrice, 100), 1))}¢`;
+  const formattedAveragePrice = `${trimTrailingZeros(toFixedWorklet(mulWorklet(averagePrice, 100), 1))}¢`;
+
+  const noLiquidityTitle = hasNoLiquidityAtMarketPrice
+    ? i18n.t(i18n.l.predictions.cash_out.no_liquidity_title)
+    : i18n.t(i18n.l.predictions.cash_out.insufficient_liquidity_title);
+  const noLiquidityDescription = hasNoLiquidityAtMarketPrice
+    ? i18n.t(i18n.l.predictions.cash_out.no_liquidity_description)
+    : i18n.t(i18n.l.predictions.cash_out.insufficient_liquidity_description);
+
+  const pnl = useMemo(() => {
+    return subWorklet(expectedPayoutUsd, position.initialValue);
+  }, [expectedPayoutUsd, position.initialValue]);
+
+  const pnlColor = Number(pnl) >= 0 ? green : red;
+  const pnlSign = Number(pnl) >= 0 ? '+' : '-';
+  const absPnl = Math.abs(Number(pnl));
+
+  const handleCashOutPosition = useCallback(async () => {
+    if (!canSubmit) return;
+    if (checkIfReadOnlyWallet(getAccountAddress())) return;
+    setIsProcessing(true);
+
+    try {
+      const result = await executePolymarketSellPosition({
+        position,
+        orderQuote: {
+          expectedAmounts: {
+            tokens: tokensSold,
+            usd: grossProceedsUsd,
+          },
+          quotedTotalFeeUsd: fee,
+          quotedRainbowFeeUsd: rainbowFee,
+          spread,
+          orderPriceUsd: worstPrice,
+          bestPriceUsd: bestPrice,
+        },
+      });
+
+      if (result.status === 'delayed') {
+        presentPolymarketOrderAlert('unconfirmed', 'sell');
+        return;
+      }
+    } catch (e) {
+      const error = ensureError(e);
+      logger.error(new RainbowError('[PolymarketSellPositionSheet] Error selling position', error));
+
+      presentPolymarketOrderAlert(error, 'sell');
+
+      analytics.track(analytics.event.predictionsPlaceOrderFailed, {
+        eventSlug: position.eventSlug,
+        marketSlug: position.slug,
+        outcome: position.outcome,
+        tokenId: position.asset,
+        side: 'sell',
+        errorMessage: error.message,
+        feeAmountUsd: Number(fee),
+        orderPriceUsd: Number(worstPrice),
+      });
+      return;
+    } finally {
+      setIsProcessing(false);
+    }
+
+    Navigation.goBack();
+  }, [bestPrice, canSubmit, fee, grossProceedsUsd, position, rainbowFee, spread, tokensSold, worstPrice]);
+
+  return (
+    <PanelSheet innerBorderWidth={1} panelStyle={{ backgroundColor: isDarkMode ? globalColors.grey100 : POLYMARKET_BACKGROUND_LIGHT }}>
+      <View style={StyleSheet.absoluteFill}>
+        <LinearGradient colors={gradientFillColors} style={StyleSheet.absoluteFill} start={{ x: 0, y: 0 }} end={{ x: 0, y: 1 }} />
+        {!isDarkMode && <BlurView style={StyleSheet.absoluteFill} blurIntensity={42} />}
+      </View>
+      <Box paddingHorizontal="24px" paddingBottom={'24px'} paddingTop={{ custom: 48 }}>
+        <Box gap={24}>
+          <Box flexDirection="row" alignItems="center" justifyContent="space-between" width="full" paddingHorizontal={'12px'}>
+            <Text size="20pt" weight="heavy" color={'label'}>
+              {i18n.t(i18n.l.predictions.cash_out.title)}
+            </Text>
+            <Box gap={12} alignItems="flex-end">
+              <Text size="15pt" weight="bold" color={'labelTertiary'}>
+                {i18n.t(i18n.l.perps.common.current_price)}
+              </Text>
+              <Box flexDirection="row" alignItems="center" gap={4}>
+                <Text size="15pt" weight="bold" color="label">
+                  {formattedBestPrice}
+                </Text>
+              </Box>
+            </Box>
+          </Box>
+          <PolymarketOutcomeCard
+            accentColor={accentColor}
+            icon={position.market.icon}
+            outcomeTitle={outcomeTitle}
+            outcomeSubtitle={outcomeSubtitle}
+            groupItemTitle={position.market.groupItemTitle}
+            outcome={position.outcome}
+            outcomeIndex={position.outcomeIndex}
+          />
+          <Box gap={12}>
+            <Box gap={12} paddingHorizontal="16px">
+              <Box flexDirection="row" justifyContent="space-between">
+                <Text size="15pt" weight="bold" color="labelTertiary">
+                  {i18n.t(i18n.l.predictions.cash_out.spread)}
+                </Text>
+                <Text size="17pt" weight="bold" color="labelSecondary">
+                  {`${mulWorklet(spread, 100)}¢`}
+                </Text>
+              </Box>
+            </Box>
+            <Box paddingHorizontal="16px">
+              <Separator color="separatorTertiary" thickness={1} />
+            </Box>
+            <Box gap={12} paddingHorizontal="16px">
+              <Box flexDirection="row" justifyContent="space-between">
+                <Text size="15pt" weight="bold" color="labelTertiary">
+                  {i18n.t(i18n.l.predictions.cash_out.average_price)}
+                </Text>
+                <Text size="17pt" weight="bold" color="labelSecondary">
+                  {formattedAveragePrice}
+                </Text>
+              </Box>
+            </Box>
+            <Box paddingHorizontal="16px">
+              <Separator color="separatorTertiary" thickness={1} />
+            </Box>
+            <Box gap={12} paddingHorizontal="16px">
+              <Box flexDirection="row" justifyContent="space-between">
+                <Text size="15pt" weight="bold" color="labelTertiary">
+                  {i18n.t(i18n.l.predictions.cash_out.profit_loss)}
+                </Text>
+                <Text size="17pt" weight="bold" color={{ custom: pnlColor }}>
+                  {pnlSign}
+                  {formatUsd(String(absPnl))}
+                </Text>
+              </Box>
+            </Box>
+            <Box paddingHorizontal="16px">
+              <Separator color="separatorTertiary" thickness={1} />
+            </Box>
+            <Box gap={12} paddingHorizontal="16px">
+              <Box flexDirection="row" justifyContent="space-between">
+                <Text size="15pt" weight="bold" color="labelTertiary">
+                  {i18n.t(i18n.l.predictions.cash_out.receive)}
+                </Text>
+                <Text size="17pt" weight="heavy" color="label">
+                  {formatUsd(expectedPayoutUsd)}
+                </Text>
+              </Box>
+            </Box>
+          </Box>
+          {hasBlockedLiquidity && <PolymarketNoLiquidityCard title={noLiquidityTitle} description={noLiquidityDescription} />}
+          <HoldToActivateButton
+            backgroundColor={buttonBackgroundColor}
+            borderColor={{ custom: opacity('#FFFFFF', 0.08) }}
+            borderWidth={2}
+            disabledBackgroundColor={opacity(buttonBackgroundColor, 0.02)}
+            disabled={!canSubmit}
+            label={i18n.t(i18n.l.predictions.cash_out.cash_out)}
+            processingLabel={i18n.t(i18n.l.predictions.manage_position.confirming_order)}
+            isProcessing={isProcessing}
+            onLongPress={handleCashOutPosition}
+            showBiometryIcon={false}
+            height={48}
+            color={canSubmit ? 'white' : 'labelQuaternary'}
+            progressColor={'white'}
+          />
+        </Box>
+      </Box>
+    </PanelSheet>
+  );
+});

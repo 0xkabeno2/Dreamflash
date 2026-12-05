@@ -1,0 +1,71 @@
+import React, { useMemo } from 'react';
+import { Platform, useWindowDimensions } from 'react-native';
+
+import { useRoute, type RouteProp } from '@react-navigation/native';
+import { useRecoilState } from 'recoil';
+
+import { SlackSheet } from '@/components/sheet';
+import { AccentColorProvider, Box, Inline } from '@/design-system';
+import type Routes from '@/navigation/routesNames';
+import { type RootStackParamList } from '@/navigation/types';
+import { deviceUtils } from '@/utils/deviceUtils';
+
+import { SelectableButton } from '../components/registration/SelectableButton';
+import useENSRegistrationForm from '../hooks/useENSRegistrationForm';
+import { accentColorAtom, textRecordFields } from '../utils/helpers';
+
+const ENSAdditionalRecordsSheetHeight = 262;
+const recordLineHeight = 30;
+
+export const getENSAdditionalRecordsSheetHeight = () => {
+  const deviceWidth = deviceUtils.dimensions.width;
+  if (deviceWidth > 400) return ENSAdditionalRecordsSheetHeight;
+  if (deviceWidth > 380) return ENSAdditionalRecordsSheetHeight + recordLineHeight;
+  return ENSAdditionalRecordsSheetHeight + 2 * recordLineHeight;
+};
+
+export function ENSAdditionalRecordsSheet() {
+  const { params } = useRoute<RouteProp<RootStackParamList, typeof Routes.ENS_CONFIRM_REGISTER_SHEET>>();
+  const [accentColor] = useRecoilState(accentColorAtom);
+  const { selectedFields, toggleField } = useENSRegistrationForm();
+  const { height: deviceHeight } = useWindowDimensions();
+
+  const boxStyle = useMemo(
+    () => ({
+      height: params?.longFormHeight || ENSAdditionalRecordsSheetHeight,
+    }),
+    [params?.longFormHeight]
+  );
+
+  const androidTop = deviceHeight - boxStyle.height - recordLineHeight;
+
+  return (
+    <SlackSheet additionalTopPadding height="100%" scrollEnabled={false} style={Platform.OS === 'android' ? { top: androidTop } : {}}>
+      <AccentColorProvider color={accentColor}>
+        <Box
+          background="body (Deprecated)"
+          paddingHorizontal="19px (Deprecated)"
+          paddingVertical="24px"
+          style={boxStyle}
+          testID="ens-additional-records-sheet"
+        >
+          <Inline space="10px">
+            {Object.values(textRecordFields).map((textRecordField, i) => {
+              const isSelected = selectedFields.some(field => field.id === textRecordField.id);
+              return (
+                <SelectableButton
+                  isSelected={isSelected}
+                  key={i}
+                  onSelect={() => toggleField(textRecordField)}
+                  testID={`ens-selectable-attribute-${textRecordField.id}`}
+                >
+                  {textRecordField.label}
+                </SelectableButton>
+              );
+            })}
+          </Inline>
+        </Box>
+      </AccentColorProvider>
+    </SlackSheet>
+  );
+}

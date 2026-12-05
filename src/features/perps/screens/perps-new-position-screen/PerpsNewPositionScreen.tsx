@@ -1,0 +1,111 @@
+import React, { memo } from 'react';
+import { Keyboard, ScrollView } from 'react-native';
+
+import Animated, { useSharedValue } from 'react-native-reanimated';
+
+import { AmountInputCard } from '@/components/amount-input-card/AmountInputCard';
+import { Box, Separator, Stack, useColorMode } from '@/design-system';
+import { HeaderFade } from '@/features/perps/components/HeaderFade';
+import { FOOTER_HEIGHT_WITH_SAFE_AREA, LAYOUT_ANIMATION, PERPS_BACKGROUND_DARK, PERPS_BACKGROUND_LIGHT } from '@/features/perps/constants';
+import { usePerpsAccentColorContext } from '@/features/perps/context/PerpsAccentColorContext';
+import { LiquidationInfo } from '@/features/perps/screens/perps-new-position-screen/LiquidationInfo';
+import { TriggerOrdersSection } from '@/features/perps/screens/perps-new-position-screen/TriggerOrdersSection';
+import { hlNewPositionStoreActions, useHlNewPositionStore } from '@/features/perps/stores/hlNewPositionStore';
+import { useHyperliquidAccountStore } from '@/features/perps/stores/hyperliquidAccountStore';
+import { type PerpMarket } from '@/features/perps/types';
+import { useOnLeaveRoute } from '@/hooks/useOnLeaveRoute';
+import { useStableValue } from '@/hooks/useStableValue';
+import { useWalletsStore } from '@/state/wallets/walletsStore';
+import { THICK_BORDER_WIDTH } from '@/styles/constants';
+
+import { DetailsSection } from './DetailsSection';
+import { LeverageInputCard } from './LeverageInputCard';
+import { MarketInfoSection } from './MarketInfoSection';
+import { POSITION_SIDE_SELECTOR_HEIGHT_WITH_PADDING, PositionSideSelector } from './PositionSideSelector';
+
+export const PerpsNewPositionScreen = memo(function PerpsNewPositionScreen() {
+  const { isDarkMode } = useColorMode();
+  const { accentColors } = usePerpsAccentColorContext();
+  const market = useHlNewPositionStore(state => state.market);
+  const availableBalance = useHyperliquidAccountStore(state => state.getBalance());
+  const marketResetSignal = useHlNewPositionStore(state => state.marketResetSignal);
+  const accountAddress = useWalletsStore(state => state.accountAddress);
+  const screenBackgroundColor = isDarkMode ? PERPS_BACKGROUND_DARK : PERPS_BACKGROUND_LIGHT;
+  const resetKey = `${marketResetSignal}-${accountAddress}`;
+
+  useOnLeaveRoute(Keyboard.dismiss);
+
+  if (!market) return null;
+
+  return (
+    <Box backgroundColor={screenBackgroundColor} style={{ flex: 1, width: '100%' }}>
+      <Box style={{ flex: 1, position: 'relative', overflow: 'visible' }}>
+        <ScrollView
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={{
+            paddingHorizontal: 20,
+            overflow: 'visible',
+            paddingTop: POSITION_SIDE_SELECTOR_HEIGHT_WITH_PADDING,
+            paddingBottom: FOOTER_HEIGHT_WITH_SAFE_AREA,
+          }}
+          scrollIndicatorInsets={{ bottom: FOOTER_HEIGHT_WITH_SAFE_AREA }}
+        >
+          <Box paddingTop={'24px'}>
+            <Stack
+              space={'24px'}
+              separator={
+                <Box paddingHorizontal={'8px'}>
+                  <Separator color={'separatorTertiary'} thickness={THICK_BORDER_WIDTH} />
+                </Box>
+              }
+            >
+              <MarketInfoSection market={market} />
+              <Box gap={20}>
+                <AmountInputCard
+                  availableBalance={availableBalance}
+                  accentColor={accentColors.opacity100}
+                  backgroundColor={accentColors.opacity8}
+                  onAmountChange={hlNewPositionStoreActions.setAmount}
+                  resetKey={resetKey}
+                />
+                <LeverageSection market={market} />
+              </Box>
+              <Animated.View layout={LAYOUT_ANIMATION}>
+                <DetailsSection market={market} />
+              </Animated.View>
+            </Stack>
+          </Box>
+        </ScrollView>
+
+        <HeaderFade topInset={POSITION_SIDE_SELECTOR_HEIGHT_WITH_PADDING} />
+        <Box
+          backgroundColor={screenBackgroundColor}
+          overflow={'visible'}
+          paddingTop={'8px'}
+          position={'absolute'}
+          justifyContent={'center'}
+          alignItems={'center'}
+          style={{ alignSelf: 'center', width: '100%', zIndex: 1000 }}
+        >
+          <PositionSideSelector />
+        </Box>
+      </Box>
+    </Box>
+  );
+});
+
+const LeverageSection = ({ market }: { market: PerpMarket }) => {
+  const initialLeverage = useStableValue(() => hlNewPositionStoreActions.getLeverage() ?? 1);
+  const leverage = useSharedValue(initialLeverage);
+  return (
+    <>
+      <LeverageInputCard initialLeverage={initialLeverage} leverage={leverage} />
+      <Box gap={32}>
+        <Box paddingHorizontal="8px">
+          <LiquidationInfo market={market} leverage={leverage} />
+        </Box>
+        <TriggerOrdersSection />
+      </Box>
+    </>
+  );
+};

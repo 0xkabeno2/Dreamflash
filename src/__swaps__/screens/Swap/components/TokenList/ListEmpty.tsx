@@ -1,0 +1,50 @@
+import React, { memo, useMemo } from 'react';
+
+import Animated, { useAnimatedStyle, withTiming } from 'react-native-reanimated';
+
+import { TIMING_CONFIGS } from '@/components/animations/animationConfigs';
+import { TOKEN_SEARCH_FOCUSED_INPUT_HEIGHT } from '@/components/token-search/constants';
+import { TokenSearchNotFound } from '@/components/token-search/TokenSearchNotFound';
+import { Box } from '@/design-system';
+import { isL2Chain } from '@/handlers/web3';
+import * as i18n from '@/languages';
+import { swapsStore } from '@/state/swaps/swapsStore';
+
+import { EXPANDED_INPUT_HEIGHT } from '../../constants';
+import { useSwapContext } from '../../providers/swap-provider';
+import { BUY_LIST_HEADER_HEIGHT, SELL_LIST_HEADER_HEIGHT } from './constants';
+
+type ListEmptyProps = {
+  action?: 'swap' | 'bridge';
+  output?: boolean;
+};
+
+export const ListEmpty = memo(function ListEmpty({ action = 'swap', output = false }: ListEmptyProps) {
+  const { inputProgress, outputProgress } = useSwapContext();
+
+  const isL2 = useMemo(() => {
+    return output ? isL2Chain({ chainId: swapsStore.getState().selectedOutputChainId }) : false;
+  }, [output]);
+
+  const containerHeight = useAnimatedStyle(() => {
+    const isFocused = output ? outputProgress.value === 2 : inputProgress.value === 2;
+    return {
+      height: withTiming(
+        (isFocused ? TOKEN_SEARCH_FOCUSED_INPUT_HEIGHT : EXPANDED_INPUT_HEIGHT) -
+          120 -
+          (output ? BUY_LIST_HEADER_HEIGHT : SELL_LIST_HEADER_HEIGHT),
+        TIMING_CONFIGS.slowerFadeConfig
+      ),
+    };
+  });
+
+  const description = i18n.t(i18n.l.swap.tokens_input[isL2 ? 'nothing_found_description_l2' : 'nothing_found_description'], {
+    action,
+  });
+
+  return (
+    <Box alignItems="center" as={Animated.View} style={[{ alignSelf: 'center', flexDirection: 'row' }, containerHeight]}>
+      <TokenSearchNotFound description={description} />
+    </Box>
+  );
+});

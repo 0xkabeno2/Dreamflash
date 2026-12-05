@@ -1,0 +1,53 @@
+import WalletTypes from '@/helpers/walletTypes';
+import { getWalletWithAccount } from '@/state/wallets/walletsStore';
+
+import { getPreference, PreferenceActionType, setPreference } from '../model/preferences';
+import { getFirstEmoji, getValidatedEmoji } from './emojiHandler';
+
+export const getWebProfile = async (address: string) => {
+  if (!address) return null;
+  const response = await getPreference('profile', address);
+  return response?.profile ?? null;
+};
+
+export const initWebData = async (
+  address: string,
+  showcaseTokens: string[],
+  hiddenTokens: string[],
+  accountColorHex: string,
+  accountSymbol: string | null
+) => {
+  return Promise.all([
+    setPreference(PreferenceActionType.init, 'showcase', address, showcaseTokens),
+    setPreference(PreferenceActionType.init, 'hidden', address, hiddenTokens),
+    setPreference(PreferenceActionType.init, 'profile', address, {
+      accountColor: accountColorHex,
+      accountSymbol: getValidatedEmoji(accountSymbol as string),
+    }),
+  ]);
+};
+
+export const updateWebHidden = async (address: string, assetIds: string[]) => {
+  await setPreference(PreferenceActionType.init, 'hidden', address, assetIds);
+};
+
+export const updateWebShowcase = async (address: string, assetIds: string[]) => {
+  await setPreference(PreferenceActionType.init, 'showcase', address, assetIds);
+};
+
+export const wipeWebData = async (address: string) => {
+  return Promise.all([
+    setPreference(PreferenceActionType.wipe, 'showcase', address),
+    setPreference(PreferenceActionType.wipe, 'profile', address),
+  ]);
+};
+
+export const updateWebProfile = async (address: string, name: string, accountColorHex: string, accountSymbol: string | null) => {
+  const wallet = getWalletWithAccount(address);
+  if (!wallet || wallet.type === WalletTypes.readOnly) return;
+  const data = {
+    accountColor: accountColorHex,
+    accountSymbol: (name ? getFirstEmoji(name) : accountSymbol ? getValidatedEmoji(accountSymbol) : null) || null,
+  };
+  await setPreference(PreferenceActionType.update, 'profile', address, data);
+};

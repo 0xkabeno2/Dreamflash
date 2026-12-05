@@ -1,0 +1,22 @@
+appId: ${APP_ID}
+tags:
+  - wallet
+  - parallel
+---
+- launchApp:
+    clearState: true
+    clearKeychain: true
+    arguments:
+      isE2ETest: true
+- runFlow: ../../utils/Prepare.yaml
+- tapOn: '.*I already have one'
+- tapOn:
+    id: watch-address-button
+- tapOn: 'Enter an Ethereum address or ENS name'
+- inputText: 'rainbowwallet.eth'
+- tapOn: 'Continue'
+- tapOn: 'Import Wallet'
+- runFlow: ../../utils/MaybeSetupPin.yaml
+- runFlow: ../../utils/HandleOptionalNotificationPermission.yaml
+- assertVisible:
+    id: wallet-screen
