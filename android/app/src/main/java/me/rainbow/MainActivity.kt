@@ -9,12 +9,10 @@ import android.webkit.WebView
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
 import com.facebook.react.ReactRootView
-import com.facebook.react.modules.network.OkHttpClientProvider
 import com.swmansion.gesturehandler.react.RNGestureHandlerRootView
 import com.swmansion.rnscreens.fragment.restoration.RNScreensFragmentFactory
 import com.zoontek.rnbootsplash.RNBootSplash
 import io.branch.rnbranch.RNBranchModule
-import me.rainbow.NativeModules.Internals.CustomNetworkModule
 import me.rainbow.NativeModules.RNBackHandler.RNBackHandlerPackage
 
 class MainActivity : ReactActivity() {
@@ -25,7 +23,6 @@ class MainActivity : ReactActivity() {
         }
         supportFragmentManager.fragmentFactory = RNScreensFragmentFactory()
         super.onCreate(savedInstanceState)
-        OkHttpClientProvider.setOkHttpClientFactory(CustomNetworkModule())
         WebView.setWebContentsDebuggingEnabled(false)
     }
 
