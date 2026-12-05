@@ -78,6 +78,11 @@ jobs:
           corepack enable
           yarn install --immutable
 
+      - name: Provide extras.json to webview fork
+        run: |
+          mkdir -p node_modules/react-native-webview/android/src/main/res/raw
+          cp android/app/src/main/res/raw/extras.json node_modules/react-native-webview/android/src/main/res/raw/extras.json
+
       - name: Generate GraphQL + networks
         run: |
           yarn graphql-codegen:install
