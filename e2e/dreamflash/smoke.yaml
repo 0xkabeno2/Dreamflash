@@ -62,36 +62,80 @@ env:
     timeout: 180000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 03-wallet
-- swipe:
-    direction: LEFT
+- runFlow:
+    when:
+      visible:
+        id: tab-bar-icon-DiscoverScreen
+    commands:
+      - tapOn:
+          id: tab-bar-icon-DiscoverScreen
+- runFlow:
+    when:
+      notVisible:
+        id: tab-bar-icon-DiscoverScreen
+    commands:
+      - tapOn:
+          point: 38%,95%
 - extendedWaitUntil:
     visible:
       id: flash-control-screen
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 04-control
-- swipe:
-    direction: LEFT
+- runFlow:
+    when:
+      visible:
+        id: tab-bar-icon-SportsScreen
+    commands:
+      - tapOn:
+          id: tab-bar-icon-SportsScreen
+- runFlow:
+    when:
+      notVisible:
+        id: tab-bar-icon-SportsScreen
+    commands:
+      - tapOn:
+          point: 62%,95%
 - extendedWaitUntil:
     visible:
       id: flash-deals-screen
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 05-deals
-- swipe:
-    direction: LEFT
+- runFlow:
+    when:
+      visible:
+        id: tab-bar-icon-RnbwMembershipScreen
+    commands:
+      - tapOn:
+          id: tab-bar-icon-RnbwMembershipScreen
+- runFlow:
+    when:
+      notVisible:
+        id: tab-bar-icon-RnbwMembershipScreen
+    commands:
+      - tapOn:
+          point: 85%,95%
 - extendedWaitUntil:
     visible:
       id: flash-earnings-screen
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 06-earnings
-- swipe:
-    direction: RIGHT
-- swipe:
-    direction: RIGHT
-- swipe:
-    direction: RIGHT
+- runFlow:
+    when:
+      visible:
+        id: tab-bar-icon-WalletScreen
+    commands:
+      - tapOn:
+          id: tab-bar-icon-WalletScreen
+- runFlow:
+    when:
+      notVisible:
+        id: tab-bar-icon-WalletScreen
+    commands:
+      - tapOn:
+          point: 15%,95%
 - extendedWaitUntil:
     visible:
       id: wallet-screen
