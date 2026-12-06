@@ -361,9 +361,12 @@ export async function simulate(rpc: Rpc, plan: SolArbPlan): Promise<SimResult> {
 }
 
 export async function usdcBalance(rpc: Rpc, tokenAccount: string): Promise<bigint> {
+  // getAccountInfo works on every public RPC (getTokenAccountBalance is "indexed" on some).
   try {
-    const r = await rpc('getTokenAccountBalance', [tokenAccount]);
-    return BigInt(r.value.amount);
+    const r = await rpc('getAccountInfo', [tokenAccount, { encoding: 'base64', dataSlice: { offset: 64, length: 8 } }]);
+    if (!r?.value) return BigInt(0);
+    const d = base64.decode(r.value.data[0]);
+    return d.reduceRight((n: bigint, byte: number) => (n << BigInt(8)) | BigInt(byte), BigInt(0));
   } catch {
     return BigInt(0);
   }

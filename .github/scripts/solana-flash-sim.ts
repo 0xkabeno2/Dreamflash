@@ -5,27 +5,31 @@
  * simulates it (signatures not checked). The holder's own USDC covers the tiny round-trip loss,
  * so a clean simulation means every account, PDA, instruction and the v0 message are right.
  */
-import { ata, buildSolanaArb, makeRpc, simulate, USDC_MINT } from './kaminoFlash';
+import { ata, buildSolanaArb, makeRpc, simulate, USDC_MINT, usdcBalance } from './kaminoFlash';
 
 const rpc = makeRpc(['https://solana-rpc.publicnode.com', 'https://api.mainnet-beta.solana.com']);
 const SYSTEM = '11111111111111111111111111111111';
 
+// Large exchange hot wallets: system accounts holding SOL and USDC in their associated account.
+const HOLDERS = [
+  'H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS',
+  'AC5RDfQFmDS1deWZos921JfqscXdByf8BKHs5ACWjtW2',
+  '5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9',
+];
+
 async function findHolder(): Promise<string> {
-  const largest = await rpc('getTokenLargestAccounts', [USDC_MINT]);
-  for (const t of largest.value as { address: string; uiAmount: number }[]) {
-    if (t.uiAmount < 100) continue;
-    const info = await rpc('getAccountInfo', [t.address, { encoding: 'jsonParsed' }]);
-    const owner: string | undefined = info?.value?.data?.parsed?.info?.owner;
-    if (!owner || ata(owner, USDC_MINT) !== t.address) continue;
-    const o = await rpc('getAccountInfo', [owner, { encoding: 'base64' }]);
-    if (o?.value?.owner === SYSTEM && o.value.lamports > 50_000_000) return owner;
+  for (const owner of HOLDERS) {
+    const o = await rpc('getAccountInfo', [owner, { encoding: 'base64', dataSlice: { offset: 0, length: 0 } }]);
+    if (o?.value?.owner !== SYSTEM || o.value.lamports < 50_000_000) continue;
+    const bal = await usdcBalance(rpc, ata(owner, USDC_MINT));
+    if (bal > BigInt(1_000_000_000)) return owner;
   }
-  throw new Error('no system-owned USDC holder found among the largest accounts');
+  throw new Error('no USDC holder available for the simulation');
 }
 
 async function main() {
   const user = await findHolder();
-  console.log('simulating as holder', user, 'ATA check ok');
+  console.log('simulating as holder', user);
   const venues = [
     ['Whirlpool', 'Raydium CLMM'],
     ['Raydium CLMM', 'Whirlpool'],
