@@ -101,7 +101,8 @@ jobs:
       - name: Generate GraphQL + networks
         run: |
           yarn graphql-codegen:install
-          (cd src/graphql && yarn codegen)
+          for i in 1 2 3 4 5; do (cd src/graphql && yarn codegen) && break; echo "codegen retry $i (rate limit)"; sleep $((i*30)); done
+          test -n "$(ls src/graphql/__generated__ 2>/dev/null)" || (cd src/graphql && yarn codegen)
           yarn fetch:networks
 
       - name: Decode keystore
