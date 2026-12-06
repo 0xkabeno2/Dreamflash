@@ -13,6 +13,8 @@ LOGCAT_PID=$!
 
 export PATH="$HOME/.maestro/bin:$PATH"
 STATUS=0
+export MAESTRO_CLI_NO_ANALYTICS=1
+export MAESTRO_DRIVER_STARTUP_TIMEOUT=120000
 maestro test e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
 echo "maestro exit: $STATUS"
 
@@ -20,7 +22,10 @@ sleep 10
 adb exec-out screencap -p > "$OUT/final.png" || true
 PID=$(adb shell pidof app.dream.flash | tr -d '\r')
 echo "app pid at end: '${PID}'"
+adb logcat -d -b crash > "$OUT/logcat-crash-buffer.txt" 2>&1 || true
+adb shell dumpsys meminfo app.dream.flash > "$OUT/meminfo.txt" 2>&1 || true
 kill $LOGCAT_PID 2>/dev/null || true
+if ! adb get-state >/dev/null 2>&1; then echo "EMULATOR LOST (device disappeared) - infrastructure, not the app"; fi
 sleep 1
 
 grep -E "ReactNativeJS|AndroidRuntime|DREAMFLASH|FATAL|libc |DEBUG  |Hermes|SoLoader|me.rainbow|app.dream.flash" "$OUT/logcat-full.txt" > "$OUT/logcat-app.txt" || true
