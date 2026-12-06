@@ -114,7 +114,7 @@ function VpsCenter({ inputStyle }: { inputStyle: object }) {
   return (
     <Stack space="20px">
       <GenericCard type="stretch">
-        <Stack space="14px">
+        <Stack space="16px">
           <Text color="labelTertiary" size="13pt" weight="bold">
             VPS bot
           </Text>

@@ -41,13 +41,13 @@ contract DreamflashExecutorBaseFork is Test {
         pool = IPoolFull(IProviderFull(PROVIDER).getPool());
         oracle = IProviderFull(PROVIDER).getPriceOracle();
 
-        // Borrower: 1 WETH collateral, borrows ~75% of its value in USDC.
-        deal(WETH, borrower, 1 ether);
+        // Borrower: 10 WETH collateral (big enough that a partial liquidation leaves no dust under Aave 3.3), borrows ~75% of its value in USDC.
+        deal(WETH, borrower, 10 ether);
         vm.startPrank(borrower);
         IERC20(WETH).approve(address(pool), type(uint256).max);
-        pool.supply(WETH, 1 ether, borrower, 0);
+        pool.supply(WETH, 10 ether, borrower, 0);
         uint256 ethUsd = IOracle(oracle).getAssetPrice(WETH); // 8 decimals
-        uint256 borrowUsdc = (ethUsd * 75) / 100 / 100; // 8 -> 6 decimals
+        uint256 borrowUsdc = (ethUsd * 10 * 75) / 100 / 100; // 10 ETH, 75%, 8 -> 6 decimals
         pool.borrow(USDC, borrowUsdc, 2, 0, borrower);
         vm.stopPrank();
     }
