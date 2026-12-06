@@ -260,12 +260,14 @@ env:
     id: flash-pnl-card
 - assertVisible: 'PnL by chain.*'
 - scrollUntilVisible:
-    element: 'Fund Wallet'
+    element:
+      id: flash-fund-wallet
     direction: DOWN
     timeout: 20000
-    centerElement: true
 - assertVisible: 'Solana'
-- assertVisible: 'Fund Wallet'
+- assertVisible: '.*SOL'
+- assertVisible:
+    id: flash-fund-wallet
 - assertNotVisible: 'Recent fills'
 - takeScreenshot: 06a-balances
 - runFlow:

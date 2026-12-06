@@ -133,7 +133,7 @@ export function FlashEarningsScreen() {
                   </Inline>
                 );
               })}
-              <TintButton height={44} onPress={() => navigate(Routes.RECEIVE_MODAL)}>
+              <TintButton height={44} onPress={() => navigate(Routes.RECEIVE_MODAL)} testID="flash-fund-wallet">
                 Fund Wallet
               </TintButton>
             </Stack>
