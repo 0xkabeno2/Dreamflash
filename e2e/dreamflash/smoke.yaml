@@ -144,14 +144,18 @@ env:
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 04-control
 # Borrowing settings: pick BNB, change max borrow, save
+# Bring the whole card clear of the tab bar before tapping its chips.
 - scrollUntilVisible:
     element:
-      id: flash-borrow-settings
+      id: flash-borrow-max
     direction: DOWN
     timeout: 20000
+    centerElement: true
 - tapOn:
     id: flash-borrow-chain-BNB
-- assertVisible: 'Trade on BNB'
+- extendedWaitUntil:
+    visible: 'Trade on BNB'
+    timeout: 5000
 - tapOn:
     id: flash-borrow-max
 - eraseText: 12
