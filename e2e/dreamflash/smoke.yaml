@@ -177,6 +177,7 @@ env:
       id: flash-executors
     direction: DOWN
     timeout: 20000
+    centerElement: true
 - assertVisible: 'Executors.*'
 - assertVisible: 'Ethereum'
 - takeScreenshot: 04a-control-settings
@@ -253,10 +254,10 @@ env:
     id: flash-pnl-card
 - assertVisible: 'PnL by chain.*'
 - scrollUntilVisible:
-    element:
-      id: flash-balances
+    element: 'Fund Wallet'
     direction: DOWN
     timeout: 20000
+    centerElement: true
 - assertVisible: 'Solana'
 - assertVisible: 'Fund Wallet'
 - assertNotVisible: 'Recent fills'
