@@ -41,6 +41,10 @@ sleep 1
 grep -E "ReactNativeJS|AndroidRuntime|DREAMFLASH|FATAL|libc |DEBUG  |Hermes|SoLoader|me.rainbow|app.dream.flash" "$OUT/logcat-full.txt" > "$OUT/logcat-app.txt" || true
 
 CRASH=0
+# Scrub the throwaway seed from everything that gets uploaded as an artifact.
+if [ -n "${DF_TEST_SEED:-}" ]; then
+  grep -rlF "$DF_TEST_SEED" "$OUT" 2>/dev/null | while read -r f; do sed -i "s/${DF_TEST_SEED}/[test-seed]/g" "$f"; done
+fi
 if grep -qE "DREAMFLASH_CRASH|FATAL EXCEPTION|Fatal signal|ReactNativeJS.*(Error|Exception)" "$OUT/logcat-app.txt"; then CRASH=1; fi
 [ -z "$COLD_PID" ] && CRASH=1
 grep -qi "went wrong" "$OUT/00-cold-ui.xml" 2>/dev/null && { echo "CRASH SCREEN on cold launch"; CRASH=1; }

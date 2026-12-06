@@ -32,6 +32,11 @@ env:
 - takeScreenshot: 02-import
 - tapOn:
     id: import-sheet-button
+# "Name your wallet" dialog
+- extendedWaitUntil:
+    visible: 'Import Wallet'
+    timeout: 60000
+- tapOn: 'Import Wallet'
 - runFlow:
     when:
       visible: 'Choose your PIN'
