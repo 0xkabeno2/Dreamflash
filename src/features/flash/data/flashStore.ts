@@ -2,6 +2,7 @@ import { createMMKV } from 'react-native-mmkv';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
+import { flashLog } from '../debug/flashLog';
 import { FLASH_CHAINS, FLASH_CHAIN_LIST, type FlashChainId } from '../core/chains';
 import { buildDeal, checkHealth, fetchBorrowers, getBlockNumber, isWatchable, type FlashDeal } from '../core/aaveScanner';
 
@@ -85,15 +86,20 @@ export const useFlashStore = create<FlashState>()(
               const health = await checkHealth(chainId, borrowers);
               const watch = health.filter(isWatchable).sort((a, b) => a.healthFactor - b.healthFactor).slice(0, 25);
               for (const h of watch) {
-                const deal = await buildDeal(chainId, h).catch(() => null);
+                const deal = await buildDeal(chainId, h).catch(err => {
+                  flashLog.warn(`[flash] buildDeal ${chainId} ${h.user}`, err);
+                  return null;
+                });
                 if (deal) next.push(deal);
               }
+              flashLog.info(`[flash] scan chain ${chainId} blocks ${from}-${head}: ${borrowers.length} borrowers, ${watch.length} watched`);
               // Drop positions that were fully repaid or closed.
               const alive = new Set(health.map(h => h.user));
               set(s => ({
                 scans: { ...s.scans, [chainId]: { borrowers: borrowers.filter(b => alive.has(b)), lastBlock: head, lastScanAt: Date.now() } },
               }));
             } catch (e) {
+              flashLog.error(`[flash] scan failed chain ${chainId}`, e);
               set(s => ({ scans: { ...s.scans, [chainId]: { ...prev, error: String((e as Error)?.message ?? e).slice(0, 120) } } }));
             }
           }

@@ -227,6 +227,16 @@ export const SettingsSection = ({
         {/* Dreamflash: Rainbow app icon picker removed */}
       </Menu>
       {/* Dreamflash: Rainbow support/share/learn/X/review rows removed */}
+      <Menu>
+        <MenuItem
+          hasRightArrow
+          leftComponent={<MenuItem.TextIcon icon="🧾" isEmoji />}
+          onPress={onPressSupport}
+          size={52}
+          testID="flash-logs"
+          titleComponent={<MenuItem.Title text="Logs" />}
+        />
+      </Menu>
       {dev_section_enabled && (
       <Menu>
         {dev_section_enabled && (

@@ -5,6 +5,7 @@ import { LOG_DEBUG, LOG_LEVEL } from 'react-native-dotenv';
 
 import * as env from '@/env';
 import { DebugContext } from '@/logger/debugContext';
+import { flashLog } from '@/features/flash/debug/flashLog';
 
 export enum LogLevel {
   Debug = 'debug',
@@ -317,4 +318,9 @@ if (env.IS_DEV) {
   // logger.addTransport(sentryTransport);
 } else if (env.IS_PROD) {
   logger.addTransport(sentryTransport);
+}
+
+/** Dreamflash: every logger line also goes to the in-app log (Settings → Logs). */
+if (!env.IS_TEST) {
+  logger.addTransport((level, message, metadata) => flashLog.fromLogger(level, message, metadata));
 }

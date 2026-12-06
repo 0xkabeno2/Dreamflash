@@ -4,6 +4,7 @@ import * as Sentry from '@sentry/react-native';
 
 import { analytics } from '@/analytics';
 import { IS_TEST } from '@/env';
+import { flashLog } from '@/features/flash/debug/flashLog';
 import { useTheme } from '@/theme/ThemeContext';
 
 import { Fallback } from './Fallback';
@@ -18,6 +19,8 @@ function onReset(error: unknown, componentStack: string | null | undefined, even
   });
 }
 function onError(error: unknown, componentStack: string | null | undefined, eventId: string | undefined) {
+  flashLog.recordCrash(error, 'boundary', componentStack || undefined);
+  console.error('DREAMFLASH_CRASH_SCREEN boundary');
   analytics.track(analytics.event.errorBoundary, {
     error,
     componentStack: componentStack || '',

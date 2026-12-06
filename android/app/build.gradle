@@ -130,12 +130,21 @@ android {
     }
 
     namespace 'me.rainbow'
+    // Dreamflash: one APK per ABI. arm64 is what ships; x86_64 runs in the CI emulator.
+    splits {
+        abi {
+            enable true
+            reset()
+            include "arm64-v8a", "x86_64"
+            universalApk false
+        }
+    }
     defaultConfig {
         applicationId "app.dream.flash"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 4
-        versionName "0.2.0"
+        versionCode 5
+        versionName "0.2.1"
         missingDimensionStrategy 'react-native-camera', 'general'
         renderscriptTargetApi 23
         renderscriptSupportModeEnabled true

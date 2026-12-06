@@ -9,7 +9,7 @@ import { LanguageSection } from './components/LanguageSection';
 import { NetworkSection } from './components/NetworkSection';
 import { NotificationsSection } from './components/NotificationsSection';
 import { PrivacySection } from './components/PrivacySection';
-import { SupportSection } from './components/support/SupportSection';
+import { FlashLogsSection } from '@/features/flash/debug/FlashLogsSection';
 
 export const SettingsPages = {
   appIcon: {
@@ -57,9 +57,10 @@ export const SettingsPages = {
     getTitle: () => i18n.t(i18n.l.settings.privacy),
     key: Routes.SETTINGS_SECTION_PRIVACY,
   },
+  // Dreamflash: the support slot hosts the in-app Logs screen.
   support: {
-    component: SupportSection,
-    getTitle: () => i18n.t(i18n.l.settings.support.title),
+    component: FlashLogsSection,
+    getTitle: () => 'Logs',
     key: Routes.SETTINGS_SECTION_SUPPORT,
   },
 };

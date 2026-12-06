@@ -6,6 +6,7 @@ likely because of typescript.
 */
 import '@walletconnect/react-native-compat';
 
+import { flashLog } from '@/features/flash/debug/flashLog';
 import { initSentry } from '@/logger/sentry';
 import { APP_START_TIME } from '@/performance/start-time';
 import { PerformanceReports, PerformanceReportSegments, PerformanceTracking } from '@/performance/tracking';
@@ -15,6 +16,9 @@ import { initStores } from '@/state/internal/initStores';
 // Silence RNFB v23 namespaced-API deprecation warnings.
 globalThis.RNFB_SILENCE_MODULAR_DEPRECATION_WARNINGS = true;
 
+// Dreamflash: start the in-app log recorder before anything else can fail.
+flashLog.install();
+
 PerformanceTracking.startReport(PerformanceReports.appStartup, APP_START_TIME);
 PerformanceTracking.logReportSegmentRelative(PerformanceReports.appStartup, PerformanceReportSegments.appStartup.loadJSBundle);
 PerformanceTracking.startReportSegment(PerformanceReports.appStartup, PerformanceReportSegments.appStartup.loadMainModule);
@@ -22,8 +26,13 @@ PerformanceTracking.startReportSegment(PerformanceReports.appStartup, Performanc
 // Must precede log-producing code for successful debug log propagation
 require('./shim');
 
-initSentry();
+try {
+  initSentry();
+} catch (e) {
+  flashLog.error('[startup] initSentry failed', e);
+}
 initStores();
+flashLog.info('[startup] stores initialised');
 
 /*
 We need to use require calls in order to stop babel from moving imports

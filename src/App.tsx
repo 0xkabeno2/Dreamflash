@@ -45,6 +45,7 @@ import * as ls from '@/storage';
 import { MainThemeProvider } from '@/theme/ThemeContext';
 
 import { AbsolutePortalRoot } from './components/AbsolutePortal';
+import { CrashGuard } from './features/flash/debug/CrashGuard';
 import { PerformanceReports, PerformanceReportSegments, PerformanceTracking } from './performance/tracking';
 
 if (IS_DEV) {
@@ -150,7 +151,15 @@ function Root() {
 /** Wrapping Root allows Sentry to accurately track startup times */
 const RootWithSentry = Sentry.wrap(Root);
 
-AppRegistry.registerComponent('Rainbow', () => RootWithSentry);
+function GuardedRoot(props: React.ComponentProps<typeof RootWithSentry>) {
+  return (
+    <CrashGuard>
+      <RootWithSentry {...props} />
+    </CrashGuard>
+  );
+}
+
+AppRegistry.registerComponent('Rainbow', () => GuardedRoot);
 
 // The report param is not currently used as we have our own time tracking, but it is available at the time we want to finish the app startup report
 function onReportPrepared() {

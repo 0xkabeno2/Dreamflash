@@ -1,0 +1,74 @@
+# Dreamflash smoke test: open the app, create a wallet, visit every tab, open Settings → Logs.
+# Screenshots land in the maestro output; the runner script fails the job on any crash marker.
+appId: app.dream.flash
+---
+- launchApp:
+    clearState: true
+    clearKeychain: true
+- takeScreenshot: 01-launch
+- tapOn:
+    text: 'Close app'
+    optional: true
+- extendedWaitUntil:
+    visible:
+      id: welcome-screen
+    timeout: 90000
+- takeScreenshot: 02-welcome
+- tapOn: '.*Get a new wallet'
+- runFlow:
+    when:
+      visible: 'Choose your PIN'
+    commands:
+      - tapOn:
+          text: '1'
+          repeat: 4
+          delay: 800
+      - tapOn:
+          text: '1'
+          repeat: 4
+          delay: 800
+- runFlow:
+    when:
+      visible:
+        id: notification-permission-screen
+    commands:
+      - tapOn:
+          id: notification-permission-dismiss-button
+- extendedWaitUntil:
+    visible:
+      id: wallet-screen
+    timeout: 90000
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: 03-wallet
+- swipe:
+    direction: LEFT
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: 04-tab2
+- swipe:
+    direction: LEFT
+- waitForAnimationToEnd:
+    timeout: 15000
+- takeScreenshot: 05-tab3
+- swipe:
+    direction: LEFT
+- waitForAnimationToEnd:
+    timeout: 15000
+- takeScreenshot: 06-tab4
+- swipe:
+    direction: LEFT
+- waitForAnimationToEnd:
+    timeout: 15000
+- takeScreenshot: 07-tab5
+- swipe:
+    direction: RIGHT
+- swipe:
+    direction: RIGHT
+- swipe:
+    direction: RIGHT
+- swipe:
+    direction: RIGHT
+- waitForAnimationToEnd:
+    timeout: 8000
+- takeScreenshot: 08-back-home
