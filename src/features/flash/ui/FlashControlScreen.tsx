@@ -59,7 +59,7 @@ export function FlashControlScreen() {
         </Text>
 
         <GenericCard type="stretch">
-          <Stack space="18px">
+          <Stack space="16px">
             <Row
               label="Kill switch"
               hint="Stops all scanning and firing on this phone"
@@ -84,7 +84,7 @@ export function FlashControlScreen() {
         </GenericCard>
 
         <GenericCard type="stretch">
-          <Stack space="18px">
+          <Stack space="16px">
             <Text color="labelTertiary" size="13pt" weight="bold">
               Chains (phone feed)
             </Text>
@@ -95,7 +95,7 @@ export function FlashControlScreen() {
         </GenericCard>
 
         <GenericCard type="stretch">
-          <Stack space="14px">
+          <Stack space="12px">
             <Text color="labelTertiary" size="13pt" weight="bold">
               Settings
             </Text>

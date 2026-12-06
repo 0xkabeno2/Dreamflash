@@ -58,7 +58,7 @@ export function FlashEarningsScreen() {
         </GenericCard>
 
         <GenericCard type="stretch">
-          <Stack space="14px">
+          <Stack space="12px">
             <Text color="labelTertiary" size="13pt" weight="bold">
               Rent progress (30 days)
             </Text>
@@ -78,7 +78,7 @@ export function FlashEarningsScreen() {
         </GenericCard>
 
         <GenericCard type="stretch">
-          <Stack space="14px">
+          <Stack space="12px">
             <Text color="labelTertiary" size="13pt" weight="bold">
               Flash Wallet · pays gas, receives profit
             </Text>
