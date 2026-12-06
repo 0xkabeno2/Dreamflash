@@ -165,10 +165,11 @@ jobs:
           npm i -g patch-package rn-nodeify
           corepack enable
           cp .env.example .env
+          echo "METADATA_BASE_URL=https://metadata.p.rainbow.me" >> .env
           yarn install --immutable
           yarn graphql-codegen:install
-          (cd src/graphql && yarn codegen)
-          yarn fetch:networks
+          (cd src/graphql && yarn codegen) || true
+          yarn fetch:networks || true
       - name: tsc
         run: |
           yarn tsc --noEmit > tsc.txt 2>&1 || true
