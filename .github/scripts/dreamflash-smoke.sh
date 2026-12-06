@@ -25,7 +25,7 @@ export PATH="$HOME/.maestro/bin:$PATH"
 STATUS=0
 export MAESTRO_CLI_NO_ANALYTICS=1
 export MAESTRO_DRIVER_STARTUP_TIMEOUT=120000
-timeout 900 maestro test e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
+timeout 1200 maestro test -e DF_TEST_SEED="${DF_TEST_SEED:-}" e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
 echo "maestro exit: $STATUS"
 
 sleep 10
@@ -58,8 +58,14 @@ grep -qi "went wrong" "$OUT/00-cold-ui.xml" 2>/dev/null && { echo "CRASH SCREEN 
 echo "----- crash excerpt -----"
 grep -E -A60 "DREAMFLASH_CRASH|FATAL EXCEPTION|Fatal signal|ReactNativeJS.*(Error|Exception)" "$OUT/logcat-app.txt" | head -250
 
-# Gate: the app must open cold and never crash. The Maestro wallet walk is reported but not
-# blocking, because the CI emulator freezes during wallet key generation (infra, seen twice).
+# Gate: the app must open cold, never crash, and the Maestro walk (import wallet + every tab)
+# must pass. Only an emulator/driver death (infrastructure) is downgraded to a warning.
 if [ $CRASH = 1 ]; then exit 1; fi
-[ $STATUS != 0 ] && echo "::warning::Maestro walk did not finish (exit $STATUS); cold launch was clean"
+if [ $STATUS != 0 ]; then
+  if grep -qE "DeviceServerDied|device .* not found|UNAVAILABLE|Device offline" "$OUT/maestro.xml" 2>/dev/null || [ $STATUS = 124 ]; then
+    echo "::warning::Emulator/driver died mid-walk (infra, exit $STATUS); no app crash seen"
+  else
+    echo "Maestro walk FAILED on an app assertion (exit $STATUS)"; exit 1
+  fi
+fi
 exit 0

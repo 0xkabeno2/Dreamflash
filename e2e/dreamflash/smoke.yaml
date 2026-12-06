@@ -1,20 +1,37 @@
-# Dreamflash smoke test: open the app, create a wallet, visit every tab, open Settings → Logs.
-# Screenshots land in the maestro output; the runner script fails the job on any crash marker.
+# Dreamflash smoke test on the RELEASE APK: import a fresh throwaway wallet (generated per CI run,
+# empty, never stored), then open every tab and fail on any crash screen.
 appId: app.dream.flash
+env:
+  DF_TEST_SEED: ${DF_TEST_SEED}
 ---
 - launchApp:
     clearState: true
     clearKeychain: true
-- takeScreenshot: 01-launch
-- tapOn:
-    text: 'Close app'
-    optional: true
 - extendedWaitUntil:
     visible:
       id: welcome-screen
     timeout: 90000
-- takeScreenshot: 02-welcome
-- tapOn: '.*Get a new wallet'
+- assertNotVisible: '.*went wrong.*'
+- takeScreenshot: 01-welcome
+- tapOn:
+    id: already-have-wallet-button
+- extendedWaitUntil:
+    visible:
+      id: restore-with-key-button
+    timeout: 30000
+- tapOn:
+    id: restore-with-key-button
+- extendedWaitUntil:
+    visible:
+      id: import-sheet-input
+    timeout: 30000
+- tapOn:
+    id: import-sheet-input
+- inputText: ${DF_TEST_SEED}
+- hideKeyboard
+- takeScreenshot: 02-import
+- tapOn:
+    id: import-sheet-button
 - runFlow:
     when:
       visible: 'Choose your PIN'
@@ -37,38 +54,42 @@ appId: app.dream.flash
 - extendedWaitUntil:
     visible:
       id: wallet-screen
-    timeout: 90000
-- waitForAnimationToEnd:
-    timeout: 8000
+    timeout: 180000
+- assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 03-wallet
 - swipe:
     direction: LEFT
-- waitForAnimationToEnd:
-    timeout: 8000
-- takeScreenshot: 04-tab2
+- extendedWaitUntil:
+    visible:
+      id: flash-control-screen
+    timeout: 30000
+- assertNotVisible: '.*went wrong.*'
+- takeScreenshot: 04-control
 - swipe:
     direction: LEFT
-- waitForAnimationToEnd:
-    timeout: 15000
-- takeScreenshot: 05-tab3
+- extendedWaitUntil:
+    visible:
+      id: flash-deals-screen
+    timeout: 30000
+- assertNotVisible: '.*went wrong.*'
+- takeScreenshot: 05-deals
 - swipe:
     direction: LEFT
-- waitForAnimationToEnd:
-    timeout: 15000
-- takeScreenshot: 06-tab4
-- swipe:
-    direction: LEFT
-- waitForAnimationToEnd:
-    timeout: 15000
-- takeScreenshot: 07-tab5
+- extendedWaitUntil:
+    visible:
+      id: flash-earnings-screen
+    timeout: 30000
+- assertNotVisible: '.*went wrong.*'
+- takeScreenshot: 06-earnings
 - swipe:
     direction: RIGHT
 - swipe:
     direction: RIGHT
 - swipe:
     direction: RIGHT
-- swipe:
-    direction: RIGHT
-- waitForAnimationToEnd:
-    timeout: 8000
-- takeScreenshot: 08-back-home
+- extendedWaitUntil:
+    visible:
+      id: wallet-screen
+    timeout: 30000
+- assertNotVisible: '.*went wrong.*'
+- takeScreenshot: 07-back-home

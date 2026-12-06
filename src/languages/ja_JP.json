@@ -621,7 +621,7 @@
     },
     "error_boundary": {
       "error_boundary_oops": "おっと！",
-      "restart_rainbow": "レインボーを再起動してください",
+      "restart_rainbow": "Dreamflashを再起動してください",
       "something_went_wrong": "何か問題が発生しました",
       "wallets_are_safe": "心配しないで、ウォレットは安全です！アプリを再起動して、ビジネスに戻りましょう"
     },

@@ -161,6 +161,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: '.node-version'
+      - name: Accent provider guard
+        run: bash .github/scripts/dreamflash-guard.sh
       - name: Install
         run: |
           npm i -g patch-package rn-nodeify
@@ -206,6 +208,12 @@ jobs:
         run: |
           curl -fsSL "https://get.maestro.mobile.dev" | bash
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+      - name: Fresh throwaway test wallet (empty, never stored)
+        run: |
+          npm i --prefix /tmp/w ethers@5.7.2 --silent --no-audit --no-fund
+          SEED=$(node -e "const {Wallet}=require('/tmp/w/node_modules/ethers');console.log(Wallet.createRandom().mnemonic.phrase)")
+          echo "::add-mask::$SEED"
+          echo "DF_TEST_SEED=$SEED" >> "$GITHUB_ENV"
       - name: Run on emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -227,10 +235,31 @@ jobs:
           path: smoke-out
           retention-days: 14
 
+  contracts:
+    name: Executor contract (Base fork tests)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: contracts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: forge-std
+        run: git clone --depth 1 https://github.com/foundry-rs/forge-std lib/forge-std
+      - name: Build
+        run: forge build --sizes
+      - name: Fork tests
+        env:
+          BASE_RPC: https://base-rpc.publicnode.com
+        run: |
+          for i in 1 2 3; do forge test -vvv && exit 0; echo "retry $i (public RPC)"; sleep 20; done
+          exit 1
+
   release:
     name: Publish GitHub release
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [build, typecheck, emulator]
+    needs: [build, typecheck, emulator, contracts]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4

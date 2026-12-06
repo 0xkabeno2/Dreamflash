@@ -5,8 +5,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { GenericCard } from '@/components/cards/GenericCard';
 import { TintButton } from '@/components/cards/reusables/TintButton';
-import { Box, Inline, Stack, Text, useColorMode } from '@/design-system';
+import { AccentColorProvider, Box, Inline, Stack, Text, useColorMode } from '@/design-system';
 import { SPORTS_BACKGROUND_COLOR_DARK, SPORTS_BACKGROUND_COLOR_LIGHT } from '@/features/sports/ui/colors';
+import { useAccountAccentColor } from '@/hooks/useAccountAccentColor';
 import { useTabBarOffset } from '@/hooks/useTabBarOffset';
 import { navigate } from '@/navigation/Navigation';
 import Routes from '@/navigation/routesNames';
@@ -23,6 +24,7 @@ export function FlashEarningsScreen() {
   const { top } = useSafeAreaInsets();
   const bottom = useTabBarOffset();
   const { isDarkMode } = useColorMode();
+  const { accentColor } = useAccountAccentColor();
   const fills = useFlashStore(s => s.fills);
   const rentGoalUsd = useFlashStore(s => s.rentGoalUsd);
   const summary = useMemo(() => earningsSummary(fills), [fills]);
@@ -30,7 +32,9 @@ export function FlashEarningsScreen() {
   const rentProgress = rentGoalUsd > 0 ? Math.max(0, Math.min(1, summary.month / rentGoalUsd)) : 0;
 
   return (
+    <AccentColorProvider color={accentColor}>
     <ScrollView
+      testID="flash-earnings-screen"
       style={{ backgroundColor: isDarkMode ? SPORTS_BACKGROUND_COLOR_DARK : SPORTS_BACKGROUND_COLOR_LIGHT }}
       contentContainerStyle={[styles.content, { paddingTop: top + 16, paddingBottom: bottom + 40 }]}
     >
@@ -71,7 +75,7 @@ export function FlashEarningsScreen() {
               </>
             ) : (
               <Text color="labelSecondary" size="15pt" weight="bold">
-                Set your monthly rent in Discover → Settings to track it here.
+                Set your monthly rent in Control → Settings to track it here.
               </Text>
             )}
           </Stack>
@@ -125,6 +129,7 @@ export function FlashEarningsScreen() {
         </Stack>
       </Stack>
     </ScrollView>
+    </AccentColorProvider>
   );
 }
 

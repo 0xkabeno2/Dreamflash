@@ -99,7 +99,7 @@ export function FlashDealsScreen() {
   );
 
   return (
-    <View style={[styles.container, { backgroundColor, paddingTop: top }]}>
+    <View testID="flash-deals-screen" style={[styles.container, { backgroundColor, paddingTop: top }]}>
       {header}
       <ScrollHeaderFade color={backgroundColor} scrollOffset={scrollOffset} style={styles.headerFade} />
       <Animated.FlatList
