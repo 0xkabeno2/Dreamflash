@@ -96,14 +96,20 @@ env:
 - assertNotVisible: 'Customize Your Wallets'
 - tapOn:
     id: flash-sol-chip
-- runFlow:
-    when:
-      visible: '.*PIN.*'
+# The phrase unlock can ask for the PIN more than once (seed read + migration); answer each.
+- repeat:
+    times: 3
+    while:
+      visible: 'Type your PIN'
     commands:
+      - waitForAnimationToEnd:
+          timeout: 3000
       - tapOn:
           text: '1'
           repeat: 4
-          delay: 800
+          delay: 1000
+      - waitForAnimationToEnd:
+          timeout: 5000
 - extendedWaitUntil:
     visible: 'Solana address ready and copied'
     timeout: 60000
