@@ -122,7 +122,12 @@ export function FlashDealSheet({
               <Line left="Max borrow" right={usd(rules.maxBorrowUsd)} />
               <Line left="Min profit" right={usd(rules.minProfitUsd)} />
               <Line left="Max gas" right={usd(rules.maxGasUsd)} />
-              <Line left="Executor" right={chain.kind === 'solana' ? 'MarginFi (next build)' : exec ? short(exec) : 'Not deployed'} />
+              <Line left="Executor" right={chain.kind === 'solana' ? 'Kamino flash loan' : exec ? short(exec) : 'Not deployed'} />
+              {chain.kind === 'solana' ? (
+                <Text color="labelQuaternary" size="13pt" weight="bold">
+                  Signs with your Solana address from the same phrase. Needs about 0.005 SOL for fees the first time.
+                </Text>
+              ) : null}
               {deal.blockedBy ? (
                 <Text color="labelTertiary" size="13pt" weight="bold">
                   {`Waiting: ${deal.blockedBy}`}

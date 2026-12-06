@@ -1,0 +1,61 @@
+/**
+ * CI: proves the app's Solana lightning transaction is built correctly, on live mainnet state,
+ * without sending anything. It builds the exact Kamino flash borrow → Jupiter → Jupiter → Kamino
+ * repay transaction the app sends (same kaminoFlash.ts file) for a real USDC holder, and
+ * simulates it (signatures not checked). The holder's own USDC covers the tiny round-trip loss,
+ * so a clean simulation means every account, PDA, instruction and the v0 message are right.
+ */
+import { ata, buildSolanaArb, makeRpc, simulate, USDC_MINT } from './kaminoFlash';
+
+const rpc = makeRpc(['https://solana-rpc.publicnode.com', 'https://api.mainnet-beta.solana.com']);
+const SYSTEM = '11111111111111111111111111111111';
+
+async function findHolder(): Promise<string> {
+  const largest = await rpc('getTokenLargestAccounts', [USDC_MINT]);
+  for (const t of largest.value as { address: string; uiAmount: number }[]) {
+    if (t.uiAmount < 100) continue;
+    const info = await rpc('getAccountInfo', [t.address, { encoding: 'jsonParsed' }]);
+    const owner: string | undefined = info?.value?.data?.parsed?.info?.owner;
+    if (!owner || ata(owner, USDC_MINT) !== t.address) continue;
+    const o = await rpc('getAccountInfo', [owner, { encoding: 'base64' }]);
+    if (o?.value?.owner === SYSTEM && o.value.lamports > 50_000_000) return owner;
+  }
+  throw new Error('no system-owned USDC holder found among the largest accounts');
+}
+
+async function main() {
+  const user = await findHolder();
+  console.log('simulating as holder', user, 'ATA check ok');
+  const venues = [
+    ['Whirlpool', 'Raydium CLMM'],
+    ['Raydium CLMM', 'Whirlpool'],
+    ['Whirlpool', 'Meteora DLMM'],
+  ];
+  let lastErr: unknown;
+  for (const [dexBuy, dexSell] of venues) {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const plan = await buildSolanaArb({ rpc, user, usdcAmount: BigInt(50_000_000), dexBuy, dexSell });
+        console.log(`message ${plan.message.length} bytes, ${dexBuy} -> ${dexSell}, quoted back ${Number(plan.quotedBack) / 1e6} USDC for 50`);
+        if (plan.message.length + 65 > 1232) throw new Error(`transaction too large: ${plan.message.length + 65}`);
+        const sim = await simulate(rpc, plan);
+        console.log(sim.logs.filter(l => /KLend|invoke \[1\]|success|failed|Error/i.test(l)).slice(0, 40).join('\n'));
+        if (!sim.ok) throw new Error(`simulation failed: ${JSON.stringify(sim.err)}`);
+        const borrowLogs = sim.logs.filter(l => l.includes('KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD invoke [1]')).length;
+        if (borrowLogs < 2) throw new Error('flash borrow and repay did not both run');
+        console.log(`[Passed] solana flash lightning simulates clean (${dexBuy} -> ${dexSell}); USDC after: ${sim.usdcAfter}`);
+        return;
+      } catch (e) {
+        lastErr = e;
+        console.log(`attempt ${attempt + 1} ${dexBuy}->${dexSell}: ${(e as Error).message}`);
+        await new Promise(r => setTimeout(r, 4000));
+      }
+    }
+  }
+  throw lastErr;
+}
+
+main().catch(e => {
+  console.error('[FAILED]', e);
+  process.exit(1);
+});

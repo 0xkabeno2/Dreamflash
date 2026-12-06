@@ -11,7 +11,7 @@ export const SOL_MINTS = {
 
 /** Venues compared against each other (Jupiter `dexes` labels). */
 const VENUES = ['Whirlpool', 'Raydium CLMM', 'Meteora DLMM'];
-/** MarginFi flash loans carry no fee; Solana base + priority fee per bundle is a few cents at most. */
+/** Kamino flash loan fee is tiny; Solana base + priority fee is a fraction of a cent. Kept as a buffer. */
 const TX_COST_USD = 0.01;
 
 type JupQuote = { outAmount: string };
@@ -70,6 +70,7 @@ export async function scanSolanaArbs(rules: BorrowSettings): Promise<FlashDeal[]
       gasUsd: TX_COST_USD,
       estProfitUsd: est,
       blockedBy,
+      arb: { asset: SOL_MINTS.USDC, amount: amountIn.toString(), mid: SOL_MINTS.SOL, router1: '', fee1: 0, router2: '', fee2: 0, dex1: buy.dex, dex2: sell.dex },
       updatedAt: Date.now(),
     },
   ];

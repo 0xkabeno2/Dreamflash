@@ -265,10 +265,28 @@ jobs:
           for i in 1 2 3; do forge test -vvv && exit 0; echo "retry $i (public RPC)"; sleep 20; done
           exit 1
 
+  solana:
+    name: Solana flash lightning (mainnet simulation)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Simulate Kamino flash borrow -> Jupiter -> Jupiter -> repay
+        run: |
+          mkdir -p /tmp/s && cd /tmp/s
+          npm init -y >/dev/null
+          npm i --silent --no-audit --no-fund @scure/base@1.1.9 @noble/curves@1.9.1 @ethersproject/sha2@5.8.0 tsx@4
+          cp "$GITHUB_WORKSPACE/src/features/flash/solana/kaminoFlash.ts" "$GITHUB_WORKSPACE/.github/scripts/solana-flash-sim.ts" .
+          npx tsx solana-flash-sim.ts | tee sim.txt
+          grep -q "\[Passed\]" sim.txt
+
   release:
     name: Publish GitHub release
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [build, typecheck, emulator, contracts]
+    needs: [build, typecheck, emulator, contracts, solana]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4

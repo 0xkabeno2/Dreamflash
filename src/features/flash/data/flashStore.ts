@@ -12,6 +12,8 @@ import { borrowFor, type BorrowSettings } from '../core/borrowSettings';
 import { fireLive } from '../core/executor';
 import { friendlyError } from '../core/rpc';
 import { scanSolanaArbs } from '../core/solanaScanner';
+import { fireSolanaArb } from '../solana/solanaFire';
+import { solKey, useFlashSolanaStore } from '../solana/flashSolana';
 
 const storage = createMMKV({ id: 'dreamflash' });
 
@@ -60,6 +62,7 @@ type FlashState = {
   enabledChains: () => FlashChainId[];
   scan: () => Promise<void>;
   fire: (dealId: string) => Promise<FireOutcome>;
+  fireSolana: (deal: FlashDeal) => Promise<FireOutcome>;
 };
 
 /** Days of history to backfill the first time a chain is scanned. */
@@ -163,9 +166,7 @@ export const useFlashStore = create<FlashState>()(
         if (!deal) return { sent: false, ok: false, title: 'Deal gone', message: 'It changed since the last scan. Pull to refresh.' };
         const chain = FLASH_CHAINS[deal.chainId];
         if (get().killSwitch) return { sent: false, ok: false, title: 'Kill switch is on', message: 'Turn it off in Control to fire.' };
-        if (!isEvmChain(deal.chainId)) {
-          return { sent: false, ok: false, title: 'Solana firing is not in this build yet', message: 'Solana deals are scanned and priced live. Firing through MarginFi ships next.' };
-        }
+        if (!isEvmChain(deal.chainId)) return get().fireSolana(deal);
         const exec = get().executors[deal.chainId as FlashEvmChainId];
         if (!exec) return { sent: false, ok: false, title: `No executor on ${chain.name}`, message: 'Deploy it once in Control → Executors. Any wallet can use it after that.' };
         const from = useWalletsStore.getState().accountAddress;
@@ -213,6 +214,51 @@ export const useFlashStore = create<FlashState>()(
           set(s => {
             const f = { ...s.firing };
             delete f[dealId];
+            return { firing: f };
+          });
+        }
+      },
+
+      fireSolana: async deal => {
+        const evm = useWalletsStore.getState().accountAddress;
+        const sol = evm ? useFlashSolanaStore.getState().addresses[solKey(evm)] : undefined;
+        if (!sol) return { sent: false, ok: false, title: 'No Solana address yet', message: 'Tap SOL next to this wallet in the Wallets sheet once to add it.' };
+        if (!deal.arb) return { sent: false, ok: false, title: 'Deal has no route', message: '' };
+        if (get().firing[deal.id]) return { sent: false, ok: false, title: 'Already firing', message: '' };
+        set(s => ({ firing: { ...s.firing, [deal.id]: true } }));
+        try {
+          const r = await fireSolanaArb(deal, sol, get().rules(deal.chainId).minProfitUsd).catch(e => ({
+            ok: false,
+            sent: false,
+            profitUsd: 0,
+            gasUsd: 0,
+            note: String((e as Error)?.message ?? e).slice(0, 140),
+            txHash: undefined as string | undefined,
+          }));
+          if (!r.sent) return { sent: false, ok: false, title: 'Not sent', message: r.note };
+          const fill: FlashFill = {
+            id: `${deal.id}:${Date.now()}`,
+            dealId: deal.id,
+            chainId: deal.chainId,
+            kind: 'arb',
+            source: 'phone',
+            pair: deal.user,
+            route: `Kamino · ${deal.protocol}`,
+            borrowedUsd: deal.debtToCoverUsd,
+            profitUsd: r.profitUsd,
+            gasUsd: r.gasUsd,
+            ok: r.ok,
+            note: r.note,
+            txHash: r.txHash,
+            wallet: sol,
+            at: Date.now(),
+          };
+          set(s => ({ fills: [fill, ...s.fills].slice(0, 1000) }));
+          return { sent: true, ok: r.ok, title: r.ok ? `⚡ +$${r.profitUsd.toFixed(2)}` : 'Failed on-chain', message: `${deal.user} on Solana\n${r.note}`, fill };
+        } finally {
+          set(s => {
+            const f = { ...s.firing };
+            delete f[deal.id];
             return { firing: f };
           });
         }
