@@ -205,7 +205,13 @@ env:
 - assertNotVisible: '.*Feed error.*'
 - assertNotVisible: '.*missing revert data.*'
 - assertVisible: 'BNB'
-- assertVisible: 'SOL'
+# The chain chip row scrolls sideways on narrow screens: swipe it to reach Solana.
+- swipe:
+    from: 'BNB'
+    direction: LEFT
+- extendedWaitUntil:
+    visible: 'SOL'
+    timeout: 5000
 # Let the first live scan land, then open a deal's detail sheet if one is listed
 - extendedWaitUntil:
     notVisible: '.*scanning….*'
