@@ -22,39 +22,56 @@ interface IOracle {
     function getAssetPrice(address) external view returns (uint256);
 }
 
-/// Fork test on Base mainnet state. No real transaction is sent anywhere.
-contract DreamflashExecutorBaseFork is Test {
-    address constant PROVIDER = 0xe20fCBdBfFC4Dd138cE8b2E6FBb6CB49777ad64D;
-    address constant ROUTER = 0x2626664c2603336E57B271c5C0b26F421741e481;
-    address constant WETH = 0x4200000000000000000000000000000000000006;
-    address constant USDC = 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913;
+interface IERC20Meta {
+    function decimals() external view returns (uint8);
+}
 
+/// Shared liquidation fork test. Each chain plugs in its Aave provider, router and a deep pair.
+/// Forks mainnet state locally; no real transaction is sent anywhere.
+abstract contract LiquidationFork is Test {
     DreamflashExecutor exec;
     IPoolFull pool;
     address oracle;
     address borrower = makeAddr("borrower");
     address firer = makeAddr("anyImportedWallet");
 
-    function setUp() public {
-        vm.createSelectFork(vm.envOr("BASE_RPC", string("https://base-rpc.publicnode.com")));
-        exec = new DreamflashExecutor(IPoolAddressesProvider(PROVIDER), ISwapRouter02(ROUTER));
-        pool = IPoolFull(IProviderFull(PROVIDER).getPool());
-        oracle = IProviderFull(PROVIDER).getPriceOracle();
+    function rpc() internal view virtual returns (string memory);
+    function providerAddr() internal pure virtual returns (address);
+    function router() internal pure virtual returns (address);
+    function coll() internal pure virtual returns (address);
+    function debt() internal pure virtual returns (address);
+    function fee() internal pure virtual returns (uint24);
 
-        // Borrower: 10 WETH collateral (big enough that a partial liquidation leaves no dust under Aave 3.3), borrows ~75% of its value in USDC.
-        deal(WETH, borrower, 10 ether);
+    uint256 collAmt = 10 ether;
+
+    function setUp() public virtual {
+        vm.createSelectFork(rpc());
+        exec = new DreamflashExecutor(IPoolAddressesProvider(providerAddr()));
+        pool = IPoolFull(IProviderFull(providerAddr()).getPool());
+        oracle = IProviderFull(providerAddr()).getPriceOracle();
+
+        deal(coll(), borrower, collAmt);
         vm.startPrank(borrower);
-        IERC20(WETH).approve(address(pool), type(uint256).max);
-        pool.supply(WETH, 10 ether, borrower, 0);
-        uint256 ethUsd = IOracle(oracle).getAssetPrice(WETH); // 8 decimals
-        uint256 borrowUsdc = (ethUsd * 10 * 75) / 100 / 100; // 10 ETH, 75%, 8 -> 6 decimals
-        pool.borrow(USDC, borrowUsdc, 2, 0, borrower);
+        IERC20(coll()).approve(address(pool), type(uint256).max);
+        pool.supply(coll(), collAmt, borrower, 0);
+        uint256 pc = IOracle(oracle).getAssetPrice(coll());
+        uint256 pd = IOracle(oracle).getAssetPrice(debt());
+        uint8 cd = IERC20Meta(coll()).decimals();
+        uint8 dd = IERC20Meta(debt()).decimals();
+        // Borrow 75% of the collateral value in the debt asset.
+        uint256 borrowAmt = (collAmt * pc * 75 * (10 ** dd)) / (100 * pd * (10 ** cd));
+        pool.borrow(debt(), borrowAmt, 2, 0, borrower);
         vm.stopPrank();
     }
 
-    function _crashEth(uint256 pct) internal {
-        uint256 p = IOracle(oracle).getAssetPrice(WETH);
-        vm.mockCall(oracle, abi.encodeWithSelector(IOracle.getAssetPrice.selector, WETH), abi.encode((p * (100 - pct)) / 100));
+    function usdOfDebt(uint256 usd) internal view returns (uint256) {
+        uint256 pd = IOracle(oracle).getAssetPrice(debt());
+        return (usd * 1e8 * (10 ** IERC20Meta(debt()).decimals())) / pd;
+    }
+
+    function _crash(uint256 pct) internal {
+        uint256 p = IOracle(oracle).getAssetPrice(coll());
+        vm.mockCall(oracle, abi.encodeWithSelector(IOracle.getAssetPrice.selector, coll()), abi.encode((p * (100 - pct)) / 100));
     }
 
     function test_healthyPositionCannotBeFired() public {
@@ -62,41 +79,127 @@ contract DreamflashExecutorBaseFork is Test {
         assertGt(hf, 1e18);
         vm.prank(firer);
         vm.expectRevert();
-        exec.fire(WETH, USDC, borrower, 100e6, 500, 0);
+        exec.fire(coll(), debt(), borrower, usdOfDebt(100), router(), fee(), 0);
     }
 
     function test_liquidationPaysTheCaller() public {
-        _crashEth(15);
+        _crash(15);
         (, , , , , uint256 hf) = pool.getUserAccountData(borrower);
         assertLt(hf, 1e18, "position should be liquidatable");
-
-        uint256 beforeBal = IERC20(USDC).balanceOf(firer);
+        uint256 beforeBal = IERC20(debt()).balanceOf(firer);
         vm.prank(firer);
-        uint256 profit = exec.fire(WETH, USDC, borrower, 200e6, 500, 1e6);
-        assertGt(profit, 1e6, "should clear the minimum profit");
-        assertEq(IERC20(USDC).balanceOf(firer) - beforeBal, profit, "profit goes to whoever fired");
-        assertEq(IERC20(USDC).balanceOf(address(exec)), 0, "contract keeps nothing");
-        assertEq(IERC20(WETH).balanceOf(address(exec)), 0, "no collateral left behind");
-        console2.log("profit (USDC 6dp)", profit);
-    }
-
-    function test_anyWalletCanFire() public {
-        _crashEth(15);
-        address other = makeAddr("futureImport");
-        vm.prank(other);
-        uint256 profit = exec.fire(WETH, USDC, borrower, 100e6, 500, 0);
-        assertEq(IERC20(USDC).balanceOf(other), profit);
+        uint256 profit = exec.fire(coll(), debt(), borrower, usdOfDebt(200), router(), fee(), usdOfDebt(1));
+        assertGt(profit, usdOfDebt(1), "should clear the minimum profit");
+        assertEq(IERC20(debt()).balanceOf(firer) - beforeBal, profit, "profit goes to whoever fired");
+        assertEq(IERC20(debt()).balanceOf(address(exec)), 0, "contract keeps nothing");
+        assertEq(IERC20(coll()).balanceOf(address(exec)), 0, "no collateral left behind");
+        console2.log("profit (debt units)", profit);
     }
 
     function test_revertsBelowMinProfit() public {
-        _crashEth(15);
+        _crash(15);
         vm.prank(firer);
         vm.expectRevert();
-        exec.fire(WETH, USDC, borrower, 100e6, 500, 1_000_000e6);
+        exec.fire(coll(), debt(), borrower, usdOfDebt(100), router(), fee(), usdOfDebt(1_000_000));
     }
 
     function test_callbackOnlyFromPool() public {
         vm.expectRevert(DreamflashExecutor.NotPool.selector);
-        exec.executeOperation(USDC, 1, 0, address(exec), "");
+        exec.executeOperation(debt(), 1, 0, address(exec), "");
+    }
+}
+
+contract BaseLiquidationFork is LiquidationFork {
+    function rpc() internal view override returns (string memory) { return vm.envOr("BASE_RPC", string("https://base-rpc.publicnode.com")); }
+    function providerAddr() internal pure override returns (address) { return 0xe20fCBdBfFC4Dd138cE8b2E6FBb6CB49777ad64D; }
+    function router() internal pure override returns (address) { return 0x2626664c2603336E57B271c5C0b26F421741e481; }
+    function coll() internal pure override returns (address) { return 0x4200000000000000000000000000000000000006; }
+    function debt() internal pure override returns (address) { return 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913; }
+    function fee() internal pure override returns (uint24) { return 500; }
+
+    function test_anyWalletCanFire() public {
+        _crash(15);
+        address other = makeAddr("futureImport");
+        vm.prank(other);
+        uint256 profit = exec.fire(coll(), debt(), borrower, 100e6, router(), fee(), 0);
+        assertEq(IERC20(debt()).balanceOf(other), profit);
+    }
+}
+
+contract ArbitrumLiquidationFork is LiquidationFork {
+    function rpc() internal view override returns (string memory) { return vm.envOr("ARB_RPC", string("https://arbitrum-one-rpc.publicnode.com")); }
+    function providerAddr() internal pure override returns (address) { return 0xa97684ead0e402dC232d5A977953DF7ECBaB3CDb; }
+    function router() internal pure override returns (address) { return 0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45; }
+    function coll() internal pure override returns (address) { return 0x82aF49447D8a07e3bd95BD0d56f35241523fBab1; }
+    function debt() internal pure override returns (address) { return 0xaf88d065e77c8cC2239327C5EDb3A432268e5831; }
+    function fee() internal pure override returns (uint24) { return 500; }
+}
+
+contract EthereumLiquidationFork is LiquidationFork {
+    function rpc() internal view override returns (string memory) { return vm.envOr("ETH_RPC", string("https://ethereum-rpc.publicnode.com")); }
+    function providerAddr() internal pure override returns (address) { return 0x2f39d218133AFaB8F2B819B1066c7E434Ad94E9e; }
+    function router() internal pure override returns (address) { return 0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45; }
+    function coll() internal pure override returns (address) { return 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2; }
+    function debt() internal pure override returns (address) { return 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48; }
+    function fee() internal pure override returns (uint24) { return 500; }
+}
+
+contract BnbLiquidationFork is LiquidationFork {
+    function rpc() internal view override returns (string memory) { return vm.envOr("BNB_RPC", string("https://bsc-rpc.publicnode.com")); }
+    function providerAddr() internal pure override returns (address) { return 0xff75B6da14FfbbfD355Daf7a2731456b3562Ba6D; }
+    // PancakeSwap SmartRouter: deepest WBNB/USDT liquidity on BNB Chain.
+    function router() internal pure override returns (address) { return 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4; }
+    function coll() internal pure override returns (address) { return 0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c; }
+    function debt() internal pure override returns (address) { return 0x55d398326f99059fF775485246999027B3197955; }
+    function fee() internal pure override returns (uint24) { return 500; }
+
+    function setUp() public override {
+        collAmt = 20 ether; // WBNB: keep the position well above Aave's ~$1k dust floor
+        super.setUp();
+    }
+}
+
+/// Flash arbitrage on Base: a whale knocks the Uniswap 0.05% WETH/USDC pool off price,
+/// then the executor buys the cheap WETH there and sells it on the 0.3% pool.
+contract BaseArbFork is Test {
+    address constant PROVIDER = 0xe20fCBdBfFC4Dd138cE8b2E6FBb6CB49777ad64D;
+    address constant ROUTER = 0x2626664c2603336E57B271c5C0b26F421741e481;
+    address constant WETH = 0x4200000000000000000000000000000000000006;
+    address constant USDC = 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913;
+
+    DreamflashExecutor exec;
+    address firer = makeAddr("anyImportedWallet");
+
+    function setUp() public {
+        vm.createSelectFork(vm.envOr("BASE_RPC", string("https://base-rpc.publicnode.com")));
+        exec = new DreamflashExecutor(IPoolAddressesProvider(PROVIDER));
+    }
+
+    function _whaleDump(uint256 wethAmt) internal {
+        address whale = makeAddr("whale");
+        deal(WETH, whale, wethAmt);
+        vm.startPrank(whale);
+        IERC20(WETH).approve(ROUTER, type(uint256).max);
+        ISwapRouter02(ROUTER).exactInputSingle(
+            ISwapRouter02.ExactInputSingleParams(WETH, USDC, 500, whale, wethAmt, 0, 0)
+        );
+        vm.stopPrank();
+    }
+
+    function test_noEdgeReverts() public {
+        vm.prank(firer);
+        vm.expectRevert();
+        exec.arb(USDC, 10_000e6, WETH, ROUTER, 500, ROUTER, 3000, 1e6);
+    }
+
+    function test_arbPaysTheCaller() public {
+        _whaleDump(3_000 ether);
+        vm.prank(firer);
+        uint256 profit = exec.arb(USDC, 20_000e6, WETH, ROUTER, 500, ROUTER, 3000, 1e6);
+        assertGt(profit, 1e6);
+        assertEq(IERC20(USDC).balanceOf(firer), profit, "profit goes to whoever fired");
+        assertEq(IERC20(USDC).balanceOf(address(exec)), 0, "contract keeps nothing");
+        assertEq(IERC20(WETH).balanceOf(address(exec)), 0, "no mid token left behind");
+        console2.log("arb profit (USDC 6dp)", profit);
     }
 }

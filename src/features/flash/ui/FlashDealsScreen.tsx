@@ -18,10 +18,11 @@ import useDimensions from '@/hooks/useDimensions';
 import { useTabBarOffset } from '@/hooks/useTabBarOffset';
 import { useOnTabReselect } from '@/navigation/tabEvents';
 
-import { FLASH_CHAINS, FLASH_CHAIN_LIST, type FlashChainId } from '../core/chains';
+import { FLASH_CHAIN_LIST, type FlashChainId } from '../core/chains';
 import { type FlashDeal } from '../core/aaveScanner';
 import { useFlashStore, type ChainFilter } from '../data/flashStore';
-import { FlashDealCard, usd } from './FlashDealCard';
+import { FlashDealCard } from './FlashDealCard';
+import { FlashDealSheet } from './FlashDealSheet';
 
 /** How often the phone feed rescans while this tab is open. */
 const SCAN_INTERVAL_MS = 30_000;
@@ -40,12 +41,14 @@ export function FlashDealsScreen() {
 
   const deals = useFlashStore(s => s.deals);
   const filter = useFlashStore(s => s.filter);
-  const mode = useFlashStore(s => s.mode);
   const scanning = useFlashStore(s => s.scanning);
   const killSwitch = useFlashStore(s => s.killSwitch);
   const scans = useFlashStore(s => s.scans);
-  const enabledChains = useFlashStore(s => s.enabledChains);
-  const [firingId, setFiringId] = useState<string | null>(null);
+  const borrow = useFlashStore(s => s.borrow);
+  const enabledChains = useMemo(() => useFlashStore.getState().enabledChains(), [borrow]); // eslint-disable-line react-hooks/exhaustive-deps
+  const firingMap = useFlashStore(s => s.firing);
+  const [openId, setOpenId] = useState<string | null>(null);
+  const openDeal = useMemo(() => deals.find(d => d.id === openId) ?? null, [deals, openId]);
 
   useOnTabReselect(() => listRef.current?.scrollToOffset({ offset: 0, animated: true }));
 
@@ -59,23 +62,19 @@ export function FlashDealsScreen() {
   const visible = useMemo(() => (filter === 'all' ? deals : deals.filter(d => d.chainId === filter)), [deals, filter]);
 
   const onFire = useCallback(async (dealId: string) => {
-    setFiringId(dealId);
-    try {
-      const fill = await useFlashStore.getState().fire(dealId);
-      Alert.alert(fill.ok ? `⚡ ${usd(fill.profitUsd)} (${fill.mode})` : 'No fill', `${fill.pair} on ${FLASH_CHAINS[fill.chainId].name}\n${fill.note}`);
-    } finally {
-      setFiringId(null);
-    }
+    const out = await useFlashStore.getState().fire(dealId);
+    Alert.alert(out.title, out.message);
   }, []);
 
   const tabs = useMemo(
-    () => [{ key: 'all', label: 'All' }, ...FLASH_CHAIN_LIST.map(c => ({ key: String(c.id), label: c.name }))],
+    () => [{ key: 'all', label: 'All' }, ...FLASH_CHAIN_LIST.map(c => ({ key: String(c.id), label: c.short === 'BASE' ? 'Base' : c.short }))],
     []
   );
 
   const backgroundColor = isDarkMode ? SPORTS_BACKGROUND_COLOR_DARK : SPORTS_BACKGROUND_COLOR_LIGHT;
   const watchedCount = enabledChains.reduce((n, id) => n + (scans[id]?.borrowers.length ?? 0), 0);
   const lastError = enabledChains.map(id => scans[id]?.error).find(Boolean);
+  const swapRoutes = deals.filter(d => d.kind === 'arb').length;
 
   const header = (
     <View style={styles.headerWrap}>
@@ -93,7 +92,7 @@ export function FlashDealsScreen() {
       <Text color="labelTertiary" size="13pt" weight="bold" style={styles.sub}>
         {killSwitch
           ? 'Kill switch on. Scanning stopped.'
-          : `${mode === 'paper' ? 'Paper mode' : 'Live'} · watching ${watchedCount} borrowers${scanning ? ' · scanning…' : ''}`}
+          : `Live · ${enabledChains.length} chains · ${watchedCount} borrowers · ${swapRoutes} swap routes${scanning ? ' · scanning…' : ''}`}
       </Text>
     </View>
   );
@@ -111,8 +110,9 @@ export function FlashDealsScreen() {
             deal={item}
             isDarkMode={isDarkMode}
             width={width - 24}
-            firing={firingId === item.id}
+            firing={!!firingMap[item.id]}
             onFire={onFire}
+            onPress={setOpenId}
             style={styles.card}
           />
         )}
@@ -125,7 +125,7 @@ export function FlashDealsScreen() {
               {scanning ? 'Scanning lending markets…' : 'No positions near liquidation right now'}
             </Text>
             <Text color="labelQuaternary" size="13pt" weight="bold" align="center">
-              {lastError ? `Feed error: ${lastError}` : 'Deals show up here when a borrower drops close to health factor 1.'}
+              {lastError ? `${lastError}` : 'Liquidations show up when a borrower nears health factor 1, swaps when DEX prices drift apart.'}
             </Text>
           </View>
         }
@@ -141,6 +141,7 @@ export function FlashDealsScreen() {
         isDarkMode={isDarkMode}
         shadowColor={isDarkMode ? SPORTS_BACKGROUND_COLOR_DARK : globalColors.grey100}
       />
+      <FlashDealSheet deal={openDeal} firing={!!(openId && firingMap[openId])} onClose={() => setOpenId(null)} onFire={onFire} />
     </View>
   );
 }

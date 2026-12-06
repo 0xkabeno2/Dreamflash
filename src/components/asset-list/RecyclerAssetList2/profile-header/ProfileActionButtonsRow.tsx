@@ -47,13 +47,7 @@ export const ProfileActionButtonsRow = React.memo(function ProfileActionButtonsR
       <Inset horizontal={{ custom: 17 }}>
         <AccentColorProvider color={accentColor}>
           <Columns>
-            {addCashEnabled && (
-              <Column>
-                <Animated.View style={[expandStyle]}>
-                  <BuyButton />
-                </Animated.View>
-              </Column>
-            )}
+            {/* Dreamflash: no Buy. */}
             {swapEnabled && (
               <Column>
                 <Animated.View style={[expandStyle]}>

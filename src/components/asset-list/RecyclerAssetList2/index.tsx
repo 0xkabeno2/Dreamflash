@@ -93,8 +93,9 @@ export default React.memo(RecyclerAssetList);
 
 // //////////////////////////////////////////////////////////
 
-function handlePressQRScanner(): void {
-  Navigation.handleAction(Routes.QR_SCANNER_SCREEN);
+/** Dreamflash: the 3-dot menu became a single Settings gear (no QR scanner, no dapps). */
+function handlePressSettings(): void {
+  Navigation.handleAction(Routes.SETTINGS_SHEET);
 }
 
 function handlePressMenuItem(route: MenuItemRoute): void {
@@ -231,27 +232,16 @@ const NavbarOverlay = React.memo(function NavbarOverlay({ accentColor, position 
         <Navbar
           isTitleInteractive={isHeaderInteractive}
           hasStatusBarInset
-          leftComponent={
-            <Navbar.Item onPress={handlePressQRScanner}>
-              <Navbar.TextIcon color={accentColor as string} icon="􀎹" />
-            </Navbar.Item>
-          }
+          leftComponent={<Box width={{ custom: NAVBAR_ICON_SIZE }} />}
           rightComponent={
-            showSportsTab ? (
-              <Box flexDirection="row" gap={12}>
-                <DropdownMenu testID={'settings-menu'} menuConfig={{ menuItems }} onPressMenuItem={handlePressMenuItem}>
-                  <Navbar.TextIcon color={accentColor as string} icon="􀍠" />
-                </DropdownMenu>
-
-                <Navbar.Item onPress={handleNavigateToActivity}>
-                  <ActivityIcon />
-                </Navbar.Item>
-              </Box>
-            ) : (
-              <DropdownMenu testID={'settings-menu'} menuConfig={{ menuItems }} onPressMenuItem={handlePressMenuItem}>
-                <Navbar.TextIcon color={accentColor as string} icon="􀍠" />
-              </DropdownMenu>
-            )
+            <Box flexDirection="row" gap={12}>
+              <Navbar.Item onPress={handlePressSettings} testID="settings-gear">
+                <Navbar.TextIcon color={accentColor as string} icon="􀣋" />
+              </Navbar.Item>
+              <Navbar.Item onPress={handleNavigateToActivity} testID="activity-button">
+                <ActivityIcon />
+              </Navbar.Item>
+            </Box>
           }
           titleComponent={
             <Box

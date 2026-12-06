@@ -23,6 +23,7 @@ import * as i18n from '@/languages';
 import { AddressAvatar } from '@/screens/change-wallet/components/AddressAvatar';
 import { SelectedAddressBadge } from '@/screens/change-wallet/components/SelectedAddressBadge';
 import { AddressMenuAction, type AddressItem } from '@/screens/change-wallet/model';
+import { FlashSolanaChip } from '@/features/flash/ui/FlashSolanaChip';
 import { usePinnedWalletsStore } from '@/state/wallets/pinnedWalletsStore';
 import { useTheme } from '@/theme/ThemeContext';
 import { useDelegationDisabled, useDelegations } from '@rainbow-me/sdk';
@@ -84,7 +85,7 @@ interface AddressRowProps {
 }
 
 export function AddressRow({ data, editMode, onPress, menuItems, onPressMenuItem }: AddressRowProps) {
-  const { address, color, emoji, balance, isSelected, isReadOnly, isLedger, label, image } = data;
+  const { address, color, emoji, balance, isSelected, isReadOnly, isLedger, label, image, walletId, accountIndex, hasPhrase } = data;
 
   const delegationEnabled = useIsDelegationEnabled();
   const delegations = useDelegations(address as Address);
@@ -168,9 +169,12 @@ export function AddressRow({ data, editMode, onPress, menuItems, onPressMenuItem
               >
                 {walletName}
               </Text>
-              <Text numberOfLines={1} color="labelSecondary" size="13pt" weight="medium">
-                {balance}
-              </Text>
+              <Inline space="8px" alignVertical="center" wrap={false}>
+                <Text numberOfLines={1} color="labelSecondary" size="13pt" weight="medium">
+                  {balance}
+                </Text>
+                {hasPhrase && !editMode ? <FlashSolanaChip walletId={walletId} index={accountIndex ?? 0} evmAddress={address} /> : null}
+              </Inline>
             </Stack>
           </Box>
           <Inline space="10px" alignVertical="center">

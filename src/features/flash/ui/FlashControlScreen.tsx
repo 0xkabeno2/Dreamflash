@@ -10,8 +10,9 @@ import { SPORTS_BACKGROUND_COLOR_DARK, SPORTS_BACKGROUND_COLOR_LIGHT } from '@/f
 import { useAccountAccentColor } from '@/hooks/useAccountAccentColor';
 import { useTabBarOffset } from '@/hooks/useTabBarOffset';
 
-import { FLASH_CHAINS, FLASH_CHAIN_LIST, type FlashChainId } from '../core/chains';
+import { FLASH_CHAINS, FLASH_CHAIN_LIST } from '../core/chains';
 import { useFlashStore } from '../data/flashStore';
+import { BorrowSettingsCard, ExecutorsCard, RentCard } from './FlashSettingsCards';
 import { vps, vpsToken, type VpsFill, type VpsStatus } from '../vps/vpsClient';
 import { usd } from './FlashDealCard';
 
@@ -158,7 +159,7 @@ function VpsCenter({ inputStyle }: { inputStyle: object }) {
             </Text>
             {FLASH_CHAIN_LIST.map(c => {
               const b = status?.balances?.[String(c.id)];
-              return <Line key={c.id} left={c.name} right={b === undefined ? '—' : `${b.toFixed(5)} ETH`} />;
+              return <Line key={c.id} left={c.name} right={b === undefined ? '—' : `${b.toFixed(5)} ${c.nativeSymbol}`} />;
             })}
           </Stack>
         </GenericCard>
@@ -217,22 +218,16 @@ function VpsCenter({ inputStyle }: { inputStyle: object }) {
 }
 
 /**
- * Discover tab → Dreamflash Control: the VPS control center first, then this phone's own settings.
+ * Discover tab → Dreamflash Control: the VPS control center, then this phone: kill switch,
+ * borrowing rules per chain, executors and the rent goal.
  */
 export function FlashControlScreen() {
   const { top } = useSafeAreaInsets();
   const bottom = useTabBarOffset();
   const { isDarkMode } = useColorMode();
   const { accentColor } = useAccountAccentColor();
-  const s = useFlashStore();
-  const [minProfit, setMinProfit] = useState(String(s.minProfitUsd));
-  const [rent, setRent] = useState(s.rentGoalUsd ? String(s.rentGoalUsd) : '');
+  const killSwitch = useFlashStore(st => st.killSwitch);
   const inputStyle = [styles.input, { color: isDarkMode ? '#fff' : '#000', backgroundColor: isDarkMode ? '#ffffff12' : '#0000000a' }];
-
-  const toggleChain = (id: FlashChainId, on: boolean) => {
-    const next = on ? [...new Set([...s.enabledChains, id])] : s.enabledChains.filter(c => c !== id);
-    s.set({ enabledChains: next.length ? next : [8453] });
-  };
 
   return (
     <AccentColorProvider color={accentColor}>
@@ -252,80 +247,20 @@ export function FlashControlScreen() {
           <GenericCard type="stretch">
             <Stack space="16px">
               <Text color="labelTertiary" size="13pt" weight="bold">
-                This phone
+                This phone · live
               </Text>
               <Row
                 label="Kill switch"
                 hint="Stops all scanning and firing on this phone"
-                value={s.killSwitch}
-                onChange={v => s.set({ killSwitch: v, autoFire: v ? false : s.autoFire })}
+                value={killSwitch}
+                onChange={v => useFlashStore.getState().set({ killSwitch: v })}
               />
-              <Row label="Auto-fire while open" hint="Fires liquidatable deals above your minimum" value={s.autoFire} onChange={v => s.set({ autoFire: v })} />
-              <Inline alignHorizontal="justify" alignVertical="center">
-                <Stack space="6px">
-                  <Text color="label" size="17pt" weight="heavy">
-                    Mode
-                  </Text>
-                  <Text color="labelQuaternary" size="13pt" weight="bold">
-                    Live unlocks after the contract is deployed
-                  </Text>
-                </Stack>
-                <Text color="label" size="17pt" weight="heavy">
-                  {s.mode === 'paper' ? 'Paper' : 'Live'}
-                </Text>
-              </Inline>
             </Stack>
           </GenericCard>
 
-          <GenericCard type="stretch">
-            <Stack space="16px">
-              <Text color="labelTertiary" size="13pt" weight="bold">
-                Chains (phone feed)
-              </Text>
-              {FLASH_CHAIN_LIST.map(c => (
-                <Row key={c.id} label={c.name} value={s.enabledChains.includes(c.id)} onChange={v => toggleChain(c.id, v)} />
-              ))}
-            </Stack>
-          </GenericCard>
-
-          <GenericCard type="stretch">
-            <Stack space="12px">
-              <Text color="labelTertiary" size="13pt" weight="bold">
-                Settings
-              </Text>
-              <Text color="label" size="15pt" weight="heavy">
-                Minimum profit per fire (USD)
-              </Text>
-              <TextInput style={inputStyle} keyboardType="decimal-pad" value={minProfit} onChangeText={setMinProfit} />
-              <Text color="label" size="15pt" weight="heavy">
-                Monthly rent goal (USD)
-              </Text>
-              <TextInput style={inputStyle} keyboardType="decimal-pad" value={rent} placeholder="e.g. 20" onChangeText={setRent} />
-              <TintButton
-                height={44}
-                onPress={() => {
-                  const m = Number(minProfit);
-                  const r = Number(rent || 0);
-                  s.set({ minProfitUsd: Number.isFinite(m) && m >= 0 ? m : 1, rentGoalUsd: Number.isFinite(r) && r >= 0 ? r : 0 });
-                  Alert.alert('Saved');
-                }}
-              >
-                Save
-              </TintButton>
-            </Stack>
-          </GenericCard>
-
-          <TintButton
-            height={44}
-            onPress={() =>
-              Alert.alert('Clear paper results?', 'Live results are kept.', [
-                { text: 'Cancel', style: 'cancel' },
-                { text: 'Clear', style: 'destructive', onPress: () => s.clearPaper() },
-              ])
-            }
-          >
-            Clear paper results
-          </TintButton>
+          <BorrowSettingsCard inputStyle={inputStyle} />
+          <ExecutorsCard inputStyle={inputStyle} />
+          <RentCard inputStyle={inputStyle} />
         </Stack>
       </ScrollView>
     </AccentColorProvider>

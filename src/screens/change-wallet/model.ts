@@ -25,4 +25,8 @@ export type AddressItem = {
   walletId: string;
   balance: string;
   image: string | null | undefined;
+  /** Dreamflash: account index in its wallet, for the derived Solana address. */
+  accountIndex?: number;
+  /** Dreamflash: wallet has a recovery phrase (Solana can be derived). */
+  hasPhrase?: boolean;
 };

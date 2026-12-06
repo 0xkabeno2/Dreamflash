@@ -1,24 +1,36 @@
 import { useEffect, useState } from 'react';
 
-import { getProvider } from '@/handlers/web3';
 import { useAccountAddress } from '@/state/wallets/walletsStore';
 
-import { FLASH_CHAIN_LIST, type FlashChainId } from '../core/chains';
+import { FLASH_EVM_CHAINS, SOLANA_CHAIN_ID, type FlashChainId } from '../core/chains';
+import { withRpc } from '../core/rpc';
+import { solBalance, useFlashSolanaAddress } from '../solana/flashSolana';
 
-/** ETH gas balance of the imported wallet on each flash chain. */
+/** Native gas balance of the imported wallet on every chain (SOL for its derived Solana address). */
 export function useGasBalances() {
   const address = useAccountAddress();
+  const solAddress = useFlashSolanaAddress(address);
   const [balances, setBalances] = useState<Partial<Record<FlashChainId, number>>>({});
 
   useEffect(() => {
     if (!address) return;
     let alive = true;
     const load = async () => {
+      const entries = await Promise.all(
+        FLASH_EVM_CHAINS.map(async id => {
+          try {
+            const wei = await withRpc(id, p => p.getBalance(address));
+            return [id, Number(wei.toString()) / 1e18] as const;
+          } catch {
+            return [id, undefined] as const;
+          }
+        })
+      );
       const next: Partial<Record<FlashChainId, number>> = {};
-      for (const c of FLASH_CHAIN_LIST) {
+      for (const [id, v] of entries) if (v !== undefined) next[id] = v;
+      if (solAddress) {
         try {
-          const wei = await getProvider({ chainId: c.id }).getBalance(address);
-          next[c.id] = Number(wei.toString()) / 1e18;
+          next[SOLANA_CHAIN_ID] = await solBalance(solAddress);
         } catch {
           // leave unknown
         }
@@ -31,7 +43,7 @@ export function useGasBalances() {
       alive = false;
       clearInterval(t);
     };
-  }, [address]);
+  }, [address, solAddress]);
 
-  return { address, balances };
+  return { address, solAddress, balances };
 }

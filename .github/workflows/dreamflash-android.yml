@@ -105,6 +105,12 @@ jobs:
           test -n "$(ls src/graphql/__generated__ 2>/dev/null)" || (cd src/graphql && yarn codegen)
           yarn fetch:networks
 
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: Compile executor into the app (same contract the fork tests run)
+        run: |
+          (cd contracts && git clone --depth 1 https://github.com/foundry-rs/forge-std lib/forge-std && forge build)
+          node -e "const j=require('./contracts/out/DreamflashExecutor.sol/DreamflashExecutor.json');const b=j.bytecode.object;if(!b||b.length<200)process.exit(1);require('fs').writeFileSync('src/features/flash/core/executorBytecode.ts','/** Generated in CI from contracts/src/DreamflashExecutor.sol. */\nexport const EXECUTOR_BYTECODE: string = \''+b+'\';\n');console.log('executor bytecode bytes',b.length/2-1)"
+
       - name: Decode keystore
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -177,7 +183,7 @@ jobs:
         run: |
           yarn tsc --noEmit > tsc.txt 2>&1 || true
           echo "total tsc error lines: $(grep -c 'error TS' tsc.txt || true)"
-          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket)" tsc.txt > tsc-ours.txt || true
+          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket|src/hooks/useAccountAccentColor|src/components/asset-list/RecyclerAssetList2/index.tsx|src/components/asset-list/RecyclerAssetList2/profile-header/ProfileActionButtonsRow.tsx|src/screens/change-wallet/components/AddressRow.tsx|src/screens/change-wallet/ChangeWalletSheet.tsx|src/screens/change-wallet/model.ts|src/screens/ProfileScreen.tsx)" tsc.txt > tsc-ours.txt || true
           cat tsc-ours.txt
           { echo "## tsc (Dreamflash files)"; echo '```'; cat tsc-ours.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           test ! -s tsc-ours.txt
@@ -192,7 +198,7 @@ jobs:
     name: Emulator smoke test (launch, wallet, tabs)
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -236,7 +242,7 @@ jobs:
           retention-days: 14
 
   contracts:
-    name: Executor contract (Base fork tests)
+    name: Executor contract (Base, Arbitrum, BNB, Ethereum fork tests)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:
@@ -252,6 +258,9 @@ jobs:
       - name: Fork tests
         env:
           BASE_RPC: https://base-rpc.publicnode.com
+          ARB_RPC: https://arbitrum-one-rpc.publicnode.com
+          ETH_RPC: https://ethereum-rpc.publicnode.com
+          BNB_RPC: https://bsc-rpc.publicnode.com
         run: |
           for i in 1 2 3; do forge test -vvv && exit 0; echo "retry $i (public RPC)"; sleep 20; done
           exit 1

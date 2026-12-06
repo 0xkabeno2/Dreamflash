@@ -31,15 +31,14 @@ const EMPTY_WALLET_CONTENT: CellTypes[] = [
     uid: 'receive_card',
   },
   { type: CellType.EMPTY_WALLET_SPACER, uid: 'empty-wallet-spacer-1' },
-  { type: CellType.ETH_CARD, uid: 'eth-card' },
-  // Dreamflash: Rainbow learn card removed
+  // Dreamflash: ETH buy card and Rainbow learn card removed
   { type: CellType.BIG_EMPTY_WALLET_SPACER, uid: 'big-empty-wallet-spacer-2' },
 ];
 
 // Dreamflash: "Discover Web3" button removed
 const EMPTY_WALLET_CONTENT_WITH_DISCOVER: CellTypes[] = EMPTY_WALLET_CONTENT;
 
-const ONLY_NFTS_CONTENT: CellTypes[] = [{ type: CellType.ETH_CARD, uid: 'eth-card' }];
+const ONLY_NFTS_CONTENT: CellTypes[] = [];
 const EMPTY_ARRAY: CellTypes[] = [];
 
 export type WalletSectionsState = {

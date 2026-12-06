@@ -14,15 +14,11 @@ export function useAccountAccentColor() {
   const dominantColor = usePersistentDominantColorFromImage(accountImage);
   const fallbackColor = isDarkMode ? globalColors.blue50 : globalColors.blue60;
 
-  const accentColor = useMemo(() => {
-    if (accountImage) {
-      return dominantColor || fallbackColor;
-    } else if (typeof accountColor === 'number') {
-      return colors.avatarBackgrounds[accountColor];
-    } else {
-      return fallbackColor;
-    }
-  }, [accountImage, dominantColor, fallbackColor, accountColor, colors.avatarBackgrounds]);
+  // Dreamflash: one fixed Rainbow blue everywhere (matches the app icon), never the wallet avatar's color.
+  const accentColor = fallbackColor;
+  void dominantColor;
+  void accountColor;
+  void colors;
 
   const hasLoaded = Boolean(accountAddress && (accountSymbol || accountImage));
 

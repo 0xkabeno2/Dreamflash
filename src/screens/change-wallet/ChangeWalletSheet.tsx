@@ -133,6 +133,8 @@ export function ChangeWalletSheet() {
           isSelected: account.address === accountAddress,
           rowType: RowTypes.ADDRESS,
           walletId: wallet.id,
+          accountIndex: account.index,
+          hasPhrase: [WalletTypes.mnemonic, WalletTypes.seed].includes(wallet.type),
         };
 
         if ([WalletTypes.mnemonic, WalletTypes.seed, WalletTypes.privateKey].includes(wallet.type)) {

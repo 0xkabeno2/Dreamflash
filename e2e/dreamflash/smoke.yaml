@@ -1,5 +1,5 @@
-# Dreamflash smoke test on the RELEASE APK: import a fresh throwaway wallet (generated per CI run,
-# empty, never stored), then open every tab and fail on any crash screen.
+# Dreamflash full walk on the RELEASE APK: import a fresh throwaway wallet (generated per CI run,
+# empty, never stored), then check every v0.3 feature and every tab, failing on any crash screen.
 appId: app.dream.flash
 env:
   DF_TEST_SEED: ${DF_TEST_SEED}
@@ -62,6 +62,60 @@ env:
     timeout: 180000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 03-wallet
+# v0.3 wallet screen: settings gear + activity, no Buy, no QR scanner, no ETH buy card
+- assertVisible:
+    id: settings-gear
+- assertVisible:
+    id: activity-button
+- assertNotVisible:
+    id: buy-button
+- assertNotVisible:
+    id: buy-eth-button
+- assertNotVisible: 'Buy Ethereum'
+# Activity: flash trades tab first, wallet activity one tap away
+- tapOn:
+    id: activity-button
+- extendedWaitUntil:
+    visible:
+      id: flash-trades-list
+    timeout: 30000
+- assertVisible: 'No flash trades yet'
+- takeScreenshot: 03a-activity-trades
+- tapOn:
+    id: activity-tab-wallet
+- assertNotVisible: '.*went wrong.*'
+- tapOn:
+    id: activity-tab-trades
+# Wallets sheet: Solana address derived from the same phrase, with copy
+- tapOn:
+    id: activity-change-wallet
+- extendedWaitUntil:
+    visible:
+      id: flash-sol-chip
+    timeout: 30000
+- tapOn:
+    id: flash-sol-chip
+- runFlow:
+    when:
+      visible: '.*PIN.*'
+    commands:
+      - tapOn:
+          text: '1'
+          repeat: 4
+          delay: 800
+- extendedWaitUntil:
+    visible: 'Solana address ready and copied'
+    timeout: 60000
+- takeScreenshot: 03b-solana-address
+- tapOn: 'OK'
+- assertVisible: 'SOL .*….* ⧉'
+- back
+- back
+- extendedWaitUntil:
+    visible:
+      id: wallet-screen
+    timeout: 30000
+- assertNotVisible: '.*went wrong.*'
 - runFlow:
     when:
       visible:
@@ -82,6 +136,39 @@ env:
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 04-control
+# Borrowing settings: pick BNB, change max borrow, save
+- scrollUntilVisible:
+    element:
+      id: flash-borrow-settings
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: flash-borrow-chain-BNB
+- assertVisible: 'Trade on BNB'
+- tapOn:
+    id: flash-borrow-max
+- eraseText: 12
+- inputText: '25000'
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: flash-borrow-save
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: flash-borrow-save
+- extendedWaitUntil:
+    visible: 'BNB borrowing rules updated.*'
+    timeout: 10000
+- tapOn: 'OK'
+- scrollUntilVisible:
+    element:
+      id: flash-executors
+    direction: DOWN
+    timeout: 20000
+- assertVisible: 'Executors.*'
+- assertVisible: 'Ethereum'
+- takeScreenshot: 04a-control-settings
 - runFlow:
     when:
       visible:
@@ -102,6 +189,35 @@ env:
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 05-deals
+- assertVisible: 'Live · 5 chains.*'
+- assertNotVisible: '.*Feed error.*'
+- assertNotVisible: '.*missing revert data.*'
+- assertVisible: 'BNB'
+- assertVisible: 'SOL'
+# Let the first live scan land, then open a deal's detail sheet if one is listed
+- extendedWaitUntil:
+    notVisible: '.*scanning….*'
+    timeout: 240000
+    optional: true
+- takeScreenshot: 05a-deals-scanned
+- assertNotVisible: '.*went wrong.*'
+- runFlow:
+    when:
+      visible:
+        id: 'flash-deal-.*'
+    commands:
+      - tapOn:
+          id: 'flash-deal-.*'
+          index: 0
+      - extendedWaitUntil:
+          visible:
+            id: flash-deal-sheet
+          timeout: 15000
+      - assertVisible: 'Calculator'
+      - assertVisible: 'Estimated profit'
+      - takeScreenshot: 05b-deal-sheet
+      - back
+- assertNotVisible: '.*went wrong.*'
 - runFlow:
     when:
       visible:
@@ -122,6 +238,18 @@ env:
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 06-earnings
+- assertVisible:
+    id: flash-pnl-card
+- assertVisible: 'PnL by chain.*'
+- scrollUntilVisible:
+    element:
+      id: flash-balances
+    direction: DOWN
+    timeout: 20000
+- assertVisible: 'Solana'
+- assertVisible: 'Fund Wallet'
+- assertNotVisible: 'Recent fills'
+- takeScreenshot: 06a-balances
 - runFlow:
     when:
       visible:

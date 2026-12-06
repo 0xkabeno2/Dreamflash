@@ -25,8 +25,23 @@ export PATH="$HOME/.maestro/bin:$PATH"
 STATUS=0
 export MAESTRO_CLI_NO_ANALYTICS=1
 export MAESTRO_DRIVER_STARTUP_TIMEOUT=120000
-timeout 1200 maestro test -e DF_TEST_SEED="${DF_TEST_SEED:-}" e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
+run_walk() {
+  timeout 1500 maestro test -e DF_TEST_SEED="${DF_TEST_SEED:-}" e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || return $?
+}
+is_infra() {
+  grep -qE "DeviceServerDied|device .* not found|UNAVAILABLE|Device offline" "$OUT/maestro.xml" 2>/dev/null || [ "$1" = 124 ]
+}
+run_walk || STATUS=$?
 echo "maestro exit: $STATUS"
+# One retry only for an emulator/driver death. A second infra death FAILS the run: green means the walk really passed.
+if [ $STATUS != 0 ] && is_infra $STATUS; then
+  echo "::warning::Emulator/driver died mid-walk (exit $STATUS); retrying the full walk once"
+  mv "$OUT/maestro" "$OUT/maestro-attempt1" 2>/dev/null || true
+  cp "$OUT/maestro.xml" "$OUT/maestro-attempt1.xml" 2>/dev/null || true
+  STATUS=0
+  run_walk || STATUS=$?
+  echo "maestro exit (retry): $STATUS"
+fi
 
 sleep 10
 timeout 30 adb exec-out screencap -p > "$OUT/final.png" || true
@@ -63,13 +78,11 @@ echo "----- crash excerpt -----"
 grep -E -A60 "DREAMFLASH_CRASH|FATAL EXCEPTION|Fatal signal|ReactNativeJS.*(Error|Exception)" "$OUT/logcat-app.txt" | head -250
 
 # Gate: the app must open cold, never crash, and the Maestro walk (import wallet + every tab)
-# must pass. Only an emulator/driver death (infrastructure) is downgraded to a warning.
+# must pass. An emulator death gets one full retry; it never counts as green.
 if [ $CRASH = 1 ]; then exit 1; fi
 if [ $STATUS != 0 ]; then
-  if grep -qE "DeviceServerDied|device .* not found|UNAVAILABLE|Device offline" "$OUT/maestro.xml" 2>/dev/null || [ $STATUS = 124 ]; then
-    echo "::warning::Emulator/driver died mid-walk (infra, exit $STATUS); no app crash seen"
-  else
-    echo "Maestro walk FAILED on an app assertion (exit $STATUS)"; exit 1
-  fi
+  echo "Maestro walk FAILED (exit $STATUS)"; exit 1
 fi
+grep -q 'failures="0"' "$OUT/maestro.xml" 2>/dev/null || { echo "Maestro report does not show a clean pass"; exit 1; }
+echo "[Passed] full walk"
 exit 0

@@ -33,7 +33,9 @@ export const FlashDealCard = memo(function FlashDealCard({
   style?: ViewStyle;
 }) {
   const chain = FLASH_CHAINS[deal.chainId];
-  const status = deal.liquidatable ? 'LIQUIDATABLE' : `HF ${deal.healthFactor.toFixed(3)}`;
+  const isArb = deal.kind === 'arb';
+  const status = isArb ? (deal.liquidatable ? 'GAP OPEN' : 'SWAP') : deal.healthFactor < 1 ? 'LIQUIDATABLE' : `HF ${deal.healthFactor.toFixed(3)}`;
+  const hot = deal.liquidatable || (!isArb && deal.healthFactor < 1);
 
   return (
     <ButtonPressAnimation onPress={() => onPress?.(deal.id)} scaleTo={0.98} style={style}>
@@ -45,9 +47,9 @@ export const FlashDealCard = memo(function FlashDealCard({
             </Text>
           </View>
           <Text color="label" size="17pt" weight="heavy" numberOfLines={1} style={styles.title}>
-            {deal.protocol}
+            {isArb ? `Swap · ${deal.user}` : deal.protocol}
           </Text>
-          <Text color={deal.liquidatable ? { custom: '#FA423C' } : 'labelTertiary'} size="13pt" weight="heavy">
+          <Text color={hot ? { custom: isArb ? '#1DB954' : '#FA423C' } : 'labelTertiary'} size="13pt" weight="heavy">
             {status}
           </Text>
         </View>
@@ -56,18 +58,18 @@ export const FlashDealCard = memo(function FlashDealCard({
         <View style={styles.row}>
           <View style={styles.side}>
             <Text color="labelTertiary" size="13pt" weight="bold">
-              Collateral
+              {isArb ? 'Route' : 'Collateral'}
             </Text>
             <Text color="label" size="17pt" weight="heavy" numberOfLines={1}>
-              {`${deal.collateral.symbol}  ${usd(deal.collateral.usd)}`}
+              {isArb ? deal.protocol : `${deal.collateral.symbol}  ${usd(deal.collateral.usd)}`}
             </Text>
           </View>
           <View style={styles.meta}>
             <Text color="labelSecondary" size="13pt" weight="heavy" align="right">
-              {`+${((deal.bonus - 1) * 100).toFixed(1)}%`}
+              {isArb ? `-${usd(deal.gasUsd)}` : `+${((deal.bonus - 1) * 100).toFixed(1)}%`}
             </Text>
             <Text color="labelQuaternary" size="11pt" weight="bold" align="right">
-              bonus
+              {isArb ? 'gas' : 'bonus'}
             </Text>
           </View>
         </View>
@@ -76,10 +78,10 @@ export const FlashDealCard = memo(function FlashDealCard({
         <View style={styles.row}>
           <View style={styles.side}>
             <Text color="labelTertiary" size="13pt" weight="bold">
-              Debt
+              {isArb ? 'Flash borrow' : 'Debt'}
             </Text>
             <Text color="label" size="17pt" weight="heavy" numberOfLines={1}>
-              {`${deal.debt.symbol}  ${usd(deal.debt.usd)}`}
+              {`${deal.debt.symbol}  ${usd(isArb ? deal.debtToCoverUsd : deal.debt.usd)}`}
             </Text>
           </View>
           <LightningButton
@@ -87,7 +89,7 @@ export const FlashDealCard = memo(function FlashDealCard({
             color={deal.liquidatable && deal.estProfitUsd > 0 ? '#1DB954' : undefined}
             disabled={firing || !deal.liquidatable}
             label={firing ? '…' : `⚡ ${usd(deal.estProfitUsd)}`}
-            sublabel={deal.liquidatable ? 'est. profit' : 'watching'}
+            sublabel={deal.liquidatable ? 'fire' : 'watching'}
             onPress={() => onFire(deal.id)}
           />
         </View>
