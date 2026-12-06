@@ -53,6 +53,7 @@ export function FlashTradesList() {
   return (
     <FlatList
       testID="flash-trades-list"
+      style={styles.list}
       data={fills}
       keyExtractor={f => f.id}
       renderItem={({ item }) => <TradeRow f={item} isDarkMode={isDarkMode} />}
@@ -73,6 +74,7 @@ export function FlashTradesList() {
 
 const styles = StyleSheet.create({
   content: { paddingHorizontal: 20, paddingBottom: 60, flexGrow: 1 },
+  list: { flex: 1 },
   row: { paddingVertical: 14, borderBottomWidth: 1 },
   badge: { height: 22, paddingHorizontal: 6, borderRadius: 8, justifyContent: 'center' },
   empty: { paddingTop: 80, paddingHorizontal: 32, gap: 10 },

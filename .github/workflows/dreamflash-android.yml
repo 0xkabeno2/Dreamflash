@@ -183,7 +183,7 @@ jobs:
         run: |
           yarn tsc --noEmit > tsc.txt 2>&1 || true
           echo "total tsc error lines: $(grep -c 'error TS' tsc.txt || true)"
-          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket|src/hooks/useAccountAccentColor|src/components/asset-list/RecyclerAssetList2/index.tsx|src/components/asset-list/RecyclerAssetList2/profile-header/ProfileActionButtonsRow.tsx|src/screens/change-wallet/components/AddressRow.tsx|src/screens/change-wallet/ChangeWalletSheet.tsx|src/screens/change-wallet/model.ts|src/screens/ProfileScreen.tsx)" tsc.txt > tsc-ours.txt || true
+          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket|src/hooks/useAccountAccentColor|src/components/asset-list/RecyclerAssetList2/index.tsx|src/components/asset-list/RecyclerAssetList2/profile-header/ProfileActionButtonsRow.tsx|src/screens/change-wallet/components/AddressRow.tsx|src/screens/change-wallet/ChangeWalletSheet.tsx|src/screens/change-wallet/model.ts|src/screens/ProfileScreen.tsx|src/screens/ActivitySheetScreen.tsx)" tsc.txt > tsc-ours.txt || true
           cat tsc-ours.txt
           { echo "## tsc (Dreamflash files)"; echo '```'; cat tsc-ours.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           test ! -s tsc-ours.txt
