@@ -11,11 +11,21 @@ adb logcat -c || true
 adb logcat -v threadtime > "$OUT/logcat-full.txt" 2>&1 &
 LOGCAT_PID=$!
 
+# Phase 1: plain cold launch, no Maestro. This alone answers "does the app open".
+adb shell monkey -p app.dream.flash -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || adb shell am start -n app.dream.flash/me.rainbow.MainActivity || true
+sleep 60
+adb exec-out screencap -p > "$OUT/00-cold-launch.png" || true
+COLD_PID=$(adb shell pidof app.dream.flash | tr -d '\r')
+echo "cold launch pid after 60s: '${COLD_PID}'"
+adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 && adb pull /sdcard/ui.xml "$OUT/00-cold-ui.xml" >/dev/null 2>&1 || true
+grep -o 'text="[^"]*"' "$OUT/00-cold-ui.xml" 2>/dev/null | head -40 || true
+adb shell am force-stop app.dream.flash || true
+
 export PATH="$HOME/.maestro/bin:$PATH"
 STATUS=0
 export MAESTRO_CLI_NO_ANALYTICS=1
 export MAESTRO_DRIVER_STARTUP_TIMEOUT=120000
-maestro test e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
+timeout 900 maestro test e2e/dreamflash/smoke.yaml --format junit --output "$OUT/maestro.xml" --test-output-dir "$OUT/maestro" || STATUS=$?
 echo "maestro exit: $STATUS"
 
 sleep 10
@@ -33,6 +43,8 @@ grep -E "ReactNativeJS|AndroidRuntime|DREAMFLASH|FATAL|libc |DEBUG  |Hermes|SoLo
 CRASH=0
 if grep -qE "DREAMFLASH_CRASH|FATAL EXCEPTION|Fatal signal|ReactNativeJS.*(Error|Exception)" "$OUT/logcat-app.txt"; then CRASH=1; fi
 [ -z "$PID" ] && CRASH=1
+[ -z "$COLD_PID" ] && CRASH=1
+grep -qi "went wrong" "$OUT/00-cold-ui.xml" 2>/dev/null && { echo "CRASH SCREEN on cold launch"; CRASH=1; }
 
 {
   echo "## Dreamflash emulator smoke"
