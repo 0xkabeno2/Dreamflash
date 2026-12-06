@@ -225,7 +225,7 @@ jobs:
           heap-size: 512M
           disk-size: 6000M
           force-avd-creation: true
-          emulator-options: -no-window -no-snapshot -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none -memory 3072
+          emulator-options: -no-window -no-snapshot -gpu guest -feature -Vulkan,-GLDirectMem -noaudio -no-boot-anim -camera-back none -camera-front none -memory 3072
           disable-animations: true
           script: bash .github/scripts/dreamflash-smoke.sh
       - uses: actions/upload-artifact@v4
