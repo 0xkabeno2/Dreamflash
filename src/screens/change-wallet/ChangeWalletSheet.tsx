@@ -557,7 +557,7 @@ export function ChangeWalletSheet() {
               {/* +3 to account for font size difference */}
               <Box position="absolute" style={{ right: 4, top: 32 + 3 }}>
                 <ConditionalWrap
-                  condition={!initialHasShownEditHintTooltip}
+                  condition={false && !initialHasShownEditHintTooltip} // Dreamflash: the hint covered the SOL chip
                   wrap={children => (
                     <FeatureHintTooltip
                       ref={featureHintTooltipRef}

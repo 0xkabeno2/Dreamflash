@@ -93,6 +93,7 @@ env:
     visible:
       id: flash-sol-chip
     timeout: 30000
+- assertNotVisible: 'Customize Your Wallets'
 - tapOn:
     id: flash-sol-chip
 - runFlow:
