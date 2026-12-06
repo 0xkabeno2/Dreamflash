@@ -178,7 +178,7 @@ export function ExecutorsCard({ inputStyle }: { inputStyle: object }) {
   return (
     <AccentColorProvider color={accentColor}>
     <GenericCard type="stretch" testID="flash-executors">
-      <Stack space="14px">
+      <Stack space="12px">
         <Text color="labelTertiary" size="13pt" weight="bold">
           Executors (one-time deploy per chain)
         </Text>

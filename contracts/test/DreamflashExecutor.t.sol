@@ -43,6 +43,10 @@ abstract contract LiquidationFork is Test {
     function fee() internal pure virtual returns (uint24);
 
     uint256 collAmt = 10 ether;
+    /// Share of collateral value borrowed (must stay under the reserve's LTV).
+    uint256 borrowPct = 75;
+    /// Oracle drop that makes the position liquidatable.
+    uint256 crashPct = 15;
 
     function setUp() public virtual {
         vm.createSelectFork(rpc());
@@ -58,8 +62,7 @@ abstract contract LiquidationFork is Test {
         uint256 pd = IOracle(oracle).getAssetPrice(debt());
         uint8 cd = IERC20Meta(coll()).decimals();
         uint8 dd = IERC20Meta(debt()).decimals();
-        // Borrow 75% of the collateral value in the debt asset.
-        uint256 borrowAmt = (collAmt * pc * 75 * (10 ** dd)) / (100 * pd * (10 ** cd));
+        uint256 borrowAmt = (collAmt * pc * borrowPct * (10 ** dd)) / (100 * pd * (10 ** cd));
         pool.borrow(debt(), borrowAmt, 2, 0, borrower);
         vm.stopPrank();
     }
@@ -77,19 +80,22 @@ abstract contract LiquidationFork is Test {
     function test_healthyPositionCannotBeFired() public {
         (, , , , , uint256 hf) = pool.getUserAccountData(borrower);
         assertGt(hf, 1e18);
+        uint256 amt = usdOfDebt(100);
         vm.prank(firer);
         vm.expectRevert();
-        exec.fire(coll(), debt(), borrower, usdOfDebt(100), router(), fee(), 0);
+        exec.fire(coll(), debt(), borrower, amt, router(), fee(), 0);
     }
 
     function test_liquidationPaysTheCaller() public {
-        _crash(15);
+        _crash(crashPct);
         (, , , , , uint256 hf) = pool.getUserAccountData(borrower);
         assertLt(hf, 1e18, "position should be liquidatable");
         uint256 beforeBal = IERC20(debt()).balanceOf(firer);
+        uint256 amt = usdOfDebt(200);
+        uint256 minP = usdOfDebt(1);
         vm.prank(firer);
-        uint256 profit = exec.fire(coll(), debt(), borrower, usdOfDebt(200), router(), fee(), usdOfDebt(1));
-        assertGt(profit, usdOfDebt(1), "should clear the minimum profit");
+        uint256 profit = exec.fire(coll(), debt(), borrower, amt, router(), fee(), minP);
+        assertGt(profit, minP, "should clear the minimum profit");
         assertEq(IERC20(debt()).balanceOf(firer) - beforeBal, profit, "profit goes to whoever fired");
         assertEq(IERC20(debt()).balanceOf(address(exec)), 0, "contract keeps nothing");
         assertEq(IERC20(coll()).balanceOf(address(exec)), 0, "no collateral left behind");
@@ -97,10 +103,12 @@ abstract contract LiquidationFork is Test {
     }
 
     function test_revertsBelowMinProfit() public {
-        _crash(15);
+        _crash(crashPct);
+        uint256 amt = usdOfDebt(100);
+        uint256 minP = usdOfDebt(1_000_000);
         vm.prank(firer);
         vm.expectRevert();
-        exec.fire(coll(), debt(), borrower, usdOfDebt(100), router(), fee(), usdOfDebt(1_000_000));
+        exec.fire(coll(), debt(), borrower, amt, router(), fee(), minP);
     }
 
     function test_callbackOnlyFromPool() public {
@@ -155,6 +163,8 @@ contract BnbLiquidationFork is LiquidationFork {
 
     function setUp() public override {
         collAmt = 20 ether; // WBNB: keep the position well above Aave's ~$1k dust floor
+        borrowPct = 55; // WBNB has a lower LTV on Aave BNB
+        crashPct = 30;
         super.setUp();
     }
 }
