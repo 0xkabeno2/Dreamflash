@@ -86,6 +86,8 @@ export const API_PRESETS: ApiPreset[] = [
 export function fillTemplate(template: string, key: string, chainId: FlashChainId, preset?: ApiPreset): string {
   if (!template) return '';
   const net = preset?.nets[chainId];
+  // a preset only serves the chains it lists (NodeReal is BNB only, Helius is Solana only)
+  if (preset && !net) return '';
   if (template.includes('{net}') && !net) return '';
   const url = template.split('{key}').join(encodeURIComponent(key)).split('{net}').join(net ?? '');
   return /^(https|wss):\/\/[^\s]+$/i.test(url) ? url : '';
