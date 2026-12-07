@@ -254,7 +254,11 @@ env:
             id: flash-deal-sheet
           timeout: 15000
       - assertVisible: 'Calculator.*'
-      - assertVisible: 'Estimated profit'
+      # the sheet lists every collateral now, so the result sits below the fold
+      - scrollUntilVisible:
+          element: 'Estimated profit'
+          direction: DOWN
+          timeout: 15000
       - takeScreenshot: 05b-deal-sheet
       - back
 - assertNotVisible: '.*went wrong.*'
