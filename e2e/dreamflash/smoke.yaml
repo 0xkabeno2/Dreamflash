@@ -350,11 +350,13 @@ env:
     timeout: 20000
 # The APIs row sits below the fold on small screens.
 - scrollUntilVisible:
-    element: 'APIs'
+    element:
+      id: flash-apis-row
     direction: DOWN
     timeout: 20000
     centerElement: true
-- tapOn: 'APIs'
+- tapOn:
+    id: flash-apis-row
 - extendedWaitUntil:
     visible:
       id: flash-api-add
