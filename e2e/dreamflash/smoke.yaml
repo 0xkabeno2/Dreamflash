@@ -149,7 +149,7 @@ env:
 # Bring the whole card clear of the tab bar before tapping its chips.
 - scrollUntilVisible:
     element:
-      id: flash-borrow-max
+      id: flash-borrow-amount
     direction: DOWN
     timeout: 20000
     centerElement: true
