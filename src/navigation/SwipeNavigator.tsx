@@ -87,8 +87,8 @@ const TAB_BAR_ICONS = {
   [Routes.DISCOVER_SCREEN]: 'tabDiscover',
   [Routes.DAPP_BROWSER_SCREEN]: 'tabDappBrowser',
   [Routes.PROFILE_SCREEN]: 'tabActivity',
-  [Routes.SPORTS_SCREEN]: 'tabSports',
-  [Routes.RNBW_MEMBERSHIP_SCREEN]: 'tabMembership',
+  [Routes.SPORTS_SCREEN]: 'tabFlash', // Dreamflash: Flash Deals bolt
+  [Routes.RNBW_MEMBERSHIP_SCREEN]: 'tabFireball', // Dreamflash: Earnings fireball
   [Routes.RNBW_REWARDS_SCREEN]: 'tabPoints',
 } as const;
 

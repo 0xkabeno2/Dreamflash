@@ -1,34 +1,35 @@
 import { type FlashChainId } from './chains';
 
 /**
- * How the user wants to flash-borrow on one chain. The calculator, the scan and the fire
- * button all read these, so a deal only shows as fireable when it fits them.
+ * How the user wants to fire on one chain. The scanner does NOT read these: it always scans
+ * every chain at its own probe sizes and shows each deal's real size and profit. These rules
+ * only decide whether, and how big, a deal is fired.
  */
 export type BorrowSettings = {
-  /** Scan and fire on this chain. */
+  /** Fire on this chain (the scan runs either way). */
   enabled: boolean;
-  /** Biggest flash loan per trade, in USD. */
-  maxBorrowUsd: number;
-  /** Arbitrage loan size, in USD (swap deals are quoted at this size, capped by maxBorrowUsd). */
-  arbSizeUsd: number;
-  /** Do not fire below this estimated profit, in USD. The contract reverts below it too. */
+  /** Fire automatically when a deal passes every rule while the app is open. */
+  autoFire: boolean;
+  /** Flash loan size used at fire time, in USD, for liquidations and swaps. Any value. */
+  borrowUsd: number;
+  /** Do not fire below this profit, in USD (re-quoted at borrowUsd). The contract reverts below it too. */
   minProfitUsd: number;
   /** Skip deals whose gas would cost more than this, in USD. */
   maxGasUsd: number;
-  /** Swap cost + slippage assumed when selling seized collateral, in percent. */
+  /** Advanced: swap cost + slippage buffer, in percent. */
   slippagePct: number;
-  /** Fire automatically when a deal fits every rule above. */
-  autoFire: boolean;
 };
+
+/** Settings saved by v0.3.0 and earlier. */
+type LegacyBorrow = Partial<BorrowSettings> & { maxBorrowUsd?: number; arbSizeUsd?: number };
 
 const BASE: BorrowSettings = {
   enabled: true,
-  maxBorrowUsd: 50_000,
-  arbSizeUsd: 5_000,
+  autoFire: false,
+  borrowUsd: 50_000,
   minProfitUsd: 1,
   maxGasUsd: 1,
   slippagePct: 0.3,
-  autoFire: false,
 };
 
 export const DEFAULT_BORROW: Record<FlashChainId, BorrowSettings> = {
@@ -36,9 +37,25 @@ export const DEFAULT_BORROW: Record<FlashChainId, BorrowSettings> = {
   42161: { ...BASE },
   56: { ...BASE },
   1: { ...BASE, maxGasUsd: 15, minProfitUsd: 20 },
-  101: { ...BASE, maxGasUsd: 0.05 },
+  101: { ...BASE, borrowUsd: 5_000, maxGasUsd: 0.05 },
 };
 
-export function borrowFor(all: Partial<Record<FlashChainId, BorrowSettings>> | undefined, chainId: FlashChainId): BorrowSettings {
-  return { ...DEFAULT_BORROW[chainId], ...(all?.[chainId] ?? {}) };
+/** Old maxBorrowUsd becomes the new borrow amount; arbSizeUsd is dropped. Pure, covered by CI. */
+export function migrateBorrow(saved: LegacyBorrow | undefined, defaults: BorrowSettings): BorrowSettings {
+  if (!saved) return { ...defaults };
+  const rest: LegacyBorrow = { ...saved };
+  const maxBorrowUsd = rest.maxBorrowUsd;
+  delete rest.maxBorrowUsd;
+  delete rest.arbSizeUsd;
+  const out: BorrowSettings = { ...defaults, ...rest };
+  if (rest.borrowUsd === undefined && typeof maxBorrowUsd === 'number' && maxBorrowUsd > 0) out.borrowUsd = maxBorrowUsd;
+  if (!Number.isFinite(out.borrowUsd) || out.borrowUsd <= 0) out.borrowUsd = defaults.borrowUsd;
+  return out;
 }
+
+export function borrowFor(all: Partial<Record<FlashChainId, LegacyBorrow>> | undefined, chainId: FlashChainId): BorrowSettings {
+  return migrateBorrow(all?.[chainId], DEFAULT_BORROW[chainId]);
+}
+
+/** Fixed sizes the scanner quotes swaps at, in USD. The best one is shown on the card. */
+export const ARB_PROBE_USD = [1_000, 10_000, 50_000];

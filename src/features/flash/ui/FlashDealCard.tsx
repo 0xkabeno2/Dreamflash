@@ -61,7 +61,7 @@ export const FlashDealCard = memo(function FlashDealCard({
               {isArb ? 'Route' : 'Collateral'}
             </Text>
             <Text color="label" size="17pt" weight="heavy" numberOfLines={1}>
-              {isArb ? deal.protocol : `${deal.collateral.symbol}  ${usd(deal.collateral.usd)}`}
+              {isArb ? deal.protocol : `${deal.collateral.symbol}  ${usd(deal.collateralTotalUsd ?? deal.collateral.usd)}`}
             </Text>
           </View>
           <View style={styles.meta}>
@@ -81,15 +81,15 @@ export const FlashDealCard = memo(function FlashDealCard({
               {isArb ? 'Flash borrow' : 'Debt'}
             </Text>
             <Text color="label" size="17pt" weight="heavy" numberOfLines={1}>
-              {`${deal.debt.symbol}  ${usd(isArb ? deal.debtToCoverUsd : deal.debt.usd)}`}
+              {`${deal.debt.symbol}  ${usd(isArb ? deal.debtToCoverUsd : deal.debtTotalUsd ?? deal.debt.usd)}`}
             </Text>
           </View>
           <LightningButton
             isDarkMode={isDarkMode}
             color={deal.liquidatable && deal.estProfitUsd > 0 ? '#1DB954' : undefined}
             disabled={firing || !deal.liquidatable}
-            label={firing ? '…' : `⚡ ${usd(deal.estProfitUsd)}`}
-            sublabel={deal.liquidatable ? 'fire' : 'watching'}
+            label={firing ? '…' : deal.partial ? '…' : `⚡ ${usd(deal.estProfitUsd)}`}
+            sublabel={deal.partial ? 'watching' : `at ${usd(deal.debtToCoverUsd)}`}
             onPress={() => onFire(deal.id)}
           />
         </View>

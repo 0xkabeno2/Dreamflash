@@ -1,4 +1,3 @@
-import { AppIconSettingsSection } from '@/features/app-icon/components/AppIconSettingsSection';
 import { DevSection } from '@/features/debug/screens/DevSection';
 import * as i18n from '@/languages';
 import Routes from '@/navigation/routesNames';
@@ -10,11 +9,13 @@ import { NetworkSection } from './components/NetworkSection';
 import { NotificationsSection } from './components/NotificationsSection';
 import { PrivacySection } from './components/PrivacySection';
 import { FlashLogsSection } from '@/features/flash/debug/FlashLogsSection';
+import { ApisSection } from '@/features/flash/ui/ApisSection';
 
 export const SettingsPages = {
+  // Dreamflash: the (removed) app icon slot hosts Settings → APIs.
   appIcon: {
-    component: AppIconSettingsSection,
-    getTitle: () => i18n.t(i18n.l.settings.app_icon),
+    component: ApisSection,
+    getTitle: () => 'APIs',
     key: Routes.SETTINGS_SECTION_APP_ICON,
   },
   backup: {

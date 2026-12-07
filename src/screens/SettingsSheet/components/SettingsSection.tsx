@@ -230,6 +230,14 @@ export const SettingsSection = ({
       <Menu>
         <MenuItem
           hasRightArrow
+          leftComponent={<MenuItem.TextIcon icon="🔌" isEmoji />}
+          onPress={onPressAppIcon}
+          size={52}
+          testID="flash-apis-row"
+          titleComponent={<MenuItem.Title text="APIs" />}
+        />
+        <MenuItem
+          hasRightArrow
           leftComponent={<MenuItem.TextIcon icon="🧾" isEmoji />}
           onPress={onPressSupport}
           size={52}

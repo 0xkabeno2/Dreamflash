@@ -311,16 +311,7 @@ export const WalletsAndBackup = () => {
               />
             </Menu>
 
-            <Box>
-              <Menu description={i18n.t(i18n.l.back_up.cloud.enable_cloud_backups_description)}>
-                <BackUpMenuItem
-                  title={i18n.t(i18n.l.back_up.cloud.enable_cloud_backups)}
-                  backupState={status}
-                  disabled={isCloudBackupDisabled}
-                  onPress={enableCloudBackups}
-                />
-              </Menu>
-            </Box>
+            {/* Dreamflash: cloud backup removed */}
 
             <Stack space={'24px'}>
               {sortedWallets.map(({ id, name, backedUp, backupFile, backupType, imported, addresses }) => {

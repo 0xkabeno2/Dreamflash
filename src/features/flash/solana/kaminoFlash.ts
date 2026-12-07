@@ -21,7 +21,13 @@ const TOKEN_PROGRAM = 'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA';
 const ATA_PROGRAM = 'ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL';
 const SYSVAR_IX = 'Sysvar1nstructions1111111111111111111111111';
 const COMPUTE_BUDGET = 'ComputeBudget111111111111111111111111111111';
-const JUP = 'https://lite-api.jup.ag/swap/v1';
+const JUP_FREE = 'https://lite-api.jup.ag/swap/v1';
+/** Jupiter endpoint in use: the free one, or the user's keyed one from Settings → APIs. */
+export const jupConfig: { base: string; headers: Record<string, string> } = { base: JUP_FREE, headers: {} };
+export function setJupiterApi(base?: string, headers?: Record<string, string>) {
+  jupConfig.base = base ? base.replace(/\/$/, '') : JUP_FREE;
+  jupConfig.headers = base ? headers ?? {} : {};
+}
 
 const BORROW_DISC = [135, 231, 52, 167, 7, 52, 212, 193];
 const REPAY_DISC = [185, 117, 0, 203, 96, 245, 180, 186];
@@ -171,11 +177,16 @@ function computeIxs(units: number, microLamports: number): Ix[] {
 
 // ============ Jupiter ====================================================== //
 
+/** Venue label meaning: let Jupiter route through up to 3 pools on any venue. */
+export const MULTI_HOP = '*';
+
 export type JupQuote = { outAmount: string; inAmount: string; [k: string]: unknown };
 
 export async function jupQuote(inputMint: string, outputMint: string, amount: bigint, dex: string, fetchFn: typeof fetch = fetch): Promise<JupQuote> {
-  const url = `${JUP}/quote?inputMint=${inputMint}&outputMint=${outputMint}&amount=${amount}&slippageBps=50&onlyDirectRoutes=true&dexes=${encodeURIComponent(dex)}`;
-  const res = await fetchFn(url);
+  // dex '*' = Jupiter's own multi-hop routing over every venue (kept small so the tx fits).
+  const route = dex === MULTI_HOP ? 'onlyDirectRoutes=false&maxAccounts=20' : `onlyDirectRoutes=true&dexes=${encodeURIComponent(dex)}`;
+  const url = `${jupConfig.base}/quote?inputMint=${inputMint}&outputMint=${outputMint}&amount=${amount}&slippageBps=50&${route}`;
+  const res = await fetchFn(url, { headers: jupConfig.headers });
   if (!res.ok) throw new Error(`jupiter quote ${res.status}`);
   const q = (await res.json()) as JupQuote;
   if (!q.outAmount) throw new Error('no route');
@@ -183,9 +194,9 @@ export async function jupQuote(inputMint: string, outputMint: string, amount: bi
 }
 
 async function jupInstructions(quote: JupQuote, user: string, fetchFn: typeof fetch) {
-  const res = await fetchFn(`${JUP}/swap-instructions`, {
+  const res = await fetchFn(`${jupConfig.base}/swap-instructions`, {
     method: 'POST',
-    headers: { 'content-type': 'application/json' },
+    headers: { 'content-type': 'application/json', ...jupConfig.headers },
     body: JSON.stringify({ quoteResponse: quote, userPublicKey: user, wrapAndUnwrapSol: false, useSharedAccounts: true, dynamicComputeUnitLimit: false }),
   });
   if (!res.ok) throw new Error(`jupiter swap-instructions ${res.status}`);

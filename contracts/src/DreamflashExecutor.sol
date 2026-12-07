@@ -45,6 +45,15 @@ contract DreamflashExecutor {
 
     uint8 private constant KIND_LIQUIDATION = 1;
     uint8 private constant KIND_ARB = 2;
+    uint8 private constant KIND_MULTI = 3;
+    uint256 private constant MAX_HOPS = 4;
+
+    /// One swap of a multi-hop route: tokenIn is the previous hop's tokenOut (the loan asset first).
+    struct Hop {
+        address router;
+        address tokenOut;
+        uint24 fee;
+    }
 
     struct Job {
         uint8 kind;
@@ -63,9 +72,11 @@ contract DreamflashExecutor {
     error NoCaller();
     error Unprofitable(uint256 got, uint256 needed);
     error TransferFailed();
+    error BadRoute();
 
     event Fired(address indexed caller, address indexed user, address collateral, address debt, uint256 debtCovered, uint256 profit);
     event Arbed(address indexed caller, address asset, address mid, uint256 amount, uint256 profit);
+    event MultiArbed(address indexed caller, address asset, uint256 hops, uint256 amount, uint256 profit);
 
     // Set for the duration of one call so executeOperation knows who fired.
     address private transient_caller;
@@ -96,7 +107,7 @@ contract DreamflashExecutor {
         uint256 minProfit
     ) external guarded returns (uint256 profit) {
         Job memory job = Job(KIND_LIQUIDATION, msg.sender, collateral, user, router, swapFee, address(0), 0);
-        profit = _flash(debt, debtToCover, job, minProfit);
+        profit = _flash(debt, debtToCover, abi.encode(job, new Hop[](0)), minProfit);
         emit Fired(msg.sender, user, collateral, debt, debtToCover, profit);
     }
 
@@ -112,13 +123,22 @@ contract DreamflashExecutor {
         uint256 minProfit
     ) external guarded returns (uint256 profit) {
         Job memory job = Job(KIND_ARB, msg.sender, mid, address(0), router1, fee1, router2, fee2);
-        profit = _flash(asset, amount, job, minProfit);
+        profit = _flash(asset, amount, abi.encode(job, new Hop[](0)), minProfit);
         emit Arbed(msg.sender, asset, mid, amount, profit);
     }
 
-    function _flash(address asset, uint256 amount, Job memory job, uint256 minProfit) private returns (uint256 profit) {
+    /// Flash-borrow `amount` of `asset` and run 2 to 4 swaps that end back in `asset`
+    /// (triangular and longer routes), each on its own router and pool fee.
+    function arbMulti(address asset, uint256 amount, Hop[] calldata hops, uint256 minProfit) external guarded returns (uint256 profit) {
+        if (hops.length < 2 || hops.length > MAX_HOPS || hops[hops.length - 1].tokenOut != asset) revert BadRoute();
+        Job memory job = Job(KIND_MULTI, msg.sender, address(0), address(0), address(0), 0, address(0), 0);
+        profit = _flash(asset, amount, abi.encode(job, hops), minProfit);
+        emit MultiArbed(msg.sender, asset, hops.length, amount, profit);
+    }
+
+    function _flash(address asset, uint256 amount, bytes memory params, uint256 minProfit) private returns (uint256 profit) {
         uint256 before = IERC20(asset).balanceOf(address(this));
-        IPool(provider.getPool()).flashLoanSimple(address(this), asset, amount, abi.encode(job), 0);
+        IPool(provider.getPool()).flashLoanSimple(address(this), asset, amount, params, 0);
         uint256 afterBal = IERC20(asset).balanceOf(address(this));
         profit = afterBal - before;
         if (profit < minProfit) revert Unprofitable(profit, minProfit);
@@ -133,7 +153,7 @@ contract DreamflashExecutor {
         address pool = provider.getPool();
         if (msg.sender != pool) revert NotPool();
         if (initiator != address(this)) revert NotSelf();
-        Job memory job = abi.decode(params, (Job));
+        (Job memory job, Hop[] memory hops) = abi.decode(params, (Job, Hop[]));
         if (job.caller == address(0) || job.caller != transient_caller) revert NoCaller();
 
         if (job.kind == KIND_LIQUIDATION) {
@@ -144,6 +164,13 @@ contract DreamflashExecutor {
         } else if (job.kind == KIND_ARB) {
             uint256 got = _swap(job.router1, asset, job.other, job.fee1, amount);
             _swap(job.router2, job.other, asset, job.fee2, got);
+        } else if (job.kind == KIND_MULTI) {
+            address tokenIn = asset;
+            uint256 amt = amount;
+            for (uint256 i = 0; i < hops.length; i++) {
+                amt = _swap(hops[i].router, tokenIn, hops[i].tokenOut, hops[i].fee, amt);
+                tokenIn = hops[i].tokenOut;
+            }
         } else {
             revert NoCaller();
         }

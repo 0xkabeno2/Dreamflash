@@ -23,6 +23,9 @@ import { type FlashDeal } from '../core/aaveScanner';
 import { useFlashStore, type ChainFilter } from '../data/flashStore';
 import { FlashDealCard } from './FlashDealCard';
 import { FlashDealSheet } from './FlashDealSheet';
+import { GhostPanel, GhostToggle } from './GhostPanel';
+import { applyUserApis, useApiStore } from '../data/apiStore';
+import { startSniper } from '../data/sniper';
 
 /** How often the phone feed rescans while this tab is open. */
 const SCAN_INTERVAL_MS = 30_000;
@@ -44,20 +47,34 @@ export function FlashDealsScreen() {
   const scanning = useFlashStore(s => s.scanning);
   const killSwitch = useFlashStore(s => s.killSwitch);
   const scans = useFlashStore(s => s.scans);
-  const borrow = useFlashStore(s => s.borrow);
-  const enabledChains = useMemo(() => useFlashStore.getState().enabledChains(), [borrow]); // eslint-disable-line react-hooks/exhaustive-deps
   const firingMap = useFlashStore(s => s.firing);
   const [openId, setOpenId] = useState<string | null>(null);
   const openDeal = useMemo(() => deals.find(d => d.id === openId) ?? null, [deals, openId]);
 
   useOnTabReselect(() => listRef.current?.scrollToOffset({ offset: 0, animated: true }));
 
+  const ghost = useFlashStore(s => s.ghost);
+  const apis = useApiStore(s => s.apis);
+
   useEffect(() => {
+    let stop: (() => void) | undefined;
+    let cancelled = false;
     const run = () => useFlashStore.getState().scan();
-    run();
+    applyUserApis()
+      .catch(() => undefined)
+      .finally(() => {
+        if (cancelled) return;
+        run();
+        // WSS block subscriptions from the user's APIs re-check near positions every block
+        stop = startSniper();
+      });
     const t = setInterval(run, SCAN_INTERVAL_MS);
-    return () => clearInterval(t);
-  }, []);
+    return () => {
+      cancelled = true;
+      clearInterval(t);
+      stop?.();
+    };
+  }, [apis]);
 
   const visible = useMemo(() => (filter === 'all' ? deals : deals.filter(d => d.chainId === filter)), [deals, filter]);
 
@@ -72,8 +89,8 @@ export function FlashDealsScreen() {
   );
 
   const backgroundColor = isDarkMode ? SPORTS_BACKGROUND_COLOR_DARK : SPORTS_BACKGROUND_COLOR_LIGHT;
-  const watchedCount = enabledChains.reduce((n, id) => n + (scans[id]?.borrowers.length ?? 0), 0);
-  const lastError = enabledChains.map(id => scans[id]?.error).find(Boolean);
+  const watchedCount = FLASH_CHAIN_LIST.map(c => c.id).reduce((n, id) => n + (scans[id]?.borrowers.length ?? 0), 0);
+  const lastError = FLASH_CHAIN_LIST.map(c => scans[c.id]?.error).find(Boolean);
   const swapRoutes = deals.filter(d => d.kind === 'arb').length;
 
   const header = (
@@ -86,13 +103,14 @@ export function FlashDealsScreen() {
           </Text>
         </View>
         <View style={styles.controls}>
+          <GhostToggle />
           <AccountImage />
         </View>
       </View>
       <Text color="labelTertiary" size="13pt" weight="bold" style={styles.sub}>
         {killSwitch
           ? 'Kill switch on. Scanning stopped.'
-          : `Live · ${enabledChains.length} chains · ${watchedCount} borrowers · ${swapRoutes} swap routes${scanning ? ' · scanning…' : ''}`}
+          : `${ghost ? 'Ghost · ' : ''}Live · ${FLASH_CHAIN_LIST.length} chains · ${watchedCount} borrowers · ${swapRoutes} swap routes${scanning ? ' · scanning…' : ''}`}
       </Text>
     </View>
   );
@@ -116,6 +134,7 @@ export function FlashDealsScreen() {
             style={styles.card}
           />
         )}
+        ListHeaderComponent={<GhostPanel isDarkMode={isDarkMode} />}
         onScroll={onScroll}
         contentContainerStyle={[styles.content, { paddingBottom: bottom + 80 }]}
         refreshControl={<RefreshControl onRefresh={() => useFlashStore.getState().scan()} />}

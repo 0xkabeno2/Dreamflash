@@ -9,6 +9,8 @@ import { getHdPath, WalletLibraryType } from '@/features/wallet/core/walletLibra
 import { saveSolanaKey } from '@/features/wallet/data/solanaKeychain';
 import { loadSeedPhraseAndMigrateIfNeeded } from '@/model/wallet';
 
+import { normalizeFlashPhrase } from '../core/phrase';
+
 const storage = createMMKV({ id: 'dreamflash-solana' });
 
 /**
@@ -53,26 +55,40 @@ export function useFlashSolanaAddress(evmAddress?: string) {
  * phrase, so they cannot have a derived Solana address.
  */
 export async function deriveFlashSolana(walletId: string, index: number, evmAddress: string): Promise<string> {
-  const phrase = await loadSeedPhraseAndMigrateIfNeeded(walletId);
-  if (!phrase || !isValidMnemonic(phrase)) throw new Error('This wallet was imported with a private key, so it has no recovery phrase to derive Solana from.');
-  let seed: Uint8Array | undefined;
+  let raw: string | null | undefined;
   try {
-    seed = await mnemonicToSeed(phrase);
-    const evm = HDNode.fromSeed(seed).derivePath(getHdPath({ type: WalletLibraryType.bip39, index })).address;
-    if (evm.toLowerCase() !== evmAddress.toLowerCase()) throw new Error('The recovery phrase does not match this account.');
-    const node = deriveSolanaAccountNode(seed, index);
-    try {
-      await saveSolanaKey(node.address, node.privateKey).catch(() => undefined);
-      useFlashSolanaStore.getState().put(solKey(evmAddress), node.address);
-      return node.address;
-    } finally {
-      node.privateKey.fill(0);
-      node.chainCode.fill(0);
-    }
-  } finally {
-    seed?.fill(0);
+    raw = await loadSeedPhraseAndMigrateIfNeeded(walletId);
+  } catch (e) {
+    throw new Error(`Could not unlock the recovery phrase: ${(e as Error)?.message ?? 'cancelled'}`);
   }
+  if (!raw || !raw.trim()) throw new Error('No recovery phrase is stored for this wallet (it was added with a private key or as watch-only).');
+  // Keyboards often capitalise the first word or add double spaces; try the phrase as stored and normalised.
+  const candidates = Array.from(new Set([raw, normalizeFlashPhrase(raw)]));
+  const valid = candidates.filter(p => isValidMnemonic(p));
+  if (!valid.length) throw new Error('The stored recovery phrase is not a valid BIP-39 phrase, so Solana cannot be derived from it.');
+  for (const phrase of valid) {
+    let seed: Uint8Array | undefined;
+    try {
+      seed = await mnemonicToSeed(phrase);
+      const evm = HDNode.fromSeed(seed).derivePath(getHdPath({ type: WalletLibraryType.bip39, index })).address;
+      if (evm.toLowerCase() !== evmAddress.toLowerCase()) continue;
+      const node = deriveSolanaAccountNode(seed, index);
+      try {
+        await saveSolanaKey(node.address, node.privateKey).catch(() => undefined);
+        useFlashSolanaStore.getState().put(solKey(evmAddress), node.address);
+        return node.address;
+      } finally {
+        node.privateKey.fill(0);
+        node.chainCode.fill(0);
+      }
+    } finally {
+      seed?.fill(0);
+    }
+  }
+  throw new Error('The recovery phrase does not produce this account, so Solana was not derived.');
 }
+
+export { normalizeFlashPhrase };
 
 /** SOL balance (fees only) from a public RPC. */
 export async function solBalance(address: string): Promise<number> {

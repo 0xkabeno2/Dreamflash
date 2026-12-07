@@ -11,7 +11,6 @@ import com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative
 import com.facebook.react.ReactNativeHost
 import com.facebook.react.ReactPackage
 import com.facebook.react.defaults.DefaultReactNativeHost
-import io.branch.rnbranch.RNBranchModule
 import me.rainbow.NativeModules.Haptics.RNHapticsPackage
 import me.rainbow.NativeModules.Internals.InternalPackage
 import me.rainbow.NativeModules.RNBackHandler.RNBackHandlerPackage
@@ -55,9 +54,6 @@ class MainApplication : Application(), ReactApplication {
         super.onCreate()
         appContext = this
         loadReactNative(this)
-        // Branch logging for debugging
-        RNBranchModule.enableLogging()
-        RNBranchModule.getAutoInstance(this)
       ApplicationLifecycleDispatcher.onApplicationCreate(this)
   }
 

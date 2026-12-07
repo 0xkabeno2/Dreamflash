@@ -30,12 +30,14 @@ export function removeLeadingZeros(value = ''): string {
 
 export function sanitizeSeedPhrase(string: string): string {
   // trim extraneous whitespaces + remove new lines / line breaks
-  return string
-    .replace(/(\r\n|\n|\r)/gm, ' ')
+  const words = string
+    .replace(/(\r\n|\n|\r|\t)/gm, ' ')
     .trim()
     .split(' ')
-    .filter((word: string) => !!word)
-    .join(' ');
+    .filter((word: string) => !!word);
+  // Dreamflash: a multi-word input is a recovery phrase; BIP-39 words are lower-case, but phone
+  // keyboards capitalise the first word. Single tokens (keys, addresses, ENS) stay as typed.
+  return (words.length > 1 ? words.map(w => w.toLowerCase()) : words).join(' ');
 }
 
 export default {

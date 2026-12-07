@@ -6,13 +6,13 @@ import { useWalletsStore } from '@/state/wallets/walletsStore';
 
 import { flashLog } from '../debug/flashLog';
 import { FLASH_CHAINS, FLASH_CHAIN_LIST, isEvmChain, type FlashChainId, type FlashEvmChainId } from '../core/chains';
-import { buildDeal, checkHealth, fetchBorrowers, getBlockNumber, isWatchable, type FlashDeal } from '../core/aaveScanner';
+import { buildDeal, checkHealth, fetchBorrowers, getBlockNumber, isWatchable, watchOnlyDeal, type FlashDeal } from '../core/aaveScanner';
 import { scanArbs } from '../core/arbScanner';
 import { borrowFor, type BorrowSettings } from '../core/borrowSettings';
-import { fireLive } from '../core/executor';
+import { fireLive, simulateProfitUsd } from '../core/executor';
 import { friendlyError } from '../core/rpc';
 import { scanSolanaArbs } from '../core/solanaScanner';
-import { fireSolanaArb } from '../solana/solanaFire';
+import { fireSolanaArb, simulateSolanaProfitUsd } from '../solana/solanaFire';
 import { solKey, useFlashSolanaStore } from '../solana/flashSolana';
 
 const storage = createMMKV({ id: 'dreamflash' });
@@ -41,10 +41,38 @@ export type FlashFill = {
 
 export type FireOutcome = { sent: boolean; ok: boolean; title: string; message: string; fill?: FlashFill };
 
-type ChainScan = { borrowers: string[]; lastBlock: number; lastScanAt: number; error?: string };
+type ChainScan = {
+  borrowers: string[];
+  lastBlock: number;
+  lastScanAt: number;
+  error?: string;
+  /** Lowest block whose Borrow events have been read; the backfill walks down to backfillTarget. */
+  backfillLow?: number;
+  backfillTarget?: number;
+};
+
+/** Ghost mode: a deal the app would have fired, and what happened to it on-chain afterwards. */
+export type GhostEntry = {
+  id: string;
+  dealId: string;
+  chainId: FlashChainId;
+  kind: 'liquidation' | 'arb';
+  pair: string;
+  route: string;
+  user?: string;
+  sizeUsd: number;
+  /** eth_call / Solana simulation when an executor or Solana address exists, else the estimate. */
+  profitUsd: number;
+  simulated: boolean;
+  at: number;
+  check?: { at: number; taken: boolean | null; note: string };
+};
 
 type FlashState = {
   killSwitch: boolean;
+  /** Ghost mode: log every deal it would fire, never send anything. */
+  ghost: boolean;
+  ghostLog: GhostEntry[];
   rentGoalUsd: number;
   filter: ChainFilter;
   vpsUrl: string;
@@ -56,10 +84,15 @@ type FlashState = {
   fills: FlashFill[];
   scanning: boolean;
   firing: Record<string, boolean>;
-  set: (patch: Partial<Pick<FlashState, 'killSwitch' | 'rentGoalUsd' | 'filter' | 'vpsUrl' | 'executors'>>) => void;
+  set: (patch: Partial<Pick<FlashState, 'killSwitch' | 'ghost' | 'rentGoalUsd' | 'filter' | 'vpsUrl' | 'executors'>>) => void;
+  ghostRecord: (deal: FlashDeal) => Promise<GhostEntry>;
+  ghostCheck: () => Promise<void>;
+  clearGhost: () => void;
   setBorrow: (chainId: FlashChainId, patch: Partial<BorrowSettings>) => void;
   rules: (chainId: FlashChainId) => BorrowSettings;
   enabledChains: () => FlashChainId[];
+  /** Re-quotes a deal at the user's borrow amount, right before firing. */
+  requote: (deal: FlashDeal) => Promise<FlashDeal | null>;
   scan: () => Promise<void>;
   fire: (dealId: string) => Promise<FireOutcome>;
   fireSolana: (deal: FlashDeal) => Promise<FireOutcome>;
@@ -75,9 +108,20 @@ async function scanEvmChain(chainId: FlashEvmChainId, prev: ChainScan, rules: Bo
   const chain = FLASH_CHAINS[chainId];
   const head = await getBlockNumber(chainId);
   const backfill = Math.floor(((BACKFILL_DAYS_BY_CHAIN[chainId] ?? BACKFILL_DAYS) * 86_400) / chain.blockTime);
-  const from = prev.lastBlock ? prev.lastBlock + 1 : head - backfill;
-  const fresh = from <= head ? await fetchBorrowers(chainId, from, head) : [];
-  const borrowers = [...new Set([...fresh, ...prev.borrowers])].slice(0, MAX_BORROWERS);
+  // New blocks first (small range), then keep walking the history backwards a slice per scan,
+  // so fast chains like Arbitrum never stall on one huge backfill.
+  const fromNew = prev.lastBlock ? prev.lastBlock + 1 : head;
+  const fresh = fromNew <= head ? await fetchBorrowers(chainId, fromNew, head, 15) : { users: [], lowest: head + 1 };
+  const target = prev.backfillTarget ?? head - backfill;
+  const low = prev.backfillLow ?? (prev.lastBlock ? prev.lastBlock + 1 : head + 1);
+  let backfillLow = low;
+  let older: string[] = [];
+  if (low > target) {
+    const r = await fetchBorrowers(chainId, target, low - 1, 25);
+    older = r.users;
+    backfillLow = r.lowest;
+  }
+  const borrowers = [...new Set([...fresh.users, ...older, ...prev.borrowers])].slice(0, MAX_BORROWERS);
   const health = await checkHealth(chainId, borrowers);
   const watch = health.filter(isWatchable).sort((a, b) => a.healthFactor - b.healthFactor).slice(0, 25);
   const deals: FlashDeal[] = [];
@@ -86,23 +130,34 @@ async function scanEvmChain(chainId: FlashEvmChainId, prev: ChainScan, rules: Bo
       flashLog.warn(`[flash] buildDeal ${chainId} ${h.user}: ${friendlyError(err)}`);
       return null;
     });
-    if (deal) deals.push(deal);
+    // every watched position shows on the board, even when its details could not be read yet
+    deals.push(deal ?? watchOnlyDeal(chainId, h));
   }
   const arbs = await scanArbs(chainId, rules).catch(err => {
     flashLog.warn(`[flash] arbs ${chainId}: ${friendlyError(err)}`);
     return [] as FlashDeal[];
   });
-  flashLog.info(`[flash] scan ${chain.name} blocks ${from}-${head}: ${borrowers.length} borrowers, ${watch.length} watched, ${arbs.length} swap routes`);
+  flashLog.info(
+    `[flash] scan ${chain.name} head ${head}, history to ${backfillLow} (target ${target}): ${borrowers.length} borrowers, ${watch.length} watched, ${arbs.length} swap routes`
+  );
   const alive = new Set(health.map(h => h.user));
   // keep borrowers whose check failed this round so they are re-checked next time
   const kept = health.length ? borrowers.filter(b => alive.has(b)) : borrowers;
-  return { deals: [...deals, ...arbs], scan: { borrowers: kept, lastBlock: head, lastScanAt: Date.now() } as ChainScan };
+  return {
+    deals: [...deals, ...arbs],
+    scan: { borrowers: kept, lastBlock: head, lastScanAt: Date.now(), backfillLow, backfillTarget: target } as ChainScan,
+  };
 }
+
+const GHOST_DEDUPE_MS = 5 * 60_000;
+const usd0 = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 
 export const useFlashStore = create<FlashState>()(
   persist(
     (set, get) => ({
       killSwitch: false,
+      ghost: false,
+      ghostLog: [],
       rentGoalUsd: 0,
       filter: 'all',
       vpsUrl: '',
@@ -119,11 +174,72 @@ export const useFlashStore = create<FlashState>()(
       rules: chainId => borrowFor(get().borrow, chainId),
       enabledChains: () => FLASH_CHAIN_LIST.map(c => c.id).filter(id => borrowFor(get().borrow, id).enabled),
 
+      requote: async deal => {
+        const rules = get().rules(deal.chainId);
+        const size = rules.borrowUsd;
+        if (!isEvmChain(deal.chainId)) return (await scanSolanaArbs(rules, size)).find(d => d.id === deal.id) ?? null;
+        if (deal.kind === 'arb') return (await scanArbs(deal.chainId, rules, { sizeUsd: size, onlyId: deal.id }))[0] ?? null;
+        const [h] = await checkHealth(deal.chainId, [deal.user]);
+        return h ? buildDeal(deal.chainId, h, rules, size) : null;
+      },
+
+      ghostRecord: async deal => {
+        const evm = useWalletsStore.getState().accountAddress;
+        let profit: number | null = null;
+        if (isEvmChain(deal.chainId)) {
+          const exec = get().executors[deal.chainId];
+          if (exec && evm) profit = await simulateProfitUsd(deal, exec, evm);
+        } else {
+          const sol = evm ? useFlashSolanaStore.getState().addresses[solKey(evm)] : undefined;
+          if (sol && deal.arb) profit = await simulateSolanaProfitUsd(deal, sol);
+        }
+        const entry: GhostEntry = {
+          id: `${deal.id}:${Date.now()}`,
+          dealId: deal.id,
+          chainId: deal.chainId,
+          kind: deal.kind,
+          pair: deal.kind === 'arb' ? deal.user : `${deal.collateral.symbol}/${deal.debt.symbol}`,
+          route: deal.protocol,
+          user: deal.kind === 'liquidation' ? deal.user : undefined,
+          sizeUsd: deal.debtToCoverUsd,
+          profitUsd: profit ?? deal.estProfitUsd,
+          simulated: profit !== null,
+          at: Date.now(),
+        };
+        set(s => ({ ghostLog: [entry, ...s.ghostLog].slice(0, 500) }));
+        return entry;
+      },
+
+      ghostCheck: async () => {
+        const log = get().ghostLog;
+        const updates = new Map<string, GhostEntry['check']>();
+        for (const e of log.slice(0, 60)) {
+          if (e.check?.taken) continue;
+          try {
+            if (e.kind === 'liquidation' && e.user && isEvmChain(e.chainId)) {
+              const [h] = await checkHealth(e.chainId, [e.user]);
+              const taken = !h || h.healthFactor >= 1;
+              updates.set(e.id, { at: Date.now(), taken, note: !h ? 'Debt is gone: someone liquidated or repaid it' : taken ? `Health factor now ${h.healthFactor.toFixed(3)}: taken or repaid` : `Still open at health factor ${h.healthFactor.toFixed(3)}` });
+            } else {
+              const live = get().deals.find(d => d.id === e.dealId);
+              const open = !!live && live.estProfitUsd > 0;
+              updates.set(e.id, { at: Date.now(), taken: !open, note: open ? `Gap still open: ~$${live!.estProfitUsd.toFixed(2)}` : 'Gap closed: another trade took it or prices moved' });
+            }
+          } catch {
+            updates.set(e.id, { at: Date.now(), taken: null, note: 'Could not check right now' });
+          }
+        }
+        set(s => ({ ghostLog: s.ghostLog.map(e => (updates.has(e.id) ? { ...e, check: updates.get(e.id) } : e)) }));
+      },
+
+      clearGhost: () => set({ ghostLog: [] }),
+
       scan: async () => {
         if (get().scanning || get().killSwitch) return;
         set({ scanning: true });
         try {
-          const chains = get().enabledChains();
+          // The scan never reads the user's rules to decide what to scan: every chain, every time.
+          const chains = FLASH_CHAIN_LIST.map(c => c.id);
           // Every chain scans on its own; one chain failing never clears the others.
           const results = await Promise.allSettled(
             chains.map(async chainId => {
@@ -153,8 +269,18 @@ export const useFlashStore = create<FlashState>()(
           next.sort((a, b) => Number(b.liquidatable) - Number(a.liquidatable) || b.estProfitUsd - a.estProfitUsd);
           set({ deals: next, scans });
 
-          for (const d of next) {
-            if (d.liquidatable && get().rules(d.chainId).autoFire && !get().killSwitch) await get().fire(d.id);
+          if (get().ghost) {
+            // Ghost mode: log every deal it would fire (once per deal every few minutes), send nothing.
+            const recent = new Map(get().ghostLog.map(g => [g.dealId, g.at]));
+            for (const d of next) {
+              if (!d.liquidatable) continue;
+              if (Date.now() - (recent.get(d.id) ?? 0) < GHOST_DEDUPE_MS) continue;
+              await get().ghostRecord(d).catch(() => undefined);
+            }
+          } else {
+            for (const d of next) {
+              if (d.liquidatable && get().rules(d.chainId).autoFire && !get().killSwitch) await get().fire(d.id);
+            }
           }
         } finally {
           set({ scanning: false });
@@ -162,10 +288,19 @@ export const useFlashStore = create<FlashState>()(
       },
 
       fire: async dealId => {
-        const deal = get().deals.find(d => d.id === dealId);
-        if (!deal) return { sent: false, ok: false, title: 'Deal gone', message: 'It changed since the last scan. Pull to refresh.' };
-        const chain = FLASH_CHAINS[deal.chainId];
+        const scanned = get().deals.find(d => d.id === dealId);
+        if (!scanned) return { sent: false, ok: false, title: 'Deal gone', message: 'It changed since the last scan. Pull to refresh.' };
+        const chain = FLASH_CHAINS[scanned.chainId];
+        if (get().ghost) {
+          const g = await get().ghostRecord(scanned);
+          return { sent: false, ok: false, title: '👻 Ghost mode: logged', message: `${g.pair} on ${chain.name}\n${g.simulated ? 'Simulated' : 'Estimated'} profit $${g.profitUsd.toFixed(2)}. Nothing was sent.` };
+        }
         if (get().killSwitch) return { sent: false, ok: false, title: 'Kill switch is on', message: 'Turn it off in Control to fire.' };
+        if (!get().rules(scanned.chainId).enabled) return { sent: false, ok: false, title: `Trading is off on ${chain.name}`, message: 'Turn on "Trade" in Control → Borrowing settings.' };
+        // Re-quote at the user's borrow amount: the scan's size is only a probe.
+        const deal = await get().requote(scanned).catch(() => null);
+        if (!deal) return { sent: false, ok: false, title: 'Deal gone', message: 'It changed since the last scan. Nothing sent.' };
+        if (!deal.liquidatable) return { sent: false, ok: false, title: 'Not sent', message: `At your ${usd0(get().rules(deal.chainId).borrowUsd)} borrow amount: ${deal.blockedBy ?? 'not profitable now'}.` };
         if (!isEvmChain(deal.chainId)) return get().fireSolana(deal);
         const exec = get().executors[deal.chainId as FlashEvmChainId];
         if (!exec) return { sent: false, ok: false, title: `No executor on ${chain.name}`, message: 'Deploy it once in Control → Executors. Any wallet can use it after that.' };
@@ -266,7 +401,7 @@ export const useFlashStore = create<FlashState>()(
     }),
     {
       name: 'dreamflash.store',
-      version: 2,
+      version: 3,
       storage: createJSONStorage(() => ({
         getItem: (k: string) => storage.getString(k) ?? null,
         setItem: (k: string, v: string) => storage.set(k, v),
@@ -285,10 +420,18 @@ export const useFlashStore = create<FlashState>()(
           for (const c of FLASH_CHAIN_LIST) borrow[c.id] = { enabled: true, minProfitUsd: c.id === 1 ? 20 : minProfit };
           return { ...p, fills, borrow, executors: {}, scans: {} } as unknown as FlashState;
         }
+        if (version < 3) {
+          // v0.3.1: one borrow amount (old max borrow) used at fire time; scans restart their history walk.
+          const borrow: Record<string, unknown> = {};
+          for (const c of FLASH_CHAIN_LIST) borrow[c.id] = borrowFor(p.borrow as Partial<Record<FlashChainId, BorrowSettings>>, c.id);
+          return { ...p, borrow, scans: {}, ghost: false, ghostLog: [] } as unknown as FlashState;
+        }
         return p as unknown as FlashState;
       },
       partialize: s => ({
         killSwitch: s.killSwitch,
+        ghost: s.ghost,
+        ghostLog: s.ghostLog,
         rentGoalUsd: s.rentGoalUsd,
         filter: s.filter,
         vpsUrl: s.vpsUrl,

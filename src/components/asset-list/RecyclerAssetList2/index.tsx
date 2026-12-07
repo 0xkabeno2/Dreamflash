@@ -303,11 +303,7 @@ function buildMenuItems(language: i18n.Language): MenuItem<MenuItemRoute>[] {
         actionTitle: i18n.t(i18n.l.settings.label),
         icon: { iconType: 'SYSTEM', iconValue: 'gear' },
       },
-      {
-        actionKey: Routes.RECEIVE_MODAL,
-        actionTitle: i18n.t(i18n.l.button.my_qr_code),
-        icon: { iconType: 'SYSTEM', iconValue: 'qrcode' },
-      },
+      // Dreamflash: receive QR sheet removed (copy address only)
       {
         actionKey: Routes.CONNECTED_DAPPS,
         actionTitle: i18n.t(i18n.l.wallet.connected_apps),

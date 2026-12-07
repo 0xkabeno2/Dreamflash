@@ -54,7 +54,8 @@ export function FlashDealSheet({
   const isArb = deal.kind === 'arb';
   const exec = chain.kind === 'evm' ? executors[deal.chainId as keyof typeof executors] : undefined;
   const bg = isDarkMode ? '#1C1D1F' : '#FFFFFF';
-  const canFire = deal.liquidatable && !firing;
+  const ghost = useFlashStore.getState().ghost;
+  const canFire = (deal.liquidatable || (ghost && !deal.partial)) && !firing;
 
   return (
     <Modal visible transparent animationType="slide" onRequestClose={onClose}>
@@ -81,7 +82,11 @@ export function FlashDealSheet({
               <Stack space="10px">
                 <Line left="Flash borrow" right={`${deal.debt.symbol} ${usd(deal.debtToCoverUsd)}`} />
                 <Line left="Buy" right={`${deal.collateral.symbol} on ${deal.arb?.dex1 ?? '?'} ${(deal.arb?.fee1 ?? 0) / 10_000}%`} />
-                <Line left="Sell" right={`${deal.collateral.symbol} on ${deal.arb?.dex2 ?? deal.protocol.split('→')[1]?.trim() ?? '?'}`} />
+                {deal.hops?.length ? (
+                  deal.hops.map((h, i) => <Line key={i} left={`Hop ${i + 1}`} right={`→ ${h.symbol} on ${h.dex} ${h.fee / 10_000}%`} />)
+                ) : (
+                  <Line left="Sell" right={`${deal.collateral.symbol} on ${deal.arb?.dex2 ?? deal.protocol.split('→')[1]?.trim() ?? '?'}`} />
+                )}
               </Stack>
             ) : (
               <Stack space="10px">
@@ -92,9 +97,17 @@ export function FlashDealSheet({
                   onPress={() => setClipboard(deal.user)}
                 />
                 <Line left="Health factor" right={deal.healthFactor.toFixed(4)} color={deal.healthFactor < 1 ? '#FA423C' : undefined} />
-                <Line left="Collateral" right={`${deal.collateral.symbol} ${usd(deal.collateral.usd)}`} />
-                <Line left="Debt" right={`${deal.debt.symbol} ${usd(deal.debt.usd)}`} />
-                <Line left="Liquidation bonus" right={`+${((deal.bonus - 1) * 100).toFixed(1)}%`} />
+                {deal.collateralTotalUsd !== undefined ? <Line left="Total collateral" right={usd(deal.collateralTotalUsd)} /> : null}
+                {deal.debtTotalUsd !== undefined ? <Line left="Total debt" right={usd(deal.debtTotalUsd)} /> : null}
+                {(deal.collaterals ?? []).map(c => (
+                  <Line key={c.symbol} left={`  ${c.symbol}`} right={`${usd(c.usd)} · +${c.bonusPct.toFixed(1)}%`} />
+                ))}
+                <Line left="Seize" right={`${deal.collateral.symbol} ${usd(deal.collateral.usd)}`} />
+                <Line left="Repay" right={`${deal.debt.symbol} ${usd(deal.debt.usd)}`} />
+                <Line
+                  left={deal.eModeBonus ? 'Liquidation bonus (e-mode)' : 'Liquidation bonus'}
+                  right={`+${((deal.bonus - 1) * 100).toFixed(2)}%${deal.protocolFeeShare ? ` net of ${(deal.protocolFeeShare * 100).toFixed(0)}% Aave fee` : ''}`}
+                />
                 <Line left="Swap back on" right={deal.liq ? `${deal.liq.dex} ${deal.liq.fee / 10_000}%` : '—'} />
               </Stack>
             )}
@@ -103,7 +116,7 @@ export function FlashDealSheet({
 
             <Stack space="10px">
               <Text color="labelTertiary" size="13pt" weight="bold">
-                Calculator
+                {`Calculator (at scan size ${usd(deal.debtToCoverUsd)})`}
               </Text>
               <Line left={isArb ? 'Loan size' : 'Debt to repay (flash loan)'} right={usd(deal.debtToCoverUsd)} />
               {!isArb ? <Line left="Collateral received" right={usd(deal.debtToCoverUsd * deal.bonus)} color={GREEN} /> : null}
@@ -119,7 +132,8 @@ export function FlashDealSheet({
               <Text color="labelTertiary" size="13pt" weight="bold">
                 {`Your ${chain.name} rules`}
               </Text>
-              <Line left="Max borrow" right={usd(rules.maxBorrowUsd)} />
+              <Line left="Trade" right={rules.enabled ? 'On' : 'Off'} />
+              <Line left="Borrow amount at fire" right={usd(rules.borrowUsd)} />
               <Line left="Min profit" right={usd(rules.minProfitUsd)} />
               <Line left="Max gas" right={usd(rules.maxGasUsd)} />
               <Line left="Executor" right={chain.kind === 'solana' ? 'Kamino flash loan' : exec ? short(exec) : 'Not deployed'} />
@@ -138,7 +152,7 @@ export function FlashDealSheet({
             <ButtonPressAnimation disabled={!canFire} onPress={() => onFire(deal.id)} testID="flash-deal-fire">
               <View style={[styles.fire, { backgroundColor: canFire ? GREEN : isDarkMode ? '#ffffff1f' : '#0000001a' }]}>
                 <Text color={canFire ? 'white' : 'labelTertiary'} size="17pt" weight="heavy" align="center">
-                  {firing ? 'Firing…' : canFire ? `⚡ Fire for ~${usd(deal.estProfitUsd)}` : 'Not fireable right now'}
+                  {firing ? 'Firing…' : ghost && canFire ? '👻 Log in ghost mode' : canFire ? `⚡ Fire at ${usd(rules.borrowUsd)} (re-quoted)` : 'Not fireable right now'}
                 </Text>
               </View>
             </ButtonPressAnimation>

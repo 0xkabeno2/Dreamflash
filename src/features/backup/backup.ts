@@ -54,7 +54,16 @@ export interface BackupUserData {
 }
 type MaybePromise<T> = T | Promise<T>;
 
+/** Dreamflash: no cloud backup (Google Drive / iCloud) in this app. */
+export const DREAMFLASH_NO_CLOUD_BACKUP = true;
+
 export const executeFnIfCloudBackupAvailable = async <T>({ fn, logout = false }: { fn: () => MaybePromise<T>; logout?: boolean }) => {
+  // Dreamflash: cloud backup is removed. The phrase stays encrypted on this phone only.
+  if (DREAMFLASH_NO_CLOUD_BACKUP) {
+    backupsStore.getState().setStatus(CloudBackupState.NotAvailable);
+    Alert.alert('Cloud backup is off', 'Dreamflash keeps your recovery phrase on this phone only. Keep your written copy safe.');
+    return undefined;
+  }
   backupsStore.getState().setStatus(CloudBackupState.InProgress);
 
   if (Platform.OS === 'android') {

@@ -9,8 +9,6 @@ import { AccentColorProvider, Box, Inline, Stack, Text } from '@/design-system';
 import { useAccountAccentColor } from '@/hooks/useAccountAccentColor';
 import { setClipboard } from '@/hooks/useClipboard';
 import * as i18n from '@/languages';
-import { useNavigation } from '@/navigation/Navigation';
-import Routes from '@/navigation/routesNames';
 import { addressCopiedToastAtom } from '@/recoil/addressCopiedToastAtom';
 import { useAccountAddress } from '@/state/wallets/walletsStore';
 
@@ -25,7 +23,6 @@ const TRANSLATIONS = i18n.l.cards.receive;
 
 export const ReceiveAssetsCard = React.memo(function ReceiveAssetsCard() {
   const accountAddress = useAccountAddress();
-  const { navigate } = useNavigation();
   const [isToastActive, setToastActive] = useRecoilState(addressCopiedToastAtom);
 
   const onPressCopy = useCallback(
@@ -47,7 +44,9 @@ export const ReceiveAssetsCard = React.memo(function ReceiveAssetsCard() {
     analytics.track(analytics.event.qrCodeViewed, {
       component: 'ReceiveAssetsCard',
     });
-    navigate(Routes.RECEIVE_MODAL);
+    // Dreamflash: receive QR sheet removed; copy the address instead
+    setClipboard(accountAddress);
+    triggerHaptics('notificationSuccess');
   };
 
   const { accentColor, loaded: accentColorLoaded } = useAccountAccentColor();

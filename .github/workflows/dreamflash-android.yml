@@ -183,7 +183,7 @@ jobs:
         run: |
           yarn tsc --noEmit > tsc.txt 2>&1 || true
           echo "total tsc error lines: $(grep -c 'error TS' tsc.txt || true)"
-          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket|src/hooks/useAccountAccentColor|src/components/asset-list/RecyclerAssetList2/index.tsx|src/components/asset-list/RecyclerAssetList2/profile-header/ProfileActionButtonsRow.tsx|src/screens/change-wallet/components/AddressRow.tsx|src/screens/change-wallet/ChangeWalletSheet.tsx|src/screens/change-wallet/model.ts|src/screens/ProfileScreen.tsx|src/screens/ActivitySheetScreen.tsx)" tsc.txt > tsc-ours.txt || true
+          grep -E "^(src/features/flash|src/app/error-boundary|src/App.tsx|index.js|src/logger/index.ts|src/screens/SettingsSheet|src/navigation/SwipeNavigator|src/components/tab-bar|src/screens/WalletScreen|src/helpers/buildWalletSections|src/features/polymarket|src/hooks/useAccountAccentColor|src/components/asset-list/RecyclerAssetList2/index.tsx|src/components/asset-list/RecyclerAssetList2/profile-header/ProfileActionButtonsRow.tsx|src/screens/change-wallet/components/AddressRow.tsx|src/screens/change-wallet/ChangeWalletSheet.tsx|src/screens/change-wallet/model.ts|src/screens/ProfileScreen.tsx|src/screens/ActivitySheetScreen.tsx|src/model/wallet.ts|src/features/local-auth/keychain.ts|src/features/backup/backup.ts|src/state/wallets/initializeWallet.ts|src/components/cards/ReceiveAssetsCard.tsx|src/components/icons/svg/TabFlash.tsx|src/components/icons/svg/TabFireball.tsx|src/utils/formatters.ts)" tsc.txt > tsc-ours.txt || true
           cat tsc-ours.txt
           { echo "## tsc (Dreamflash files)"; echo '```'; cat tsc-ours.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           test ! -s tsc-ours.txt
@@ -218,6 +218,9 @@ jobs:
         run: |
           npm i --prefix /tmp/w ethers@5.7.2 --silent --no-audit --no-fund
           SEED=$(node -e "const {Wallet}=require('/tmp/w/node_modules/ethers');console.log(Wallet.createRandom().mnemonic.phrase)")
+          echo "::add-mask::$SEED"
+          # Typed like a phone keyboard does it: capital first word (the v0.3.0 Solana false-error case).
+          SEED="${SEED^}"
           echo "::add-mask::$SEED"
           echo "DF_TEST_SEED=$SEED" >> "$GITHUB_ENV"
       - name: Run on emulator
@@ -283,10 +286,29 @@ jobs:
           npx tsx solana-flash-sim.ts | tee sim.txt
           grep -q "\[Passed\]" sim.txt
 
+  units:
+    name: Unit checks (seed import, borrow settings, APIs)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run
+        run: |
+          mkdir -p /tmp/u && cd /tmp/u
+          npm init -y >/dev/null
+          npm i --silent --no-audit --no-fund @ethersproject/hdnode@5.7.0 tsx@4
+          for f in borrowSettings apiPresets phrase chains; do cp "$GITHUB_WORKSPACE/src/features/flash/core/$f.ts" .; done
+          cp "$GITHUB_WORKSPACE/.github/scripts/dreamflash-units.ts" .
+          npx tsx dreamflash-units.ts | tee units.txt
+          grep -q "\[Passed\] units" units.txt
+
   release:
     name: Publish GitHub release
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [build, typecheck, emulator, contracts, solana]
+    needs: [build, typecheck, emulator, contracts, solana, units]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4

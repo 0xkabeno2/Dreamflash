@@ -12,7 +12,6 @@ import com.facebook.react.ReactRootView
 import com.swmansion.gesturehandler.react.RNGestureHandlerRootView
 import com.swmansion.rnscreens.fragment.restoration.RNScreensFragmentFactory
 import com.zoontek.rnbootsplash.RNBootSplash
-import io.branch.rnbranch.RNBranchModule
 import me.rainbow.NativeModules.RNBackHandler.RNBackHandlerPackage
 
 class MainActivity : ReactActivity() {
@@ -36,7 +35,6 @@ class MainActivity : ReactActivity() {
 
     override fun onStart() {
         super.onStart()
-        RNBranchModule.initSession(intent.data, this)
     }
 
     override fun onBackPressed() {
@@ -53,7 +51,6 @@ class MainActivity : ReactActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        RNBranchModule.onNewIntent(intent)
     }
 
     override fun createReactActivityDelegate(): ReactActivityDelegate =

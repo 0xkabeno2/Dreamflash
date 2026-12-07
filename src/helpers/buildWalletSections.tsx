@@ -130,7 +130,7 @@ export interface BriefCoinsListResult {
 
 const buildBriefWalletSections = (
   balanceSectionData: BalanceSectionData,
-  uniqueTokenFamiliesSection: CellTypes[],
+  _uniqueTokenFamiliesSection: CellTypes[],
   claimables: ClaimablesStore | null,
   positions: RainbowPositions | null,
   perpsData: PerpsWalletListData,
@@ -142,6 +142,8 @@ const buildBriefWalletSections = (
   isDismissedRnbwFeatureCard?: boolean
 ): BriefWalletSectionsResult => {
   const { isEmpty, headerSection, contentSection, isLoadingUserAssets } = balanceSectionData;
+  // Dreamflash trim: no collectibles / NFTs on the wallet screen
+  const uniqueTokenFamiliesSection: CellTypes[] = [];
 
   // TODO: How to deal with this now that we have perps and polymarket similar data types? Should wait for Christian's wallet list refactor?
   const positionsSection = withPositionsSection(positions, isLoadingUserAssets);

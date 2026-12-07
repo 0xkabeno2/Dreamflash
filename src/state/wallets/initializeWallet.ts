@@ -204,7 +204,7 @@ export const initializeWallet = async (props: InitializeWalletParams = {}) => {
       });
     }
 
-    Alert.alert(i18n.t(i18n.l.wallet.something_went_wrong_importing));
+    Alert.alert(i18n.t(i18n.l.wallet.something_went_wrong_importing), error?.message ? `Reason: ${error.message}` : undefined);
     setWalletReady();
     return null;
   }

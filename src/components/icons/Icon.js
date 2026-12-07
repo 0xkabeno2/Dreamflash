@@ -51,6 +51,8 @@ import { TabPoints } from './svg/TabPoints';
 import { TabPointsInner } from './svg/TabPointsInner';
 import { TabPointsInnerFill } from './svg/TabPointsInnerFill';
 import { TabSports } from './svg/TabSports';
+import { TabFlash, TabFlashEmpty } from './svg/TabFlash';
+import { TabFireball, TabFireballEmpty } from './svg/TabFireball';
 import TelegramIcon from './svg/TelegramIcon';
 import ThreeDotsIcon from './svg/ThreeDotsIcon';
 import WarningCircledIcon from './svg/WarningCircledIcon';
@@ -108,6 +110,12 @@ const IconTypes = {
   tabDappBrowserInner: TabDappBrowserInner,
   tabDappBrowserInnerFill: TabDappBrowserInnerFill,
   tabSports: TabSports,
+  tabFlash: TabFlash,
+  tabFlashInner: TabFlashEmpty,
+  tabFlashInnerFill: TabFlashEmpty,
+  tabFireball: TabFireball,
+  tabFireballInner: TabFireballEmpty,
+  tabFireballInnerFill: TabFireballEmpty,
   telegram: TelegramIcon,
   threeDots: ThreeDotsIcon,
   warning: WarningIcon,

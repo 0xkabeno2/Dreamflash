@@ -212,4 +212,34 @@ contract BaseArbFork is Test {
         assertEq(IERC20(WETH).balanceOf(address(exec)), 0, "no mid token left behind");
         console2.log("arb profit (USDC 6dp)", profit);
     }
+
+    function _hops2() internal pure returns (DreamflashExecutor.Hop[] memory h) {
+        h = new DreamflashExecutor.Hop[](2);
+        h[0] = DreamflashExecutor.Hop(ROUTER, WETH, 500);
+        h[1] = DreamflashExecutor.Hop(ROUTER, USDC, 3000);
+    }
+
+    function test_multiNoEdgeReverts() public {
+        vm.prank(firer);
+        vm.expectRevert();
+        exec.arbMulti(USDC, 10_000e6, _hops2(), 1e6);
+    }
+
+    function test_multiRejectsRouteNotEndingInLoanAsset() public {
+        DreamflashExecutor.Hop[] memory h = new DreamflashExecutor.Hop[](1);
+        h[0] = DreamflashExecutor.Hop(ROUTER, WETH, 500);
+        vm.prank(firer);
+        vm.expectRevert(DreamflashExecutor.BadRoute.selector);
+        exec.arbMulti(USDC, 10_000e6, h, 0);
+    }
+
+    function test_multiPaysTheCaller() public {
+        _whaleDump(3_000 ether);
+        vm.prank(firer);
+        uint256 profit = exec.arbMulti(USDC, 20_000e6, _hops2(), 1e6);
+        assertGt(profit, 1e6);
+        assertEq(IERC20(USDC).balanceOf(firer), profit, "profit goes to whoever fired");
+        assertEq(IERC20(WETH).balanceOf(address(exec)), 0, "no mid token left behind");
+        console2.log("multi-hop profit (USDC 6dp)", profit);
+    }
 }

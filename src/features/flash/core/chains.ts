@@ -30,6 +30,8 @@ export type FlashChain = {
   aavePool: string;
   /** Free public RPCs, tried in order when one fails. */
   logRpcs: string[];
+  /** Largest getLogs range to start with (public nodes refuse wide ranges on fast chains). */
+  logSpan?: number;
   /** Approximate block time in seconds (for the backfill window). */
   blockTime: number;
   /** Rough gas used by one flash liquidation (borrow + liquidate + swap + repay). */
@@ -59,7 +61,8 @@ export const FLASH_CHAINS: Record<FlashChainId, FlashChain> = {
     nativeSymbol: 'ETH',
     nativePriceSymbols: ['WETH'],
     aavePool: '0xA238Dd80C259a72e81d7e4664a9801593F98d1c5',
-    logRpcs: ['https://base-rpc.publicnode.com', 'https://mainnet.base.org', 'https://base.llamarpc.com'],
+    logRpcs: ['https://base-rpc.publicnode.com', 'https://mainnet.base.org', 'https://base.drpc.org', 'https://base.llamarpc.com', 'https://1rpc.io/base'],
+    logSpan: 5_000,
     blockTime: 2,
     liquidationGas: 900_000,
     arbGas: 450_000,
@@ -82,7 +85,8 @@ export const FLASH_CHAINS: Record<FlashChainId, FlashChain> = {
     nativeSymbol: 'ETH',
     nativePriceSymbols: ['WETH'],
     aavePool: '0x794a61358D6845594F94dc1DB02A252b5b4814aD',
-    logRpcs: ['https://arbitrum-one-rpc.publicnode.com', 'https://arb1.arbitrum.io/rpc', 'https://arbitrum.llamarpc.com'],
+    logRpcs: ['https://arbitrum-one-rpc.publicnode.com', 'https://arbitrum.drpc.org', 'https://arb1.arbitrum.io/rpc', 'https://arbitrum.llamarpc.com', 'https://1rpc.io/arb'],
+    logSpan: 20_000,
     blockTime: 0.25,
     liquidationGas: 1_200_000,
     arbGas: 600_000,
@@ -105,7 +109,8 @@ export const FLASH_CHAINS: Record<FlashChainId, FlashChain> = {
     nativeSymbol: 'BNB',
     nativePriceSymbols: ['WBNB'],
     aavePool: '0x6807dc923806fE8Fd134338EABCA509979a7e0cB',
-    logRpcs: ['https://bsc-rpc.publicnode.com', 'https://bsc-dataseed.bnbchain.org', 'https://binance.llamarpc.com'],
+    logRpcs: ['https://bsc-rpc.publicnode.com', 'https://bsc.drpc.org', 'https://bsc-dataseed.bnbchain.org', 'https://binance.llamarpc.com', 'https://1rpc.io/bnb'],
+    logSpan: 5_000,
     blockTime: 0.75,
     liquidationGas: 900_000,
     arbGas: 450_000,
@@ -128,7 +133,8 @@ export const FLASH_CHAINS: Record<FlashChainId, FlashChain> = {
     nativeSymbol: 'ETH',
     nativePriceSymbols: ['WETH'],
     aavePool: '0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2',
-    logRpcs: ['https://ethereum-rpc.publicnode.com', 'https://eth.llamarpc.com', 'https://cloudflare-eth.com'],
+    logRpcs: ['https://ethereum-rpc.publicnode.com', 'https://eth.drpc.org', 'https://eth.llamarpc.com', 'https://1rpc.io/eth', 'https://cloudflare-eth.com'],
+    logSpan: 2_000,
     blockTime: 12,
     liquidationGas: 900_000,
     arbGas: 450_000,
@@ -139,6 +145,7 @@ export const FLASH_CHAINS: Record<FlashChainId, FlashChain> = {
     ],
     pairs: [
       { a: '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48', aSymbol: 'USDC', aDecimals: 6, b: '0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2', bSymbol: 'WETH', bDecimals: 18 },
+      { a: '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48', aSymbol: 'USDC', aDecimals: 6, b: '0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599', bSymbol: 'WBTC', bDecimals: 8 },
     ],
   },
   101: {

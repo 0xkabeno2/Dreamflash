@@ -155,8 +155,10 @@ export async function authenticateWithPIN(): Promise<string | undefined> {
 }
 
 export async function shouldAuthenticateWithPIN(): Promise<boolean> {
-  if (Platform.OS !== 'android') return false;
-  return !(await isPasscodeAuthAvailable());
+  // Dreamflash: the app PIN is removed. Phones with a screen lock keep secrets behind it; phones
+  // without one keep them keystore-encrypted (AES, this device only). Old PIN-encrypted values
+  // still decrypt through get(), which asks for the old PIN only when it finds one.
+  return false;
 }
 
 export async function maybeAuthenticateWithPIN(): Promise<string | undefined> {
@@ -321,7 +323,7 @@ export async function set(key: string, value: string, options: KeychainOptions<S
 
   // only save public data to mmkv
   // private data has accessControl
-  if (!options.accessControl) {
+  if (!options.accessControl && options.storage !== STORAGE_TYPE.AES_GCM_NO_AUTH) {
     cache.set(key, value);
   } else if (options.accessControl && (await shouldAuthenticateWithPIN())) {
     logger.debug(`[keychain]: encrypting private data on android`, { key, options }, logger.DebugContext.keychain);
@@ -336,7 +338,19 @@ export async function set(key: string, value: string, options: KeychainOptions<S
     }
   }
 
-  await setInternetCredentials(key, key, String(value), options);
+  try {
+    await setInternetCredentials(key, key, String(value), options);
+  } catch (e) {
+    // Dreamflash: after "clear data" or an install over an older build, Android can keep a stale
+    // keystore entry for this key that can no longer be written. Drop it and write once more.
+    logger.warn(`[keychain]: set failed, resetting stale entry and retrying`, { key, message: ensureError(e).message });
+    try {
+      await resetInternetCredentials({ server: key });
+    } catch {
+      // ignore: nothing to reset
+    }
+    await setInternetCredentials(key, key, String(value), options);
+  }
 }
 
 /**
@@ -490,7 +504,12 @@ export async function getPrivateAccessControlOptions(): Promise<SetOptions> {
 
   if (isSimulator) return {};
 
-  const usePin = await shouldAuthenticateWithPIN();
+  // Dreamflash: no screen lock means no passcode-bound key; use keystore AES without a prompt
+  // (never cached in plain storage, never backed up, this device only).
+  if (Platform.OS === 'android' && !(await isPasscodeAuthAvailable())) {
+    return { accessible: ACCESSIBLE.WHEN_UNLOCKED_THIS_DEVICE_ONLY, storage: STORAGE_TYPE.AES_GCM_NO_AUTH };
+  }
+  const usePin = false;
 
   return {
     accessControl: Platform.OS === 'ios' ? ACCESS_CONTROL.USER_PRESENCE : ACCESS_CONTROL.BIOMETRY_CURRENT_SET_OR_DEVICE_PASSCODE,

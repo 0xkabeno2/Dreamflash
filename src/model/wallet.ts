@@ -138,7 +138,7 @@ export const walletInit = async (props: InitializeWalletParams): Promise<WalletI
       silent,
       userPin,
     });
-    if (!wallet) throw new RainbowError('Error creating wallet');
+    if (!wallet) throw new RainbowError(`Error creating wallet${lastCreateWalletError ? `: ${lastCreateWalletError}` : ''}`);
     walletAddress = wallet.address;
     return { isNew, walletAddress };
   }
@@ -147,7 +147,7 @@ export const walletInit = async (props: InitializeWalletParams): Promise<WalletI
 
   if (!walletAddress) {
     const wallet = await createWallet();
-    if (!wallet) throw new RainbowError('Error creating wallet address');
+    if (!wallet) throw new RainbowError(`Error creating wallet address${lastCreateWalletError ? `: ${lastCreateWalletError}` : ''}`);
 
     walletAddress = wallet.address;
     isNew = true;
@@ -376,6 +376,10 @@ export const signTypedDataMessage = async (
   }
 };
 
+/** Dreamflash: the real reason the last createWallet() returned null, shown to the user. */
+export let lastCreateWalletError: string | null = null;
+let createWalletRecoveryTried = false;
+
 type CreateWalletParams = {
   seed?: null | EthereumWalletSeed;
   color?: null | number;
@@ -405,6 +409,7 @@ export const createWallet = async ({
     callbackAfterSeeds?.();
     callbackAfterSeeds = null;
   }
+  lastCreateWalletError = null;
   const isImported = !!seed;
   logger.debug(`[wallet]: ${isImported ? 'Importing new wallet' : 'Creating new wallet'}`, {}, DebugContext.wallet);
   const walletSeed = seed || generateMnemonic();
@@ -736,6 +741,27 @@ export const createWallet = async ({
       throw error;
     }
     logger.error(new RainbowError('[wallet]: Error in createWallet'), { error });
+    lastCreateWalletError = error.message || 'unknown keychain error';
+    // Dreamflash: after "clear data" or an install over an old build the keystore can hold
+    // unreadable entries from the previous install. If no wallet is readable, wipe that stale
+    // state once and try again so create/import works without a full uninstall.
+    if (!createWalletRecoveryTried) {
+      createWalletRecoveryTried = true;
+      try {
+        const existing = await getAllWallets();
+        if (!existing?.wallets || Object.keys(existing.wallets).length === 0) {
+          logger.warn('[wallet]: createWallet failed on an empty keychain, clearing stale state and retrying');
+          await kc.clear();
+          const retried = await createWallet({ seed, color, name, isRestoring, overwrite, checkedWallet, image, silent, userPin });
+          if (retried) lastCreateWalletError = null;
+          return retried;
+        }
+      } catch (recoveryError) {
+        lastCreateWalletError = `${lastCreateWalletError} (recovery: ${ensureError(recoveryError).message})`;
+      } finally {
+        createWalletRecoveryTried = false;
+      }
+    }
     return null;
   }
 };

@@ -19,6 +19,16 @@ const blockList = exclusionList([
   /patches\/reanimated\/.*/,
 ]);
 
+const DREAMFLASH_STUBS = {
+  'react-native-appsflyer': 'appsflyer.js',
+  'react-native-branch': 'branch.js',
+  'posthog-react-native': 'posthog.js',
+  '@react-native-firebase/app': 'firebaseApp.js',
+  '@react-native-firebase/firestore': 'firestore.js',
+  '@react-native-firebase/messaging': 'messaging.js',
+  '@react-native-firebase/remote-config': 'remoteConfig.js',
+};
+
 const transformer = {
   getTransformOptions: async () => ({
     transform: {
@@ -38,6 +48,9 @@ const rainbowConfig = {
   resolver: {
     blockList,
     resolveRequest: (context, moduleName, platform) => {
+      // Dreamflash: removed tracking/marketing SDKs resolve to no-op stubs (native parts are unlinked).
+      const stub = DREAMFLASH_STUBS[moduleName];
+      if (stub) return { filePath: path.join(__dirname, 'src/features/flash/stubs', stub), type: 'sourceFile' };
       try {
         return context.resolveRequest(context, moduleName, platform);
       } catch (error) {

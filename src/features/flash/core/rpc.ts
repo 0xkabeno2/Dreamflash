@@ -2,7 +2,8 @@ import { StaticJsonRpcProvider, type Provider } from '@ethersproject/providers';
 
 import { getProvider } from '@/handlers/web3';
 
-import { FLASH_CHAINS, type FlashEvmChainId } from './chains';
+import { apiVersion, userEndpoints } from '../data/apiStore';
+import { FLASH_CHAINS, type FlashChainId, type FlashEvmChainId } from './chains';
 
 const cache = new Map<string, StaticJsonRpcProvider>();
 /** Index of the RPC that last worked per chain, so we start there next time. */
@@ -17,15 +18,71 @@ export function publicProvider(url: string, chainId: number) {
   return p;
 }
 
-/** The app's own RPC first (if it has one for this chain), then every free public RPC. */
+/**
+ * A user endpoint is only used on a chain after it proved it serves that chain (eth_chainId, or
+ * getGenesisHash for Solana), so a URL ticked for the wrong chain can never feed wrong data.
+ */
+const verified = new Map<string, boolean | 'pending'>();
+const SOLANA_GENESIS = '5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d';
+
+async function verifyEndpoint(url: string, chainId: FlashChainId): Promise<boolean> {
+  const body = chainId === 101 ? { jsonrpc: '2.0', id: 1, method: 'getGenesisHash' } : { jsonrpc: '2.0', id: 1, method: 'eth_chainId' };
+  try {
+    const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+    const j = (await res.json()) as { result?: string };
+    return chainId === 101 ? j.result === SOLANA_GENESIS : Number(j.result) === chainId;
+  } catch {
+    return false;
+  }
+}
+
+/** True when `url` is known to serve `chainId`; starts a background check the first time. */
+export function isVerified(url: string, chainId: FlashChainId): boolean {
+  const k = `${chainId}|${url}`;
+  const v = verified.get(k);
+  if (v === undefined) {
+    verified.set(k, 'pending');
+    verifyEndpoint(url, chainId).then(ok => {
+      verified.set(k, ok);
+      providerCache.delete(chainId as FlashEvmChainId);
+    });
+    return false;
+  }
+  return v === true;
+}
+
+/** Checks a URL now (Settings → APIs uses it when saving). */
+export async function testEndpoint(url: string, chainId: FlashChainId): Promise<boolean> {
+  const ok = await verifyEndpoint(url, chainId);
+  verified.set(`${chainId}|${url}`, ok);
+  providerCache.delete(chainId as FlashEvmChainId);
+  return ok;
+}
+
+/** The user's own APIs (Settings → APIs) first, then the public nodes. HTTPS only. */
+export function logRpcUrls(chainId: FlashChainId): string[] {
+  const mine = userEndpoints(chainId, 'rpc')
+    .map(e => e.https)
+    .filter(u => !!u && isVerified(u, chainId));
+  return [...new Set([...mine, ...FLASH_CHAINS[chainId].logRpcs])];
+}
+
+const providerCache = new Map<FlashEvmChainId, { v: number; list: Provider[] }>();
+
+/** The user's APIs first, then the app's own RPC (if it has one), then every free public RPC. */
 function providers(chainId: FlashEvmChainId): Provider[] {
+  const cached = providerCache.get(chainId);
+  if (cached && cached.v === apiVersion()) return cached.list;
   const list: Provider[] = [];
+  for (const e of userEndpoints(chainId, 'rpc')) if (e.https && isVerified(e.https, chainId)) list.push(publicProvider(e.https, chainId));
   try {
     list.push(getProvider({ chainId }));
   } catch {
     // chain not in the app's RPC list
   }
   for (const url of FLASH_CHAINS[chainId].logRpcs) list.push(publicProvider(url, chainId));
+  providerCache.set(chainId, { v: apiVersion(), list });
+  preferred.delete(chainId);
   return list;
 }
 

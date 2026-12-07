@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Alert, Switch, TextInput } from 'react-native';
+import { Alert, ScrollView, StyleSheet, Switch, TextInput, View } from 'react-native';
 
 import { ButtonPressAnimation } from '@/components/animations/ButtonPressAnimation';
 import { GenericCard } from '@/components/cards/GenericCard';
@@ -35,34 +35,45 @@ function Field({ label, hint, value, onChange, inputStyle, testID }: { label: st
 }
 
 function Toggle({ label, hint, value, onChange, testID }: { label: string; hint?: string; value: boolean; onChange: (v: boolean) => void; testID?: string }) {
+  // Text takes the free width and wraps; the switch keeps its own width on the right.
   return (
-    <Inline alignHorizontal="justify" alignVertical="center">
-      <Stack space="6px">
-        <Text color="label" size="17pt" weight="heavy">
-          {label}
-        </Text>
-        {hint ? (
-          <Text color="labelQuaternary" size="13pt" weight="bold">
-            {hint}
+    <View style={toggleStyles.row}>
+      <View style={toggleStyles.text}>
+        <Stack space="6px">
+          <Text color="label" size="17pt" weight="heavy">
+            {label}
           </Text>
-        ) : null}
-      </Stack>
+          {hint ? (
+            <Text color="labelQuaternary" size="13pt" weight="bold">
+              {hint}
+            </Text>
+          ) : null}
+        </Stack>
+      </View>
       <Switch testID={testID} value={value} onValueChange={onChange} />
-    </Inline>
+    </View>
   );
 }
 
-/** The user's own flash-borrow rules, one chain at a time. */
+const toggleStyles = StyleSheet.create({
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  text: { flex: 1, minWidth: 0 },
+});
+
+/**
+ * The user's fire rules, one chain at a time. The scan ignores these and always shows every
+ * chain's real deals; these only decide whether, how big and when a deal is fired.
+ */
 export function BorrowSettingsCard({ inputStyle }: { inputStyle: object }) {
   const [chainId, setChainId] = useState<FlashChainId>(8453);
   const borrow = useFlashStore(s => s.borrow);
   const rules = useFlashStore.getState().rules(chainId);
-  const [form, setForm] = useState({ maxBorrow: '', arbSize: '', minProfit: '', maxGas: '', slippage: '' });
+  const [form, setForm] = useState({ amount: '', minProfit: '', maxGas: '', slippage: '' });
+  const [advanced, setAdvanced] = useState(false);
 
   useEffect(() => {
     setForm({
-      maxBorrow: String(rules.maxBorrowUsd),
-      arbSize: String(rules.arbSizeUsd),
+      amount: String(rules.borrowUsd),
       minProfit: String(rules.minProfitUsd),
       maxGas: String(rules.maxGasUsd),
       slippage: String(rules.slippagePct),
@@ -71,14 +82,14 @@ export function BorrowSettingsCard({ inputStyle }: { inputStyle: object }) {
 
   const setBorrow = useFlashStore.getState().setBorrow;
   const save = () => {
+    const amount = num(form.amount, rules.borrowUsd);
     setBorrow(chainId, {
-      maxBorrowUsd: num(form.maxBorrow, rules.maxBorrowUsd),
-      arbSizeUsd: num(form.arbSize, rules.arbSizeUsd),
+      borrowUsd: amount > 0 ? amount : rules.borrowUsd,
       minProfitUsd: num(form.minProfit, rules.minProfitUsd),
       maxGasUsd: num(form.maxGas, rules.maxGasUsd),
       slippagePct: Math.min(5, num(form.slippage, rules.slippagePct)),
     });
-    Alert.alert('Saved', `${FLASH_CHAINS[chainId].name} borrowing rules updated. The next scan uses them.`);
+    Alert.alert('Saved', `${FLASH_CHAINS[chainId].name} borrowing rules updated. Deals are re-quoted at your borrow amount when fired.`);
   };
 
   const { accentColor } = useAccountAccentColor();
@@ -89,29 +100,35 @@ export function BorrowSettingsCard({ inputStyle }: { inputStyle: object }) {
         <Text color="labelTertiary" size="13pt" weight="bold">
           Borrowing settings
         </Text>
-        <Inline space="8px">
-          {FLASH_CHAIN_LIST.map(c => (
-            <ButtonPressAnimation key={c.id} onPress={() => setChainId(c.id)} testID={`flash-borrow-chain-${c.short}`}>
-              <Box
-                paddingHorizontal="10px"
-                paddingVertical="6px"
-                borderRadius={12}
-                style={{ backgroundColor: c.id === chainId ? c.color : '#8882' }}
-              >
-                <Text color={c.id === chainId ? 'white' : 'labelSecondary'} size="13pt" weight="heavy">
-                  {c.short}
-                </Text>
-              </Box>
-            </ButtonPressAnimation>
-          ))}
-        </Inline>
-        <Toggle label={`Trade on ${FLASH_CHAINS[chainId].name}`} hint="Scan and fire on this chain" value={rules.enabled} onChange={v => setBorrow(chainId, { enabled: v })} />
-        <Toggle label="Auto-fire" hint="Fire deals that pass every rule while the app is open" value={rules.autoFire} onChange={v => setBorrow(chainId, { autoFire: v })} />
-        <Field label="Max flash borrow per trade (USD)" hint="Liquidations repay at most this much" value={form.maxBorrow} onChange={v => setForm(f => ({ ...f, maxBorrow: v }))} inputStyle={inputStyle} testID="flash-borrow-max" />
-        <Field label="Swap trade size (USD)" hint="How much to flash-borrow for swap deals" value={form.arbSize} onChange={v => setForm(f => ({ ...f, arbSize: v }))} inputStyle={inputStyle} />
+        <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+          <Inline space="8px" wrap={false}>
+            {FLASH_CHAIN_LIST.map(c => (
+              <ButtonPressAnimation key={c.id} onPress={() => setChainId(c.id)} testID={`flash-borrow-chain-${c.short}`}>
+                <Box
+                  paddingHorizontal="10px"
+                  paddingVertical="6px"
+                  borderRadius={12}
+                  style={{ backgroundColor: c.id === chainId ? c.color : '#8882' }}
+                >
+                  <Text color={c.id === chainId ? 'white' : 'labelSecondary'} size="13pt" weight="heavy">
+                    {c.short}
+                  </Text>
+                </Box>
+              </ButtonPressAnimation>
+            ))}
+          </Inline>
+        </ScrollView>
+        <Toggle label={`Trade on ${FLASH_CHAINS[chainId].name}`} hint="Allow firing here. The scan always runs." value={rules.enabled} onChange={v => setBorrow(chainId, { enabled: v })} testID="flash-trade-toggle" />
+        <Toggle label="Auto-fire" hint="Fire deals that pass every rule while the app is open" value={rules.autoFire} onChange={v => setBorrow(chainId, { autoFire: v })} testID="flash-autofire-toggle" />
+        <Field label="Borrow amount (USD)" hint="Flash loan size when firing, any amount (e.g. 100000). Profit is re-quoted at this size first." value={form.amount} onChange={v => setForm(f => ({ ...f, amount: v }))} inputStyle={inputStyle} testID="flash-borrow-amount" />
         <Field label="Minimum profit (USD)" hint="The contract reverts below this, so only gas is at risk" value={form.minProfit} onChange={v => setForm(f => ({ ...f, minProfit: v }))} inputStyle={inputStyle} />
         <Field label="Max gas per trade (USD)" value={form.maxGas} onChange={v => setForm(f => ({ ...f, maxGas: v }))} inputStyle={inputStyle} />
-        <Field label="Slippage buffer (%)" value={form.slippage} onChange={v => setForm(f => ({ ...f, slippage: v }))} inputStyle={inputStyle} />
+        <ButtonPressAnimation onPress={() => setAdvanced(a => !a)} testID="flash-borrow-advanced">
+          <Text color="labelTertiary" size="15pt" weight="heavy">
+            {advanced ? 'Advanced ▾' : 'Advanced ▸'}
+          </Text>
+        </ButtonPressAnimation>
+        {advanced ? <Field label="Slippage buffer (%)" value={form.slippage} onChange={v => setForm(f => ({ ...f, slippage: v }))} inputStyle={inputStyle} /> : null}
         <TintButton height={44} onPress={save} testID="flash-borrow-save">
           Save rules
         </TintButton>

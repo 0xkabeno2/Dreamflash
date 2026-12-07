@@ -72,6 +72,75 @@ env:
 - assertNotVisible:
     id: buy-eth-button
 - assertNotVisible: 'Buy Ethereum'
+# Trim: no collectibles section on the wallet screen
+- assertNotVisible: 'Collectibles'
+# v0.3.1 Settings → APIs: one row, its own page, presets + custom API (key stays in the keychain)
+- tapOn:
+    id: settings-gear
+- extendedWaitUntil:
+    visible:
+      id: flash-apis-row
+    timeout: 30000
+- tapOn:
+    id: flash-apis-row
+- extendedWaitUntil:
+    visible:
+      id: flash-api-add
+    timeout: 15000
+- assertVisible: 'No APIs yet.*'
+- tapOn:
+    id: flash-api-add
+- extendedWaitUntil:
+    visible:
+      id: flash-api-form
+    timeout: 15000
+- assertVisible: 'Alchemy'
+- assertVisible: 'Paste only your key.*'
+- hideKeyboard
+- scrollUntilVisible:
+    element: 'Cancel'
+    direction: DOWN
+    timeout: 15000
+- tapOn: 'Cancel'
+- extendedWaitUntil:
+    visible:
+      id: flash-api-add-custom
+    timeout: 15000
+- tapOn:
+    id: flash-api-add-custom
+- extendedWaitUntil:
+    visible:
+      id: flash-api-name
+    timeout: 15000
+- tapOn:
+    id: flash-api-name
+- inputText: 'CI node'
+- tapOn:
+    id: flash-api-https
+- inputText: 'https://base-rpc.publicnode.com'
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: flash-api-save
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    id: flash-api-save
+- extendedWaitUntil:
+    visible: 'API saved'
+    timeout: 60000
+- assertVisible: 'Works on Base.*'
+- tapOn: 'OK'
+- extendedWaitUntil:
+    visible: 'CI node'
+    timeout: 15000
+- takeScreenshot: 03-apis
+- back
+- back
+- extendedWaitUntil:
+    visible:
+      id: wallet-screen
+    timeout: 30000
 # Activity: flash trades tab first, wallet activity one tap away
 - tapOn:
     id: activity-button
@@ -156,10 +225,14 @@ env:
 - extendedWaitUntil:
     visible: 'Trade on BNB'
     timeout: 5000
+- assertVisible:
+    id: flash-autofire-toggle
+- assertVisible:
+    id: flash-trade-toggle
 - tapOn:
-    id: flash-borrow-max
+    id: flash-borrow-amount
 - eraseText: 12
-- inputText: '25000'
+- inputText: '100000'
 - hideKeyboard
 - scrollUntilVisible:
     element:
@@ -202,6 +275,21 @@ env:
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 05-deals
 - assertVisible: 'Live · 5 chains.*'
+# Ghost mode: header toggle next to the wallet; on = log only, never fire
+- tapOn:
+    id: flash-ghost-toggle
+- extendedWaitUntil:
+    visible: 'Ghost · Live · 5 chains.*'
+    timeout: 10000
+- assertVisible:
+    id: flash-ghost-panel
+- assertVisible: '.*logging only, nothing is sent.*'
+- takeScreenshot: 05-ghost
+- tapOn:
+    id: flash-ghost-toggle
+- extendedWaitUntil:
+    visible: 'Live · 5 chains.*'
+    timeout: 10000
 - assertNotVisible: '.*Feed error.*'
 - assertNotVisible: '.*missing revert data.*'
 - assertVisible: 'BNB'

@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Alert, ScrollView, StyleSheet, View } from 'react-native';
 
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -9,8 +9,7 @@ import { AccentColorProvider, Inline, Stack, Text, useColorMode } from '@/design
 import { SPORTS_BACKGROUND_COLOR_DARK, SPORTS_BACKGROUND_COLOR_LIGHT } from '@/features/sports/ui/colors';
 import { useAccountAccentColor } from '@/hooks/useAccountAccentColor';
 import { useTabBarOffset } from '@/hooks/useTabBarOffset';
-import { navigate } from '@/navigation/Navigation';
-import Routes from '@/navigation/routesNames';
+import { setClipboard } from '@/hooks/useClipboard';
 
 import { FLASH_CHAINS, FLASH_CHAIN_LIST } from '../core/chains';
 import { earningsSummary, useFlashStore } from '../data/flashStore';
@@ -133,7 +132,15 @@ export function FlashEarningsScreen() {
                   </Inline>
                 );
               })}
-              <TintButton height={44} onPress={() => navigate(Routes.RECEIVE_MODAL)} testID="flash-fund-wallet">
+              <TintButton
+                height={44}
+                onPress={() => {
+                  if (!address) return;
+                  setClipboard(address);
+                  Alert.alert('Address copied', `${address}\n\nSend a little gas to it on each chain you trade (ETH on Base, Arbitrum and Ethereum; BNB on BNB Chain). Solana uses the SOL address in Wallets.`);
+                }}
+                testID="flash-fund-wallet"
+              >
                 Fund Wallet
               </TintButton>
             </Stack>

@@ -7,7 +7,7 @@ import { loadWallet } from '@/features/wallet/data/loadWallet';
 import { nativePriceUsd, type FlashDeal } from './aaveScanner';
 import { FLASH_CHAINS, type FlashEvmChainId } from './chains';
 import { EXECUTOR_BYTECODE } from './executorBytecode';
-import { publicProvider } from './rpc';
+import { logRpcUrls, publicProvider } from './rpc';
 
 /** Aave V3 PoolAddressesProvider per chain (constructor argument of the executor). */
 export const AAVE_PROVIDERS: Record<FlashEvmChainId, string> = {
@@ -21,13 +21,15 @@ export const EXECUTOR_ABI = [
   'constructor(address provider_)',
   'function fire(address collateral, address debt, address user, uint256 debtToCover, address router, uint24 swapFee, uint256 minProfit) returns (uint256 profit)',
   'function arb(address asset, uint256 amount, address mid, address router1, uint24 fee1, address router2, uint24 fee2, uint256 minProfit) returns (uint256 profit)',
+  'function arbMulti(address asset, uint256 amount, (address router, address tokenOut, uint24 fee)[] hops, uint256 minProfit) returns (uint256 profit)',
   'function provider() view returns (address)',
   'event Fired(address indexed caller, address indexed user, address collateral, address debt, uint256 debtCovered, uint256 profit)',
   'event Arbed(address indexed caller, address asset, address mid, uint256 amount, uint256 profit)',
+  'event MultiArbed(address indexed caller, address asset, uint256 hops, uint256 amount, uint256 profit)',
 ];
 const execIface = new Interface(EXECUTOR_ABI);
 
-const provider = (chainId: FlashEvmChainId) => publicProvider(FLASH_CHAINS[chainId].logRpcs[0], chainId);
+const provider = (chainId: FlashEvmChainId) => publicProvider(logRpcUrls(chainId)[0], chainId);
 
 export const hasBytecode = () => EXECUTOR_BYTECODE.length > 200;
 
@@ -77,7 +79,9 @@ export async function fireLive(deal: FlashDeal, exec: string, from: string, minP
   const rawPerUsd = Number(raw) / Math.max(1e-9, deal.debtToCoverUsd);
   const minProfitRaw = BigNumber.from(BigInt(Math.floor(minProfitUsd * rawPerUsd)).toString());
 
-  const data = deal.liq
+  const data = deal.hops?.length
+    ? execIface.encodeFunctionData('arbMulti', [deal.arb!.asset, deal.arb!.amount, deal.hops.map(h => [h.router, h.tokenOut, h.fee]), minProfitRaw])
+    : deal.liq
     ? execIface.encodeFunctionData('fire', [deal.liq.collateral, deal.liq.debt, deal.liq.user, deal.liq.debtToCover, deal.liq.router, deal.liq.fee, minProfitRaw])
     : execIface.encodeFunctionData('arb', [
         deal.arb!.asset,
@@ -118,11 +122,34 @@ export async function fireLive(deal: FlashDeal, exec: string, from: string, minP
   for (const log of rc.logs) {
     try {
       const ev = execIface.parseLog(log);
-      if (ev.name === 'Fired' || ev.name === 'Arbed') profitRaw = BigInt(ev.args.profit.toString());
+      if (ev.name === 'Fired' || ev.name === 'Arbed' || ev.name === 'MultiArbed') profitRaw = BigInt(ev.args.profit.toString());
     } catch {
       // not ours
     }
   }
   const profitUsd = Number(profitRaw) / rawPerUsd;
   return { ok: true, sent: true, profitUsd, gasUsd, note: 'Filled on-chain', txHash: tx.hash };
+}
+
+/**
+ * Ghost mode: what firing would return right now, from an eth_call against the deployed
+ * executor (nothing is sent). Null when it would revert.
+ */
+export async function simulateProfitUsd(deal: FlashDeal, exec: string, from: string): Promise<number | null> {
+  const chainId = deal.chainId as FlashEvmChainId;
+  const raw = deal.liq ? deal.liq.debtToCover : deal.arb?.amount;
+  if (!raw) return null;
+  const rawPerUsd = Number(raw) / Math.max(1e-9, deal.debtToCoverUsd);
+  const data = deal.hops?.length
+    ? execIface.encodeFunctionData('arbMulti', [deal.arb!.asset, deal.arb!.amount, deal.hops.map(h => [h.router, h.tokenOut, h.fee]), 0])
+    : deal.liq
+      ? execIface.encodeFunctionData('fire', [deal.liq.collateral, deal.liq.debt, deal.liq.user, deal.liq.debtToCover, deal.liq.router, deal.liq.fee, 0])
+      : execIface.encodeFunctionData('arb', [deal.arb!.asset, deal.arb!.amount, deal.arb!.mid, deal.arb!.router1, deal.arb!.fee1, deal.arb!.router2, deal.arb!.fee2, 0]);
+  try {
+    const out = await provider(chainId).call({ to: exec, from, data });
+    if (!out || out === '0x') return null;
+    return Number(BigInt(BigNumber.from(out.slice(0, 66)).toString())) / rawPerUsd - deal.gasUsd;
+  } catch {
+    return null;
+  }
 }
