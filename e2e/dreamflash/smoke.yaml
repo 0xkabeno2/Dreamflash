@@ -349,19 +349,22 @@ env:
     visible: 'Settings'
     timeout: 20000
 # The APIs row sits below the fold on small screens.
-# Rows inside the Settings bottom sheet are drawn but not reported visible to Maestro on this
-# emulator, so the APIs row (second-last row, above Logs) is opened by position. The presets,
-# templates and chain checks are covered by the unit job.
-- tapOn:
-    point: 50%,75%
-- waitForAnimationToEnd:
-    timeout: 5000
+# The presets, URL templates and chain checks are covered by the unit job.
 - extendedWaitUntil:
     visible: 'APIs'
     timeout: 15000
+- tapOn: 'APIs'
+- extendedWaitUntil:
+    visible: 'Add custom API'
+    timeout: 15000
+- assertVisible: 'Add API'
+- assertVisible: 'No APIs yet.*'
 - takeScreenshot: 03-apis
 - back
-- back
+- extendedWaitUntil:
+    visible: 'Logs'
+    timeout: 15000
+- tapOn: 'Done'
 - extendedWaitUntil:
     visible:
       id: wallet-screen
