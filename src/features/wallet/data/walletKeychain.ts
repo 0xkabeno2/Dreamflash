@@ -1,3 +1,4 @@
+import { Platform } from 'react-native';
 import { HDNode } from '@ethersproject/hdnode';
 import { Wallet } from '@ethersproject/wallet';
 import { toChecksumAddress } from 'ethereumjs-util';
@@ -355,7 +356,9 @@ export async function checkWalletsDamagedState(wallets: AllRainbowWallets): Prom
   if (keychainWallets.length === 0) return updatedWalletDamagedStates;
 
   const isPasscodeAuthAvailable = await kc.isPasscodeAuthAvailable();
-  if (!isPasscodeAuthAvailable) {
+  // Dreamflash: with no screen lock the keys are stored keystore-AES (no passcode binding), so a
+  // missing passcode does not mean they were wiped. Check that the key exists instead.
+  if (!isPasscodeAuthAvailable && Platform.OS !== 'android') {
     keychainWallets.forEach(wallet => updatedWalletDamagedStates.set(wallet.id, true));
     return updatedWalletDamagedStates;
   }
