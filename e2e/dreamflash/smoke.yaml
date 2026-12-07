@@ -79,10 +79,15 @@ env:
     id: settings-gear
 - extendedWaitUntil:
     visible:
-      id: flash-apis-row
+      id: settings-menu-container
     timeout: 30000
-- tapOn:
-    id: flash-apis-row
+# The APIs row sits below the fold on small screens.
+- scrollUntilVisible:
+    element: 'APIs'
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn: 'APIs'
 - extendedWaitUntil:
     visible:
       id: flash-api-add
