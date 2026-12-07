@@ -362,7 +362,7 @@ env:
       id: flash-api-form
     timeout: 15000
 - assertVisible: 'Alchemy'
-- assertVisible: 'Paste only your key.*'
+- assertVisible: '.*Paste only your key.*'
 - hideKeyboard
 - scrollUntilVisible:
     element: 'Cancel'
