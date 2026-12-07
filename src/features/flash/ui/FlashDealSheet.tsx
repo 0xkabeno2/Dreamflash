@@ -105,8 +105,8 @@ export function FlashDealSheet({
                 <Line left="Seize" right={`${deal.collateral.symbol} ${usd(deal.collateral.usd)}`} />
                 <Line left="Repay" right={`${deal.debt.symbol} ${usd(deal.debt.usd)}`} />
                 <Line
-                  left={deal.eModeBonus ? 'Liquidation bonus (e-mode)' : 'Liquidation bonus'}
-                  right={`+${((deal.bonus - 1) * 100).toFixed(2)}%${deal.protocolFeeShare ? ` net of ${(deal.protocolFeeShare * 100).toFixed(0)}% Aave fee` : ''}`}
+                  left={deal.eModeBonus ? 'Bonus (e-mode)' : 'Liquidation bonus'}
+                  right={`+${((deal.bonus - 1) * 100).toFixed(2)}%${deal.protocolFeeShare ? ' net' : ''}`}
                 />
                 <Line left="Swap back on" right={deal.liq ? `${deal.liq.dex} ${deal.liq.fee / 10_000}%` : '—'} />
               </Stack>
