@@ -260,12 +260,17 @@ jobs:
         run: forge build --sizes
       - name: Fork tests
         env:
-          BASE_RPC: https://base-rpc.publicnode.com
           ARB_RPC: https://arbitrum-one-rpc.publicnode.com
           ETH_RPC: https://ethereum-rpc.publicnode.com
           BNB_RPC: https://bsc-rpc.publicnode.com
         run: |
-          for i in 1 2 3; do forge test -vvv && exit 0; echo "retry $i (public RPC)"; sleep 20; done
+          # Public nodes rate-limit (429) under parallel forks: rerun only the failed tests, rotating the Base node.
+          export BASE_RPC=https://mainnet.base.org
+          forge test -vvv && exit 0
+          for rpc in https://base-rpc.publicnode.com https://mainnet.base.org https://base.drpc.org https://mainnet.base.org; do
+            echo "rerun failed tests (public RPC rate limit), Base via $rpc"; sleep 30
+            BASE_RPC=$rpc forge test --rerun -vvv && exit 0
+          done
           exit 1
 
   solana:
