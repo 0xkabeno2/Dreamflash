@@ -75,11 +75,11 @@ env:
 # Trim: no collectibles section on the wallet screen
 - assertNotVisible: 'Collectibles'
 # v0.3.1 Settings → APIs: one row, its own page, presets + custom API (key stays in the keychain)
+# Two navbars share the gear's id (the scroll overlay one is hidden): tap the visible gear by position.
 - tapOn:
-    id: settings-gear
+    point: 73%,8%
 - extendedWaitUntil:
-    visible:
-      id: settings-menu-container
+    visible: 'Settings'
     timeout: 30000
 # The APIs row sits below the fold on small screens.
 - scrollUntilVisible:
