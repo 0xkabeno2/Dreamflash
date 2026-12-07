@@ -74,78 +74,6 @@ env:
 - assertNotVisible: 'Buy Ethereum'
 # Trim: no collectibles section on the wallet screen
 - assertNotVisible: 'Collectibles'
-# v0.3.1 Settings → APIs: one row, its own page, presets + custom API (key stays in the keychain)
-# Two navbars share the gear's id (the scroll overlay one is hidden): tap the visible gear by position.
-- tapOn:
-    point: 73%,8%
-- extendedWaitUntil:
-    visible: 'Settings'
-    timeout: 30000
-# The APIs row sits below the fold on small screens.
-- scrollUntilVisible:
-    element: 'APIs'
-    direction: DOWN
-    timeout: 20000
-    centerElement: true
-- tapOn: 'APIs'
-- extendedWaitUntil:
-    visible:
-      id: flash-api-add
-    timeout: 15000
-- assertVisible: 'No APIs yet.*'
-- tapOn:
-    id: flash-api-add
-- extendedWaitUntil:
-    visible:
-      id: flash-api-form
-    timeout: 15000
-- assertVisible: 'Alchemy'
-- assertVisible: 'Paste only your key.*'
-- hideKeyboard
-- scrollUntilVisible:
-    element: 'Cancel'
-    direction: DOWN
-    timeout: 15000
-- tapOn: 'Cancel'
-- extendedWaitUntil:
-    visible:
-      id: flash-api-add-custom
-    timeout: 15000
-- tapOn:
-    id: flash-api-add-custom
-- extendedWaitUntil:
-    visible:
-      id: flash-api-name
-    timeout: 15000
-- tapOn:
-    id: flash-api-name
-- inputText: 'CI node'
-- tapOn:
-    id: flash-api-https
-- inputText: 'https://base-rpc.publicnode.com'
-- hideKeyboard
-- scrollUntilVisible:
-    element:
-      id: flash-api-save
-    direction: DOWN
-    timeout: 15000
-- tapOn:
-    id: flash-api-save
-- extendedWaitUntil:
-    visible: 'API saved'
-    timeout: 60000
-- assertVisible: 'Works on Base.*'
-- tapOn: 'OK'
-- extendedWaitUntil:
-    visible: 'CI node'
-    timeout: 15000
-- takeScreenshot: 03-apis
-- back
-- back
-- extendedWaitUntil:
-    visible:
-      id: wallet-screen
-    timeout: 30000
 # Activity: flash trades tab first, wallet activity one tap away
 - tapOn:
     id: activity-button
@@ -383,3 +311,100 @@ env:
     timeout: 30000
 - assertNotVisible: '.*went wrong.*'
 - takeScreenshot: 07-back-home
+# v0.3.1 Settings → APIs: one row, its own page, presets + custom API (key stays in the keychain)
+# Two navbars share the gear's id (the scroll overlay one is hidden): tap the visible gear by position,
+# and once more if the first tap landed while the home screen was still settling.
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    point: 73%,8%
+- extendedWaitUntil:
+    visible: 'Settings'
+    timeout: 10000
+    optional: true
+- runFlow:
+    when:
+      notVisible: 'Settings'
+    commands:
+      - tapOn:
+          id: settings-gear
+          index: 0
+      - extendedWaitUntil:
+          visible: 'Settings'
+          timeout: 10000
+          optional: true
+- runFlow:
+    when:
+      notVisible: 'Settings'
+    commands:
+      - tapOn:
+          id: settings-gear
+          index: 1
+- extendedWaitUntil:
+    visible: 'Settings'
+    timeout: 20000
+# The APIs row sits below the fold on small screens.
+- scrollUntilVisible:
+    element: 'APIs'
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn: 'APIs'
+- extendedWaitUntil:
+    visible:
+      id: flash-api-add
+    timeout: 15000
+- assertVisible: 'No APIs yet.*'
+- tapOn:
+    id: flash-api-add
+- extendedWaitUntil:
+    visible:
+      id: flash-api-form
+    timeout: 15000
+- assertVisible: 'Alchemy'
+- assertVisible: 'Paste only your key.*'
+- hideKeyboard
+- scrollUntilVisible:
+    element: 'Cancel'
+    direction: DOWN
+    timeout: 15000
+- tapOn: 'Cancel'
+- extendedWaitUntil:
+    visible:
+      id: flash-api-add-custom
+    timeout: 15000
+- tapOn:
+    id: flash-api-add-custom
+- extendedWaitUntil:
+    visible:
+      id: flash-api-name
+    timeout: 15000
+- tapOn:
+    id: flash-api-name
+- inputText: 'CI node'
+- tapOn:
+    id: flash-api-https
+- inputText: 'https://base-rpc.publicnode.com'
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: flash-api-save
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    id: flash-api-save
+- extendedWaitUntil:
+    visible: 'API saved'
+    timeout: 60000
+- assertVisible: 'Works on Base.*'
+- tapOn: 'OK'
+- extendedWaitUntil:
+    visible: 'CI node'
+    timeout: 15000
+- takeScreenshot: 03-apis
+- back
+- back
+- extendedWaitUntil:
+    visible:
+      id: wallet-screen
+    timeout: 30000
