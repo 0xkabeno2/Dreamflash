@@ -361,7 +361,8 @@ env:
     visible:
       id: flash-api-add
     timeout: 15000
-- assertVisible: 'No APIs yet.*'
+- assertVisible:
+    id: flash-apis-empty
 - tapOn:
     id: flash-api-add
 - extendedWaitUntil:
@@ -406,7 +407,8 @@ env:
 - assertVisible: 'Works on Base.*'
 - tapOn: 'OK'
 - extendedWaitUntil:
-    visible: 'CI node'
+    visible:
+      id: flash-api-item-custom
     timeout: 15000
 - takeScreenshot: 03-apis
 - back

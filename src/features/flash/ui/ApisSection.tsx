@@ -204,11 +204,12 @@ export const ApisSection = () => {
     <MenuContainer testID="flash-apis">
       <Menu description="Your own RPC and swap APIs are tried first on each chain; public nodes are the fallback. Keys stay in this phone's keychain.">
         {apis.length === 0 ? (
-          <MenuItem size={52} titleComponent={<MenuItem.Title text="No APIs yet: using public nodes" />} />
+          <MenuItem size={52} testID="flash-apis-empty" titleComponent={<MenuItem.Title text="No APIs yet: using public nodes" />} />
         ) : (
           apis.map(a => (
             <MenuItem
               key={a.id}
+              testID={`flash-api-item-${a.preset}`}
               size={60}
               onPress={() => setDraft(draftFrom(a))}
               titleComponent={<MenuItem.Title text={a.name} />}
