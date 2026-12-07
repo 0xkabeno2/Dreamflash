@@ -1,4 +1,5 @@
 import React, { memo, useEffect, useMemo, useState } from 'react';
+import { flashLog } from '@/features/flash/debug/flashLog';
 import { Platform, Animated as RNAnimated } from 'react-native';
 
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -95,6 +96,7 @@ export default React.memo(RecyclerAssetList);
 
 /** Dreamflash: the 3-dot menu became a single Settings gear (no QR scanner, no dapps). */
 function handlePressSettings(): void {
+  flashLog.info('[nav] settings gear pressed');
   Navigation.handleAction(Routes.SETTINGS_SHEET);
 }
 
@@ -106,6 +108,7 @@ function handlePressMenuItem(route: MenuItemRoute): void {
 }
 
 function handleNavigateToActivity(): void {
+  flashLog.info('[nav] activity pressed');
   Navigation.handleAction(Routes.PROFILE_SCREEN);
 }
 

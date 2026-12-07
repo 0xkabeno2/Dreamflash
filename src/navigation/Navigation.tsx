@@ -19,6 +19,8 @@ import { type NativeStackState } from '@/react-native-cool-modals/types';
 import { setActiveRoute } from '@/state/navigation/navigationStore';
 
 import { type BottomSheetNavigationOptions } from './bottom-sheet/types';
+import { flashLog } from '@/features/flash/debug/flashLog';
+
 import Routes, { NATIVE_ROUTES, type Route } from './routesNames';
 import { type RootStackParamList, type RoutesWithOptionalParams } from './types';
 import { VIRTUAL_NAVIGATORS } from './virtualNavigators';
@@ -191,11 +193,18 @@ function dispatchAction<RouteName extends Route>(
   if (Platform.OS !== 'ios' && NATIVE_ROUTES.has(routeName)) {
     const wasBlocked = blocked;
     block();
-    if (wasBlocked) return;
+    if (wasBlocked) {
+      flashLog.warn(`[nav] ${routeName} dropped: navigation blocked`);
+      return;
+    }
   }
 
   const navigation = navigationRef;
-  if (!navigation?.isReady()) return;
+  if (!navigation?.isReady()) {
+    flashLog.warn(`[nav] ${routeName} dropped: navigator not ready (${navigation ? 'not ready' : 'no ref'})`);
+    return;
+  }
+  flashLog.info(`[nav] -> ${routeName}`);
 
   const state = Platform.OS === 'ios' ? (navigation.getRootState() as NativeStackState) : undefined;
   const source = state?.routes[state.index];

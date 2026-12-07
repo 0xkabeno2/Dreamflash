@@ -59,7 +59,7 @@ sleep 3
 timeout 30 adb shell "cat /data/data/app.dream.flash/files/mmkv/dreamflash-log" > "$OUT/app-log.bin" 2>/dev/null || true
 strings -n 6 "$OUT/app-log.bin" > "$OUT/app-log.txt" 2>/dev/null || true
 echo "app log lines: $(wc -l < "$OUT/app-log.txt" 2>/dev/null)"
-grep -oE "heartbeat[^\"]{0,60}|\[flash\][^\"]{0,160}|\[sniper\][^\"]{0,120}" "$OUT/app-log.txt" | tail -40 || true
+grep -oE "\[nav\][^\"]{0,120}|heartbeat[^\"]{0,60}|\[flash\][^\"]{0,160}|\[sniper\][^\"]{0,120}" "$OUT/app-log.txt" | tail -80 || true
 
 grep -E "ReactNativeJS|AndroidRuntime|DREAMFLASH|FATAL|libc |DEBUG  |Hermes|SoLoader|me.rainbow|app.dream.flash" "$OUT/logcat-full.txt" > "$OUT/logcat-app.txt" || true
 
