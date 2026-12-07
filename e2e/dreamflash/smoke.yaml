@@ -172,6 +172,7 @@ env:
       id: flash-borrow-save
     direction: DOWN
     timeout: 20000
+    centerElement: true
 - tapOn:
     id: flash-borrow-save
 - extendedWaitUntil:
