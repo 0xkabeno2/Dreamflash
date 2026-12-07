@@ -185,15 +185,24 @@ contract BaseArbFork is Test {
         exec = new DreamflashExecutor(IPoolAddressesProvider(PROVIDER));
     }
 
+    /// Knocks the 0.05% pool off price. The deepest dump the pool accepts at the live block is used
+    /// (liquidity moves block to block, so a fixed size can run the pool dry and revert).
     function _whaleDump(uint256 wethAmt) internal {
         address whale = makeAddr("whale");
-        deal(WETH, whale, wethAmt);
-        vm.startPrank(whale);
-        IERC20(WETH).approve(ROUTER, type(uint256).max);
-        ISwapRouter02(ROUTER).exactInputSingle(
-            ISwapRouter02.ExactInputSingleParams(WETH, USDC, 500, whale, wethAmt, 0, 0)
-        );
-        vm.stopPrank();
+        uint256[4] memory sizes = [wethAmt, wethAmt / 2, wethAmt / 5, wethAmt / 12];
+        for (uint256 i = 0; i < sizes.length; i++) {
+            deal(WETH, whale, sizes[i]);
+            vm.startPrank(whale);
+            IERC20(WETH).approve(ROUTER, type(uint256).max);
+            try ISwapRouter02(ROUTER).exactInputSingle(ISwapRouter02.ExactInputSingleParams(WETH, USDC, 500, whale, sizes[i], 0, 0)) {
+                vm.stopPrank();
+                console2.log("whale dump (WETH wei)", sizes[i]);
+                return;
+            } catch {
+                vm.stopPrank();
+            }
+        }
+        revert("pool refused every dump size");
     }
 
     function test_noEdgeReverts() public {
