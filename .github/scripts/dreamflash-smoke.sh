@@ -53,6 +53,14 @@ kill $LOGCAT_PID 2>/dev/null || true
 if ! timeout 30 adb get-state >/dev/null 2>&1; then echo "EMULATOR LOST (device disappeared) - infrastructure, not the app"; fi
 sleep 1
 
+# The app's own log (Settings → Logs) lives in MMKV; google_apis images allow adb root to read it.
+timeout 30 adb root >/dev/null 2>&1 || true
+sleep 3
+timeout 30 adb shell "cat /data/data/app.dream.flash/files/mmkv/dreamflash-log" > "$OUT/app-log.bin" 2>/dev/null || true
+strings -n 6 "$OUT/app-log.bin" > "$OUT/app-log.txt" 2>/dev/null || true
+echo "app log lines: $(wc -l < "$OUT/app-log.txt" 2>/dev/null)"
+grep -oE "heartbeat[^\"]{0,60}|\[flash\][^\"]{0,160}|\[sniper\][^\"]{0,120}" "$OUT/app-log.txt" | tail -40 || true
+
 grep -E "ReactNativeJS|AndroidRuntime|DREAMFLASH|FATAL|libc |DEBUG  |Hermes|SoLoader|me.rainbow|app.dream.flash" "$OUT/logcat-full.txt" > "$OUT/logcat-app.txt" || true
 
 CRASH=0

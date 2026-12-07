@@ -162,6 +162,16 @@ function deviceHeader() {
 function install() {
   if (installed) return;
   installed = true;
+  // JS-thread heartbeat for the first 10 minutes: shows in Settings → Logs how late timers run
+  // (a busy JS thread makes taps feel dead), then stops.
+  const started = Date.now();
+  let expected = started + 15_000;
+  const beat = setInterval(() => {
+    const now = Date.now();
+    add('info', `[heartbeat] js lag ${now - expected} ms, up ${Math.round((now - started) / 1000)} s`);
+    expected = now + 15_000;
+    if (now - started > 600_000) clearInterval(beat);
+  }, 15_000);
 
   prevLines = readJSON<FlashLogLine[]>(KEY_SESSION, []);
   writeJSON(KEY_PREV, prevLines);
