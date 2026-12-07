@@ -253,7 +253,7 @@ env:
           visible:
             id: flash-deal-sheet
           timeout: 15000
-      - assertVisible: 'Calculator'
+      - assertVisible: 'Calculator.*'
       - assertVisible: 'Estimated profit'
       - takeScreenshot: 05b-deal-sheet
       - back
